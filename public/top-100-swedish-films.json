@@ -136,20 +136,20 @@
     "imdb_id": "tt0120263"
   },
   {
-    "title": "Let the Right One In",
-    "release_year": "2008",
-    "clean_title": "/film/let-the-right-one-in/",
-    "adult": false,
-    "id": 13310,
-    "imdb_id": "tt1139797"
-  },
-  {
     "title": "Hour of the Wolf",
     "release_year": "1968",
     "clean_title": "/film/hour-of-the-wolf/",
     "adult": false,
     "id": 18333,
     "imdb_id": "tt0063759"
+  },
+  {
+    "title": "Let the Right One In",
+    "release_year": "2008",
+    "clean_title": "/film/let-the-right-one-in/",
+    "adult": false,
+    "id": 13310,
+    "imdb_id": "tt1139797"
   },
   {
     "title": "The Silence",
@@ -168,20 +168,20 @@
     "imdb_id": "tt0445336"
   },
   {
-    "title": "The Passion of Anna",
-    "release_year": "1969",
-    "clean_title": "/film/the-passion-of-anna/",
-    "adult": false,
-    "id": 42602,
-    "imdb_id": "tt0064793"
-  },
-  {
     "title": "The Children of Noisy Village",
     "release_year": "1986",
     "clean_title": "/film/the-children-of-noisy-village/",
     "adult": false,
     "id": 21394,
     "imdb_id": "tt0090610"
+  },
+  {
+    "title": "The Passion of Anna",
+    "release_year": "1969",
+    "clean_title": "/film/the-passion-of-anna/",
+    "adult": false,
+    "id": 42602,
+    "imdb_id": "tt0064793"
   },
   {
     "title": "Girl with Hyacinths",
@@ -264,6 +264,14 @@
     "imdb_id": "tt0299478"
   },
   {
+    "title": "Summer Interlude",
+    "release_year": "1951",
+    "clean_title": "/film/summer-interlude/",
+    "adult": false,
+    "id": 47473,
+    "imdb_id": "tt0044060"
+  },
+  {
     "title": "We Are the Best!",
     "release_year": "2013",
     "clean_title": "/film/we-are-the-best/",
@@ -272,12 +280,12 @@
     "imdb_id": "tt2364975"
   },
   {
-    "title": "Summer Interlude",
-    "release_year": "1951",
-    "clean_title": "/film/summer-interlude/",
+    "title": "Here Is Your Life",
+    "release_year": "1966",
+    "clean_title": "/film/here-is-your-life/",
     "adult": false,
-    "id": 47473,
-    "imdb_id": "tt0044060"
+    "id": 9646,
+    "imdb_id": "tt0060529"
   },
   {
     "title": "The Girls",
@@ -296,12 +304,12 @@
     "imdb_id": "tt0008663"
   },
   {
-    "title": "Here Is Your Life",
-    "release_year": "1966",
-    "clean_title": "/film/here-is-your-life/",
+    "title": "Faithless",
+    "release_year": "2000",
+    "clean_title": "/film/faithless-2000/",
     "adult": false,
-    "id": 9646,
-    "imdb_id": "tt0060529"
+    "id": 47595,
+    "imdb_id": "tt0157122"
   },
   {
     "title": "The Magician",
@@ -310,14 +318,6 @@
     "adult": false,
     "id": 29453,
     "imdb_id": "tt0051365"
-  },
-  {
-    "title": "Faithless",
-    "release_year": "2000",
-    "clean_title": "/film/faithless-2000/",
-    "adult": false,
-    "id": 47595,
-    "imdb_id": "tt0157122"
   },
   {
     "title": "A Pigeon Sat on a Branch Reflecting on Existence",
@@ -352,12 +352,12 @@
     "imdb_id": "tt0104350"
   },
   {
-    "title": "Show Me Love",
-    "release_year": "1998",
-    "clean_title": "/film/show-me-love/",
+    "title": "The Simple-Minded Murderer",
+    "release_year": "1982",
+    "clean_title": "/film/the-simple-minded-murderer/",
     "adult": false,
-    "id": 11634,
-    "imdb_id": "tt0150662"
+    "id": 24129,
+    "imdb_id": "tt0083888"
   },
   {
     "title": "Simple Simon",
@@ -366,6 +366,14 @@
     "adult": false,
     "id": 55165,
     "imdb_id": "tt1686313"
+  },
+  {
+    "title": "Show Me Love",
+    "release_year": "1998",
+    "clean_title": "/film/show-me-love/",
+    "adult": false,
+    "id": 11634,
+    "imdb_id": "tt0150662"
   },
   {
     "title": "Everlasting Moments",
@@ -382,14 +390,6 @@
     "adult": false,
     "id": 47721,
     "imdb_id": "tt0045848"
-  },
-  {
-    "title": "The Simple-Minded Murderer",
-    "release_year": "1982",
-    "clean_title": "/film/the-simple-minded-murderer/",
-    "adult": false,
-    "id": 24129,
-    "imdb_id": "tt0083888"
   },
   {
     "title": "More About the Children of Noisy Village",
@@ -416,14 +416,6 @@
     "imdb_id": "tt0052017"
   },
   {
-    "title": "Sami Blood",
-    "release_year": "2016",
-    "clean_title": "/film/sami-blood/",
-    "adult": false,
-    "id": 408435,
-    "imdb_id": "tt5287168"
-  },
-  {
     "title": "Man on the Roof",
     "release_year": "1976",
     "clean_title": "/film/man-on-the-roof/",
@@ -438,6 +430,22 @@
     "adult": false,
     "id": 72785,
     "imdb_id": "tt0084136"
+  },
+  {
+    "title": "Sami Blood",
+    "release_year": "2016",
+    "clean_title": "/film/sami-blood/",
+    "adult": false,
+    "id": 408435,
+    "imdb_id": "tt5287168"
+  },
+  {
+    "title": "Loranga, Masarin & Dartanjang",
+    "release_year": "2005",
+    "clean_title": "/film/loranga-masarin-dartanjang/",
+    "adult": false,
+    "id": 45876,
+    "imdb_id": "tt0929265"
   },
   {
     "title": "Raven's End",
@@ -456,20 +464,20 @@
     "imdb_id": "tt1376717"
   },
   {
-    "title": "As It Is in Heaven",
-    "release_year": "2004",
-    "clean_title": "/film/as-it-is-in-heaven/",
-    "adult": false,
-    "id": 464,
-    "imdb_id": "tt0382330"
-  },
-  {
     "title": "Loving Couples",
     "release_year": "1964",
     "clean_title": "/film/loving-couples/",
     "adult": false,
     "id": 180971,
     "imdb_id": "tt0058780"
+  },
+  {
+    "title": "As It Is in Heaven",
+    "release_year": "2004",
+    "clean_title": "/film/as-it-is-in-heaven/",
+    "adult": false,
+    "id": 464,
+    "imdb_id": "tt0382330"
   },
   {
     "title": "About Endlessness",
@@ -504,20 +512,20 @@
     "imdb_id": "tt21874690"
   },
   {
-    "title": "The Adventures of Picasso",
-    "release_year": "1978",
-    "clean_title": "/film/the-adventures-of-picasso/",
-    "adult": false,
-    "id": 45691,
-    "imdb_id": "tt0078084"
-  },
-  {
     "title": "The Magic Flute",
     "release_year": "1975",
     "clean_title": "/film/the-magic-flute/",
     "adult": false,
     "id": 44864,
     "imdb_id": "tt0073822"
+  },
+  {
+    "title": "The Adventures of Picasso",
+    "release_year": "1978",
+    "clean_title": "/film/the-adventures-of-picasso/",
+    "adult": false,
+    "id": 45691,
+    "imdb_id": "tt0078084"
   },
   {
     "title": "Emil of Lonneberga",
@@ -544,14 +552,6 @@
     "imdb_id": "tt0010247"
   },
   {
-    "title": "Sound of Noise",
-    "release_year": "2010",
-    "clean_title": "/film/sound-of-noise/",
-    "adult": false,
-    "id": 48392,
-    "imdb_id": "tt1278449"
-  },
-  {
     "title": "Elvira Madigan",
     "release_year": "1967",
     "clean_title": "/film/elvira-madigan/",
@@ -568,28 +568,12 @@
     "imdb_id": "tt0003014"
   },
   {
-    "title": "The Brothers Lionheart",
-    "release_year": "1977",
-    "clean_title": "/film/the-brothers-lionheart/",
+    "title": "Sound of Noise",
+    "release_year": "2010",
+    "clean_title": "/film/sound-of-noise/",
     "adult": false,
-    "id": 11291,
-    "imdb_id": "tt0075790"
-  },
-  {
-    "title": "Pippi on the Run",
-    "release_year": "1970",
-    "clean_title": "/film/pippi-on-the-run/",
-    "adult": false,
-    "id": 11626,
-    "imdb_id": "tt0066265"
-  },
-  {
-    "title": "You're Out of Your Mind, Madicken",
-    "release_year": "1979",
-    "clean_title": "/film/youre-out-of-your-mind-madicken/",
-    "adult": false,
-    "id": 27598,
-    "imdb_id": "tt0079087"
+    "id": 48392,
+    "imdb_id": "tt1278449"
   },
   {
     "title": "Adult Supervision",
@@ -600,6 +584,30 @@
     "imdb_id": "tt36462731"
   },
   {
+    "title": "Pippi on the Run",
+    "release_year": "1970",
+    "clean_title": "/film/pippi-on-the-run/",
+    "adult": false,
+    "id": 11626,
+    "imdb_id": "tt0066265"
+  },
+  {
+    "title": "The Brothers Lionheart",
+    "release_year": "1977",
+    "clean_title": "/film/the-brothers-lionheart/",
+    "adult": false,
+    "id": 11291,
+    "imdb_id": "tt0075790"
+  },
+  {
+    "title": "You're Out of Your Mind, Madicken",
+    "release_year": "1979",
+    "clean_title": "/film/youre-out-of-your-mind-madicken/",
+    "adult": false,
+    "id": 27598,
+    "imdb_id": "tt0079087"
+  },
+  {
     "title": "Adalen 31",
     "release_year": "1969",
     "clean_title": "/film/adalen-31/",
@@ -608,12 +616,12 @@
     "imdb_id": "tt0065261"
   },
   {
-    "title": "The Man from Majorca",
-    "release_year": "1984",
-    "clean_title": "/film/the-man-from-majorca/",
+    "title": "Pettson and Findus",
+    "release_year": "1999",
+    "clean_title": "/film/pettson-and-findus/",
     "adult": false,
-    "id": 52331,
-    "imdb_id": "tt0087677"
+    "id": 56202,
+    "imdb_id": "tt0234458"
   },
   {
     "title": "Falkenberg Farewell",
@@ -624,12 +632,36 @@
     "imdb_id": "tt0855805"
   },
   {
+    "title": "The Man from Majorca",
+    "release_year": "1984",
+    "clean_title": "/film/the-man-from-majorca/",
+    "adult": false,
+    "id": 52331,
+    "imdb_id": "tt0087677"
+  },
+  {
     "title": "The Square",
     "release_year": "2017",
     "clean_title": "/film/the-square-2017/",
     "adult": false,
     "id": 401246,
     "imdb_id": "tt4995790"
+  },
+  {
+    "title": "Two People",
+    "release_year": "1945",
+    "clean_title": "/film/two-people/",
+    "adult": false,
+    "id": 103143,
+    "imdb_id": "tt0038196"
+  },
+  {
+    "title": "Pettson & Findus - Kattonauten",
+    "release_year": "2000",
+    "clean_title": "/film/pettson-findus-kattonauten/",
+    "adult": false,
+    "id": 38390,
+    "imdb_id": "tt0268531"
   },
   {
     "title": "Johan Falk: Codename: Lisa",
@@ -640,12 +672,12 @@
     "imdb_id": "tt2279786"
   },
   {
-    "title": "After the Rehearsal",
-    "release_year": "1984",
-    "clean_title": "/film/after-the-rehearsal/",
+    "title": "The Great Adventure",
+    "release_year": "1953",
+    "clean_title": "/film/the-great-adventure/",
     "adult": false,
-    "id": 42090,
-    "imdb_id": "tt0087193"
+    "id": 119555,
+    "imdb_id": "tt0046373"
   },
   {
     "title": "Torment",
@@ -664,44 +696,12 @@
     "imdb_id": "tt0066227"
   },
   {
-    "title": "Slim Susie",
-    "release_year": "2003",
-    "clean_title": "/film/slim-susie/",
+    "title": "After the Rehearsal",
+    "release_year": "1984",
+    "clean_title": "/film/after-the-rehearsal/",
     "adult": false,
-    "id": 11466,
-    "imdb_id": "tt0323998"
-  },
-  {
-    "title": "Miss Julie",
-    "release_year": "1951",
-    "clean_title": "/film/miss-julie/",
-    "adult": false,
-    "id": 18650,
-    "imdb_id": "tt0043567"
-  },
-  {
-    "title": "The Journey to Melonia",
-    "release_year": "1989",
-    "clean_title": "/film/the-journey-to-melonia/",
-    "adult": false,
-    "id": 50201,
-    "imdb_id": "tt0098189"
-  },
-  {
-    "title": "The Parson's Widow",
-    "release_year": "1920",
-    "clean_title": "/film/the-parsons-widow/",
-    "adult": false,
-    "id": 62982,
-    "imdb_id": "tt0011607"
-  },
-  {
-    "title": "The Devil's Eye",
-    "release_year": "1960",
-    "clean_title": "/film/the-devils-eye/",
-    "adult": false,
-    "id": 48145,
-    "imdb_id": "tt0053772"
+    "id": 42090,
+    "imdb_id": "tt0087193"
   },
   {
     "title": "Screwed in Tallinn: A Small Film About Loneliness",
@@ -712,12 +712,68 @@
     "imdb_id": "tt0311926"
   },
   {
-    "title": "Four Shades of Brown",
-    "release_year": "2004",
-    "clean_title": "/film/four-shades-of-brown/",
+    "title": "Pettson & Findus: The Santa Machine",
+    "release_year": "2005",
+    "clean_title": "/film/pettson-findus-the-santa-machine/",
     "adult": false,
-    "id": 25283,
-    "imdb_id": "tt0342636"
+    "id": 39702,
+    "imdb_id": "tt0493440"
+  },
+  {
+    "title": "Slim Susie",
+    "release_year": "2003",
+    "clean_title": "/film/slim-susie/",
+    "adult": false,
+    "id": 11466,
+    "imdb_id": "tt0323998"
+  },
+  {
+    "title": "The Journey to Melonia",
+    "release_year": "1989",
+    "clean_title": "/film/the-journey-to-melonia/",
+    "adult": false,
+    "id": 50201,
+    "imdb_id": "tt0098189"
+  },
+  {
+    "title": "Ben & Gunnar: A Small Film About Male Friendship",
+    "release_year": "1999",
+    "clean_title": "/film/ben-gunnar-a-small-film-about-male-friendship/",
+    "adult": false,
+    "id": 145271,
+    "imdb_id": "tt1292598"
+  },
+  {
+    "title": "Miss Julie",
+    "release_year": "1951",
+    "clean_title": "/film/miss-julie/",
+    "adult": false,
+    "id": 18650,
+    "imdb_id": "tt0043567"
+  },
+  {
+    "title": "The Doll",
+    "release_year": "1962",
+    "clean_title": "/film/the-doll-1962-1/",
+    "adult": false,
+    "id": 129877,
+    "imdb_id": "tt0056649"
+  },
+  {
+    "title": "The Devil's Eye",
+    "release_year": "1960",
+    "clean_title": "/film/the-devils-eye/",
+    "adult": false,
+    "id": 48145,
+    "imdb_id": "tt0053772"
+  },
+  {
+    "title": "The Parson's Widow",
+    "release_year": "1920",
+    "clean_title": "/film/the-parsons-widow/",
+    "adult": false,
+    "id": 62982,
+    "imdb_id": "tt0011607"
   },
   {
     "title": "New Mischief by Emil",
@@ -728,12 +784,36 @@
     "imdb_id": "tt0070463"
   },
   {
+    "title": "Four Shades of Brown",
+    "release_year": "2004",
+    "clean_title": "/film/four-shades-of-brown/",
+    "adult": false,
+    "id": 25283,
+    "imdb_id": "tt0342636"
+  },
+  {
+    "title": "Johan Falk: The End",
+    "release_year": "2015",
+    "clean_title": "/film/johan-falk-the-end/",
+    "adult": false,
+    "id": 343689,
+    "imdb_id": "tt4815716"
+  },
+  {
     "title": "Emil and the Piglet",
     "release_year": "1973",
     "clean_title": "/film/emil-and-the-piglet/",
     "adult": false,
     "id": 11947,
     "imdb_id": "tt0072931"
+  },
+  {
+    "title": "Ordet",
+    "release_year": "1943",
+    "clean_title": "/film/ordet-1943/",
+    "adult": false,
+    "id": 262879,
+    "imdb_id": "tt0036239"
   },
   {
     "title": "Kevlar Soul",
@@ -750,6 +830,22 @@
     "adult": false,
     "id": 517839,
     "imdb_id": "tt5501104"
+  },
+  {
+    "title": "The Dog Hotel",
+    "release_year": "2000",
+    "clean_title": "/film/the-dog-hotel/",
+    "adult": false,
+    "id": 53554,
+    "imdb_id": "tt0184596"
+  },
+  {
+    "title": "The Ox",
+    "release_year": "1991",
+    "clean_title": "/film/the-ox/",
+    "adult": false,
+    "id": 125882,
+    "imdb_id": "tt0102619"
   },
   {
     "title": "The Baby Carriage",
@@ -784,12 +880,12 @@
     "imdb_id": "tt1483753"
   },
   {
-    "title": "To Joy",
-    "release_year": "1950",
-    "clean_title": "/film/to-joy/",
+    "title": "Who Saw Him Die?",
+    "release_year": "1968",
+    "clean_title": "/film/who-saw-him-die/",
     "adult": false,
-    "id": 39284,
-    "imdb_id": "tt0043048"
+    "id": 122671,
+    "imdb_id": "tt0063384"
   },
   {
     "title": "Je m'appelle Agneta",
@@ -798,5 +894,1109 @@
     "adult": false,
     "id": 829487,
     "imdb_id": "tt31828554"
+  },
+  {
+    "title": "To Joy",
+    "release_year": "1950",
+    "clean_title": "/film/to-joy/",
+    "adult": false,
+    "id": 39284,
+    "imdb_id": "tt0043048"
+  },
+  {
+    "title": "Aniara",
+    "release_year": "2018",
+    "clean_title": "/film/aniara-2018/",
+    "adult": false,
+    "id": 496743,
+    "imdb_id": "tt7589524"
+  },
+  {
+    "title": "Night Games",
+    "release_year": "1966",
+    "clean_title": "/film/night-games/",
+    "adult": false,
+    "id": 49782,
+    "imdb_id": "tt0060740"
+  },
+  {
+    "title": "Bloody Men",
+    "release_year": "2026",
+    "clean_title": "/film/bloody-men/",
+    "adult": false,
+    "id": 1481789,
+    "imdb_id": "tt34587446"
+  },
+  {
+    "title": "Run Uje Run",
+    "release_year": "2020",
+    "clean_title": "/film/run-uje-run/",
+    "adult": false,
+    "id": 662977,
+    "imdb_id": "tt11622272"
+  },
+  {
+    "title": "Kan du vissla Johanna?",
+    "release_year": "1994",
+    "clean_title": "/film/kan-du-vissla-johanna/",
+    "adult": false,
+    "id": 76594,
+    "imdb_id": "tt0110236"
+  },
+  {
+    "title": "The Saga of Gösta Berling",
+    "release_year": "1924",
+    "clean_title": "/film/the-saga-of-gosta-berling/",
+    "adult": false,
+    "id": 38759,
+    "imdb_id": "tt0014109"
+  },
+  {
+    "title": "Patrik, Age 1.5",
+    "release_year": "2008",
+    "clean_title": "/film/patrik-age-15/",
+    "adult": false,
+    "id": 15179,
+    "imdb_id": "tt1067733"
+  },
+  {
+    "title": "Dunderklumpen!",
+    "release_year": "1974",
+    "clean_title": "/film/dunderklumpen/",
+    "adult": false,
+    "id": 13798,
+    "imdb_id": "tt0071448"
+  },
+  {
+    "title": "The Girl Who Played with Fire",
+    "release_year": "2009",
+    "clean_title": "/film/the-girl-who-played-with-fire/",
+    "adult": false,
+    "id": 24253,
+    "imdb_id": "tt1216487"
+  },
+  {
+    "title": "Waiting Women",
+    "release_year": "1952",
+    "clean_title": "/film/waiting-women/",
+    "adult": false,
+    "id": 69544,
+    "imdb_id": "tt0044811"
+  },
+  {
+    "title": "A Summer Tale",
+    "release_year": "2000",
+    "clean_title": "/film/a-summer-tale/",
+    "adult": false,
+    "id": 26436,
+    "imdb_id": "tt0204932"
+  },
+  {
+    "title": "Prison",
+    "release_year": "1949",
+    "clean_title": "/film/prison-1949/",
+    "adult": false,
+    "id": 113653,
+    "imdb_id": "tt0041399"
+  },
+  {
+    "title": "Ravens",
+    "release_year": "2017",
+    "clean_title": "/film/ravens-2017/",
+    "adult": false,
+    "id": 467425,
+    "imdb_id": "tt5752524"
+  },
+  {
+    "title": "Dreams",
+    "release_year": "1955",
+    "clean_title": "/film/dreams-1955/",
+    "adult": false,
+    "id": 97211,
+    "imdb_id": "tt0048272"
+  },
+  {
+    "title": "Rasmus and the Vagabond",
+    "release_year": "1981",
+    "clean_title": "/film/rasmus-and-the-vagabond/",
+    "adult": false,
+    "id": 21393,
+    "imdb_id": "tt0082973"
+  },
+  {
+    "title": "The Man Who Quit Smoking",
+    "release_year": "1972",
+    "clean_title": "/film/the-man-who-quit-smoking/",
+    "adult": false,
+    "id": 44618,
+    "imdb_id": "tt0068916"
+  },
+  {
+    "title": "Involuntary",
+    "release_year": "2008",
+    "clean_title": "/film/involuntary/",
+    "adult": false,
+    "id": 8927,
+    "imdb_id": "tt1232826"
+  },
+  {
+    "title": "Madame de Sade",
+    "release_year": "1992",
+    "clean_title": "/film/madame-de-sade/",
+    "adult": false,
+    "id": 47124,
+    "imdb_id": "tt0104819"
+  },
+  {
+    "title": "Hamsun",
+    "release_year": "1996",
+    "clean_title": "/film/hamsun/",
+    "adult": false,
+    "id": 79118,
+    "imdb_id": "tt0116480"
+  },
+  {
+    "title": "Becoming Astrid",
+    "release_year": "2018",
+    "clean_title": "/film/becoming-astrid/",
+    "adult": false,
+    "id": 484428,
+    "imdb_id": "tt6433456"
+  },
+  {
+    "title": "The Apple War",
+    "release_year": "1971",
+    "clean_title": "/film/the-apple-war/",
+    "adult": false,
+    "id": 45983,
+    "imdb_id": "tt0068025"
+  },
+  {
+    "title": "The Girl",
+    "release_year": "2009",
+    "clean_title": "/film/the-girl/",
+    "adult": false,
+    "id": 33091,
+    "imdb_id": "tt1342378"
+  },
+  {
+    "title": "Lotta on Rascal Street",
+    "release_year": "1992",
+    "clean_title": "/film/lotta-on-rascal-street/",
+    "adult": false,
+    "id": 27600,
+    "imdb_id": "tt0104761"
+  },
+  {
+    "title": "The 100 Year-Old Man Who Climbed Out the Window and Disappeared",
+    "release_year": "2013",
+    "clean_title": "/film/the-100-year-old-man-who-climbed-out-the-window-and-disappeared/",
+    "adult": false,
+    "id": 145247,
+    "imdb_id": "tt2113681"
+  },
+  {
+    "title": "Thriller: A Cruel Picture",
+    "release_year": "1973",
+    "clean_title": "/film/thriller-a-cruel-picture/",
+    "adult": false,
+    "id": 15018,
+    "imdb_id": "tt0072285"
+  },
+  {
+    "title": "Illusive Tracks",
+    "release_year": "2003",
+    "clean_title": "/film/illusive-tracks/",
+    "adult": false,
+    "id": 12608,
+    "imdb_id": "tt0365763"
+  },
+  {
+    "title": "The Reunion",
+    "release_year": "2013",
+    "clean_title": "/film/the-reunion/",
+    "adult": false,
+    "id": 202573,
+    "imdb_id": "tt2402091"
+  },
+  {
+    "title": "Docking the Boat",
+    "release_year": "1965",
+    "clean_title": "/film/docking-the-boat/",
+    "adult": false,
+    "id": 17091,
+    "imdb_id": "tt0058926"
+  },
+  {
+    "title": "Release the Prisoners to Spring!",
+    "release_year": "1975",
+    "clean_title": "/film/release-the-prisoners-to-spring/",
+    "adult": false,
+    "id": 129467,
+    "imdb_id": "tt0073720"
+  },
+  {
+    "title": "Johan Falk: Lockdown",
+    "release_year": "2015",
+    "clean_title": "/film/johan-falk-lockdown/",
+    "adult": false,
+    "id": 343688,
+    "imdb_id": "tt4815698"
+  },
+  {
+    "title": "Drifters",
+    "release_year": "2015",
+    "clean_title": "/film/drifters-2015/",
+    "adult": false,
+    "id": 361841,
+    "imdb_id": "tt4153324"
+  },
+  {
+    "title": "Wallander: The Revenge",
+    "release_year": "2009",
+    "clean_title": "/film/wallander-the-revenge/",
+    "adult": false,
+    "id": 289344,
+    "imdb_id": "tt1333591"
+  },
+  {
+    "title": "Comedy Queen",
+    "release_year": "2022",
+    "clean_title": "/film/comedy-queen/",
+    "adult": false,
+    "id": 916421,
+    "imdb_id": "tt15255958"
+  },
+  {
+    "title": "Montenegro",
+    "release_year": "1981",
+    "clean_title": "/film/montenegro/",
+    "adult": false,
+    "id": 82523,
+    "imdb_id": "tt0082770"
+  },
+  {
+    "title": "Eat Sleep Die",
+    "release_year": "2012",
+    "clean_title": "/film/eat-sleep-die/",
+    "adult": false,
+    "id": 127901,
+    "imdb_id": "tt2085002"
+  },
+  {
+    "title": "Nobody Owns Me",
+    "release_year": "2013",
+    "clean_title": "/film/nobody-owns-me/",
+    "adult": false,
+    "id": 199740,
+    "imdb_id": "tt2196017"
+  },
+  {
+    "title": "Package Tour",
+    "release_year": "1980",
+    "clean_title": "/film/package-tour-1980/",
+    "adult": false,
+    "id": 16026,
+    "imdb_id": "tt0081590"
+  },
+  {
+    "title": "Yrrol: An Enormously Well Thought Out Movie",
+    "release_year": "1994",
+    "clean_title": "/film/yrrol-an-enormously-well-thought-out-movie/",
+    "adult": false,
+    "id": 22471,
+    "imdb_id": "tt0111807"
+  },
+  {
+    "title": "Redoubt",
+    "release_year": "2025",
+    "clean_title": "/film/redoubt-2025/",
+    "adult": false,
+    "id": 1141491,
+    "imdb_id": "tt35456230"
+  },
+  {
+    "title": "Beyond",
+    "release_year": "2010",
+    "clean_title": "/film/beyond-2010/",
+    "adult": false,
+    "id": 51423,
+    "imdb_id": "tt1437366"
+  },
+  {
+    "title": "Johan Falk: The Mother of All Robberies",
+    "release_year": "2012",
+    "clean_title": "/film/johan-falk-the-mother-of-all-robberies/",
+    "adult": false,
+    "id": 136071,
+    "imdb_id": "tt2239108"
+  },
+  {
+    "title": "As Long As The Heart Beats",
+    "release_year": "2024",
+    "clean_title": "/film/as-long-as-the-heart-beats/",
+    "adult": false,
+    "id": 1292041,
+    "imdb_id": "tt32047707"
+  },
+  {
+    "title": "In Bed with Santa",
+    "release_year": "1999",
+    "clean_title": "/film/in-bed-with-santa/",
+    "adult": false,
+    "id": 29822,
+    "imdb_id": "tt0201265"
+  },
+  {
+    "title": "Wallander: Mastermind",
+    "release_year": "2005",
+    "clean_title": "/film/wallander-mastermind/",
+    "adult": false,
+    "id": 227246,
+    "imdb_id": "tt0495914"
+  },
+  {
+    "title": "Tjorven and Skrallan",
+    "release_year": "1965",
+    "clean_title": "/film/tjorven-and-skrallan/",
+    "adult": false,
+    "id": 433396,
+    "imdb_id": "tt0059813"
+  },
+  {
+    "title": "Kalle Blomkvist Lives Dangerously",
+    "release_year": "1996",
+    "clean_title": "/film/kalle-blomkvist-lives-dangerously/",
+    "adult": false,
+    "id": 30700,
+    "imdb_id": "tt0116741"
+  },
+  {
+    "title": "Tjorven and Mysak",
+    "release_year": "1966",
+    "clean_title": "/film/tjorven-and-mysak/",
+    "adult": false,
+    "id": 433398,
+    "imdb_id": "tt0061097"
+  },
+  {
+    "title": "Il Capitano: A Swedish Requiem",
+    "release_year": "1991",
+    "clean_title": "/film/il-capitano-a-swedish-requiem/",
+    "adult": false,
+    "id": 71721,
+    "imdb_id": "tt0101542"
+  },
+  {
+    "title": "Borg vs McEnroe",
+    "release_year": "2017",
+    "clean_title": "/film/borg-vs-mcenroe/",
+    "adult": false,
+    "id": 397538,
+    "imdb_id": "tt5727282"
+  },
+  {
+    "title": "Lotta Leaves Home",
+    "release_year": "1993",
+    "clean_title": "/film/lotta-leaves-home/",
+    "adult": false,
+    "id": 27599,
+    "imdb_id": "tt0107444"
+  },
+  {
+    "title": "Hugo and Josephine",
+    "release_year": "1967",
+    "clean_title": "/film/hugo-and-josephine/",
+    "adult": false,
+    "id": 115527,
+    "imdb_id": "tt0061793"
+  },
+  {
+    "title": "A Lesson in Love",
+    "release_year": "1954",
+    "clean_title": "/film/a-lesson-in-love/",
+    "adult": false,
+    "id": 64782,
+    "imdb_id": "tt0047167"
+  },
+  {
+    "title": "Beyond Dreams",
+    "release_year": "2017",
+    "clean_title": "/film/beyond-dreams/",
+    "adult": false,
+    "id": 438301,
+    "imdb_id": "tt6510954"
+  },
+  {
+    "title": "Popular Music",
+    "release_year": "2004",
+    "clean_title": "/film/popular-music/",
+    "adult": false,
+    "id": 442,
+    "imdb_id": "tt0314524"
+  },
+  {
+    "title": "One Summer of Happiness",
+    "release_year": "1951",
+    "clean_title": "/film/one-summer-of-happiness/",
+    "adult": false,
+    "id": 56719,
+    "imdb_id": "tt0043652"
+  },
+  {
+    "title": "The Monastery of Sendomir",
+    "release_year": "1920",
+    "clean_title": "/film/the-monastery-of-sendomir/",
+    "adult": false,
+    "id": 116991,
+    "imdb_id": "tt0011370"
+  },
+  {
+    "title": "Peter-No-Tail",
+    "release_year": "1981",
+    "clean_title": "/film/peter-no-tail/",
+    "adult": false,
+    "id": 47542,
+    "imdb_id": "tt0082892"
+  },
+  {
+    "title": "Sune's Summer",
+    "release_year": "1993",
+    "clean_title": "/film/sunes-summer/",
+    "adult": false,
+    "id": 30149,
+    "imdb_id": "tt0108252"
+  },
+  {
+    "title": "A Dream Play",
+    "release_year": "1963",
+    "clean_title": "/film/a-dream-play/",
+    "adult": false,
+    "id": 295965,
+    "imdb_id": "tt0129891"
+  },
+  {
+    "title": "The Serpent's Way",
+    "release_year": "1986",
+    "clean_title": "/film/the-serpents-way/",
+    "adult": false,
+    "id": 119769,
+    "imdb_id": "tt0091696"
+  },
+  {
+    "title": "Shed No Tears",
+    "release_year": "2013",
+    "clean_title": "/film/shed-no-tears-2013/",
+    "adult": false,
+    "id": 187628,
+    "imdb_id": "tt2429292"
+  },
+  {
+    "title": "Johan Falk: GSI – Special Operations Group",
+    "release_year": "2009",
+    "clean_title": "/film/johan-falk-gsi-special-operations-group/",
+    "adult": false,
+    "id": 24023,
+    "imdb_id": "tt1295905"
+  },
+  {
+    "title": "Tjorven, Batsman, and Moses",
+    "release_year": "1964",
+    "clean_title": "/film/tjorven-batsman-and-moses/",
+    "adult": false,
+    "id": 433600,
+    "imdb_id": "tt0058666"
+  },
+  {
+    "title": "The Jönsson Gang Gets Gold Fever",
+    "release_year": "1984",
+    "clean_title": "/film/the-jonsson-gang-gets-gold-fever/",
+    "adult": false,
+    "id": 37727,
+    "imdb_id": "tt0087527"
+  },
+  {
+    "title": "Snowroller",
+    "release_year": "1985",
+    "clean_title": "/film/snowroller/",
+    "adult": false,
+    "id": 19181,
+    "imdb_id": "tt0090115"
+  },
+  {
+    "title": "Egg! Egg! A Hardboiled Story",
+    "release_year": "1975",
+    "clean_title": "/film/egg-egg-a-hardboiled-story/",
+    "adult": false,
+    "id": 135390,
+    "imdb_id": "tt0073946"
+  },
+  {
+    "title": "The Gladiators",
+    "release_year": "1969",
+    "clean_title": "/film/the-gladiators/",
+    "adult": false,
+    "id": 54919,
+    "imdb_id": "tt0064371"
+  },
+  {
+    "title": "Johan Falk: Blood Diamonds",
+    "release_year": "2015",
+    "clean_title": "/film/johan-falk-blood-diamonds/",
+    "adult": false,
+    "id": 341190,
+    "imdb_id": "tt4815672"
+  },
+  {
+    "title": "A Woman's Face",
+    "release_year": "1938",
+    "clean_title": "/film/a-womans-face-1938/",
+    "adult": false,
+    "id": 76848,
+    "imdb_id": "tt0030337"
+  },
+  {
+    "title": "House of Angels",
+    "release_year": "1992",
+    "clean_title": "/film/house-of-angels/",
+    "adult": false,
+    "id": 34683,
+    "imdb_id": "tt0105916"
+  },
+  {
+    "title": "438 Days",
+    "release_year": "2019",
+    "clean_title": "/film/438-days/",
+    "adult": false,
+    "id": 582943,
+    "imdb_id": "tt8325442"
+  },
+  {
+    "title": "The Quiet Beekeeper",
+    "release_year": "2026",
+    "clean_title": "/film/the-quiet-beekeeper/",
+    "adult": false,
+    "id": 1596163,
+    "imdb_id": "tt6155016"
+  },
+  {
+    "title": "My Father Marianne",
+    "release_year": "2020",
+    "clean_title": "/film/my-father-marianne/",
+    "adult": false,
+    "id": 631578,
+    "imdb_id": "tt9894440"
+  },
+  {
+    "title": "Call Girl",
+    "release_year": "2012",
+    "clean_title": "/film/call-girl-2012/",
+    "adult": false,
+    "id": 127872,
+    "imdb_id": "tt1977739"
+  },
+  {
+    "title": "Skrallan, Ruskprick and Gurnard",
+    "release_year": "1967",
+    "clean_title": "/film/skrallan-ruskprick-and-gurnard/",
+    "adult": false,
+    "id": 456920,
+    "imdb_id": "tt0062276"
+  },
+  {
+    "title": "Sebbe",
+    "release_year": "2010",
+    "clean_title": "/film/sebbe/",
+    "adult": false,
+    "id": 45133,
+    "imdb_id": "tt1548629"
+  },
+  {
+    "title": "Goliath",
+    "release_year": "2018",
+    "clean_title": "/film/goliath-2018/",
+    "adult": false,
+    "id": 547747,
+    "imdb_id": "tt6844052"
+  },
+  {
+    "title": "The Hunters",
+    "release_year": "1996",
+    "clean_title": "/film/the-hunters-1996/",
+    "adult": false,
+    "id": 16003,
+    "imdb_id": "tt0116736"
+  },
+  {
+    "title": "In the Presence of a Clown",
+    "release_year": "1997",
+    "clean_title": "/film/in-the-presence-of-a-clown/",
+    "adult": false,
+    "id": 47723,
+    "imdb_id": "tt0119496"
+  },
+  {
+    "title": "The Hypnosis",
+    "release_year": "2023",
+    "clean_title": "/film/the-hypnosis-2023/",
+    "adult": false,
+    "id": 1005972,
+    "imdb_id": "tt27789180"
+  },
+  {
+    "title": "The Glass-Blower's Children",
+    "release_year": "1998",
+    "clean_title": "/film/the-glass-blowers-children/",
+    "adult": false,
+    "id": 83678,
+    "imdb_id": "tt0119204"
+  },
+  {
+    "title": "Forever",
+    "release_year": "2023",
+    "clean_title": "/film/forever-2023/",
+    "adult": false,
+    "id": 1116585,
+    "imdb_id": "tt18312914"
+  },
+  {
+    "title": "The Best Man's Wedding",
+    "release_year": "2000",
+    "clean_title": "/film/the-best-mans-wedding/",
+    "adult": false,
+    "id": 10978,
+    "imdb_id": "tt0269389"
+  },
+  {
+    "title": "Amateurs",
+    "release_year": "2018",
+    "clean_title": "/film/amateurs-2018/",
+    "adult": false,
+    "id": 377281,
+    "imdb_id": "tt7893992"
+  },
+  {
+    "title": "Breaking Out",
+    "release_year": "1999",
+    "clean_title": "/film/breaking-out/",
+    "adult": false,
+    "id": 49940,
+    "imdb_id": "tt0177347"
+  },
+  {
+    "title": "The Dance Club",
+    "release_year": "2025",
+    "clean_title": "/film/the-dance-club/",
+    "adult": false,
+    "id": 1505914,
+    "imdb_id": "tt33269715"
+  },
+  {
+    "title": "Johan Falk: National Target",
+    "release_year": "2009",
+    "clean_title": "/film/johan-falk-national-target/",
+    "adult": false,
+    "id": 24025,
+    "imdb_id": "tt1493813"
+  },
+  {
+    "title": "Tigers",
+    "release_year": "2020",
+    "clean_title": "/film/tigers-2020/",
+    "adult": false,
+    "id": 743232,
+    "imdb_id": "tt9850488"
+  },
+  {
+    "title": "Johan Falk: The Rules of the Game",
+    "release_year": "2012",
+    "clean_title": "/film/johan-falk-the-rules-of-the-game/",
+    "adult": false,
+    "id": 133879,
+    "imdb_id": "tt2239100"
+  },
+  {
+    "title": "Ted: Show Me Love",
+    "release_year": "2018",
+    "clean_title": "/film/ted-show-me-love/",
+    "adult": false,
+    "id": 493443,
+    "imdb_id": "tt6204018"
+  },
+  {
+    "title": "Johan Falk: Brothers in Arms",
+    "release_year": "2009",
+    "clean_title": "/film/johan-falk-brothers-in-arms/",
+    "adult": false,
+    "id": 24026,
+    "imdb_id": "tt1337066"
+  },
+  {
+    "title": "Johan Falk: The Child Infiltrator",
+    "release_year": "2012",
+    "clean_title": "/film/johan-falk-the-child-infiltrator/",
+    "adult": false,
+    "id": 138118,
+    "imdb_id": "tt2238660"
+  },
+  {
+    "title": "Beck 17 - The Scorpion",
+    "release_year": "2006",
+    "clean_title": "/film/beck-17-the-scorpion/",
+    "adult": false,
+    "id": 164431,
+    "imdb_id": "tt0831900"
+  },
+  {
+    "title": "Kopps",
+    "release_year": "2003",
+    "clean_title": "/film/kopps/",
+    "adult": false,
+    "id": 9256,
+    "imdb_id": "tt0339230"
+  },
+  {
+    "title": "Hotel",
+    "release_year": "2013",
+    "clean_title": "/film/hotel-2013/",
+    "adult": false,
+    "id": 193523,
+    "imdb_id": "tt2363178"
+  },
+  {
+    "title": "Duet for Cannibals",
+    "release_year": "1969",
+    "clean_title": "/film/duet-for-cannibals/",
+    "adult": false,
+    "id": 148828,
+    "imdb_id": "tt0062916"
+  },
+  {
+    "title": "Johan Falk: Organization Karayan",
+    "release_year": "2012",
+    "clean_title": "/film/johan-falk-organization-karayan/",
+    "adult": false,
+    "id": 138115,
+    "imdb_id": "tt2279838"
+  },
+  {
+    "title": "The Slingshot",
+    "release_year": "1993",
+    "clean_title": "/film/the-slingshot/",
+    "adult": false,
+    "id": 41653,
+    "imdb_id": "tt0107349"
+  },
+  {
+    "title": "Waltz for Monica",
+    "release_year": "2013",
+    "clean_title": "/film/waltz-for-monica/",
+    "adult": false,
+    "id": 168806,
+    "imdb_id": "tt2112206"
+  },
+  {
+    "title": "Kim Novak Never Swam in Genesaret's Lake",
+    "release_year": "2005",
+    "clean_title": "/film/kim-novak-never-swam-in-genesarets-lake/",
+    "adult": false,
+    "id": 25544,
+    "imdb_id": "tt0419881"
+  },
+  {
+    "title": "1939",
+    "release_year": "1989",
+    "clean_title": "/film/1939/",
+    "adult": false,
+    "id": 170442,
+    "imdb_id": "tt0096737"
+  },
+  {
+    "title": "Johan Falk: The 107 Patriots",
+    "release_year": "2012",
+    "clean_title": "/film/johan-falk-the-107-patriots/",
+    "adult": false,
+    "id": 135659,
+    "imdb_id": "tt2239096"
+  },
+  {
+    "title": "Bamse and the Thief City",
+    "release_year": "2014",
+    "clean_title": "/film/bamse-and-the-thief-city/",
+    "adult": false,
+    "id": 278769,
+    "imdb_id": "tt3129656"
+  },
+  {
+    "title": "The Jönsson Gang Turns Up Again",
+    "release_year": "1986",
+    "clean_title": "/film/the-jonsson-gang-turns-up-again/",
+    "adult": false,
+    "id": 22192,
+    "imdb_id": "tt0091314"
+  },
+  {
+    "title": "Elina: As If I Wasn't There",
+    "release_year": "2002",
+    "clean_title": "/film/elina-as-if-i-wasnt-there/",
+    "adult": false,
+    "id": 46814,
+    "imdb_id": "tt0330911"
+  },
+  {
+    "title": "Johan Falk: From the Ashes into the Fire",
+    "release_year": "2015",
+    "clean_title": "/film/johan-falk-from-the-ashes-into-the-fire/",
+    "adult": false,
+    "id": 322771,
+    "imdb_id": "tt3775742"
+  },
+  {
+    "title": "The Cake General",
+    "release_year": "2018",
+    "clean_title": "/film/the-cake-general/",
+    "adult": false,
+    "id": 471706,
+    "imdb_id": "tt6889032"
+  },
+  {
+    "title": "Day by Day",
+    "release_year": "2022",
+    "clean_title": "/film/day-by-day-2022-1/",
+    "adult": false,
+    "id": 925856,
+    "imdb_id": "tt11611064"
+  },
+  {
+    "title": "The Giant",
+    "release_year": "2016",
+    "clean_title": "/film/the-giant-2016/",
+    "adult": false,
+    "id": 407204,
+    "imdb_id": "tt4135076"
+  },
+  {
+    "title": "Nova & Alice",
+    "release_year": "2024",
+    "clean_title": "/film/nova-alice/",
+    "adult": false,
+    "id": 1278076,
+    "imdb_id": "tt32064571"
+  },
+  {
+    "title": "Sounds of Summer",
+    "release_year": "2024",
+    "clean_title": "/film/sounds-of-summer/",
+    "adult": false,
+    "id": 1149153,
+    "imdb_id": "tt28298505"
+  },
+  {
+    "title": "Beck 26 - Buried Alive",
+    "release_year": "2010",
+    "clean_title": "/film/beck-26-buried-alive/",
+    "adult": false,
+    "id": 119671,
+    "imdb_id": "tt1373498"
+  },
+  {
+    "title": "Charter",
+    "release_year": "2020",
+    "clean_title": "/film/charter-2020-1/",
+    "adult": false,
+    "id": 653580,
+    "imdb_id": "tt9850050"
+  },
+  {
+    "title": "Flaggan",
+    "release_year": "2026",
+    "clean_title": "/film/flaggan/",
+    "adult": false,
+    "id": 1719725,
+    "imdb_id": "tt42203885"
+  },
+  {
+    "title": "Dalecarlians",
+    "release_year": "2004",
+    "clean_title": "/film/dalecarlians/",
+    "adult": false,
+    "id": 12604,
+    "imdb_id": "tt0439695"
+  },
+  {
+    "title": "Zozo",
+    "release_year": "2005",
+    "clean_title": "/film/zozo/",
+    "adult": false,
+    "id": 49220,
+    "imdb_id": "tt0448267"
+  },
+  {
+    "title": "Beck 09 - The Price of Vengeance",
+    "release_year": "2001",
+    "clean_title": "/film/beck-09-the-price-of-vengeance/",
+    "adult": false,
+    "id": 119644,
+    "imdb_id": "tt0276808"
+  },
+  {
+    "title": "Johan Falk: The Outlaws",
+    "release_year": "2009",
+    "clean_title": "/film/johan-falk-the-outlaws/",
+    "adult": false,
+    "id": 24712,
+    "imdb_id": "tt1528763"
+  },
+  {
+    "title": "Pleasure",
+    "release_year": "2021",
+    "clean_title": "/film/pleasure-2021/",
+    "adult": false,
+    "id": 592695,
+    "imdb_id": "tt8550054"
+  },
+  {
+    "title": "The Swedish Connection",
+    "release_year": "2026",
+    "clean_title": "/film/the-swedish-connection/",
+    "adult": false,
+    "id": 1261188,
+    "imdb_id": "tt28793125"
+  },
+  {
+    "title": "Beware of the Jönsson Gang",
+    "release_year": "1981",
+    "clean_title": "/film/beware-of-the-jonsson-gang/",
+    "adult": false,
+    "id": 35343,
+    "imdb_id": "tt0083276"
+  },
+  {
+    "title": "The Villain of Villains",
+    "release_year": "2026",
+    "clean_title": "/film/the-villain-of-villains/",
+    "adult": false,
+    "id": 1379289,
+    "imdb_id": "tt28681764"
+  },
+  {
+    "title": "A Hustler's Diary",
+    "release_year": "2017",
+    "clean_title": "/film/a-hustlers-diary/",
+    "adult": false,
+    "id": 429952,
+    "imdb_id": "tt5050876"
+  },
+  {
+    "title": "Let Go",
+    "release_year": "2024",
+    "clean_title": "/film/let-go-2024-1/",
+    "adult": false,
+    "id": 1214484,
+    "imdb_id": "tt27410895"
+  },
+  {
+    "title": "Eva & Adam: Four Birthdays and a Fiasco",
+    "release_year": "2001",
+    "clean_title": "/film/eva-adam-four-birthdays-and-a-fiasco/",
+    "adult": false,
+    "id": 61373,
+    "imdb_id": "tt0268288"
+  },
+  {
+    "title": "The Here After",
+    "release_year": "2015",
+    "clean_title": "/film/the-here-after/",
+    "adult": false,
+    "id": 336806,
+    "imdb_id": "tt4150494"
+  },
+  {
+    "title": "With Every Heartbeat",
+    "release_year": "2011",
+    "clean_title": "/film/with-every-heartbeat/",
+    "adult": false,
+    "id": 71325,
+    "imdb_id": "tt1859522"
+  },
+  {
+    "title": "War Dog",
+    "release_year": "1987",
+    "clean_title": "/film/war-dog/",
+    "adult": false,
+    "id": 80762,
+    "imdb_id": "tt0092193"
+  },
+  {
+    "title": "Love 65",
+    "release_year": "1965",
+    "clean_title": "/film/love-65/",
+    "adult": false,
+    "id": 46994,
+    "imdb_id": "tt0059371"
+  },
+  {
+    "title": "Giliap",
+    "release_year": "1975",
+    "clean_title": "/film/giliap/",
+    "adult": false,
+    "id": 91873,
+    "imdb_id": "tt0073045"
+  },
+  {
+    "title": "God Save the King",
+    "release_year": "2005",
+    "clean_title": "/film/god-save-the-king/",
+    "adult": false,
+    "id": 49717,
+    "imdb_id": "tt0423382"
+  },
+  {
+    "title": "Suddenly",
+    "release_year": "2006",
+    "clean_title": "/film/suddenly-2006/",
+    "adult": false,
+    "id": 40785,
+    "imdb_id": "tt0836710"
+  },
+  {
+    "title": "The Call-up",
+    "release_year": "1979",
+    "clean_title": "/film/the-call-up-1979/",
+    "adult": false,
+    "id": 18142,
+    "imdb_id": "tt0079794"
+  },
+  {
+    "title": "Woman Without a Face",
+    "release_year": "1947",
+    "clean_title": "/film/woman-without-a-face/",
+    "adult": false,
+    "id": 268265,
+    "imdb_id": "tt0039543"
+  },
+  {
+    "title": "Sunny Side",
+    "release_year": "2017",
+    "clean_title": "/film/sunny-side-2017/",
+    "adult": false,
+    "id": 468703,
+    "imdb_id": "tt7279180"
+  },
+  {
+    "title": "Four More Years",
+    "release_year": "2010",
+    "clean_title": "/film/four-more-years/",
+    "adult": false,
+    "id": 62069,
+    "imdb_id": "tt1598496"
+  },
+  {
+    "title": "Nils Karlsson Pyssling",
+    "release_year": "1990",
+    "clean_title": "/film/nils-karlsson-pyssling/",
+    "adult": false,
+    "id": 30583,
+    "imdb_id": "tt0100264"
   }
 ]
