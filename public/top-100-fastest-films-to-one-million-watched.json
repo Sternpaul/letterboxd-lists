@@ -264,6 +264,14 @@
     "imdb_id": "tt17526714"
   },
   {
+    "title": "Clayface",
+    "release_year": "2026",
+    "clean_title": "/film/clayface/",
+    "adult": false,
+    "id": 1400940,
+    "imdb_id": "tt34890576"
+  },
+  {
     "title": "Toy Story 5",
     "release_year": "2026",
     "clean_title": "/film/toy-story-5/",
@@ -790,13 +798,5 @@
     "adult": false,
     "id": 718821,
     "imdb_id": "tt12584954"
-  },
-  {
-    "title": "Furiosa: A Mad Max Saga",
-    "release_year": "2024",
-    "clean_title": "/film/furiosa-a-mad-max-saga/",
-    "adult": false,
-    "id": 786892,
-    "imdb_id": "tt12037194"
   }
 ]
