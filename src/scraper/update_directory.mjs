@@ -32,7 +32,7 @@ if (fs.existsSync(ymlFile)) {
 }
 
 const dailyJsonFiles = new Set();
-const matches = ymlContent.matchAll(/node fetch_list\.mjs.*? \.\.\/\.\.\/public\/(.*?\.json)/g);
+const matches = ymlContent.matchAll(/(?:node fetch_list\.mjs|scrape_list).*? \.\.\/\.\.\/public\/(.*?\.json)/g);
 for (const match of matches) {
     dailyJsonFiles.add(match[1]);
 }
