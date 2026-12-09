@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { spawn } from 'child_process';
-import { parseDailyJsonFiles, planSubsets } from './make_subsets.mjs';
+import { parseDailyJsonFiles, getSubsetSources, planSubsets } from './make_subsets.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '../../');
@@ -30,12 +30,11 @@ for (let i = 0; i < args.length; i++) {
 }
 
 // 1. Identify Daily Sync JSON files from update_lists.yml
-let dailyJsonFiles = new Set();
-if (fs.existsSync(ymlWorkflowPath)) {
-    dailyJsonFiles = parseDailyJsonFiles(fs.readFileSync(ymlWorkflowPath, 'utf8'));
-}
-// Files derived from the daily lists (e.g. the legacy -top50 files) are also maintained by the daily run
-for (const { output } of planSubsets({ publicDir: path.join(rootDir, 'public'), dailyJsonFiles })) {
+const ymlText = fs.existsSync(ymlWorkflowPath) ? fs.readFileSync(ymlWorkflowPath, 'utf8') : '';
+const dailyJsonFiles = parseDailyJsonFiles(ymlText);
+// Files derived from other lists (e.g. the legacy -top50 files) are maintained by make_subsets.mjs, not scraped
+const allOfficialLists = fs.existsSync(officialListsPath) ? JSON.parse(fs.readFileSync(officialListsPath, 'utf8')) : [];
+for (const { output } of planSubsets({ publicDir: path.join(rootDir, 'public'), sourceFiles: getSubsetSources(ymlText, allOfficialLists) })) {
     dailyJsonFiles.add(output);
 }
 // Lists scraped daily outside GitHub Actions (e.g. on a local machine, because Cloudflare blocks CI for them)
@@ -157,6 +156,7 @@ async function main() {
 
     // Regenerate lists_directory.md
     console.log('Regenerating lists_directory.md...');
+    await runCommand('node', ['make_subsets.mjs']); // refresh the smaller versions of the lists scraped above
     await runCommand('node', ['update_directory.mjs']);
 }
 

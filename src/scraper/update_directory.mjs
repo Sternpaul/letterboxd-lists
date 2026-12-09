@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { parseDailyJsonFiles, planSubsets } from './make_subsets.mjs';
+import { parseDailyJsonFiles, getSubsetSources, planSubsets } from './make_subsets.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const scraperDir = __dirname;
@@ -19,6 +19,14 @@ if (fs.existsSync(officialListsPath)) {
     officialLists = JSON.parse(fs.readFileSync(officialListsPath, 'utf8'));
 }
 
+// official_lists.json is not ordered by category, so group the entries (stable, in order of first appearance)
+// instead of repeating category headers every time the category changes.
+const categoryOrder = [...new Set(officialLists.map(l => l.category))];
+officialLists = officialLists
+    .map((list, index) => ({ list, index }))
+    .sort((a, b) => categoryOrder.indexOf(a.list.category) - categoryOrder.indexOf(b.list.category) || a.index - b.index)
+    .map(x => x.list);
+
 let lastScrapedMap = {};
 if (fs.existsSync(lastScrapedPath)) {
     try {
@@ -35,8 +43,8 @@ if (fs.existsSync(ymlFile)) {
 
 const dailyJsonFiles = parseDailyJsonFiles(ymlContent);
 
-// Smaller versions (halves/quarters) derived from the daily lists by make_subsets.mjs
-const subsetPlan = planSubsets({ publicDir, dailyJsonFiles });
+// Smaller versions (halves/quarters) derived from every list by make_subsets.mjs
+const subsetPlan = planSubsets({ publicDir, sourceFiles: getSubsetSources(ymlContent, officialLists) });
 const derivedJsonFiles = new Set(subsetPlan.map(p => p.output));
 
 // Smaller versions grouped under the list they are cut from: source file -> [{ size, json }] (largest first)

@@ -209,6 +209,8 @@ The following lists are currently tracked and updated automatically.
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-yugoslavian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-yugoslavian-films.json)
 - **Top 100 Films with the Most Fans by “He” Pronoun** (`top-100-films-with-the-most-fans-by-he-pronoun.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-films-with-the-most-fans-by-he-pronoun.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-films-with-the-most-fans-by-he-pronoun.json)
+- **Top 100 Films with the Most Fans by “She” Pronoun** (`top-100-films-with-the-most-fans-by-she-pronoun.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-films-with-the-most-fans-by-she-pronoun.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-films-with-the-most-fans-by-she-pronoun.json)
 - **Top 250 Non-English Language Films with the Most Fans** (`top-250-non-english-language-films-with-the.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-non-english-language-films-with-the.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-non-english-language-films-with-the.json)
 - **Top 250 Pre-1970s Films with the Most Fans** (`top-250-pre-1970s-films-with-the-most-fans.json`)
@@ -268,7 +270,7 @@ The following lists are currently tracked and updated automatically.
 
 ## Smaller Versions of Ranked Lists ✂️
 
-Every daily "Top N" list with at least 50 films also comes in smaller versions (a **half**, and from 100 films up also a **quarter**), so you can pick how many films to import into Radarr:
+Every list with at least 50 films (daily and manually scraped ones alike) also comes in smaller versions (a **half**, and from 100 films up also a **quarter**), so you can pick how many films to import into Radarr:
 
 | Full list | Smaller versions |
 | :--- | :--- |
@@ -278,7 +280,8 @@ Every daily "Top N" list with at least 50 films also comes in smaller versions (
 | Top 50 | Top 25 |
 
 - The files live in size folders: `public/top-<size>/<list-name>-top<size>.json`, for example `public/top-125/top-250-war-films-top125.json`.
-- They are simply the **first N films of the full list** (same order), cut from the already-scraped file by `src/scraper/make_subsets.mjs`, so they cost no extra Letterboxd requests and update together with the full list every day.
+- They are simply the **first N films of the full list** (same order), cut from the already-scraped file by `src/scraper/make_subsets.mjs`, so they cost no extra Letterboxd requests. Daily lists refresh theirs every day; manually scraped lists refresh theirs whenever you run the manual scrape (and in the daily run).
+- Lists without a "Top N" in their name are cut from the nearest clean size below their film count (for example 2,215 films -> 2,000 -> 1,000 and 500). Lists with fewer than 50 films get no smaller versions.
 - The older `top-100-french-films-top50.json` and `top-100-anime-films-top50.json` URLs are unchanged; they are now produced the same way.
 - Each list's smaller versions are linked in the **Smaller Versions** column of the [Full Lists Directory](lists_directory.md) and on that list's card on the site's search page.
 

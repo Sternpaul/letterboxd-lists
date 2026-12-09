@@ -1,0 +1,602 @@
+[
+  {
+    "title": "The Grand Budapest Hotel",
+    "release_year": "2014",
+    "clean_title": "/film/the-grand-budapest-hotel/",
+    "adult": false,
+    "id": 120467,
+    "imdb_id": "tt2278388"
+  },
+  {
+    "title": "Before Sunrise",
+    "release_year": "1995",
+    "clean_title": "/film/before-sunrise/",
+    "adult": false,
+    "id": 76,
+    "imdb_id": "tt0112471"
+  },
+  {
+    "title": "Mean Girls",
+    "release_year": "2004",
+    "clean_title": "/film/mean-girls/",
+    "adult": false,
+    "id": 10625,
+    "imdb_id": "tt0377092"
+  },
+  {
+    "title": "The Breakfast Club",
+    "release_year": "1985",
+    "clean_title": "/film/the-breakfast-club/",
+    "adult": false,
+    "id": 2108,
+    "imdb_id": "tt0088847"
+  },
+  {
+    "title": "When Harry Met Sally...",
+    "release_year": "1989",
+    "clean_title": "/film/when-harry-met-sally/",
+    "adult": false,
+    "id": 639,
+    "imdb_id": "tt0098635"
+  },
+  {
+    "title": "Lady Bird",
+    "release_year": "2017",
+    "clean_title": "/film/lady-bird/",
+    "adult": false,
+    "id": 391713,
+    "imdb_id": "tt4925292"
+  },
+  {
+    "title": "Billy Elliot",
+    "release_year": "2000",
+    "clean_title": "/film/billy-elliot/",
+    "adult": false,
+    "id": 71,
+    "imdb_id": "tt0249462"
+  },
+  {
+    "title": "20th Century Women",
+    "release_year": "2016",
+    "clean_title": "/film/20th-century-women/",
+    "adult": false,
+    "id": 342737,
+    "imdb_id": "tt4385888"
+  },
+  {
+    "title": "13 Going on 30",
+    "release_year": "2004",
+    "clean_title": "/film/13-going-on-30-3/",
+    "adult": false,
+    "id": 10096,
+    "imdb_id": "tt0337563"
+  },
+  {
+    "title": "27 Dresses",
+    "release_year": "2008",
+    "clean_title": "/film/27-dresses/",
+    "adult": false,
+    "id": 6557,
+    "imdb_id": "tt0988595"
+  },
+  {
+    "title": "Bridesmaids",
+    "release_year": "2011",
+    "clean_title": "/film/bridesmaids/",
+    "adult": false,
+    "id": 55721,
+    "imdb_id": "tt1478338"
+  },
+  {
+    "title": "10 Things I Hate About You",
+    "release_year": "1999",
+    "clean_title": "/film/10-things-i-hate-about-you/",
+    "adult": false,
+    "id": 4951,
+    "imdb_id": "tt0147800"
+  },
+  {
+    "title": "Bridget Jones's Diary",
+    "release_year": "2001",
+    "clean_title": "/film/bridget-joness-diary/",
+    "adult": false,
+    "id": 634,
+    "imdb_id": "tt0243155"
+  },
+  {
+    "title": "To All the Boys I've Loved Before",
+    "release_year": "2018",
+    "clean_title": "/film/to-all-the-boys-ive-loved-before/",
+    "adult": false,
+    "id": 466282,
+    "imdb_id": "tt3846674"
+  },
+  {
+    "title": "Forrest Gump",
+    "release_year": "1994",
+    "clean_title": "/film/forrest-gump/",
+    "adult": false,
+    "id": 13,
+    "imdb_id": "tt0109830"
+  },
+  {
+    "title": "Sleepwalk with Me",
+    "release_year": "2012",
+    "clean_title": "/film/sleepwalk-with-me/",
+    "adult": false,
+    "id": 84340,
+    "imdb_id": "tt2077851"
+  },
+  {
+    "title": "Catch Me If You Can",
+    "release_year": "2002",
+    "clean_title": "/film/catch-me-if-you-can-2002/",
+    "adult": false,
+    "id": 640,
+    "imdb_id": "tt0264464"
+  },
+  {
+    "title": "Mary Poppins",
+    "release_year": "1964",
+    "clean_title": "/film/mary-poppins/",
+    "adult": false,
+    "id": 433,
+    "imdb_id": "tt0058331"
+  },
+  {
+    "title": "Booksmart",
+    "release_year": "2019",
+    "clean_title": "/film/booksmart/",
+    "adult": false,
+    "id": 505600,
+    "imdb_id": "tt1489887"
+  },
+  {
+    "title": "The Parent Trap",
+    "release_year": "1998",
+    "clean_title": "/film/the-parent-trap-1998/",
+    "adult": false,
+    "id": 9820,
+    "imdb_id": "tt0120783"
+  },
+  {
+    "title": "Wimbledon",
+    "release_year": "2004",
+    "clean_title": "/film/wimbledon/",
+    "adult": false,
+    "id": 11823,
+    "imdb_id": "tt0360201"
+  },
+  {
+    "title": "Dolemite Is My Name",
+    "release_year": "2019",
+    "clean_title": "/film/dolemite-is-my-name/",
+    "adult": false,
+    "id": 528888,
+    "imdb_id": "tt8526872"
+  },
+  {
+    "title": "School of Rock",
+    "release_year": "2003",
+    "clean_title": "/film/school-of-rock/",
+    "adult": false,
+    "id": 1584,
+    "imdb_id": "tt0332379"
+  },
+  {
+    "title": "Little Manhattan",
+    "release_year": "2005",
+    "clean_title": "/film/little-manhattan/",
+    "adult": false,
+    "id": 16553,
+    "imdb_id": "tt0412922"
+  },
+  {
+    "title": "The Muppets",
+    "release_year": "2011",
+    "clean_title": "/film/the-muppets/",
+    "adult": false,
+    "id": 64328,
+    "imdb_id": "tt1204342"
+  },
+  {
+    "title": "Garfield: A Tail of Two Kitties",
+    "release_year": "2006",
+    "clean_title": "/film/garfield-a-tail-of-two-kitties/",
+    "adult": false,
+    "id": 9513,
+    "imdb_id": "tt0455499"
+  },
+  {
+    "title": "High Fidelity",
+    "release_year": "2000",
+    "clean_title": "/film/high-fidelity/",
+    "adult": false,
+    "id": 243,
+    "imdb_id": "tt0146882"
+  },
+  {
+    "title": "Ferris Bueller's Day Off",
+    "release_year": "1986",
+    "clean_title": "/film/ferris-buellers-day-off/",
+    "adult": false,
+    "id": 9377,
+    "imdb_id": "tt0091042"
+  },
+  {
+    "title": "It's a Wonderful Life",
+    "release_year": "1946",
+    "clean_title": "/film/its-a-wonderful-life/",
+    "adult": false,
+    "id": 1585,
+    "imdb_id": "tt0038650"
+  },
+  {
+    "title": "DodgeBall: A True Underdog Story",
+    "release_year": "2004",
+    "clean_title": "/film/dodgeball-a-true-underdog-story/",
+    "adult": false,
+    "id": 9472,
+    "imdb_id": "tt0364725"
+  },
+  {
+    "title": "Willy Wonka & the Chocolate Factory",
+    "release_year": "1971",
+    "clean_title": "/film/willy-wonka-the-chocolate-factory/",
+    "adult": false,
+    "id": 252,
+    "imdb_id": "tt0067992"
+  },
+  {
+    "title": "The Lizzie McGuire Movie",
+    "release_year": "2003",
+    "clean_title": "/film/the-lizzie-mcguire-movie/",
+    "adult": false,
+    "id": 18736,
+    "imdb_id": "tt0306841"
+  },
+  {
+    "title": "Pretty Woman",
+    "release_year": "1990",
+    "clean_title": "/film/pretty-woman/",
+    "adult": false,
+    "id": 114,
+    "imdb_id": "tt0100405"
+  },
+  {
+    "title": "She's the Man",
+    "release_year": "2006",
+    "clean_title": "/film/shes-the-man/",
+    "adult": false,
+    "id": 9655,
+    "imdb_id": "tt0454945"
+  },
+  {
+    "title": "Clueless",
+    "release_year": "1995",
+    "clean_title": "/film/clueless/",
+    "adult": false,
+    "id": 9603,
+    "imdb_id": "tt0112697"
+  },
+  {
+    "title": "Hot Rod",
+    "release_year": "2007",
+    "clean_title": "/film/hot-rod/",
+    "adult": false,
+    "id": 10074,
+    "imdb_id": "tt0787475"
+  },
+  {
+    "title": "Love Actually",
+    "release_year": "2003",
+    "clean_title": "/film/love-actually/",
+    "adult": false,
+    "id": 508,
+    "imdb_id": "tt0314331"
+  },
+  {
+    "title": "The Wizard of Oz",
+    "release_year": "1939",
+    "clean_title": "/film/the-wizard-of-oz-1939/",
+    "adult": false,
+    "id": 630,
+    "imdb_id": "tt0032138"
+  },
+  {
+    "title": "The Emperor's New Groove",
+    "release_year": "2000",
+    "clean_title": "/film/the-emperors-new-groove/",
+    "adult": false,
+    "id": 11688,
+    "imdb_id": "tt0120917"
+  },
+  {
+    "title": "The Devil Wears Prada",
+    "release_year": "2006",
+    "clean_title": "/film/the-devil-wears-prada/",
+    "adult": false,
+    "id": 350,
+    "imdb_id": "tt0458352"
+  },
+  {
+    "title": "84 Charing Cross Road",
+    "release_year": "1987",
+    "clean_title": "/film/84-charing-cross-road/",
+    "adult": false,
+    "id": 15677,
+    "imdb_id": "tt0090570"
+  },
+  {
+    "title": "Scott Pilgrim vs. the World",
+    "release_year": "2010",
+    "clean_title": "/film/scott-pilgrim-vs-the-world/",
+    "adult": false,
+    "id": 22538,
+    "imdb_id": "tt0446029"
+  },
+  {
+    "title": "Bedazzled",
+    "release_year": "2000",
+    "clean_title": "/film/bedazzled-2000/",
+    "adult": false,
+    "id": 1636,
+    "imdb_id": "tt0230030"
+  },
+  {
+    "title": "Amélie",
+    "release_year": "2001",
+    "clean_title": "/film/amelie/",
+    "adult": false,
+    "id": 194,
+    "imdb_id": "tt0211915"
+  },
+  {
+    "title": "Pride",
+    "release_year": "2014",
+    "clean_title": "/film/pride-2014/",
+    "adult": false,
+    "id": 234200,
+    "imdb_id": "tt3169706"
+  },
+  {
+    "title": "The Apartment",
+    "release_year": "1960",
+    "clean_title": "/film/the-apartment/",
+    "adult": false,
+    "id": 284,
+    "imdb_id": "tt0053604"
+  },
+  {
+    "title": "Top Hat",
+    "release_year": "1935",
+    "clean_title": "/film/top-hat/",
+    "adult": false,
+    "id": 3080,
+    "imdb_id": "tt0027125"
+  },
+  {
+    "title": "Juno",
+    "release_year": "2007",
+    "clean_title": "/film/juno/",
+    "adult": false,
+    "id": 7326,
+    "imdb_id": "tt0467406"
+  },
+  {
+    "title": "The Nice Guys",
+    "release_year": "2016",
+    "clean_title": "/film/the-nice-guys/",
+    "adult": false,
+    "id": 290250,
+    "imdb_id": "tt3799694"
+  },
+  {
+    "title": "Spider-Man: Into the Spider-Verse",
+    "release_year": "2018",
+    "clean_title": "/film/spider-man-into-the-spider-verse/",
+    "adult": false,
+    "id": 324857,
+    "imdb_id": "tt4633694"
+  },
+  {
+    "title": "People, Places, Things",
+    "release_year": "2015",
+    "clean_title": "/film/people-places-things/",
+    "adult": false,
+    "id": 308027,
+    "imdb_id": "tt4104022"
+  },
+  {
+    "title": "What Dreams May Come",
+    "release_year": "1998",
+    "clean_title": "/film/what-dreams-may-come/",
+    "adult": false,
+    "id": 12159,
+    "imdb_id": "tt0120889"
+  },
+  {
+    "title": "Almost Famous",
+    "release_year": "2000",
+    "clean_title": "/film/almost-famous/",
+    "adult": false,
+    "id": 786,
+    "imdb_id": "tt0181875"
+  },
+  {
+    "title": "Election",
+    "release_year": "1999",
+    "clean_title": "/film/election/",
+    "adult": false,
+    "id": 9451,
+    "imdb_id": "tt0126886"
+  },
+  {
+    "title": "Jeff, Who Lives at Home",
+    "release_year": "2011",
+    "clean_title": "/film/jeff-who-lives-at-home/",
+    "adult": false,
+    "id": 82532,
+    "imdb_id": "tt1588334"
+  },
+  {
+    "title": "Remember the Titans",
+    "release_year": "2000",
+    "clean_title": "/film/remember-the-titans/",
+    "adult": false,
+    "id": 10637,
+    "imdb_id": "tt0210945"
+  },
+  {
+    "title": "Dead Poets Society",
+    "release_year": "1989",
+    "clean_title": "/film/dead-poets-society/",
+    "adult": false,
+    "id": 207,
+    "imdb_id": "tt0097165"
+  },
+  {
+    "title": "Everything Is Illuminated",
+    "release_year": "2005",
+    "clean_title": "/film/everything-is-illuminated/",
+    "adult": false,
+    "id": 340,
+    "imdb_id": "tt0404030"
+  },
+  {
+    "title": "Good Will Hunting",
+    "release_year": "1997",
+    "clean_title": "/film/good-will-hunting/",
+    "adult": false,
+    "id": 489,
+    "imdb_id": "tt0119217"
+  },
+  {
+    "title": "Tangled",
+    "release_year": "2010",
+    "clean_title": "/film/tangled-2010/",
+    "adult": false,
+    "id": 38757,
+    "imdb_id": "tt0398286"
+  },
+  {
+    "title": "Eighth Grade",
+    "release_year": "2018",
+    "clean_title": "/film/eighth-grade/",
+    "adult": false,
+    "id": 489925,
+    "imdb_id": "tt7014006"
+  },
+  {
+    "title": "Popstar: Never Stop Never Stopping",
+    "release_year": "2016",
+    "clean_title": "/film/popstar-never-stop-never-stopping/",
+    "adult": false,
+    "id": 341012,
+    "imdb_id": "tt3960412"
+  },
+  {
+    "title": "Little Miss Sunshine",
+    "release_year": "2006",
+    "clean_title": "/film/little-miss-sunshine/",
+    "adult": false,
+    "id": 773,
+    "imdb_id": "tt0449059"
+  },
+  {
+    "title": "Chef",
+    "release_year": "2014",
+    "clean_title": "/film/chef/",
+    "adult": false,
+    "id": 212778,
+    "imdb_id": "tt2883512"
+  },
+  {
+    "title": "Fantastic Mr. Fox",
+    "release_year": "2009",
+    "clean_title": "/film/fantastic-mr-fox/",
+    "adult": false,
+    "id": 10315,
+    "imdb_id": "tt0432283"
+  },
+  {
+    "title": "Stuart Little",
+    "release_year": "1999",
+    "clean_title": "/film/stuart-little/",
+    "adult": false,
+    "id": 10137,
+    "imdb_id": "tt0164912"
+  },
+  {
+    "title": "Handsome Devil",
+    "release_year": "2016",
+    "clean_title": "/film/handsome-devil/",
+    "adult": false,
+    "id": 412202,
+    "imdb_id": "tt5016946"
+  },
+  {
+    "title": "The Man from U.N.C.L.E.",
+    "release_year": "2015",
+    "clean_title": "/film/the-man-from-uncle/",
+    "adult": false,
+    "id": 203801,
+    "imdb_id": "tt1638355"
+  },
+  {
+    "title": "Lemonade Mouth",
+    "release_year": "2011",
+    "clean_title": "/film/lemonade-mouth/",
+    "adult": false,
+    "id": 65218,
+    "imdb_id": "tt1648204"
+  },
+  {
+    "title": "The Edge of Seventeen",
+    "release_year": "2016",
+    "clean_title": "/film/the-edge-of-seventeen/",
+    "adult": false,
+    "id": 376660,
+    "imdb_id": "tt1878870"
+  },
+  {
+    "title": "Julie & Julia",
+    "release_year": "2009",
+    "clean_title": "/film/julie-julia/",
+    "adult": false,
+    "id": 24803,
+    "imdb_id": "tt1135503"
+  },
+  {
+    "title": "Pride & Prejudice",
+    "release_year": "2005",
+    "clean_title": "/film/pride-prejudice/",
+    "adult": false,
+    "id": 4348,
+    "imdb_id": "tt0414387"
+  },
+  {
+    "title": "Once",
+    "release_year": "2007",
+    "clean_title": "/film/once/",
+    "adult": false,
+    "id": 5723,
+    "imdb_id": "tt0907657"
+  },
+  {
+    "title": "Zoolander",
+    "release_year": "2001",
+    "clean_title": "/film/zoolander/",
+    "adult": false,
+    "id": 9398,
+    "imdb_id": "tt0196229"
+  },
+  {
+    "title": "About Time",
+    "release_year": "2013",
+    "clean_title": "/film/about-time/",
+    "adult": false,
+    "id": 122906,
+    "imdb_id": "tt2194499"
+  }
+]

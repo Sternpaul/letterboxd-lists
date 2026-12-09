@@ -132,6 +132,7 @@ jobs:
           scrape_list official/list/top-50-uruguayan-films/ ../../public/top-50-uruguayan-films.json
           scrape_list official/list/top-50-yugoslavian-films/ ../../public/top-50-yugoslavian-films.json
           scrape_list official/list/top-100-films-with-the-most-fans-by-he-pronoun/ ../../public/top-100-films-with-the-most-fans-by-he-pronoun.json
+          scrape_list official/list/top-100-films-with-the-most-fans-by-she-pronoun/ ../../public/top-100-films-with-the-most-fans-by-she-pronoun.json
           scrape_list official/list/top-250-non-english-language-films-with-the/ ../../public/top-250-non-english-language-films-with-the.json
           scrape_list official/list/top-250-pre-1970s-films-with-the-most-fans/ ../../public/top-250-pre-1970s-films-with-the-most-fans.json
           scrape_list official/list/top-100-films-of-the-2020s-with-the-most/ ../../public/top-100-films-of-the-2020s-with-the-most.json

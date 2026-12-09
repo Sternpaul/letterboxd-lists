@@ -1,7 +1,7 @@
 import assert from 'assert';
 import { normalizeSlug, isCacheStale } from './utils.mjs';
 import { extractPostersFromHtml, isFilmBrowserSlug, csiUrlFor } from './fetch_list.mjs';
-import { subsetSizes, nominalSize, subsetOutputPath, parseDailyJsonFiles } from './make_subsets.mjs';
+import { subsetSizes, nominalSize, subsetOutputPath, parseDailyJsonFiles, getSubsetSources } from './make_subsets.mjs';
 
 console.log('\n🧪 Running Cache Safety & Zero-Omission Test Suite...\n');
 
@@ -325,10 +325,30 @@ test('Nominal size comes from the file name, so a list at 249 films keeps stable
     assert.strictEqual(nominalSize('the-bfi-100-british-films.json', 100), 100);
 });
 
+test('Nominal size snaps to clean tiers for lists without "top-N" in the name', () => {
+    assert.strictEqual(nominalSize('empire-500-greatest-movies-of-all-time-2008.json', 500), 500);
+    assert.strictEqual(nominalSize('criterion.json', 1107), 1000);
+    assert.strictEqual(nominalSize('anxiety-inducing-cinema.json', 217), 200);
+    assert.strictEqual(nominalSize('the-life-of-the-mind.json', 187), 150);
+    assert.strictEqual(nominalSize('2013-highest-rated-films.json', 50), 50);
+    assert.strictEqual(nominalSize('small-list.json', 30), 0);
+});
+
 test('Subset output paths: size folder, legacy top-50 paths preserved', () => {
     assert.strictEqual(subsetOutputPath('top-250-war-films.json', 125), 'top-125/top-250-war-films-top125.json');
     assert.strictEqual(subsetOutputPath('top-100-french-films.json', 50), 'top-100-french-films-top50.json');
     assert.strictEqual(subsetOutputPath('top-100-french-films.json', 25), 'top-25/top-100-french-films-top25.json');
+});
+
+test('Subset sources: daily lists plus every official/manually scraped list, tags skipped', () => {
+    const yml = '          scrape_list official/list/a/ ../../public/a.json';
+    const official = [
+        { jsonName: 'b.json', trueSlug: 'official/list/b/' },
+        { jsonName: 'a.json', trueSlug: 'official/list/a/' },
+        { jsonName: 'tag.json', trueSlug: 'tag' },
+        { name: 'no json file' }
+    ];
+    assert.deepStrictEqual([...getSubsetSources(yml, official)].sort(), ['a.json', 'b.json']);
 });
 
 test('Daily list detection understands both scrape_list and node fetch_list.mjs lines', () => {

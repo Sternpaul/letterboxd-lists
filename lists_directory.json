@@ -243,7 +243,17 @@
   "letterboxd": "https://boxd.it/3ZVxm",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-by-women-directors-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-by-women-directors-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films by Trans Directors",
@@ -253,7 +263,17 @@
   "letterboxd": "https://boxd.it/FXxpm",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-by-trans-directors-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-by-trans-directors-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films by Asian Women Directors",
@@ -263,7 +283,17 @@
   "letterboxd": "https://boxd.it/c5CUK",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-by-asian-women-directors-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-by-asian-women-directors-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films by Black Directors",
@@ -273,7 +303,17 @@
   "letterboxd": "https://boxd.it/5IwDy",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-by-black-directors-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-by-black-directors-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films by Queer Directors",
@@ -283,7 +323,17 @@
   "letterboxd": "https://boxd.it/V43L2",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-by-queer-directors-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-by-queer-directors-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Popular Films by Women Directors",
@@ -293,7 +343,17 @@
   "letterboxd": "https://boxd.it/Hq1zm",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-popular-films-by-women-directors-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-popular-films-by-women-directors-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Animated Films by Women Directors",
@@ -303,7 +363,13 @@
   "letterboxd": "https://boxd.it/fTPOM",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-animated-films-by-women-directors-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Horror Films by Women Directors",
@@ -313,7 +379,13 @@
   "letterboxd": "https://boxd.it/48z62",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-horror-films-by-women-directors-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films of the 1970s",
@@ -532,6 +604,26 @@
   ]
  },
  {
+  "name": "Top 100 Films of the 1920s",
+  "category": "By Decade",
+  "status": "daily",
+  "json": "top-100-films-of-the-1920s.json",
+  "letterboxd": "https://boxd.it/Us6fi",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-of-the-1920s-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-of-the-1920s-top25.json"
+   }
+  ]
+ },
+ {
   "name": "Top 250 Mystery Films",
   "category": "By Genre & Style",
   "status": "daily",
@@ -608,26 +700,6 @@
    {
     "size": 25,
     "json": "top-25/top-100-live-action-fantasy-films-top25.json"
-   }
-  ]
- },
- {
-  "name": "Top 100 Films of the 1920s",
-  "category": "By Decade",
-  "status": "daily",
-  "json": "top-100-films-of-the-1920s.json",
-  "letterboxd": "https://boxd.it/Us6fi",
-  "total": 100,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02",
-  "smaller": [
-   {
-    "size": 50,
-    "json": "top-50/top-100-films-of-the-1920s-top50.json"
-   },
-   {
-    "size": 25,
-    "json": "top-25/top-100-films-of-the-1920s-top25.json"
    }
   ]
  },
@@ -1672,46 +1744,6 @@
   ]
  },
  {
-  "name": "Top 100 Films with the Most Fans by “He” Pronoun",
-  "category": "Most Fans Lists",
-  "status": "daily",
-  "json": "top-100-films-with-the-most-fans-by-he-pronoun.json",
-  "letterboxd": "https://boxd.it/Q30AS",
-  "total": 100,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02",
-  "smaller": [
-   {
-    "size": 50,
-    "json": "top-50/top-100-films-with-the-most-fans-by-he-pronoun-top50.json"
-   },
-   {
-    "size": 25,
-    "json": "top-25/top-100-films-with-the-most-fans-by-he-pronoun-top25.json"
-   }
-  ]
- },
- {
-  "name": "Top 100 Films with the Most Fans by “She” Pronoun",
-  "category": "Most Fans Lists",
-  "status": "archived",
-  "json": "top-100-films-with-the-most-fans-by-she-pronoun.json",
-  "letterboxd": "https://boxd.it/Q2ZL6",
-  "total": 100,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
- },
- {
-  "name": "Top 100 Films with the Most Fans by Ratio",
-  "category": "Most Fans Lists",
-  "status": "archived",
-  "json": "top-100-films-with-the-most-fans-by-ratio.json",
-  "letterboxd": "https://boxd.it/Q31K0",
-  "total": 100,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-14"
- },
- {
   "name": "Top 100 Taiwanese Films",
   "category": "By Country & Region",
   "status": "daily",
@@ -1746,16 +1778,6 @@
     "json": "top-25/top-50-thai-films-top25.json"
    }
   ]
- },
- {
-  "name": "Top 100 Films with the Most Fans by ”Ze” or “Xe” Pronoun",
-  "category": "Most Fans Lists",
-  "status": "archived",
-  "json": "top-100-films-with-the-most-fans-by-ze-or.json",
-  "letterboxd": "https://boxd.it/Q30RE",
-  "total": 100,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
  },
  {
   "name": "Top 50 Vietnamese Films",
@@ -1806,6 +1828,86 @@
   ]
  },
  {
+  "name": "Top 100 Films with the Most Fans by “He” Pronoun",
+  "category": "Most Fans Lists",
+  "status": "daily",
+  "json": "top-100-films-with-the-most-fans-by-he-pronoun.json",
+  "letterboxd": "https://boxd.it/Q30AS",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-with-the-most-fans-by-he-pronoun-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-with-the-most-fans-by-he-pronoun-top25.json"
+   }
+  ]
+ },
+ {
+  "name": "Top 100 Films with the Most Fans by “She” Pronoun",
+  "category": "Most Fans Lists",
+  "status": "daily",
+  "json": "top-100-films-with-the-most-fans-by-she-pronoun.json",
+  "letterboxd": "https://boxd.it/Q2ZL6",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-with-the-most-fans-by-she-pronoun-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-with-the-most-fans-by-she-pronoun-top25.json"
+   }
+  ]
+ },
+ {
+  "name": "Top 100 Films with the Most Fans by Ratio",
+  "category": "Most Fans Lists",
+  "status": "archived",
+  "json": "top-100-films-with-the-most-fans-by-ratio.json",
+  "letterboxd": "https://boxd.it/Q31K0",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-09-14",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-with-the-most-fans-by-ratio-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-with-the-most-fans-by-ratio-top25.json"
+   }
+  ]
+ },
+ {
+  "name": "Top 100 Films with the Most Fans by ”Ze” or “Xe” Pronoun",
+  "category": "Most Fans Lists",
+  "status": "archived",
+  "json": "top-100-films-with-the-most-fans-by-ze-or.json",
+  "letterboxd": "https://boxd.it/Q30RE",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-with-the-most-fans-by-ze-or-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-with-the-most-fans-by-ze-or-top25.json"
+   }
+  ]
+ },
+ {
   "name": "Top 250 Pre-1970s Films with the Most Fans",
   "category": "Most Fans Lists",
   "status": "daily",
@@ -1833,7 +1935,17 @@
   "letterboxd": "https://boxd.it/ySJEK",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-documentary-films-with-the-most-fans-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-documentary-films-with-the-most-fans-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films with the Most Fans by Members with 1k+ Watched",
@@ -1843,7 +1955,17 @@
   "letterboxd": "https://boxd.it/oKEls",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-with-the-most-fans-by-members-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-with-the-most-fans-by-members-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films of the 2020s with the Most Fans",
@@ -1893,7 +2015,17 @@
   "letterboxd": "https://boxd.it/pieMK",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-below-average-films-with-the-most-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-below-average-films-with-the-most-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films with the Most Fans by Patron Members",
@@ -1903,7 +2035,17 @@
   "letterboxd": "https://boxd.it/oKCEC",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-with-the-most-fans-by-patron-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-with-the-most-fans-by-patron-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films with the Most Fans by Pro Members",
@@ -1913,7 +2055,17 @@
   "letterboxd": "https://boxd.it/oKCYC",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-with-the-most-fans-by-pro-members-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-with-the-most-fans-by-pro-members-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films with the Most Fans by Free Members",
@@ -1923,7 +2075,17 @@
   "letterboxd": "https://boxd.it/oKD3i",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-with-the-most-fans-by-free-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-with-the-most-fans-by-free-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Horror Films with the Most Fans",
@@ -1933,7 +2095,17 @@
   "letterboxd": "https://boxd.it/pSgSC",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-horror-films-with-the-most-fans-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-horror-films-with-the-most-fans-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Best Cinematography Oscar Nominees with the Most Fans",
@@ -1943,7 +2115,17 @@
   "letterboxd": "https://boxd.it/S04sK",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-best-cinematography-oscar-nominees-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-best-cinematography-oscar-nominees-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Best Picture Oscar Nominees with the Most Fans",
@@ -1953,7 +2135,17 @@
   "letterboxd": "https://boxd.it/DklNg",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-best-picture-oscar-nominees-with-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-best-picture-oscar-nominees-with-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Best International Feature Oscar Nominees with the Most Fans",
@@ -1996,46 +2188,6 @@
   ]
  },
  {
-  "name": "Top 50 Underseen Animated Films",
-  "category": "Underseen Lists",
-  "status": "archived",
-  "json": "top-50-underseen-animated-films.json",
-  "letterboxd": "https://boxd.it/SMPxS",
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
- },
- {
-  "name": "Top 50 Underseen Films by Women Directors",
-  "category": "Underseen Lists",
-  "status": "archived",
-  "json": "top-50-underseen-films-by-women-directors.json",
-  "letterboxd": "https://boxd.it/RKWK2",
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
- },
- {
-  "name": "Top 100 Underseen Films",
-  "category": "Underseen Lists",
-  "status": "archived",
-  "json": "top-100-underseen-films.json",
-  "letterboxd": "https://boxd.it/5AOdi",
-  "total": 100,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
- },
- {
-  "name": "Top 100 Underseen Documentary Films",
-  "category": "Underseen Lists",
-  "status": "archived",
-  "json": "top-100-underseen-documentaries.json",
-  "letterboxd": "https://boxd.it/RKKEG",
-  "total": 100,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
- },
- {
   "name": "Top 50 Best Animated Feature Oscar Nominees with the Most Fans",
   "category": "Most Fans Lists",
   "status": "archived",
@@ -2043,7 +2195,13 @@
   "letterboxd": "https://boxd.it/DEMAe",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-best-animated-feature-oscar-nominees-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Best Visual Effects Oscar Nominees with the Most Fans",
@@ -2053,7 +2211,17 @@
   "letterboxd": "https://boxd.it/S03nk",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-best-visual-effects-oscar-nominees-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-best-visual-effects-oscar-nominees-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Best Picture Oscar Nominees with the Most Fans",
@@ -2072,6 +2240,126 @@
    {
     "size": 25,
     "json": "top-25/top-100-best-picture-nominees-with-the-most-top25.json"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Underseen Animated Films",
+  "category": "Underseen Lists",
+  "status": "archived",
+  "json": "top-50-underseen-animated-films.json",
+  "letterboxd": "https://boxd.it/SMPxS",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-underseen-animated-films-top25.json"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Underseen Films by Women Directors",
+  "category": "Underseen Lists",
+  "status": "archived",
+  "json": "top-50-underseen-films-by-women-directors.json",
+  "letterboxd": "https://boxd.it/RKWK2",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-underseen-films-by-women-directors-top25.json"
+   }
+  ]
+ },
+ {
+  "name": "Top 100 Underseen Films",
+  "category": "Underseen Lists",
+  "status": "archived",
+  "json": "top-100-underseen-films.json",
+  "letterboxd": "https://boxd.it/5AOdi",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-underseen-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-underseen-films-top25.json"
+   }
+  ]
+ },
+ {
+  "name": "Top 100 Underseen Documentary Films",
+  "category": "Underseen Lists",
+  "status": "archived",
+  "json": "top-100-underseen-documentaries.json",
+  "letterboxd": "https://boxd.it/RKKEG",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-underseen-documentaries-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-underseen-documentaries-top25.json"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Underseen Films by Black Directors",
+  "category": "Underseen Lists",
+  "status": "archived",
+  "json": "top-50-underseen-films-by-black-directors.json",
+  "letterboxd": "https://boxd.it/RMRC2",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-underseen-films-by-black-directors-top25.json"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Underseen Science Fiction Films",
+  "category": "Underseen Lists",
+  "status": "archived",
+  "json": "top-50-underseen-science-fiction-films.json",
+  "letterboxd": "https://boxd.it/SWyQo",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-underseen-science-fiction-films-top25.json"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Underseen Horror Films",
+  "category": "Underseen Lists",
+  "status": "archived",
+  "json": "top-50-underseen-horror-films.json",
+  "letterboxd": "https://boxd.it/xHFLm",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-underseen-horror-films-top25.json"
    }
   ]
  },
@@ -2096,26 +2384,6 @@
   ]
  },
  {
-  "name": "Top 50 Underseen Films by Black Directors",
-  "category": "Underseen Lists",
-  "status": "archived",
-  "json": "top-50-underseen-films-by-black-directors.json",
-  "letterboxd": "https://boxd.it/RMRC2",
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
- },
- {
-  "name": "Top 50 Underseen Science Fiction Films",
-  "category": "Underseen Lists",
-  "status": "archived",
-  "json": "top-50-underseen-science-fiction-films.json",
-  "letterboxd": "https://boxd.it/SWyQo",
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
- },
- {
   "name": "Top 50 Films on Letterboxd Video Store",
   "category": "Miscellaneous",
   "status": "archived",
@@ -2123,7 +2391,13 @@
   "letterboxd": "https://boxd.it/V06Qw",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-films-on-letterboxd-video-store-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films on the Most Watchlists",
@@ -2153,7 +2427,13 @@
   "letterboxd": "https://boxd.it/4BwHi",
   "total": 97,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/the-best-best-picture-lineups-in-academy-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films Above 150 Minutes in Runtime",
@@ -2163,7 +2443,17 @@
   "letterboxd": "https://boxd.it/TsT4E",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-above-150-minutes-in-runtime-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-above-150-minutes-in-runtime-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films Below 100 Minutes in Runtime",
@@ -2173,7 +2463,17 @@
   "letterboxd": "https://boxd.it/TsT1A",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-below-100-minutes-in-runtime-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-below-100-minutes-in-runtime-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Films on the Most Watchlists—watchlist total must exceed watches total",
@@ -2183,17 +2483,13 @@
   "letterboxd": "https://boxd.it/Vn4j2",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 50 Underseen Horror Films",
-  "category": "Underseen Lists",
-  "status": "archived",
-  "json": "top-50-underseen-horror-films.json",
-  "letterboxd": "https://boxd.it/xHFLm",
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-films-on-the-most-watchlists-watchlist-top25.json"
+   }
+  ]
  },
  {
   "name": "2023 Top 50",
@@ -2203,7 +2499,13 @@
   "letterboxd": "https://boxd.it/qQ1iu",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2023-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2024 Midway",
@@ -2243,7 +2545,13 @@
   "letterboxd": "https://boxd.it/QKjHO",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2025-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2022 Top 50",
@@ -2253,7 +2561,13 @@
   "letterboxd": "https://boxd.it/jywbg",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2022-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2024 Top 50",
@@ -2263,7 +2577,13 @@
   "letterboxd": "https://boxd.it/Ab5SY",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2024-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2020 Midway",
@@ -2283,7 +2603,13 @@
   "letterboxd": "https://boxd.it/aFgIQ",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2020-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2022 Midway",
@@ -2313,7 +2639,13 @@
   "letterboxd": "https://boxd.it/4twtY",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2019-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2019 Midway",
@@ -2333,7 +2665,13 @@
   "letterboxd": "https://boxd.it/eh7fI",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2021-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2017 Top 50",
@@ -2343,7 +2681,13 @@
   "letterboxd": "https://boxd.it/1pN7A",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2017-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2016 Top 50",
@@ -2353,7 +2697,13 @@
   "letterboxd": "https://boxd.it/UHnq",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2016-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2018 Midway",
@@ -2383,7 +2733,13 @@
   "letterboxd": "https://boxd.it/2kAwm",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2018-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2016 Midway",
@@ -2403,7 +2759,13 @@
   "letterboxd": "https://boxd.it/jnaC",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2014-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2015 Top 50",
@@ -2413,7 +2775,13 @@
   "letterboxd": "https://boxd.it/zozq",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2015-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2013 Top 50",
@@ -2423,7 +2791,13 @@
   "letterboxd": "https://boxd.it/9Y34",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/2013-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2020s Midway",
@@ -2433,7 +2807,13 @@
   "letterboxd": "https://boxd.it/Ab1p4",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/midway-2020s-highest-rated-films-top25.json"
+   }
+  ]
  },
  {
   "name": "2012 Top 40",
@@ -2446,6 +2826,26 @@
   "lastUpdated": "2026-08-02"
  },
  {
+  "name": "2010s Top 250",
+  "category": "Year in Review",
+  "status": "archived",
+  "json": "the-2010s-top-250-narrative-features.json",
+  "letterboxd": "https://boxd.it/4oQEC",
+  "total": 250,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-2010s-top-250-narrative-features-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-2010s-top-250-narrative-features-top60.json"
+   }
+  ]
+ },
+ {
   "name": "2026 Underseen",
   "category": "Top Films Report",
   "status": "archived",
@@ -2454,16 +2854,6 @@
   "total": 25,
   "lastScraped": "2026-12-09",
   "lastUpdated": "2026-12-09"
- },
- {
-  "name": "2026 January (Most Anticipated)",
-  "category": "Most Anticipated Leaderboard",
-  "status": "archived",
-  "json": "january-leaderboard-most-anticipated-movies.json",
-  "letterboxd": "https://boxd.it/RKXQK",
-  "total": 10,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
  },
  {
   "name": "2026 August",
@@ -2496,16 +2886,6 @@
   "lastUpdated": "2026-08-02"
  },
  {
-  "name": "2010s Top 250",
-  "category": "Year in Review",
-  "status": "archived",
-  "json": "the-2010s-top-250-narrative-features.json",
-  "letterboxd": "https://boxd.it/4oQEC",
-  "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
   "name": "2026 June",
   "category": "Top Films Report",
   "status": "archived",
@@ -2534,6 +2914,16 @@
   "total": 25,
   "lastScraped": "2026-12-09",
   "lastUpdated": "2026-10-08"
+ },
+ {
+  "name": "2026 January (Most Anticipated)",
+  "category": "Most Anticipated Leaderboard",
+  "status": "archived",
+  "json": "january-leaderboard-most-anticipated-movies.json",
+  "letterboxd": "https://boxd.it/RKXQK",
+  "total": 10,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-08-02"
  },
  {
   "name": "2026 August (Most Anticipated)",
@@ -2646,46 +3036,6 @@
   "lastUpdated": "2026-08-30"
  },
  {
-  "name": "Letterboxd Top 250 Films 2022",
-  "category": "Archived Lists",
-  "status": "archived",
-  "json": "the-letterboxd-top-250-as-of-2022.json",
-  "letterboxd": "https://boxd.it/SQce6",
-  "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
- },
- {
-  "name": "Letterboxd Top 250 Films 2020",
-  "category": "Archived Lists",
-  "status": "archived",
-  "json": "the-letterboxd-top-250-as-of-2020.json",
-  "letterboxd": "https://boxd.it/SQbwo",
-  "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
- },
- {
-  "name": "Letterboxd Top 250 Films June 2023",
-  "category": "Archived Lists",
-  "status": "archived",
-  "json": "the-letterboxd-top-250-as-of-june-2023.json",
-  "letterboxd": "https://boxd.it/SQjRY",
-  "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
- },
- {
-  "name": "Letterboxd Top 250 Films 2025",
-  "category": "Archived Lists",
-  "status": "archived",
-  "json": "the-letterboxd-top-250-as-of-2025.json",
-  "letterboxd": "https://boxd.it/SQdF8",
-  "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
- },
- {
   "name": "2025 October (Most Anticipated)",
   "category": "Most Anticipated Leaderboard",
   "status": "archived",
@@ -2696,6 +3046,86 @@
   "lastUpdated": "2026-08-30"
  },
  {
+  "name": "Letterboxd Top 250 Films 2022",
+  "category": "Archived Lists",
+  "status": "archived",
+  "json": "the-letterboxd-top-250-as-of-2022.json",
+  "letterboxd": "https://boxd.it/SQce6",
+  "total": 250,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2022-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2022-top60.json"
+   }
+  ]
+ },
+ {
+  "name": "Letterboxd Top 250 Films 2020",
+  "category": "Archived Lists",
+  "status": "archived",
+  "json": "the-letterboxd-top-250-as-of-2020.json",
+  "letterboxd": "https://boxd.it/SQbwo",
+  "total": 250,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2020-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2020-top60.json"
+   }
+  ]
+ },
+ {
+  "name": "Letterboxd Top 250 Films June 2023",
+  "category": "Archived Lists",
+  "status": "archived",
+  "json": "the-letterboxd-top-250-as-of-june-2023.json",
+  "letterboxd": "https://boxd.it/SQjRY",
+  "total": 250,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-june-2023-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-june-2023-top60.json"
+   }
+  ]
+ },
+ {
+  "name": "Letterboxd Top 250 Films 2025",
+  "category": "Archived Lists",
+  "status": "archived",
+  "json": "the-letterboxd-top-250-as-of-2025.json",
+  "letterboxd": "https://boxd.it/SQdF8",
+  "total": 250,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2025-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2025-top60.json"
+   }
+  ]
+ },
+ {
   "name": "Letterboxd Top 250 Films 2024",
   "category": "Archived Lists",
   "status": "archived",
@@ -2703,7 +3133,17 @@
   "letterboxd": "https://boxd.it/SQdse",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2024-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2024-top60.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd Top 250 Films April 2022",
@@ -2713,7 +3153,17 @@
   "letterboxd": "https://boxd.it/SQjLc",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-april-2022-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-april-2022-top60.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd Top 250 Films 2021",
@@ -2723,7 +3173,17 @@
   "letterboxd": "https://boxd.it/SQbFU",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2021-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2021-top60.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd Top 250 Films 2023",
@@ -2733,7 +3193,17 @@
   "letterboxd": "https://boxd.it/SQclw",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2023-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2023-top60.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd Top 250 Films 2017",
@@ -2743,7 +3213,17 @@
   "letterboxd": "https://boxd.it/SQaGC",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2017-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2017-top60.json"
+   }
+  ]
  },
  {
   "name": "Top Horror Films on Halloween 2024",
@@ -2753,7 +3233,17 @@
   "letterboxd": "https://boxd.it/A0p2c",
   "total": 1000,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/top-1000-horror-films-on-halloween-2024-top500.json"
+   },
+   {
+    "size": 250,
+    "json": "top-250/top-1000-horror-films-on-halloween-2024-top250.json"
+   }
+  ]
  },
  {
   "name": "Top Horror Films on Halloween 2023",
@@ -2763,7 +3253,17 @@
   "letterboxd": "https://boxd.it/q0q4I",
   "total": 1000,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/top-1000-horror-films-on-halloween-2023-top500.json"
+   },
+   {
+    "size": 250,
+    "json": "top-250/top-1000-horror-films-on-halloween-2023-top250.json"
+   }
+  ]
  },
  {
   "name": "Top Horror Films on Halloween 2022",
@@ -2773,7 +3273,17 @@
   "letterboxd": "https://boxd.it/iTH7C",
   "total": 1000,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/top-1000-horror-films-on-halloween-2022-top500.json"
+   },
+   {
+    "size": 250,
+    "json": "top-250/top-1000-horror-films-on-halloween-2022-top250.json"
+   }
+  ]
  },
  {
   "name": "Top Horror Films on Halloween 2025",
@@ -2783,7 +3293,17 @@
   "letterboxd": "https://boxd.it/POQh4",
   "total": 1000,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/top-1000-horror-films-on-halloween-2025-top500.json"
+   },
+   {
+    "size": 250,
+    "json": "top-250/top-1000-horror-films-on-halloween-2025-top250.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd Top 250 Films 2018",
@@ -2793,7 +3313,17 @@
   "letterboxd": "https://boxd.it/SQaZ0",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2018-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2018-top60.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd Top 250 Films 2013",
@@ -2803,7 +3333,17 @@
   "letterboxd": "https://boxd.it/5ob3E",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-first-letterboxd-top-250-as-of-2013-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-first-letterboxd-top-250-as-of-2013-top60.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd Top 250 Films 2019",
@@ -2813,7 +3353,17 @@
   "letterboxd": "https://boxd.it/SQbnc",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2019-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2019-top60.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd Top 250 Films 2016",
@@ -2823,7 +3373,17 @@
   "letterboxd": "https://boxd.it/SQ9Ha",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2016-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2016-top60.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd Top 250 Films 2015",
@@ -2833,7 +3393,17 @@
   "letterboxd": "https://boxd.it/SQ9Ca",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/the-letterboxd-top-250-as-of-2015-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/the-letterboxd-top-250-as-of-2015-top60.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “she”) 2019",
@@ -2843,7 +3413,17 @@
   "letterboxd": "https://boxd.it/3FDTu",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-1-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-1-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “she”) 2018",
@@ -2853,7 +3433,17 @@
   "letterboxd": "https://boxd.it/1yHu2",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd 2019",
@@ -2863,7 +3453,17 @@
   "letterboxd": "https://boxd.it/3FDMy",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-as-of-2019-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-as-of-2019-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “he”) 2024",
@@ -2873,7 +3473,17 @@
   "letterboxd": "https://boxd.it/uJ2sW",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-1-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-1-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “she”) 2024",
@@ -2883,7 +3493,17 @@
   "letterboxd": "https://boxd.it/uJ3KC",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-3-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-3-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd 2018",
@@ -2893,7 +3513,17 @@
   "letterboxd": "https://boxd.it/1yovK",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-as-of-2018-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-as-of-2018-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “she”) 2022",
@@ -2903,7 +3533,17 @@
   "letterboxd": "https://boxd.it/gCCK8",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-2-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-2-top25.json"
+   }
+  ]
  },
  {
   "name": "Top Horror Films on Halloween 2021",
@@ -2913,7 +3553,17 @@
   "letterboxd": "https://boxd.it/dOw3a",
   "total": 1000,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/top-1000-horror-films-on-halloween-2021-top500.json"
+   },
+   {
+    "size": 250,
+    "json": "top-250/top-1000-horror-films-on-halloween-2021-top250.json"
+   }
+  ]
  },
  {
   "name": "Top Horror Films on Halloween 2020",
@@ -2923,7 +3573,17 @@
   "letterboxd": "https://boxd.it/95ftY",
   "total": 999,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/top-1000-horror-films-on-halloween-2020-top500.json"
+   },
+   {
+    "size": 250,
+    "json": "top-250/top-1000-horror-films-on-halloween-2020-top250.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd 2022",
@@ -2933,7 +3593,17 @@
   "letterboxd": "https://boxd.it/gCB7Y",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-as-of-2022-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-as-of-2022-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “ze” or “xe”) 2018",
@@ -2943,7 +3613,13 @@
   "letterboxd": "https://boxd.it/1yHvE",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “ze” or “xe”) 2024",
@@ -2953,7 +3629,17 @@
   "letterboxd": "https://boxd.it/uJ45q",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-ze-or-3-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-3-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “ze” or “xe”) 2022",
@@ -2963,7 +3649,17 @@
   "letterboxd": "https://boxd.it/gCCSQ",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-ze-or-2-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-2-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans per viewer on Letterboxd 2019",
@@ -2973,7 +3669,17 @@
   "letterboxd": "https://boxd.it/3Gy4y",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-14"
+  "lastUpdated": "2026-09-14",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-3-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-3-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans per viewer on Letterboxd 2022",
@@ -2983,7 +3689,17 @@
   "letterboxd": "https://boxd.it/gCEUk",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-2-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-2-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans per viewer on Letterboxd 2024",
@@ -2993,7 +3709,17 @@
   "letterboxd": "https://boxd.it/uJ4H0",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-14"
+  "lastUpdated": "2026-09-14",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-1-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-1-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “ze” or “xe”) 2019",
@@ -3003,7 +3729,13 @@
   "letterboxd": "https://boxd.it/3FDYa",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-1-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “he”) 2018",
@@ -3013,7 +3745,17 @@
   "letterboxd": "https://boxd.it/1yHzQ",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-4-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-4-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “he”) 2022",
@@ -3023,7 +3765,17 @@
   "letterboxd": "https://boxd.it/gCC84",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-2-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-2-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans on Letterboxd (with pronoun “he”) 2019",
@@ -3033,7 +3785,17 @@
   "letterboxd": "https://boxd.it/3FDRo",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-3-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-3-top25.json"
+   }
+  ]
  },
  {
   "name": "Low Rated, Most Loved by highest total low-likes with hearts 2023",
@@ -3043,7 +3805,13 @@
   "letterboxd": "https://boxd.it/j4itU",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/low-rated-most-loved-top-50-by-highest-total-top25.json"
+   }
+  ]
  },
  {
   "name": "What You Watched During a Year with Covid 2021",
@@ -3053,7 +3821,17 @@
   "letterboxd": "https://boxd.it/by6dS",
   "total": 200,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 100,
+    "json": "top-100/letterboxd-in-lockdown-what-you-watched-during-top100.json"
+   },
+   {
+    "size": 50,
+    "json": "top-50/letterboxd-in-lockdown-what-you-watched-during-top50.json"
+   }
+  ]
  },
  {
   "name": "The Biggest Ratings Rises in Letterboxd History 2021",
@@ -3063,7 +3841,13 @@
   "letterboxd": "https://boxd.it/dJjRw",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/high-risers-the-50-biggest-ratings-rises-top25.json"
+   }
+  ]
  },
  {
   "name": "Most Obsessively Rewatched Underseen Horror Films 2023",
@@ -3073,7 +3857,13 @@
   "letterboxd": "https://boxd.it/pnu6q",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/most-obsessively-rewatched-underseen-horror-top25.json"
+   }
+  ]
  },
  {
   "name": "Low Rated, Most Loved by ratio of hearts to low-likes 2023",
@@ -3083,7 +3873,13 @@
   "letterboxd": "https://boxd.it/j4iQk",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/low-rated-most-loved-top-50-by-ratio-of-hearts-top25.json"
+   }
+  ]
  },
  {
   "name": "Top Sony Pictures Films 2024",
@@ -3093,7 +3889,17 @@
   "letterboxd": "https://boxd.it/rR4v8",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-sony-pictures-films-as-of-2024-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-sony-pictures-films-as-of-2024-top25.json"
+   }
+  ]
  },
  {
   "name": "Most Obsessively Rewatched Love Stories 2023",
@@ -3103,7 +3909,17 @@
   "letterboxd": "https://boxd.it/l8zNS",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-obsessively-rewatched-love-stories-as-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-obsessively-rewatched-love-stories-as-top25.json"
+   }
+  ]
  },
  {
   "name": "Most fans per viewer on Letterboxd 2018",
@@ -3113,7 +3929,17 @@
   "letterboxd": "https://boxd.it/1yKjc",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-4-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-4-top25.json"
+   }
+  ]
  },
  {
   "name": "Most Obsessively Rewatched Horror Films 2023",
@@ -3123,7 +3949,17 @@
   "letterboxd": "https://boxd.it/pntCU",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/most-obsessively-rewatched-horror-films-as-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/most-obsessively-rewatched-horror-films-as-top60.json"
+   }
+  ]
  },
  {
   "name": "Most Obsessively Rewatched Films at Christmas 2023",
@@ -3133,7 +3969,17 @@
   "letterboxd": "https://boxd.it/qPE6U",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-obsessively-rewatched-films-at-christmas-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-obsessively-rewatched-films-at-christmas-top25.json"
+   }
+  ]
  },
  {
   "name": "Highest Rated Horror Films of All Time 2018",
@@ -3153,7 +3999,13 @@
   "letterboxd": "https://boxd.it/4dkx8",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-disney-live-action-features-top25.json"
+   }
+  ]
  },
  {
   "name": "Top Walt Disney Animation Studios Features 2019",
@@ -3163,7 +4015,13 @@
   "letterboxd": "https://boxd.it/4djEC",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-walt-disney-animation-studios-features-top25.json"
+   }
+  ]
  },
  {
   "name": "Most Popular Horror Films of All Time 2018",
@@ -3183,7 +4041,13 @@
   "letterboxd": "https://boxd.it/49IJk",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/halloween-2019-most-rewatched-top25.json"
+   }
+  ]
  },
  {
   "name": "Highest Rated Obsessively Rewatched Club 2020",
@@ -3193,7 +4057,17 @@
   "letterboxd": "https://boxd.it/8mXSS",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/highest-rated-obsessively-rewatched-club-1-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/highest-rated-obsessively-rewatched-club-1-top25.json"
+   }
+  ]
  },
  {
   "name": "Highest Rated Obsessively Rewatched Club 2017",
@@ -3203,7 +4077,17 @@
   "letterboxd": "https://boxd.it/11VCe",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/highest-rated-obsessively-rewatched-club-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/highest-rated-obsessively-rewatched-club-top25.json"
+   }
+  ]
  },
  {
   "name": "Most Rewatched Films in the Highest Rated Obsessively Rewatched Club 2020",
@@ -3223,7 +4107,13 @@
   "letterboxd": "https://boxd.it/49IVK",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/halloween-2019-first-time-watches-top25.json"
+   }
+  ]
  },
  {
   "name": "Highest Rated Christmas Films of All Time 2018",
@@ -3243,7 +4133,17 @@
   "letterboxd": "https://boxd.it/1Ls82",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-divisive-all-time-min-10000-ratings-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-divisive-all-time-min-10000-ratings-top25.json"
+   }
+  ]
  },
  {
   "name": "Most Divisive Films (500+ ratings) 2018",
@@ -3253,7 +4153,17 @@
   "letterboxd": "https://boxd.it/1LiPq",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/most-divisive-all-time-min-500-ratings-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/most-divisive-all-time-min-500-ratings-top25.json"
+   }
+  ]
  },
  {
   "name": "The Bfi 100 British Films",
@@ -3293,7 +4203,17 @@
   "letterboxd": "https://letterboxd.com/films/popular/this/week/",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/popular-this-week-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/popular-this-week-top25.json"
+   }
+  ]
  },
  {
   "name": "1001 Movies You Must See Before You Die",
@@ -3303,7 +4223,17 @@
   "letterboxd": "https://letterboxd.com/peterstanley/list/1001-movies-you-must-see-before-you-die/",
   "total": 1265,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/1001-movies-you-must-see-before-you-die-top500.json"
+   },
+   {
+    "size": 250,
+    "json": "top-250/1001-movies-you-must-see-before-you-die-top250.json"
+   }
+  ]
  },
  {
   "name": "IMDb Top 250",
@@ -3313,7 +4243,17 @@
   "letterboxd": "https://letterboxd.com/dave/list/imdb-top-250/",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/imdb-top-250-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/imdb-top-250-top60.json"
+   }
+  ]
  },
  {
   "name": "Sight & Sound's Greatest Films of All Time (2022)",
@@ -3323,7 +4263,17 @@
   "letterboxd": "https://letterboxd.com/sightsoundmag/list/sight-and-sounds-greatest-films-of-all-time/",
   "total": 264,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/sight-and-sounds-greatest-films-of-all-time-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/sight-and-sounds-greatest-films-of-all-time-top60.json"
+   }
+  ]
  },
  {
   "name": "They Shoot Pictures, Don't They? (TSPDT) - 1,000 Greatest Films",
@@ -3333,7 +4283,17 @@
   "letterboxd": "https://letterboxd.com/thisisdrew/list/they-shoot-pictures-dont-they-1000-greatest-1/",
   "total": 1000,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/they-shoot-pictures-dont-they-1000-greatest-1-top500.json"
+   },
+   {
+    "size": 250,
+    "json": "top-250/they-shoot-pictures-dont-they-1000-greatest-1-top250.json"
+   }
+  ]
  },
  {
   "name": "Edgar Wright's 1,000 Favorite Movies",
@@ -3343,7 +4303,17 @@
   "letterboxd": "https://letterboxd.com/crew/list/edgar-wrights-1000-favorite-movies/",
   "total": 1000,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/edgar-wrights-1000-favorite-movies-top500.json"
+   },
+   {
+    "size": 250,
+    "json": "top-250/edgar-wrights-1000-favorite-movies-top250.json"
+   }
+  ]
  },
  {
   "name": "Reddit's r/movies Top 250",
@@ -3353,7 +4323,17 @@
   "letterboxd": "https://letterboxd.com/les_vampires/list/reddit-r-movies-top-250-2019-edition/",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/reddit-r-movies-top-250-2019-edition-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/reddit-r-movies-top-250-2019-edition-top60.json"
+   }
+  ]
  },
  {
   "name": "AFI's 100 Years... 100 Movies",
@@ -3363,7 +4343,17 @@
   "letterboxd": "https://letterboxd.com/moseschan/list/afi-100-years-100-movies/",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/afi-100-years-100-movies-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/afi-100-years-100-movies-top25.json"
+   }
+  ]
  },
  {
   "name": "The Criterion Collection",
@@ -3373,7 +4363,17 @@
   "letterboxd": "https://letterboxd.com/sadhomersimpson/list/criterion/",
   "total": 2218,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 1000,
+    "json": "top-1000/criterion-top1000.json"
+   },
+   {
+    "size": 500,
+    "json": "top-500/criterion-top500.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd's 1,000 Most Watched Films",
@@ -3383,7 +4383,17 @@
   "letterboxd": "https://letterboxd.com/ur_mom_lol/list/letterboxds-1000-most-watched-films/",
   "total": 1000,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/letterboxds-1000-most-watched-films-top500.json"
+   },
+   {
+    "size": 250,
+    "json": "top-250/letterboxds-1000-most-watched-films-top250.json"
+   }
+  ]
  },
  {
   "name": "Movies everyone should watch at least once during their lifetime",
@@ -3393,7 +4403,17 @@
   "letterboxd": "https://letterboxd.com/fcbarcelona/list/movies-everyone-should-watch-at-least-once/",
   "total": 800,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 375,
+    "json": "top-375/movies-everyone-should-watch-at-least-once-top375.json"
+   },
+   {
+    "size": 185,
+    "json": "top-185/movies-everyone-should-watch-at-least-once-top185.json"
+   }
+  ]
  },
  {
   "name": "for when you want to feel something",
@@ -3403,7 +4423,17 @@
   "letterboxd": "https://letterboxd.com/ellefnning/list/for-when-you-want-to-feel-something/",
   "total": 187,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-23"
+  "lastUpdated": "2026-08-23",
+  "smaller": [
+   {
+    "size": 75,
+    "json": "top-75/for-when-you-want-to-feel-something-top75.json"
+   },
+   {
+    "size": 35,
+    "json": "top-35/for-when-you-want-to-feel-something-top35.json"
+   }
+  ]
  },
  {
   "name": "You’re not the same person once the film has finished",
@@ -3413,7 +4443,17 @@
   "letterboxd": "https://letterboxd.com/andredenervaux/list/youre-not-the-same-person-once-the-film-has/",
   "total": 362,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 150,
+    "json": "top-150/youre-not-the-same-person-once-the-film-has-top150.json"
+   },
+   {
+    "size": 75,
+    "json": "top-75/youre-not-the-same-person-once-the-film-has-top75.json"
+   }
+  ]
  },
  {
   "name": "classic movies for beginners.",
@@ -3423,7 +4463,17 @@
   "letterboxd": "https://letterboxd.com/hepburnluv/list/classic-movies-for-beginners/",
   "total": 137,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/classic-movies-for-beginners-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/classic-movies-for-beginners-top25.json"
+   }
+  ]
  },
  {
   "name": "Psychosexual dramas, nihilistic fever dreams & surrealism with a touch of humour",
@@ -3433,7 +4483,17 @@
   "letterboxd": "https://letterboxd.com/magrosleau/list/psychosexual-dramas-nihilistic-fever-dreams/",
   "total": 2393,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 1000,
+    "json": "top-1000/psychosexual-dramas-nihilistic-fever-dreams-top1000.json"
+   },
+   {
+    "size": 500,
+    "json": "top-500/psychosexual-dramas-nihilistic-fever-dreams-top500.json"
+   }
+  ]
  },
  {
   "name": "Comfort Movies",
@@ -3443,7 +4503,17 @@
   "letterboxd": "https://letterboxd.com/cinemaparadisa/list/comfort-movies/",
   "total": 183,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-23"
+  "lastUpdated": "2026-08-23",
+  "smaller": [
+   {
+    "size": 75,
+    "json": "top-75/comfort-movies-top75.json"
+   },
+   {
+    "size": 35,
+    "json": "top-35/comfort-movies-top35.json"
+   }
+  ]
  },
  {
   "name": "what is reality?",
@@ -3453,7 +4523,17 @@
   "letterboxd": "https://letterboxd.com/tediously_brief/list/what-is-reality/",
   "total": 1647,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 750,
+    "json": "top-750/what-is-reality-top750.json"
+   },
+   {
+    "size": 375,
+    "json": "top-375/what-is-reality-top375.json"
+   }
+  ]
  },
  {
   "name": "Anxiety-Inducing Cinema",
@@ -3463,7 +4543,17 @@
   "letterboxd": "https://letterboxd.com/juliendonkeyboi/list/anxiety-inducing-cinema/",
   "total": 439,
   "lastScraped": "2026-09-14",
-  "lastUpdated": "2026-08-23"
+  "lastUpdated": "2026-08-23",
+  "smaller": [
+   {
+    "size": 200,
+    "json": "top-200/anxiety-inducing-cinema-top200.json"
+   },
+   {
+    "size": 100,
+    "json": "top-100/anxiety-inducing-cinema-top100.json"
+   }
+  ]
  },
  {
   "name": "Definitely there was love, oh but the circumstances",
@@ -3483,7 +4573,17 @@
   "letterboxd": "https://letterboxd.com/kun/list/the-life-of-the-mind/",
   "total": 451,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-23"
+  "lastUpdated": "2026-08-23",
+  "smaller": [
+   {
+    "size": 200,
+    "json": "top-200/the-life-of-the-mind-top200.json"
+   },
+   {
+    "size": 100,
+    "json": "top-100/the-life-of-the-mind-top100.json"
+   }
+  ]
  },
  {
   "name": "Sigma movies",
@@ -3503,7 +4603,17 @@
   "letterboxd": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/all-time",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/the-numbers-all-time-worldwide-box-office-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/the-numbers-all-time-worldwide-box-office-top25.json"
+   }
+  ]
  },
  {
   "name": "Oscar-Winning Films: Best Picture (Every Winner)",
@@ -3513,7 +4623,13 @@
   "letterboxd": "https://boxd.it/jzl8s",
   "total": 98,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/oscar-winning-films-best-picture-top25.json"
+   }
+  ]
  },
  {
   "name": "Every Oscar-Winning Movie in All Categories",
@@ -3523,7 +4639,17 @@
   "letterboxd": "https://boxd.it/17reI",
   "total": 722,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 250,
+    "json": "top-250/every-oscar-winning-movie-in-all-categories-top250.json"
+   },
+   {
+    "size": 125,
+    "json": "top-125/every-oscar-winning-movie-in-all-categories-top125.json"
+   }
+  ]
  },
  {
   "name": "Cannes Palme d'Or Winners",
@@ -3533,7 +4659,17 @@
   "letterboxd": "https://boxd.it/f8EAq",
   "total": 104,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/cannes-palme-dor-winners-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/cannes-palme-dor-winners-top25.json"
+   }
+  ]
  },
  {
   "name": "Roger Ebert's Great Movies",
@@ -3543,7 +4679,17 @@
   "letterboxd": "https://boxd.it/PaZAY",
   "total": 378,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 150,
+    "json": "top-150/roger-eberts-great-movies-list-top150.json"
+   },
+   {
+    "size": 75,
+    "json": "top-75/roger-eberts-great-movies-list-top75.json"
+   }
+  ]
  },
  {
   "name": "The New York Times' 100 Best Movies of the 21st Century",
@@ -3553,7 +4699,17 @@
   "letterboxd": "https://boxd.it/IdpJo",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/nyt-100-best-movies-of-the-21st-century-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/nyt-100-best-movies-of-the-21st-century-top25.json"
+   }
+  ]
  },
  {
   "name": "Empire's 500 Greatest Movies of All Time (2008)",
@@ -3563,6 +4719,16 @@
   "letterboxd": "https://boxd.it/tzw7U",
   "total": 500,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 250,
+    "json": "top-250/empire-500-greatest-movies-of-all-time-2008-top250.json"
+   },
+   {
+    "size": 125,
+    "json": "top-125/empire-500-greatest-movies-of-all-time-2008-top125.json"
+   }
+  ]
  }
 ]
