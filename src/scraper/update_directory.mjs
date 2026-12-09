@@ -39,6 +39,18 @@ const dailyJsonFiles = parseDailyJsonFiles(ymlContent);
 const subsetPlan = planSubsets({ publicDir, dailyJsonFiles });
 const derivedJsonFiles = new Set(subsetPlan.map(p => p.output));
 
+// Smaller versions grouped under the list they are cut from: source file -> [{ size, json }] (largest first)
+const variantsBySource = new Map();
+for (const p of subsetPlan) {
+    if (!fs.existsSync(path.join(publicDir, p.output))) continue;
+    if (!variantsBySource.has(p.source)) variantsBySource.set(p.source, []);
+    variantsBySource.get(p.source).push({ size: p.size, json: p.output });
+}
+for (const list of variantsBySource.values()) list.sort((a, b) => b.size - a.size);
+const RAW_BASE = 'https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/master/public/';
+const variantsMarkdown = (jsonName) => (variantsBySource.get(jsonName) || [])
+    .map(v => `[${v.size}](${RAW_BASE}${v.json})`).join(' · ');
+
 // Lists scraped daily outside GitHub Actions (e.g. on a local machine, because Cloudflare blocks CI for them)
 const localDailyFile = path.join(scraperDir, 'local_daily_lists.txt');
 if (fs.existsSync(localDailyFile)) {
@@ -52,8 +64,8 @@ if (fs.existsSync(localDailyFile)) {
 let md = "# Official Letterboxd Lists Directory\n\n";
 md += "This document tracks all Official Letterboxd Lists and their sync status in this repository. Use this reference to find the exact endpoints for Radarr.\n\n";
 md += "*(This directory is automatically updated after every successful GitHub Action run)*\n\n";
-md += "| List Name | Status | JSON Endpoint | Total Items | Last Scraped | Last Updated |\n";
-md += "| :--- | :--- | :--- | :--- | :--- | :--- |\n";
+md += "| List Name | Status | JSON Endpoint | Total Items | Last Scraped | Last Updated | Smaller Versions |\n";
+md += "| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n";
 
 let currentCategory = '';
 const siteEntries = []; // machine-readable copy of the directory, rendered by index.html
@@ -62,7 +74,7 @@ const listedJsonNames = new Set();
 for (const list of officialLists) {
     if (list.category !== currentCategory) {
         currentCategory = list.category;
-        md += `| **${currentCategory}** | | | | | |\n`;
+        md += `| **${currentCategory}** | | | | | | |\n`;
     }
 
     let jsonName = list.jsonName;
@@ -129,11 +141,12 @@ for (const list of officialLists) {
             letterboxd: list.shortUrl,
             total: Number(totalItems),
             lastScraped: lastScraped,
-            lastUpdated: lastUpdated
+            lastUpdated: lastUpdated,
+            ...(variantsBySource.has(jsonName) ? { smaller: variantsBySource.get(jsonName) } : {})
         });
     }
 
-    md += `| [${list.name}](${list.shortUrl}) | ${status} | ${endpointStr} | ${totalItems} | ${lastScraped} | ${lastUpdated} |\n`;
+    md += `| [${list.name}](${list.shortUrl}) | ${status} | ${endpointStr} | ${totalItems} | ${lastScraped} | ${lastUpdated} | ${jsonName ? variantsMarkdown(jsonName) : ''} |\n`;
 }
 
 // Daily lists that are not part of official_lists.json (e.g. community lists, watchlist)
@@ -153,36 +166,9 @@ for (const jsonName of dailyJsonFiles) {
         letterboxd: null,
         total,
         lastScraped: (meta && typeof meta === 'object' ? meta.last_scraped : meta) || '-',
-        lastUpdated: (meta && typeof meta === 'object' ? (meta.last_updated || meta.last_scraped) : meta) || '-'
+        lastUpdated: (meta && typeof meta === 'object' ? (meta.last_updated || meta.last_scraped) : meta) || '-',
+        ...(variantsBySource.has(jsonName) ? { smaller: variantsBySource.get(jsonName) } : {})
     });
-}
-
-// Derived smaller versions (skip the ones already listed above, e.g. the legacy top-50 files)
-const officialNameByJson = new Map(officialLists.filter(l => l.jsonName).map(l => [l.jsonName, l.name]));
-const subsetRows = subsetPlan.filter(p => !listedJsonNames.has(p.output) && fs.existsSync(path.join(publicDir, p.output)));
-if (subsetRows.length > 0) {
-    md += `| **Smaller Versions** (first N films of the daily lists above) | | | | | |
-`;
-    for (const p of subsetRows) {
-        const baseName = (officialNameByJson.get(p.source) || titleCase(p.source)).replace(/ \((?:Full 100|Top \d+)\)$/, '');
-        const name = `${baseName} — Top ${p.size}`;
-        const meta = lastScrapedMap[p.source];
-        const scraped = (meta && typeof meta === 'object' ? meta.last_scraped : meta) || '-';
-        const updated = (meta && typeof meta === 'object' ? (meta.last_updated || meta.last_scraped) : meta) || '-';
-        const total = JSON.parse(fs.readFileSync(path.join(publicDir, p.output), 'utf8')).length;
-        md += `| ${name} | Daily Sync 🟢 | [RAW](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/master/public/${p.output}) | ${total} | ${scraped} | ${updated} |
-`;
-        siteEntries.push({
-            name,
-            category: 'Smaller Versions',
-            status: 'daily',
-            json: p.output,
-            letterboxd: null,
-            total,
-            lastScraped: scraped,
-            lastUpdated: updated
-        });
-    }
 }
 
 fs.writeFileSync(readmePath, md);

@@ -97,6 +97,40 @@ jobs:
           scrape_list official/list/top-100-south-korean-films/ ../../public/top-100-south-korean-films.json
           scrape_list official/list/top-100-spanish-films/ ../../public/top-100-spanish-films.json
           scrape_list official/list/top-100-swedish-films/ ../../public/top-100-swedish-films.json
+          scrape_list official/list/top-50-chilean-films/ ../../public/top-50-chilean-films.json
+          scrape_list official/list/top-100-argentinian-films/ ../../public/top-100-argentinian-films.json
+          scrape_list official/list/top-100-czech-films/ ../../public/top-100-czech-films.json
+          scrape_list official/list/top-250-brazilian-films/ ../../public/top-250-brazilian-films.json
+          scrape_list official/list/top-50-chilean-documentary-films/ ../../public/top-50-chilean-documentary-films.json
+          scrape_list official/list/top-100-hungarian-films/ ../../public/top-100-hungarian-films.json
+          scrape_list official/list/top-250-global-south-films/ ../../public/top-250-global-south-films.json
+          scrape_list official/list/top-100-filipino-films/ ../../public/top-100-filipino-films.json
+          scrape_list official/list/top-50-georgian-films/ ../../public/top-50-georgian-films.json
+          scrape_list official/list/top-100-egyptian-films/ ../../public/top-100-egyptian-films.json
+          scrape_list official/list/top-50-finnish-films/ ../../public/top-50-finnish-films.json
+          scrape_list official/list/top-50-estonian-films/ ../../public/top-50-estonian-films.json
+          scrape_list official/list/top-100-japanese-films/ ../../public/top-100-japanese-films.json
+          scrape_list official/list/top-50-lithuanian-films/ ../../public/top-50-lithuanian-films.json
+          scrape_list official/list/top-250-latin-american-films/ ../../public/top-250-latin-american-films.json
+          scrape_list official/list/top-250-mexican-films/ ../../public/top-250-mexican-films.json
+          scrape_list official/list/top-50-latvian-films/ ../../public/top-50-latvian-films.json
+          scrape_list official/list/top-100-indonesian-films/ ../../public/top-100-indonesian-films.json
+          scrape_list official/list/top-100-iranian-films/ ../../public/top-100-iranian-films.json
+          scrape_list official/list/top-100-indian-films/ ../../public/top-100-indian-films.json
+          scrape_list official/list/top-50-icelandic-films/ ../../public/top-50-icelandic-films.json
+          scrape_list official/list/top-50-peruvian-films/ ../../public/top-50-peruvian-films.json
+          scrape_list official/list/top-100-sub-saharan-african-films/ ../../public/top-100-sub-saharan-african-films.json
+          scrape_list official/list/top-100-romanian-films/ ../../public/top-100-romanian-films.json
+          scrape_list official/list/top-50-moroccan-films/ ../../public/top-50-moroccan-films.json
+          scrape_list official/list/top-50-serbian-films/ ../../public/top-50-serbian-films.json
+          scrape_list official/list/top-100-polish-films/ ../../public/top-100-polish-films.json
+          scrape_list official/list/top-50-new-zealand-films/ ../../public/top-50-new-zealand-films.json
+          scrape_list official/list/top-50-ukrainian-films/ ../../public/top-50-ukrainian-films.json
+          scrape_list official/list/top-100-taiwanese-films/ ../../public/top-100-taiwanese-films.json
+          scrape_list official/list/top-50-thai-films/ ../../public/top-50-thai-films.json
+          scrape_list official/list/top-50-vietnamese-films/ ../../public/top-50-vietnamese-films.json
+          scrape_list official/list/top-50-uruguayan-films/ ../../public/top-50-uruguayan-films.json
+          scrape_list official/list/top-50-yugoslavian-films/ ../../public/top-50-yugoslavian-films.json
           scrape_list official/list/top-100-films-with-the-most-fans-by-he-pronoun/ ../../public/top-100-films-with-the-most-fans-by-he-pronoun.json
           scrape_list official/list/top-250-non-english-language-films-with-the/ ../../public/top-250-non-english-language-films-with-the.json
           scrape_list official/list/top-250-pre-1970s-films-with-the-most-fans/ ../../public/top-250-pre-1970s-films-with-the-most-fans.json

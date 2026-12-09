@@ -314,8 +314,9 @@ test('Subset sizes: a half and a quarter (100 -> 50/25, 500 -> 250/125, 250 -> 1
     assert.deepStrictEqual(subsetSizes(250), [125, 60]);
 });
 
-test('Subset sizes: lists under 100 films get no smaller versions', () => {
-    assert.deepStrictEqual(subsetSizes(50), []);
+test('Subset sizes: a 50-film list gets only a half (25); lists under 50 get nothing', () => {
+    assert.deepStrictEqual(subsetSizes(50), [25]);
+    assert.deepStrictEqual(subsetSizes(49), []);
     assert.deepStrictEqual(subsetSizes(0), []);
 });
 

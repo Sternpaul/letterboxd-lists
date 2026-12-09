@@ -86,6 +86,18 @@
             cursor: pointer;
         }
         .links button:hover { text-decoration: underline; }
+        .variants { margin-top: 0.25rem; font-size: 0.85em; color: #666; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
+        .variants button, .variants a { font-size: inherit; }
+        .variants button {
+            font-family: inherit;
+            font-weight: 500;
+            color: #0366d6;
+            background: none;
+            border: none;
+            padding: 0;
+            cursor: pointer;
+        }
+        .variants button:hover { text-decoration: underline; }
         .badge {
             display: inline-block;
             padding: 0.25em 0.5em;
@@ -156,6 +168,20 @@
             return node;
         }
 
+        function copyButton(json, label, title) {
+            const btn = el('button', { type: 'button', textContent: label, title });
+            btn.addEventListener('click', async () => {
+                try {
+                    await navigator.clipboard.writeText(RAW_BASE + json);
+                    btn.textContent = 'Copied ✓';
+                } catch (e) {
+                    btn.textContent = 'Copy failed';
+                }
+                setTimeout(() => { btn.textContent = label; }, 1500);
+            });
+            return btn;
+        }
+
         function render() {
             const q = $('search').value.trim().toLowerCase();
             const cat = $('category').value;
@@ -188,16 +214,7 @@
                 if (l.total != null) meta.push(`${l.total} films`);
                 if (l.lastUpdated && l.lastUpdated !== '-') meta.push(`updated ${l.lastUpdated}`);
 
-                const copy = el('button', { type: 'button', textContent: 'Copy URL', title: 'Copy the raw JSON URL for Radarr' });
-                copy.addEventListener('click', async () => {
-                    try {
-                        await navigator.clipboard.writeText(RAW_BASE + l.json);
-                        copy.textContent = 'Copied ✓';
-                    } catch (e) {
-                        copy.textContent = 'Copy failed';
-                    }
-                    setTimeout(() => { copy.textContent = 'Copy URL'; }, 1500);
-                });
+                const copy = copyButton(l.json, 'Copy URL', 'Copy the raw JSON URL for Radarr');
 
                 const links = el('div', { className: 'links' }, [
                     el('a', { href: 'public/' + l.json, target: '_blank', rel: 'noopener', textContent: 'View JSON' }),
@@ -207,13 +224,24 @@
                     links.prepend(el('a', { href: l.letterboxd, target: '_blank', rel: 'noopener', textContent: 'Letterboxd' }));
                 }
 
-                root.append(el('div', { className: 'list-item' }, [
-                    el('div', {}, [
-                        el('span', { className: 'name', textContent: l.name }), badge,
-                        el('div', { className: 'meta', textContent: meta.join(' · ') })
-                    ]),
-                    links
-                ]));
+                const info = el('div', {}, [
+                    el('span', { className: 'name', textContent: l.name }), badge,
+                    el('div', { className: 'meta', textContent: meta.join(' · ') })
+                ]);
+                if (l.smaller && l.smaller.length) {
+                    const variants = el('div', { className: 'variants' }, [el('span', { textContent: 'Smaller versions:' })]);
+                    for (const v of l.smaller) {
+                        variants.append(el('span', {}, [
+                            `Top ${v.size} · `,
+                            el('a', { href: 'public/' + v.json, target: '_blank', rel: 'noopener', textContent: 'view' }),
+                            ' · ',
+                            copyButton(v.json, 'copy', `Copy the raw JSON URL of the Top ${v.size} version`)
+                        ]));
+                    }
+                    info.append(variants);
+                }
+
+                root.append(el('div', { className: 'list-item' }, [info, links]));
             }
         }
 

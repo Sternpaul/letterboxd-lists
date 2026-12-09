@@ -21,14 +21,12 @@ The following lists are currently tracked and updated automatically.
 > [!NOTE]
 > For a full directory of all official Letterboxd lists, including archived and one-time scraped lists that are available in this repository, please view the [Full Lists Directory](lists_directory.md).
 
-- **Top 100 French Films** (`top-100-french-films-top50.json` - limited to 50 items)
-  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-french-films-top50.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-french-films-top50.json)
-- **Top 100 French Films (Full 100)** (`top-100-french-films.json`)
+- **Top 100 French Films** (`top-100-french-films.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-french-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-french-films.json)
-- **Top 100 Anime Films** (`top-100-anime-films-top50.json` - limited to 50 items)
-  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-anime-films-top50.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-anime-films-top50.json)
-- **Top 100 Anime Films (Full 100)** (`top-100-anime-films.json`)
+  - Smaller versions: [Top 50](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-french-films-top50.json) | [Top 25](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-25/top-100-french-films-top25.json)
+- **Top 100 Anime Films** (`top-100-anime-films.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-anime-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-anime-films.json)
+  - Smaller versions: [Top 50](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-anime-films-top50.json) | [Top 25](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-25/top-100-anime-films-top25.json)
 - **The BFI 100 British Films** (`the-bfi-100-british-films.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/the-bfi-100-british-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/the-bfi-100-british-films.json)
 - **Top 100 Best Picture Nominees With The Most Fans** (`top-100-best-picture-nominees-with-the-most.json`)
@@ -141,6 +139,74 @@ The following lists are currently tracked and updated automatically.
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-spanish-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-spanish-films.json)
 - **Top 100 Swedish Films** (`top-100-swedish-films.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-swedish-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-swedish-films.json)
+- **Top 50 Chilean Films** (`top-50-chilean-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-chilean-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-chilean-films.json)
+- **Top 100 Argentinian Films** (`top-100-argentinian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-argentinian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-argentinian-films.json)
+- **Top 100 Czech Films** (`top-100-czech-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-czech-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-czech-films.json)
+- **Top 250 Brazilian Films** (`top-250-brazilian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-brazilian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-brazilian-films.json)
+- **Top 50 Chilean Documentary Films** (`top-50-chilean-documentary-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-chilean-documentary-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-chilean-documentary-films.json)
+- **Top 100 Hungarian Films** (`top-100-hungarian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-hungarian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-hungarian-films.json)
+- **Top 250 Global South Films** (`top-250-global-south-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-global-south-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-global-south-films.json)
+- **Top 100 Filipino Films** (`top-100-filipino-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-filipino-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-filipino-films.json)
+- **Top 50 Georgian Films** (`top-50-georgian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-georgian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-georgian-films.json)
+- **Top 100 Egyptian Films** (`top-100-egyptian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-egyptian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-egyptian-films.json)
+- **Top 50 Finnish Films** (`top-50-finnish-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-finnish-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-finnish-films.json)
+- **Top 50 Estonian Films** (`top-50-estonian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-estonian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-estonian-films.json)
+- **Top 100 Japanese Films** (`top-100-japanese-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-japanese-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-japanese-films.json)
+- **Top 50 Lithuanian Films** (`top-50-lithuanian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-lithuanian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-lithuanian-films.json)
+- **Top 250 Latin American Films** (`top-250-latin-american-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-latin-american-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-latin-american-films.json)
+- **Top 250 Mexican Films** (`top-250-mexican-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-mexican-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-mexican-films.json)
+- **Top 50 Latvian Films** (`top-50-latvian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-latvian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-latvian-films.json)
+- **Top 100 Indonesian Films** (`top-100-indonesian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-indonesian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-indonesian-films.json)
+- **Top 100 Iranian Films** (`top-100-iranian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-iranian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-iranian-films.json)
+- **Top 100 Indian Films** (`top-100-indian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-indian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-indian-films.json)
+- **Top 50 Icelandic Films** (`top-50-icelandic-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-icelandic-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-icelandic-films.json)
+- **Top 50 Peruvian Films** (`top-50-peruvian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-peruvian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-peruvian-films.json)
+- **Top 250 Sub-Saharan Films** (`top-100-sub-saharan-african-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-sub-saharan-african-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-sub-saharan-african-films.json)
+- **Top 100 Romanian Films** (`top-100-romanian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-romanian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-romanian-films.json)
+- **Top 50 Moroccan Films** (`top-50-moroccan-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-moroccan-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-moroccan-films.json)
+- **Top 50 Serbian Films** (`top-50-serbian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-serbian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-serbian-films.json)
+- **Top 100 Polish Films** (`top-100-polish-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-polish-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-polish-films.json)
+- **Top 50 New Zealand Films** (`top-50-new-zealand-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-new-zealand-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-new-zealand-films.json)
+- **Top 50 Ukrainian Films** (`top-50-ukrainian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-ukrainian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-ukrainian-films.json)
+- **Top 100 Taiwanese Films** (`top-100-taiwanese-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-taiwanese-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-taiwanese-films.json)
+- **Top 50 Thai Films** (`top-50-thai-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-thai-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-thai-films.json)
+- **Top 50 Vietnamese Films** (`top-50-vietnamese-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-vietnamese-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-vietnamese-films.json)
+- **Top 50 Uruguayan Films** (`top-50-uruguayan-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-uruguayan-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-uruguayan-films.json)
+- **Top 50 Yugoslavian Films** (`top-50-yugoslavian-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-yugoslavian-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-yugoslavian-films.json)
 - **Top 100 Films with the Most Fans by “He” Pronoun** (`top-100-films-with-the-most-fans-by-he-pronoun.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-films-with-the-most-fans-by-he-pronoun.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-films-with-the-most-fans-by-he-pronoun.json)
 - **Top 250 Non-English Language Films with the Most Fans** (`top-250-non-english-language-films-with-the.json`)
@@ -202,18 +268,19 @@ The following lists are currently tracked and updated automatically.
 
 ## Smaller Versions of Ranked Lists ✂️
 
-Every daily "Top N" list with at least 100 films also comes in a **half** and a **quarter** version, so you can pick how many films to import into Radarr:
+Every daily "Top N" list with at least 50 films also comes in smaller versions (a **half**, and from 100 films up also a **quarter**), so you can pick how many films to import into Radarr:
 
 | Full list | Smaller versions |
 | :--- | :--- |
 | Top 500 | Top 250 and Top 125 |
 | Top 250 | Top 125 and Top 60 |
 | Top 100 | Top 50 and Top 25 |
+| Top 50 | Top 25 |
 
 - The files live in size folders: `public/top-<size>/<list-name>-top<size>.json`, for example `public/top-125/top-250-war-films-top125.json`.
 - They are simply the **first N films of the full list** (same order), cut from the already-scraped file by `src/scraper/make_subsets.mjs`, so they cost no extra Letterboxd requests and update together with the full list every day.
 - The older `top-100-french-films-top50.json` and `top-100-anime-films-top50.json` URLs are unchanged; they are now produced the same way.
-- All of them appear under **Smaller Versions** in the [Full Lists Directory](lists_directory.md) and on the site's search page.
+- Each list's smaller versions are linked in the **Smaller Versions** column of the [Full Lists Directory](lists_directory.md) and on that list's card on the site's search page.
 
 ## Using with Radarr 🎬
 

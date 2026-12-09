@@ -7,7 +7,17 @@
   "letterboxd": "https://boxd.it/1R3EO",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-04"
+  "lastUpdated": "2026-11-04",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-documentary-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-documentary-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films with the Most Fans",
@@ -17,7 +27,17 @@
   "letterboxd": "https://boxd.it/nVqt6",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
+  "lastUpdated": "2026-12-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-with-the-most-fans-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-with-the-most-fans-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Documentary Miniseries",
@@ -27,7 +47,17 @@
   "letterboxd": "https://boxd.it/5doIo",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
+  "lastUpdated": "2026-12-01",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-documentary-miniseries-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-documentary-miniseries-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Animated Films",
@@ -37,7 +67,17 @@
   "letterboxd": "https://boxd.it/1jMxg",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
+  "lastUpdated": "2026-12-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-animated-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-animated-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Concert Films",
@@ -47,7 +87,17 @@
   "letterboxd": "https://boxd.it/asnPI",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-29"
+  "lastUpdated": "2026-10-29",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-concert-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-concert-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Letterboxd Top 500 Films",
@@ -57,7 +107,17 @@
   "letterboxd": "https://boxd.it/8HjM",
   "total": 500,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-08"
+  "lastUpdated": "2026-12-08",
+  "smaller": [
+   {
+    "size": 250,
+    "json": "top-250/letterboxds-top-500-films-top250.json"
+   },
+   {
+    "size": 125,
+    "json": "top-125/letterboxds-top-500-films-top125.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films by Heart Rate",
@@ -67,7 +127,17 @@
   "letterboxd": "https://boxd.it/T8z1A",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-12"
+  "lastUpdated": "2026-09-12",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-by-heart-rate-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-by-heart-rate-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Short Films",
@@ -77,7 +147,17 @@
   "letterboxd": "https://boxd.it/2iOZo",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
+  "lastUpdated": "2026-12-01",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-short-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-short-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Miniseries",
@@ -87,7 +167,17 @@
   "letterboxd": "https://boxd.it/2CrS0",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
+  "lastUpdated": "2026-12-01",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-miniseries-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-miniseries-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Comedy Specials",
@@ -97,7 +187,17 @@
   "letterboxd": "https://boxd.it/AkBkM",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-07"
+  "lastUpdated": "2026-12-07",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-comedy-specials-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-comedy-specials-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Adult Films",
@@ -107,7 +207,13 @@
   "letterboxd": "https://boxd.it/UI4DY",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-07"
+  "lastUpdated": "2026-08-07",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-adult-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Pro-Shot Theatre Films",
@@ -117,7 +223,17 @@
   "letterboxd": "https://boxd.it/UAze0",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-17"
+  "lastUpdated": "2026-08-17",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-pro-shot-theatre-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-pro-shot-theatre-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films by Women Directors",
@@ -207,7 +323,17 @@
   "letterboxd": "https://boxd.it/TazAO",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-1970s-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-1970s-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films of the 2010s",
@@ -217,7 +343,17 @@
   "letterboxd": "https://boxd.it/TacD6",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-2010s-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-2010s-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films of the 1980s",
@@ -227,7 +363,17 @@
   "letterboxd": "https://boxd.it/TauLC",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-1980s-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-1980s-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films of the 2020s",
@@ -237,7 +383,17 @@
   "letterboxd": "https://boxd.it/Ta8Xw",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-24"
+  "lastUpdated": "2026-11-24",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-2020s-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-2020s-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films of the 1990s",
@@ -247,7 +403,17 @@
   "letterboxd": "https://boxd.it/TamsW",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-1990s-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-1990s-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films of the 2000s",
@@ -257,7 +423,17 @@
   "letterboxd": "https://boxd.it/TahIA",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-2000s-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-2000s-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films of the 1950s",
@@ -267,7 +443,17 @@
   "letterboxd": "https://boxd.it/TtmzG",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-1950s-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-1950s-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films of the 1960s",
@@ -277,7 +463,17 @@
   "letterboxd": "https://boxd.it/TaKx2",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
+  "lastUpdated": "2026-12-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-1960s-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-1960s-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films of the 1940s",
@@ -287,7 +483,17 @@
   "letterboxd": "https://boxd.it/UmsyE",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-29"
+  "lastUpdated": "2026-10-29",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-1940s-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-1940s-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Films of the 1930s",
@@ -297,7 +503,17 @@
   "letterboxd": "https://boxd.it/UnfCU",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-16"
+  "lastUpdated": "2026-11-16",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-1930s-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-1930s-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Films of the 1910s",
@@ -307,7 +523,13 @@
   "letterboxd": "https://boxd.it/UAArk",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-films-of-the-1910s-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Mystery Films",
@@ -317,7 +539,17 @@
   "letterboxd": "https://boxd.it/QS5l6",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-mystery-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-mystery-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Horror Films",
@@ -327,7 +559,17 @@
   "letterboxd": "https://boxd.it/2VQVG",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
+  "lastUpdated": "2026-12-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-horror-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-horror-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Action Films",
@@ -337,7 +579,17 @@
   "letterboxd": "https://boxd.it/hKj3Y",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
+  "lastUpdated": "2026-12-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-action-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-action-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Live-Action Fantasy Films",
@@ -347,7 +599,17 @@
   "letterboxd": "https://boxd.it/UsPbU",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-16"
+  "lastUpdated": "2026-09-16",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-live-action-fantasy-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-live-action-fantasy-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films of the 1920s",
@@ -357,7 +619,17 @@
   "letterboxd": "https://boxd.it/Us6fi",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-of-the-1920s-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-of-the-1920s-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Film Noir Films",
@@ -367,7 +639,17 @@
   "letterboxd": "https://boxd.it/8QQCo",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-30"
+  "lastUpdated": "2026-10-30",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-film-noir-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-film-noir-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Musical Films",
@@ -377,7 +659,17 @@
   "letterboxd": "https://boxd.it/tzWoC",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
+  "lastUpdated": "2026-12-01",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-musical-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-musical-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Biographical Films",
@@ -387,7 +679,17 @@
   "letterboxd": "https://boxd.it/T7gXy",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-biographical-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-biographical-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Crime Films",
@@ -397,7 +699,17 @@
   "letterboxd": "https://boxd.it/4agYe",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-30"
+  "lastUpdated": "2026-10-30",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-crime-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-crime-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Romantic Comedy Films",
@@ -407,7 +719,17 @@
   "letterboxd": "https://boxd.it/vyxbk",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-18"
+  "lastUpdated": "2026-11-18",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-romantic-comedy-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-romantic-comedy-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Heroic Bloodshed Films",
@@ -417,7 +739,13 @@
   "letterboxd": "https://boxd.it/VsSXw",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-heroic-bloodshed-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Samurai Films",
@@ -427,27 +755,37 @@
   "letterboxd": "https://boxd.it/VoDM6",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-13"
+  "lastUpdated": "2026-09-13",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-samurai-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-samurai-films-top25.json"
+   }
+  ]
  },
  {
-  "name": "Top 100 Anime Films (Top 50)",
-  "category": "By Genre & Style",
-  "status": "daily",
-  "json": "top-100-anime-films-top50.json",
-  "letterboxd": "https://boxd.it/nSkXI",
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
- },
- {
-  "name": "Top 100 Anime Films (Full 100)",
+  "name": "Top 100 Anime Films",
   "category": "By Genre & Style",
   "status": "daily",
   "json": "top-100-anime-films.json",
   "letterboxd": "https://boxd.it/nSkXI",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-100-anime-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-anime-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 War Films",
@@ -457,7 +795,17 @@
   "letterboxd": "https://boxd.it/B7H0G",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-03"
+  "lastUpdated": "2026-12-03",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-war-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-war-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Sports Films",
@@ -467,7 +815,17 @@
   "letterboxd": "https://boxd.it/UsNsu",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-sports-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-sports-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Science Fiction Films",
@@ -477,7 +835,17 @@
   "letterboxd": "https://boxd.it/fSeHs",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-07"
+  "lastUpdated": "2026-12-07",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-science-fiction-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-science-fiction-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Wuxia Films",
@@ -487,7 +855,17 @@
   "letterboxd": "https://boxd.it/UZdv4",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-09"
+  "lastUpdated": "2026-08-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-wuxia-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-wuxia-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Western Films",
@@ -497,7 +875,17 @@
   "letterboxd": "https://boxd.it/48fds",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-30"
+  "lastUpdated": "2026-10-30",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-western-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-western-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Spy Films",
@@ -507,7 +895,17 @@
   "letterboxd": "https://boxd.it/V0gEK",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-spy-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-spy-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Danish Films",
@@ -517,7 +915,17 @@
   "letterboxd": "https://boxd.it/VHuVG",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-danish-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-danish-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 British Films",
@@ -527,7 +935,17 @@
   "letterboxd": "https://boxd.it/Usyos",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-17"
+  "lastUpdated": "2026-09-17",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-british-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-british-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Austrian Films",
@@ -537,17 +955,29 @@
   "letterboxd": "https://boxd.it/nr74m",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-austrian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Chilean Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-chilean-films.json",
   "letterboxd": "https://boxd.it/225O4",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-chilean-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Canadian Films",
@@ -557,37 +987,77 @@
   "letterboxd": "https://boxd.it/T3rfu",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-12"
+  "lastUpdated": "2026-11-12",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-canadian-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-canadian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Argentinian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-argentinian-films.json",
   "letterboxd": "https://boxd.it/SQNNC",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-argentinian-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-argentinian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Czech Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-czech-films.json",
   "letterboxd": "https://boxd.it/T1KcU",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-czech-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-czech-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Brazilian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-250-brazilian-films.json",
   "letterboxd": "https://boxd.it/SSxHi",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-brazilian-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-brazilian-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Australian Films",
@@ -597,17 +1067,33 @@
   "letterboxd": "https://boxd.it/UoXQe",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-21"
+  "lastUpdated": "2026-09-21",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-australian-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-australian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Chilean Documentary Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-chilean-documentary-films.json",
   "letterboxd": "https://boxd.it/SZvrG",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-14"
+  "lastUpdated": "2026-09-14",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-chilean-documentary-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 German Films",
@@ -617,67 +1103,129 @@
   "letterboxd": "https://boxd.it/dF94m",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-16"
+  "lastUpdated": "2026-11-16",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-german-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-german-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Hungarian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-hungarian-films.json",
   "letterboxd": "https://boxd.it/V8bdA",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-hungarian-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-hungarian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Global South Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-250-global-south-films.json",
   "letterboxd": "https://boxd.it/PCQEo",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-global-south-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-global-south-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Filipino Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-filipino-films.json",
   "letterboxd": "https://boxd.it/SNA8K",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-filipino-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-filipino-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Georgian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-georgian-films.json",
   "letterboxd": "https://boxd.it/T89lO",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-georgian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Egyptian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-egyptian-films.json",
   "letterboxd": "https://boxd.it/di2M6",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-egyptian-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-egyptian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Finnish Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-finnish-films.json",
   "letterboxd": "https://boxd.it/V5GKE",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-finnish-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Dutch Films",
@@ -687,117 +1235,205 @@
   "letterboxd": "https://boxd.it/dEth4",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-10"
+  "lastUpdated": "2026-10-10",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-dutch-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-dutch-films-top25.json"
+   }
+  ]
  },
  {
-  "name": "Top 100 French Films (Top 50)",
-  "category": "By Country & Region",
-  "status": "daily",
-  "json": "top-100-french-films-top50.json",
-  "letterboxd": "https://boxd.it/1JadY",
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
- },
- {
-  "name": "Top 100 French Films (Full 100)",
+  "name": "Top 100 French Films",
   "category": "By Country & Region",
   "status": "daily",
   "json": "top-100-french-films.json",
   "letterboxd": "https://boxd.it/1JadY",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-100-french-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-french-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Estonian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-estonian-films.json",
   "letterboxd": "https://boxd.it/T9asy",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-estonian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Japanese Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-japanese-films.json",
   "letterboxd": "https://boxd.it/1aeoQ",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-japanese-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-japanese-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Lithuanian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-lithuanian-films.json",
   "letterboxd": "https://boxd.it/T9rgE",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-lithuanian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Latin American Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-250-latin-american-films.json",
   "letterboxd": "https://boxd.it/FPk6U",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-latin-american-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-latin-american-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Mexican Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-250-mexican-films.json",
   "letterboxd": "https://boxd.it/cLf96",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-14"
+  "lastUpdated": "2026-09-14",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-mexican-films-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-mexican-films-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Latvian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-latvian-films.json",
   "letterboxd": "https://boxd.it/T2Hko",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-latvian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Indonesian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-indonesian-films.json",
   "letterboxd": "https://boxd.it/hMdL0/detail",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-indonesian-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-indonesian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Iranian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-iranian-films.json",
   "letterboxd": "https://boxd.it/SnpY4",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-30"
+  "lastUpdated": "2026-08-30",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-iranian-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-iranian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Indian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-indian-films.json",
   "letterboxd": "https://boxd.it/2pgFo",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-indian-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-indian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Italian Films",
@@ -807,27 +1443,49 @@
   "letterboxd": "https://boxd.it/Te4o6",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-12"
+  "lastUpdated": "2026-10-12",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-italian-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-italian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Icelandic Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-icelandic-films.json",
   "letterboxd": "https://boxd.it/4JeuG",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-14"
+  "lastUpdated": "2026-09-14",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-icelandic-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Peruvian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-peruvian-films.json",
   "letterboxd": "https://boxd.it/uWhd4",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-peruvian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 South Korean Films",
@@ -837,7 +1495,17 @@
   "letterboxd": "https://boxd.it/1aemg",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
+  "lastUpdated": "2026-12-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-south-korean-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-south-korean-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Swedish Films",
@@ -847,7 +1515,17 @@
   "letterboxd": "https://boxd.it/PA0ic",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
+  "lastUpdated": "2026-12-01",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-swedish-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-swedish-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Spanish Films",
@@ -857,77 +1535,141 @@
   "letterboxd": "https://boxd.it/kzTyo",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-spanish-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-spanish-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Sub-Saharan Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-sub-saharan-african-films.json",
   "letterboxd": "https://boxd.it/SWIki",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-sub-saharan-african-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-sub-saharan-african-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Romanian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-romanian-films.json",
   "letterboxd": "https://boxd.it/U4RVs",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-romanian-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-romanian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Moroccan Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-moroccan-films.json",
   "letterboxd": "https://boxd.it/TcL4k",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-moroccan-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Serbian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-serbian-films.json",
   "letterboxd": "https://boxd.it/T8y4o",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-serbian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Polish Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-polish-films.json",
   "letterboxd": "https://boxd.it/T1HIS",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-polish-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-polish-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 New Zealand Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-new-zealand-films.json",
   "letterboxd": "https://boxd.it/UrjBa",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-new-zealand-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Ukrainian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-ukrainian-films.json",
   "letterboxd": "https://boxd.it/T1Gti",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-14"
+  "lastUpdated": "2026-09-14",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-ukrainian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films with the Most Fans by “He” Pronoun",
@@ -937,7 +1679,17 @@
   "letterboxd": "https://boxd.it/Q30AS",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-with-the-most-fans-by-he-pronoun-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-with-the-most-fans-by-he-pronoun-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films with the Most Fans by “She” Pronoun",
@@ -962,22 +1714,38 @@
  {
   "name": "Top 100 Taiwanese Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-100-taiwanese-films.json",
   "letterboxd": "https://boxd.it/mIwli",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-taiwanese-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-taiwanese-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Thai Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-thai-films.json",
   "letterboxd": "https://boxd.it/U2LvE",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-thai-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Films with the Most Fans by ”Ze” or “Xe” Pronoun",
@@ -992,32 +1760,50 @@
  {
   "name": "Top 50 Vietnamese Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-vietnamese-films.json",
   "letterboxd": "https://boxd.it/TSD3s",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-vietnamese-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Uruguayan Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-uruguayan-films.json",
   "letterboxd": "https://boxd.it/TL6hC",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-uruguayan-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Yugoslavian Films",
   "category": "By Country & Region",
-  "status": "archived",
+  "status": "daily",
   "json": "top-50-yugoslavian-films.json",
   "letterboxd": "https://boxd.it/T9GHq",
   "total": 50,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-yugoslavian-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Pre-1970s Films with the Most Fans",
@@ -1027,7 +1813,17 @@
   "letterboxd": "https://boxd.it/oscyC",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
+  "lastUpdated": "2026-12-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-pre-1970s-films-with-the-most-fans-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-pre-1970s-films-with-the-most-fans-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Documentary Films with the Most Fans",
@@ -1057,7 +1853,17 @@
   "letterboxd": "https://boxd.it/oFw9y",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-22"
+  "lastUpdated": "2026-09-22",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-of-the-2020s-with-the-most-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-of-the-2020s-with-the-most-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 250 Non-English Language Films with the Most Fans",
@@ -1067,7 +1873,17 @@
   "letterboxd": "https://boxd.it/oxRoy",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-12"
+  "lastUpdated": "2026-09-12",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-non-english-language-films-with-the-top125.json"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-non-english-language-films-with-the-top60.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Below Average Films with the Most Fans",
@@ -1147,7 +1963,17 @@
   "letterboxd": "https://boxd.it/DFJgi",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
+  "lastUpdated": "2026-12-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-best-international-feature-oscar-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-best-international-feature-oscar-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Palme d’Or In Competition Nominees with the Most Fans",
@@ -1157,7 +1983,17 @@
   "letterboxd": "https://boxd.it/Uzlci",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-palme-dor-in-competition-nominees-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-palme-dor-in-competition-nominees-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Underseen Animated Films",
@@ -1227,7 +2063,17 @@
   "letterboxd": "https://boxd.it/DklNg",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-06-05"
+  "lastUpdated": "2026-06-05",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-best-picture-nominees-with-the-most-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-best-picture-nominees-with-the-most-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 100 Fastest Films to One Million Watched",
@@ -1237,7 +2083,17 @@
   "letterboxd": "https://boxd.it/V2tim",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-08"
+  "lastUpdated": "2026-12-08",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-fastest-films-to-one-million-watched-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-fastest-films-to-one-million-watched-top25.json"
+   }
+  ]
  },
  {
   "name": "Top 50 Underseen Films by Black Directors",
@@ -1277,7 +2133,17 @@
   "letterboxd": "https://boxd.it/VmTWC",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-films-on-the-most-watchlists-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-films-on-the-most-watchlists-top25.json"
+   }
+  ]
  },
  {
   "name": "The Best Best Picture Lineups in Academy History",
@@ -2397,7 +3263,17 @@
   "letterboxd": "https://letterboxd.com/gubarenko/list/the-bfi-100-british-films/",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-05-26"
+  "lastUpdated": "2026-05-26",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/the-bfi-100-british-films-top50.json"
+   },
+   {
+    "size": 25,
+    "json": "top-25/the-bfi-100-british-films-top25.json"
+   }
+  ]
  },
  {
   "name": "Watchlist",
@@ -2688,1185 +3564,5 @@
   "total": 500,
   "lastScraped": "2026-12-09",
   "lastUpdated": "2026-12-09"
- },
- {
-  "name": "Top 100 French Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-french-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
- },
- {
-  "name": "Top 100 Anime Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-anime-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-09"
- },
- {
-  "name": "The Bfi 100 British Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/the-bfi-100-british-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-05-26"
- },
- {
-  "name": "The Bfi 100 British Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/the-bfi-100-british-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-05-26"
- },
- {
-  "name": "Top 100 Best Picture Oscar Nominees with the Most Fans — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-best-picture-nominees-with-the-most-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-06-05"
- },
- {
-  "name": "Top 100 Best Picture Oscar Nominees with the Most Fans — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-best-picture-nominees-with-the-most-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-06-05"
- },
- {
-  "name": "Top 250 Films with the Most Fans — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-with-the-most-fans-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 250 Films with the Most Fans — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-with-the-most-fans-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Letterboxd Top 500 Films — Top 250",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-250/letterboxds-top-500-films-top250.json",
-  "letterboxd": null,
-  "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-08"
- },
- {
-  "name": "Letterboxd Top 500 Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/letterboxds-top-500-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-08"
- },
- {
-  "name": "Top 100 German Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-german-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-16"
- },
- {
-  "name": "Top 100 German Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-german-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-16"
- },
- {
-  "name": "Top 250 Films by Heart Rate — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-by-heart-rate-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-12"
- },
- {
-  "name": "Top 250 Films by Heart Rate — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-by-heart-rate-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-12"
- },
- {
-  "name": "Top 250 Documentary Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-documentary-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-04"
- },
- {
-  "name": "Top 250 Documentary Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-documentary-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-04"
- },
- {
-  "name": "Top 250 Animated Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-animated-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 250 Animated Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-animated-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 250 Short Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-short-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
- },
- {
-  "name": "Top 250 Short Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-short-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
- },
- {
-  "name": "Top 250 Miniseries — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-miniseries-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
- },
- {
-  "name": "Top 250 Miniseries — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-miniseries-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
- },
- {
-  "name": "Top 100 Documentary Miniseries — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-documentary-miniseries-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
- },
- {
-  "name": "Top 100 Documentary Miniseries — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-documentary-miniseries-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
- },
- {
-  "name": "Top 100 Concert Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-concert-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-29"
- },
- {
-  "name": "Top 100 Concert Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-concert-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-29"
- },
- {
-  "name": "Top 100 Comedy Specials — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-comedy-specials-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-07"
- },
- {
-  "name": "Top 100 Comedy Specials — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-comedy-specials-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-07"
- },
- {
-  "name": "Top 100 Pro-Shot Theatre Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-pro-shot-theatre-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-17"
- },
- {
-  "name": "Top 100 Pro-Shot Theatre Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-pro-shot-theatre-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-17"
- },
- {
-  "name": "Top 250 Films of the 2020s — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-of-the-2020s-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-24"
- },
- {
-  "name": "Top 250 Films of the 2020s — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-of-the-2020s-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-24"
- },
- {
-  "name": "Top 250 Films of the 2010s — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-of-the-2010s-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 2010s — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-of-the-2010s-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 2000s — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-of-the-2000s-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 2000s — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-of-the-2000s-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 1990s — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-of-the-1990s-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 1990s — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-of-the-1990s-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 1980s — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-of-the-1980s-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 1980s — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-of-the-1980s-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 1970s — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-of-the-1970s-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 1970s — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-of-the-1970s-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 1960s — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-of-the-1960s-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 250 Films of the 1960s — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-of-the-1960s-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 250 Films of the 1950s — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-of-the-1950s-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 1950s — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-of-the-1950s-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Films of the 1940s — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-of-the-1940s-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-29"
- },
- {
-  "name": "Top 250 Films of the 1940s — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-of-the-1940s-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-29"
- },
- {
-  "name": "Top 250 Films of the 1930s — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-films-of-the-1930s-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-16"
- },
- {
-  "name": "Top 250 Films of the 1930s — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-films-of-the-1930s-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-16"
- },
- {
-  "name": "Top 100 Films of the 1920s — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-films-of-the-1920s-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Films of the 1920s — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-films-of-the-1920s-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Action Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-action-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 250 Action Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-action-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 250 Biographical Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-biographical-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Biographical Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-biographical-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Crime Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-crime-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-30"
- },
- {
-  "name": "Top 250 Crime Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-crime-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-30"
- },
- {
-  "name": "Top 100 Film Noir Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-film-noir-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-30"
- },
- {
-  "name": "Top 100 Film Noir Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-film-noir-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-30"
- },
- {
-  "name": "Top 250 Horror Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-horror-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 250 Horror Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-horror-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 100 Live-Action Fantasy Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-live-action-fantasy-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-16"
- },
- {
-  "name": "Top 100 Live-Action Fantasy Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-live-action-fantasy-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-16"
- },
- {
-  "name": "Top 250 Musical Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-musical-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
- },
- {
-  "name": "Top 250 Musical Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-musical-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
- },
- {
-  "name": "Top 250 Mystery Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-mystery-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Mystery Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-mystery-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Science Fiction Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-science-fiction-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-07"
- },
- {
-  "name": "Top 250 Science Fiction Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-science-fiction-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-07"
- },
- {
-  "name": "Top 100 Sports Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-sports-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Sports Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-sports-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 War Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-war-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-03"
- },
- {
-  "name": "Top 250 War Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-war-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-03"
- },
- {
-  "name": "Top 100 Western Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-western-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-30"
- },
- {
-  "name": "Top 100 Western Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-western-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-30"
- },
- {
-  "name": "Top 250 Romantic Comedy Films — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-romantic-comedy-films-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-18"
- },
- {
-  "name": "Top 250 Romantic Comedy Films — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-romantic-comedy-films-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-18"
- },
- {
-  "name": "Top 100 Samurai Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-samurai-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-13"
- },
- {
-  "name": "Top 100 Samurai Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-samurai-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-13"
- },
- {
-  "name": "Top 100 Spy Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-spy-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Spy Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-spy-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Wuxia Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-wuxia-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-09"
- },
- {
-  "name": "Top 100 Wuxia Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-wuxia-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-09"
- },
- {
-  "name": "Top 100 Australian Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-australian-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-21"
- },
- {
-  "name": "Top 100 Australian Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-australian-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-21"
- },
- {
-  "name": "Top 100 British Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-british-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-17"
- },
- {
-  "name": "Top 100 British Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-british-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-17"
- },
- {
-  "name": "Top 100 Canadian Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-canadian-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-12"
- },
- {
-  "name": "Top 100 Canadian Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-canadian-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-12"
- },
- {
-  "name": "Top 100 Danish Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-danish-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Danish Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-danish-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Dutch Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-dutch-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-10"
- },
- {
-  "name": "Top 100 Dutch Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-dutch-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-10"
- },
- {
-  "name": "Top 100 Italian Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-italian-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-12"
- },
- {
-  "name": "Top 100 Italian Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-italian-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-12"
- },
- {
-  "name": "Top 100 South Korean Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-south-korean-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 100 South Korean Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-south-korean-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 100 Spanish Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-spanish-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
- },
- {
-  "name": "Top 100 Spanish Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-spanish-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08"
- },
- {
-  "name": "Top 100 Swedish Films — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-swedish-films-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
- },
- {
-  "name": "Top 100 Swedish Films — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-swedish-films-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01"
- },
- {
-  "name": "Top 100 Films with the Most Fans by “He” Pronoun — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-films-with-the-most-fans-by-he-pronoun-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Films with the Most Fans by “He” Pronoun — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-films-with-the-most-fans-by-he-pronoun-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 250 Non-English Language Films with the Most Fans — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-non-english-language-films-with-the-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-12"
- },
- {
-  "name": "Top 250 Non-English Language Films with the Most Fans — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-non-english-language-films-with-the-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-12"
- },
- {
-  "name": "Top 250 Pre-1970s Films with the Most Fans — Top 125",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-125/top-250-pre-1970s-films-with-the-most-fans-top125.json",
-  "letterboxd": null,
-  "total": 125,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 250 Pre-1970s Films with the Most Fans — Top 60",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-60/top-250-pre-1970s-films-with-the-most-fans-top60.json",
-  "letterboxd": null,
-  "total": 60,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 100 Films of the 2020s with the Most Fans — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-films-of-the-2020s-with-the-most-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-22"
- },
- {
-  "name": "Top 100 Films of the 2020s with the Most Fans — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-films-of-the-2020s-with-the-most-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-09-22"
- },
- {
-  "name": "Top 100 Best International Feature Oscar Nominees with the Most Fans — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-best-international-feature-oscar-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 100 Best International Feature Oscar Nominees with the Most Fans — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-best-international-feature-oscar-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-02"
- },
- {
-  "name": "Top 100 Palme d’Or In Competition Nominees with the Most Fans — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-palme-dor-in-competition-nominees-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Palme d’Or In Competition Nominees with the Most Fans — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-palme-dor-in-competition-nominees-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Films on the Most Watchlists — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-films-on-the-most-watchlists-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Films on the Most Watchlists — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-films-on-the-most-watchlists-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02"
- },
- {
-  "name": "Top 100 Fastest Films to One Million Watched — Top 50",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-50/top-100-fastest-films-to-one-million-watched-top50.json",
-  "letterboxd": null,
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-08"
- },
- {
-  "name": "Top 100 Fastest Films to One Million Watched — Top 25",
-  "category": "Smaller Versions",
-  "status": "daily",
-  "json": "top-25/top-100-fastest-films-to-one-million-watched-top25.json",
-  "letterboxd": null,
-  "total": 25,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-08"
  }
 ]

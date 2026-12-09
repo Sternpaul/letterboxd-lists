@@ -2,7 +2,7 @@
 //
 // The full lists are scraped from Letterboxd as usual; the smaller versions are just the first N
 // entries of the saved file, so they cost no extra requests and always keep the list order:
-//   Top 100 -> 50 and 25, Top 500 -> 250 and 125, Top 250 -> 125 and 60.
+//   Top 100 -> 50 and 25, Top 500 -> 250 and 125, Top 250 -> 125 and 60, Top 50 -> 25 (half only).
 //
 // Output: public/top-<size>/<source-name>-top<size>.json
 // A few outputs keep an older path (LEGACY_OUTPUTS) so existing Radarr URLs keep working.
@@ -27,7 +27,8 @@ const LEGACY_OUTPUTS = {
     'top-100-anime-films.json': { 50: 'top-100-anime-films-top50.json' }
 };
 
-const MIN_SOURCE_SIZE = 100; // only lists that nominally hold at least this many films get smaller versions
+const MIN_SOURCE_SIZE = 50;  // only lists that nominally hold at least this many films get smaller versions
+const QUARTER_MIN_SOURCE_SIZE = 100; // a quarter of a smaller list would be too short to be useful
 const MIN_SUBSET_SIZE = 10;
 
 /**
@@ -49,12 +50,12 @@ export function nominalSize(fileName, count) {
     return Math.floor(count / 5) * 5;
 }
 
-/** Sizes of the smaller versions: half, and a quarter rounded down to a multiple of 5. */
+/** Sizes of the smaller versions: half, and (from 100 films up) a quarter rounded down to a multiple of 5. */
 export function subsetSizes(nominal) {
     if (!(nominal >= MIN_SOURCE_SIZE)) return [];
-    const half = Math.floor(nominal / 2);
-    const quarter = Math.floor(nominal / 4 / 5) * 5;
-    return [...new Set([half, quarter])].filter(s => s >= MIN_SUBSET_SIZE && s < nominal);
+    const sizes = [Math.floor(nominal / 2)];
+    if (nominal >= QUARTER_MIN_SOURCE_SIZE) sizes.push(Math.floor(nominal / 4 / 5) * 5);
+    return [...new Set(sizes)].filter(s => s >= MIN_SUBSET_SIZE && s < nominal);
 }
 
 export function subsetOutputPath(sourceFile, size) {

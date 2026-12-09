@@ -5,8 +5,8 @@ const markdownFile = "C:\\Users\\stern\\.gemini\\antigravity-ide\\brain\\da8c6fc
 const lines = fs.readFileSync(markdownFile, 'utf8').split('\n');
 
 const manualOverrides = {
-    "Top 100 French Films": "top-100-french-films-top50.json",
-    "Top 100 Anime Films": "top-100-anime-films-top50.json"
+    "Top 100 French Films": "top-100-french-films.json",
+    "Top 100 Anime Films": "top-100-anime-films.json"
 };
 
 async function resolveUrl(shortUrl) {
