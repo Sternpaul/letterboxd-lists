@@ -96,7 +96,7 @@ jobs:
           scrape_list official/list/top-100-italian-films/ ../../public/top-100-italian-films.json
           scrape_list official/list/top-100-south-korean-films/ ../../public/top-100-south-korean-films.json
           scrape_list official/list/top-100-spanish-films/ ../../public/top-100-spanish-films.json
-          scrape_list official/list/top-100-swedish-films/ ../../public/top-100-swedish-films.json
+          scrape_list official/list/top-250-swedish-films/ ../../public/top-250-swedish-films.json
           scrape_list official/list/top-50-chilean-films/ ../../public/top-50-chilean-films.json
           scrape_list official/list/top-100-argentinian-films/ ../../public/top-100-argentinian-films.json
           scrape_list official/list/top-100-czech-films/ ../../public/top-100-czech-films.json
@@ -145,6 +145,9 @@ jobs:
             # Letterboxd is probably down/blocking us if many lists fail: fail the job then.
             if [ ${#FAILED_LISTS[@]} -gt 5 ]; then exit 1; fi
           fi
+          # Pick up new official lists (from the official RSS feed), add them to official_lists.json and scrape them once.
+          # A failure here must never fail the daily run.
+          node discover_official_lists.mjs || echo "::warning::Discovering new official lists failed"
           # Smaller versions (halves/quarters, incl. the -top50 files) are cut from the lists scraped above
           node make_subsets.mjs
           SKIPPED_LISTS="${FAILED_LISTS[*]}" node notify_discord.mjs
@@ -167,6 +170,7 @@ jobs:
           git add -f public/
           git add -f index.html
           git add src/scraper/last_scraped.json
+          git add src/scraper/official_lists.json
           git add src/scraper/movie_cache.json
           git add lists_directory.md
           git add lists_directory.json

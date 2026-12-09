@@ -53,7 +53,9 @@ const UNRANKED_SOURCES = new Set([
     'sigma-movies.json'
 ]);
 
-// Existing URLs that must stay where they are: source file -> { size: output path relative to public/ } (top only)
+// Existing URLs that must stay where they are: source file -> { size: output path relative to public/ } (top only).
+// More are added from official_lists.json: an entry with "replaces": "top-100-x.json" (a list that Letterboxd renamed or
+// upgraded, e.g. Top 100 Swedish -> Top 250 Swedish) keeps the old file name alive as the first 100 films of the new list.
 const LEGACY_OUTPUTS = {
     'top-100-french-films.json': { 50: 'top-100-french-films-top50.json' },
     'top-100-anime-films.json': { 50: 'top-100-anime-films-top50.json' }
@@ -74,6 +76,18 @@ export function parseDailyJsonFiles(ymlContent) {
         files.add(match[1]);
     }
     return files;
+}
+
+/** LEGACY_OUTPUTS plus the "replaces" entries of official_lists.json. */
+export function buildLegacyOutputs(officialLists = []) {
+    const legacy = {};
+    for (const [source, sizes] of Object.entries(LEGACY_OUTPUTS)) legacy[source] = { ...sizes };
+    for (const list of officialLists) {
+        if (!list.replaces || !list.jsonName || list.replaces === list.jsonName) continue;
+        const size = parseInt((list.replaces.match(/^top-(\d+)-/) || [])[1], 10);
+        if (size > 0) legacy[list.jsonName] = { ...legacy[list.jsonName], [size]: list.replaces };
+    }
+    return legacy;
 }
 
 /**
@@ -146,9 +160,9 @@ export function selectSample(entries, size) {
         .map(i => entries[i]);
 }
 
-export function subsetOutputPath(sourceFile, size, kind = 'top') {
+export function subsetOutputPath(sourceFile, size, kind = 'top', legacyOutputs = LEGACY_OUTPUTS) {
     if (kind === 'top') {
-        const legacy = LEGACY_OUTPUTS[sourceFile]?.[size];
+        const legacy = legacyOutputs[sourceFile]?.[size];
         if (legacy) return legacy;
     }
     return `${kind}-${size}/${sourceFile.replace(/\.json$/, '')}-${kind}${size}.json`;
@@ -158,7 +172,7 @@ export function subsetOutputPath(sourceFile, size, kind = 'top') {
  * Works out which smaller versions to create from the source lists that exist in publicDir.
  * Returns [{ source, size, kind, output, sourceCount }] (output is relative to publicDir, with / separators).
  */
-export function planSubsets({ publicDir = defaultPublicDir, sourceFiles }) {
+export function planSubsets({ publicDir = defaultPublicDir, sourceFiles, legacyOutputs = LEGACY_OUTPUTS }) {
     const plan = [];
     for (const source of sourceFiles) {
         if (EXCLUDED_SOURCES.has(source)) continue;
@@ -175,9 +189,11 @@ export function planSubsets({ publicDir = defaultPublicDir, sourceFiles }) {
         const count = data.length;
         const kind = subsetKind(source);
 
-        for (const size of subsetSizes(nominalSize(source, count))) {
+        const sizes = new Set(subsetSizes(nominalSize(source, count)));
+        if (kind === 'top') for (const size of Object.keys(legacyOutputs[source] || {})) sizes.add(Number(size));
+        for (const size of [...sizes].sort((a, b) => b - a)) {
             if (size > count) continue;
-            plan.push({ source, size, kind, output: subsetOutputPath(source, size, kind), sourceCount: count });
+            plan.push({ source, size, kind, output: subsetOutputPath(source, size, kind, legacyOutputs), sourceCount: count });
         }
     }
     return plan;
@@ -231,7 +247,7 @@ const isMain = Boolean(process.argv[1] && fileURLToPath(import.meta.url) === pat
 if (isMain) {
     const yml = fs.existsSync(defaultWorkflowPath) ? fs.readFileSync(defaultWorkflowPath, 'utf8') : '';
     const official = fs.existsSync(defaultOfficialListsPath) ? JSON.parse(fs.readFileSync(defaultOfficialListsPath, 'utf8')) : [];
-    const plan = planSubsets({ sourceFiles: getSubsetSources(yml, official) });
+    const plan = planSubsets({ sourceFiles: getSubsetSources(yml, official), legacyOutputs: buildLegacyOutputs(official) });
     const written = writeSubsets({ plan });
     const removed = plan.length > 0 ? pruneStale({ plan }) : 0; // never prune when nothing could be planned
     const tops = plan.filter(p => p.kind === 'top').length;

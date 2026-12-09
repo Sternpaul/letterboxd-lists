@@ -1,7 +1,8 @@
 import assert from 'assert';
 import { normalizeSlug, isCacheStale } from './utils.mjs';
 import { extractPostersFromHtml, isFilmBrowserSlug, csiUrlFor } from './fetch_list.mjs';
-import { subsetSizes, nominalSize, subsetOutputPath, subsetKind, selectSample, parseDailyJsonFiles, getSubsetSources } from './make_subsets.mjs';
+import { parseOfficialRss, classifyList, findNewItems, planLookups, mergeEntries } from './discover_official_lists.mjs';
+import { buildLegacyOutputs, subsetSizes, nominalSize, subsetOutputPath, subsetKind, selectSample, parseDailyJsonFiles, getSubsetSources } from './make_subsets.mjs';
 
 console.log('\n🧪 Running Cache Safety & Zero-Omission Test Suite...\n');
 
@@ -370,6 +371,47 @@ test('Samples are stable, keep list order, and a smaller sample is part of a big
     // dropping a film that was not picked does not change the sample
     const unpicked = films.find(f => !s50.includes(f));
     assert.deepStrictEqual(selectSample(films.filter(f => f !== unpicked), 50), s50);
+});
+
+test('Official feed discovery: parses the RSS, ignores known lists and classifies new ones', () => {
+    const xml = `<?xml version="1.0"?><rss><channel><title>Official Lists</title><link>https://letterboxd.com/official/</link>
+        <item><title>Top 50 Catalan Films</title><link>https://letterboxd.com/official/list/top-50-catalan-films/</link></item>
+        <item><title>Letterboxd&#039;s Top 500 Films</title><link>https://letterboxd.com/official/list/letterboxds-top-500-films/</link></item>
+        </channel></rss>`;
+    const items = parseOfficialRss(xml);
+    assert.deepStrictEqual(items.map(i => i.slug), ['official/list/top-50-catalan-films/', 'official/list/letterboxds-top-500-films/']);
+    assert.strictEqual(items[1].title, "Letterboxd's Top 500 Films");
+    assert.deepStrictEqual(findNewItems(items, ['official/list/letterboxds-top-500-films/']).map(i => i.title), ['Top 50 Catalan Films']);
+
+    assert.deepStrictEqual(classifyList('December Leaderboard: Most Anticipated Movies of 2026'), { category: 'Most Anticipated Leaderboard', name: '2026 December (Most Anticipated)' });
+    assert.deepStrictEqual(classifyList('November Report 2026: Top 25 films of the year so far'), { category: 'Top Films Report', name: '2026 November' });
+    assert.strictEqual(classifyList('Top 250 Swedish Films').category, 'By Country & Region');
+    assert.strictEqual(classifyList('Top 250 Horror Films').category, 'New Official Lists');
+});
+
+test('A renamed/upgraded list replaces its old entry and keeps the old file name as a legacy output', () => {
+    const old = { category: 'By Country & Region', name: 'Top 100 Swedish Films', shortUrl: 'https://boxd.it/PA0ic', trueSlug: 'official/list/top-100-swedish-films/', jsonName: 'top-100-swedish-films.json' };
+    const other = { category: 'Core Lists', name: 'Other', shortUrl: 'https://boxd.it/other', trueSlug: 'official/list/other/', jsonName: 'other.json' };
+    const upgraded = { category: 'New Official Lists', name: 'Top 250 Swedish Films', shortUrl: 'https://boxd.it/PA0ic', trueSlug: 'official/list/top-250-swedish-films/', jsonName: 'top-250-swedish-films.json' };
+    const brandNew = { category: 'New Official Lists', name: 'Top 50 Catalan Films', shortUrl: 'https://boxd.it/new', trueSlug: 'official/list/top-50-catalan-films/', jsonName: 'top-50-catalan-films.json' };
+    const { merged, renamed } = mergeEntries([old, other], [upgraded, brandNew]);
+    assert.deepStrictEqual(merged.map(l => l.name), ['Top 250 Swedish Films', 'Other', 'Top 50 Catalan Films']);
+    assert.strictEqual(merged[0].category, 'By Country & Region', 'keeps the category of the entry it replaces');
+    assert.strictEqual(merged[0].replaces, 'top-100-swedish-films.json');
+    assert.deepStrictEqual(renamed, [{ from: 'Top 100 Swedish Films', to: 'Top 250 Swedish Films' }]);
+    const legacy = buildLegacyOutputs(merged);
+    assert.strictEqual(legacy['top-250-swedish-films.json'][100], 'top-100-swedish-films.json');
+    assert.strictEqual(legacy['top-100-french-films.json'][50], 'top-100-french-films-top50.json', 'built-in legacy outputs stay');
+    assert.strictEqual(subsetOutputPath('top-250-swedish-films.json', 100, 'top', legacy), 'top-100-swedish-films.json');
+});
+
+test('Monthly backfill only looks up months that are missing', () => {
+    const now = new Date(2026, 11, 9); // 9 Dec 2026
+    const have = ['2026 September (Most Anticipated)', '2026 December'];
+    const lookups = planLookups(now, have, true);
+    assert.ok(!lookups.some(l => l.kind.name(l.month, l.year) === '2026 September (Most Anticipated)'));
+    assert.ok(lookups.some(l => l.kind.name(l.month, l.year) === '2026 December (Most Anticipated)'));
+    assert.ok(!lookups.some(l => l.kind.name(l.month, l.year) === '2026 December'));
 });
 
 test('Daily list detection understands both scrape_list and node fetch_list.mjs lines', () => {

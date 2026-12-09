@@ -657,11 +657,12 @@
   },
   {
     "category": "By Country & Region",
-    "name": "Top 100 Swedish Films",
+    "name": "Top 250 Swedish Films",
     "shortUrl": "https://boxd.it/PA0ic",
-    "trueUrl": "https://letterboxd.com/official/list/top-100-swedish-films/",
-    "trueSlug": "official/list/top-100-swedish-films/",
-    "jsonName": "top-100-swedish-films.json"
+    "trueUrl": "https://letterboxd.com/official/list/top-250-swedish-films/",
+    "trueSlug": "official/list/top-250-swedish-films/",
+    "jsonName": "top-250-swedish-films.json",
+    "replaces": "top-100-swedish-films.json"
   },
   {
     "category": "By Country & Region",
@@ -891,9 +892,10 @@
     "category": "Most Fans Lists",
     "name": "Top 100 Best Picture Oscar Nominees with the Most Fans",
     "shortUrl": "https://boxd.it/DklNg",
-    "trueUrl": "https://letterboxd.com/official/list/top-100-best-picture-oscar-nominees-with/",
-    "trueSlug": "official/list/top-100-best-picture-oscar-nominees-with/",
-    "jsonName": "top-100-best-picture-oscar-nominees-with.json"
+    "trueUrl": "https://letterboxd.com/official/list/top-100-best-picture-nominees-with-the-most/",
+    "trueSlug": "official/list/top-100-best-picture-nominees-with-the-most/",
+    "jsonName": "top-100-best-picture-nominees-with-the-most.json",
+    "replaces": "top-100-best-picture-oscar-nominees-with.json"
   },
   {
     "category": "Most Fans Lists",
@@ -958,14 +960,6 @@
     "trueUrl": "https://letterboxd.com/official/list/top-100-best-visual-effects-oscar-nominees/",
     "trueSlug": "official/list/top-100-best-visual-effects-oscar-nominees/",
     "jsonName": "top-100-best-visual-effects-oscar-nominees.json"
-  },
-  {
-    "category": "Most Fans Lists",
-    "name": "Top 100 Best Picture Oscar Nominees with the Most Fans",
-    "shortUrl": "https://boxd.it/DklNg",
-    "trueUrl": "https://letterboxd.com/official/list/top-100-best-picture-nominees-with-the-most/",
-    "trueSlug": "official/list/top-100-best-picture-nominees-with-the-most/",
-    "jsonName": "top-100-best-picture-nominees-with-the-most.json"
   },
   {
     "category": "Miscellaneous",
@@ -2262,5 +2256,85 @@
     "trueUrl": "https://letterboxd.com/rustyryan7/list/empire-magazines-the-500-greatest-movies/",
     "trueSlug": "rustyryan7/list/empire-magazines-the-500-greatest-movies/",
     "jsonName": "empire-500-greatest-movies-of-all-time-2008.json"
+  },
+  {
+    "category": "By Country & Region",
+    "name": "Top 50 Catalan Films",
+    "shortUrl": "https://boxd.it/YUtyY",
+    "trueUrl": "https://letterboxd.com/official/list/top-50-catalan-films/",
+    "trueSlug": "official/list/top-50-catalan-films/",
+    "jsonName": "top-50-catalan-films.json"
+  },
+  {
+    "category": "Top Films Report",
+    "name": "2026 December",
+    "shortUrl": "https://boxd.it/Z1BbW",
+    "trueUrl": "https://letterboxd.com/official/list/december-report-2026-top-25-films-of-the/",
+    "trueSlug": "official/list/december-report-2026-top-25-films-of-the/",
+    "jsonName": "december-report-2026-top-25-films-of-the.json"
+  },
+  {
+    "category": "Most Anticipated Leaderboard",
+    "name": "2026 December (Most Anticipated)",
+    "shortUrl": "https://boxd.it/Z1Aw0",
+    "trueUrl": "https://letterboxd.com/official/list/december-leaderboard-most-anticipated-movies/",
+    "trueSlug": "official/list/december-leaderboard-most-anticipated-movies/",
+    "jsonName": "december-leaderboard-most-anticipated-movies.json"
+  },
+  {
+    "category": "By Country & Region",
+    "name": "Top 100 Belgian Films",
+    "shortUrl": "https://boxd.it/4N65Q",
+    "trueUrl": "https://letterboxd.com/official/list/top-100-belgian-films/",
+    "trueSlug": "official/list/top-100-belgian-films/",
+    "jsonName": "top-100-belgian-films.json"
+  },
+  {
+    "category": "Most Anticipated Leaderboard",
+    "name": "2026 September (Most Anticipated)",
+    "shortUrl": "https://boxd.it/X1ZnY",
+    "trueUrl": "https://letterboxd.com/official/list/september-leaderboard-most-anticipated-movies-1/",
+    "trueSlug": "official/list/september-leaderboard-most-anticipated-movies-1/",
+    "jsonName": "september-leaderboard-most-anticipated-movies-1.json"
+  },
+  {
+    "category": "Most Anticipated Leaderboard",
+    "name": "2026 October (Most Anticipated)",
+    "shortUrl": "https://boxd.it/XG6VS",
+    "trueUrl": "https://letterboxd.com/official/list/october-leaderboard-most-anticipated-movies-1/",
+    "trueSlug": "official/list/october-leaderboard-most-anticipated-movies-1/",
+    "jsonName": "october-leaderboard-most-anticipated-movies-1.json"
+  },
+  {
+    "category": "Most Anticipated Leaderboard",
+    "name": "2026 November (Most Anticipated)",
+    "shortUrl": "https://boxd.it/YmqsA",
+    "trueUrl": "https://letterboxd.com/official/list/november-leaderboard-most-anticipated-movies-1/",
+    "trueSlug": "official/list/november-leaderboard-most-anticipated-movies-1/",
+    "jsonName": "november-leaderboard-most-anticipated-movies-1.json"
+  },
+  {
+    "category": "Top Films Report",
+    "name": "2026 September",
+    "shortUrl": "https://boxd.it/X1Y2K",
+    "trueUrl": "https://letterboxd.com/official/list/september-report-2026-top-25-films-of-the/",
+    "trueSlug": "official/list/september-report-2026-top-25-films-of-the/",
+    "jsonName": "september-report-2026-top-25-films-of-the.json"
+  },
+  {
+    "category": "Top Films Report",
+    "name": "2026 October",
+    "shortUrl": "https://boxd.it/XG7NK",
+    "trueUrl": "https://letterboxd.com/official/list/october-report-2026-top-25-films-of-the-year/",
+    "trueSlug": "official/list/october-report-2026-top-25-films-of-the-year/",
+    "jsonName": "october-report-2026-top-25-films-of-the-year.json"
+  },
+  {
+    "category": "Top Films Report",
+    "name": "2026 November",
+    "shortUrl": "https://boxd.it/YmsjU",
+    "trueUrl": "https://letterboxd.com/official/list/november-report-2026-top-25-films-of-the/",
+    "trueSlug": "official/list/november-report-2026-top-25-films-of-the/",
+    "jsonName": "november-report-2026-top-25-films-of-the.json"
   }
 ]

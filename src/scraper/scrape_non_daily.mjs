@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { spawn } from 'child_process';
-import { parseDailyJsonFiles, getSubsetSources, planSubsets } from './make_subsets.mjs';
+import { parseDailyJsonFiles, getSubsetSources, planSubsets, buildLegacyOutputs } from './make_subsets.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '../../');
@@ -34,7 +34,7 @@ const ymlText = fs.existsSync(ymlWorkflowPath) ? fs.readFileSync(ymlWorkflowPath
 const dailyJsonFiles = parseDailyJsonFiles(ymlText);
 // Files derived from other lists (e.g. the legacy -top50 files) are maintained by make_subsets.mjs, not scraped
 const allOfficialLists = fs.existsSync(officialListsPath) ? JSON.parse(fs.readFileSync(officialListsPath, 'utf8')) : [];
-for (const { output } of planSubsets({ publicDir: path.join(rootDir, 'public'), sourceFiles: getSubsetSources(ymlText, allOfficialLists) })) {
+for (const { output } of planSubsets({ publicDir: path.join(rootDir, 'public'), sourceFiles: getSubsetSources(ymlText, allOfficialLists), legacyOutputs: buildLegacyOutputs(allOfficialLists) })) {
     dailyJsonFiles.add(output);
 }
 // Lists scraped daily outside GitHub Actions (e.g. on a local machine, because Cloudflare blocks CI for them)

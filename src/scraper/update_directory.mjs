@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { parseDailyJsonFiles, getSubsetSources, planSubsets } from './make_subsets.mjs';
+import { parseDailyJsonFiles, getSubsetSources, planSubsets, buildLegacyOutputs } from './make_subsets.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const scraperDir = __dirname;
@@ -64,7 +64,7 @@ if (fs.existsSync(ymlFile)) {
 const dailyJsonFiles = parseDailyJsonFiles(ymlContent);
 
 // Smaller versions (halves/quarters) derived from every list by make_subsets.mjs
-const subsetPlan = planSubsets({ publicDir, sourceFiles: getSubsetSources(ymlContent, officialLists) });
+const subsetPlan = planSubsets({ publicDir, sourceFiles: getSubsetSources(ymlContent, officialLists), legacyOutputs: buildLegacyOutputs(officialLists) });
 const derivedJsonFiles = new Set(subsetPlan.map(p => p.output));
 
 // Smaller versions grouped under the list they are cut from: source file -> [{ size, json }] (largest first)

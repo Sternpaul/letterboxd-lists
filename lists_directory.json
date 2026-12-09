@@ -1894,23 +1894,33 @@
   ]
  },
  {
-  "name": "Top 100 Swedish Films",
+  "name": "Top 250 Swedish Films",
   "category": "By Country & Region",
   "status": "daily",
-  "json": "top-100-swedish-films.json",
+  "json": "top-250-swedish-films.json",
   "letterboxd": "https://boxd.it/PA0ic",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-09",
   "smaller": [
    {
-    "size": 50,
-    "json": "top-50/top-100-swedish-films-top50.json",
+    "size": 125,
+    "json": "top-125/top-250-swedish-films-top125.json",
     "kind": "top"
    },
    {
-    "size": 25,
-    "json": "top-25/top-100-swedish-films-top25.json",
+    "size": 100,
+    "json": "top-100-swedish-films.json",
+    "kind": "top"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-swedish-films-top60.json",
+    "kind": "top"
+   },
+   {
+    "size": 30,
+    "json": "top-30/top-250-swedish-films-top30.json",
     "kind": "top"
    }
   ]
@@ -2157,6 +2167,45 @@
    {
     "size": 25,
     "json": "top-25/top-50-yugoslavian-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Catalan Films",
+  "category": "By Country & Region",
+  "status": "archived",
+  "json": "top-50-catalan-films.json",
+  "letterboxd": "https://boxd.it/YUtyY",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-catalan-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 100 Belgian Films",
+  "category": "By Country & Region",
+  "status": "archived",
+  "json": "top-100-belgian-films.json",
+  "letterboxd": "https://boxd.it/4N65Q",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-belgian-films-top50.json",
+    "kind": "top"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-belgian-films-top25.json",
     "kind": "top"
    }
   ]
@@ -2509,21 +2558,26 @@
  {
   "name": "Top 100 Best Picture Oscar Nominees with the Most Fans",
   "category": "Most Fans Lists",
-  "status": "archived",
-  "json": "top-100-best-picture-oscar-nominees-with.json",
+  "status": "daily",
+  "json": "top-100-best-picture-nominees-with-the-most.json",
   "letterboxd": "https://boxd.it/DklNg",
   "total": 100,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02",
+  "lastUpdated": "2026-06-05",
   "smaller": [
    {
+    "size": 100,
+    "json": "top-100-best-picture-oscar-nominees-with.json",
+    "kind": "top"
+   },
+   {
     "size": 50,
-    "json": "top-50/top-100-best-picture-oscar-nominees-with-top50.json",
+    "json": "top-50/top-100-best-picture-nominees-with-the-most-top50.json",
     "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-best-picture-oscar-nominees-with-top25.json",
+    "json": "top-25/top-100-best-picture-nominees-with-the-most-top25.json",
     "kind": "top"
    }
   ]
@@ -2607,28 +2661,6 @@
    {
     "size": 25,
     "json": "top-25/top-100-best-visual-effects-oscar-nominees-top25.json",
-    "kind": "top"
-   }
-  ]
- },
- {
-  "name": "Top 100 Best Picture Oscar Nominees with the Most Fans",
-  "category": "Most Fans Lists",
-  "status": "daily",
-  "json": "top-100-best-picture-nominees-with-the-most.json",
-  "letterboxd": "https://boxd.it/DklNg",
-  "total": 100,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-06-05",
-  "smaller": [
-   {
-    "size": 50,
-    "json": "top-50/top-100-best-picture-nominees-with-the-most-top50.json",
-    "kind": "top"
-   },
-   {
-    "size": 25,
-    "json": "top-25/top-100-best-picture-nominees-with-the-most-top25.json",
     "kind": "top"
    }
   ]
@@ -3297,6 +3329,46 @@
   "lastUpdated": "2026-12-09"
  },
  {
+  "name": "2026 December",
+  "category": "Top Films Report",
+  "status": "archived",
+  "json": "december-report-2026-top-25-films-of-the.json",
+  "letterboxd": "https://boxd.it/Z1BbW",
+  "total": 25,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
+ },
+ {
+  "name": "2026 November",
+  "category": "Top Films Report",
+  "status": "archived",
+  "json": "november-report-2026-top-25-films-of-the.json",
+  "letterboxd": "https://boxd.it/YmsjU",
+  "total": 25,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
+ },
+ {
+  "name": "2026 October",
+  "category": "Top Films Report",
+  "status": "archived",
+  "json": "october-report-2026-top-25-films-of-the-year.json",
+  "letterboxd": "https://boxd.it/XG7NK",
+  "total": 25,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
+ },
+ {
+  "name": "2026 September",
+  "category": "Top Films Report",
+  "status": "archived",
+  "json": "september-report-2026-top-25-films-of-the.json",
+  "letterboxd": "https://boxd.it/X1Y2K",
+  "total": 25,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
+ },
+ {
   "name": "2026 August",
   "category": "Top Films Report",
   "status": "archived",
@@ -3355,6 +3427,46 @@
   "total": 25,
   "lastScraped": "2026-12-09",
   "lastUpdated": "2026-08-02"
+ },
+ {
+  "name": "2026 December (Most Anticipated)",
+  "category": "Most Anticipated Leaderboard",
+  "status": "archived",
+  "json": "december-leaderboard-most-anticipated-movies.json",
+  "letterboxd": "https://boxd.it/Z1Aw0",
+  "total": 10,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
+ },
+ {
+  "name": "2026 November (Most Anticipated)",
+  "category": "Most Anticipated Leaderboard",
+  "status": "archived",
+  "json": "november-leaderboard-most-anticipated-movies-1.json",
+  "letterboxd": "https://boxd.it/YmqsA",
+  "total": 10,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
+ },
+ {
+  "name": "2026 October (Most Anticipated)",
+  "category": "Most Anticipated Leaderboard",
+  "status": "archived",
+  "json": "october-leaderboard-most-anticipated-movies-1.json",
+  "letterboxd": "https://boxd.it/XG6VS",
+  "total": 10,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
+ },
+ {
+  "name": "2026 September (Most Anticipated)",
+  "category": "Most Anticipated Leaderboard",
+  "status": "archived",
+  "json": "september-leaderboard-most-anticipated-movies-1.json",
+  "letterboxd": "https://boxd.it/X1ZnY",
+  "total": 10,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
  },
  {
   "name": "2026 August (Most Anticipated)",
