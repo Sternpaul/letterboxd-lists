@@ -21,15 +21,29 @@ if (fs.existsSync(officialListsPath)) {
 
 // official_lists.json is not ordered by category, so group the entries (stable, in order of first appearance)
 // instead of repeating category headers every time the category changes.
-// "By Decade" lists are shown oldest to newest (1910s ... 2020s); every other category keeps its file order.
-const decadeOf = (list) => list.category === 'By Decade'
-    ? parseInt((list.name.match(/\b(1[89]\d0|20\d0)s\b/) || [])[1], 10) || 0
-    : 0;
+// Date-based categories are sorted: "By Decade" oldest to newest (1910s ... 2020s); "Year in Review", "Top Films Report"
+// and "Most Anticipated Leaderboard" newest first (year, then month; "Top" before "Midway"). Others keep their file order.
+const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+function sortKey(list) {
+    const name = list.name.toLowerCase();
+    if (list.category === 'By Decade') {
+        return [parseInt((name.match(/\b(1[89]\d0|20\d0)s\b/) || [])[1], 10) || 0, 0, 0];
+    }
+    if (['Year in Review', 'Top Films Report', 'Most Anticipated Leaderboard'].includes(list.category)) {
+        const year = parseInt((name.match(/\b(19\d\d|20\d\d)\b/) || [])[1], 10) || 0;
+        const decade = /\b(19|20)\d0s\b/.test(name) ? 1 : 0; // "2020s Midway" / "2010s Top 250" go after the single years
+        const month = MONTHS.findIndex(m => name.includes(m)) + 1; // 0 = no month ("2026 Underseen")
+        const midway = name.includes('midway') ? 1 : 0;
+        return [-year, decade, (month === 0 ? -13 : -month) + midway];
+    }
+    return [0, 0, 0];
+}
+const compareKeys = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; };
 const categoryOrder = [...new Set(officialLists.map(l => l.category))];
 officialLists = officialLists
     .map((list, index) => ({ list, index }))
     .sort((a, b) => categoryOrder.indexOf(a.list.category) - categoryOrder.indexOf(b.list.category)
-        || decadeOf(a.list) - decadeOf(b.list)
+        || compareKeys(sortKey(a.list), sortKey(b.list))
         || a.index - b.index)
     .map(x => x.list);
 

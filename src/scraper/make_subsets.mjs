@@ -2,7 +2,7 @@
 //
 // The full lists are scraped from Letterboxd as usual; the smaller versions are cut from the saved
 // file, so they cost no extra requests:
-//   Top 100 -> 50 and 25, Top 500 -> 250 and 125, Top 250 -> 125 and 60, Top 50 -> 25 (half only).
+//   Top 50 -> 25, Top 100 -> 50 and 25, Top 250 -> 125, 60 and 30, Top 500 -> 250, 125 and 60.
 //
 // Two kinds, depending on whether the list's order means "best first":
 //   top    ranked lists: the first N films, same order.   public/top-<size>/<name>-top<size>.json
@@ -61,6 +61,7 @@ const LEGACY_OUTPUTS = {
 
 const MIN_SOURCE_SIZE = 50;  // only lists that nominally hold at least this many films get smaller versions
 const QUARTER_MIN_SOURCE_SIZE = 100; // a quarter of a smaller list would be too short to be useful
+const EIGHTH_MIN_SOURCE_SIZE = 250;  // from here on a third, even smaller version (an eighth) is made
 const MIN_SUBSET_SIZE = 10;
 
 /**
@@ -109,11 +110,15 @@ export function nominalSize(fileName, count) {
     return tier;
 }
 
-/** Sizes of the smaller versions: half, and (from 100 films up) a quarter rounded down to a multiple of 5. */
+/**
+ * Sizes of the smaller versions: a half, from 100 films up a quarter, and from 250 films up an eighth
+ * (the quarter and eighth are rounded down to a multiple of 5, so 250 -> 125, 60, 30).
+ */
 export function subsetSizes(nominal) {
     if (!(nominal >= MIN_SOURCE_SIZE)) return [];
     const sizes = [Math.floor(nominal / 2)];
     if (nominal >= QUARTER_MIN_SOURCE_SIZE) sizes.push(Math.floor(nominal / 4 / 5) * 5);
+    if (nominal >= EIGHTH_MIN_SOURCE_SIZE) sizes.push(Math.floor(nominal / 8 / 5) * 5);
     return [...new Set(sizes)].filter(s => s >= MIN_SUBSET_SIZE && s < nominal);
 }
 

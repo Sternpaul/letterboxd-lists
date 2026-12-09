@@ -310,8 +310,9 @@ test('Film browser slugs map to /csi/ fragment URLs and are detected', () => {
 // ----------------------------------------------------
 test('Subset sizes: a half and a quarter (100 -> 50/25, 500 -> 250/125, 250 -> 125/60)', () => {
     assert.deepStrictEqual(subsetSizes(100), [50, 25]);
-    assert.deepStrictEqual(subsetSizes(500), [250, 125]);
-    assert.deepStrictEqual(subsetSizes(250), [125, 60]);
+    assert.deepStrictEqual(subsetSizes(500), [250, 125, 60]);
+    assert.deepStrictEqual(subsetSizes(1000), [500, 250, 125]);
+    assert.deepStrictEqual(subsetSizes(250), [125, 60, 30]);
 });
 
 test('Subset sizes: a 50-film list gets only a half (25); lists under 50 get nothing', () => {

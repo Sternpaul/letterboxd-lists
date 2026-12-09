@@ -270,12 +270,13 @@ The following lists are currently tracked and updated automatically.
 
 ## Smaller Versions of Every List ✂️
 
-Every list with at least 50 films (daily and manually scraped ones alike) also comes in smaller versions (a **half**, and from 100 films up also a **quarter**), so you can pick how many films to import into Radarr:
+Every list with at least 50 films (daily and manually scraped ones alike) also comes in smaller versions (a **half**, from 100 films up also a **quarter**, and from 250 films up also an **eighth**), so you can pick how many films to import into Radarr:
 
 | Full list | Smaller versions |
 | :--- | :--- |
-| Top 500 | 250 and 125 |
-| Top 250 | 125 and 60 |
+| Top 1,000 | 500, 250 and 125 |
+| Top 500 | 250, 125 and 60 |
+| Top 250 | 125, 60 and 30 |
 | Top 100 | 50 and 25 |
 | Top 50 | 25 |
 
