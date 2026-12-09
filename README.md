@@ -200,6 +200,21 @@ The following lists are currently tracked and updated automatically.
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/empire-500-greatest-movies-of-all-time-2008.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/empire-500-greatest-movies-of-all-time-2008.json)
 
 
+## Smaller Versions of Ranked Lists ✂️
+
+Every daily "Top N" list with at least 100 films also comes in a **half** and a **quarter** version, so you can pick how many films to import into Radarr:
+
+| Full list | Smaller versions |
+| :--- | :--- |
+| Top 500 | Top 250 and Top 125 |
+| Top 250 | Top 125 and Top 60 |
+| Top 100 | Top 50 and Top 25 |
+
+- The files live in size folders: `public/top-<size>/<list-name>-top<size>.json`, for example `public/top-125/top-250-war-films-top125.json`.
+- They are simply the **first N films of the full list** (same order), cut from the already-scraped file by `src/scraper/make_subsets.mjs`, so they cost no extra Letterboxd requests and update together with the full list every day.
+- The older `top-100-french-films-top50.json` and `top-100-anime-films-top50.json` URLs are unchanged; they are now produced the same way.
+- All of them appear under **Smaller Versions** in the [Full Lists Directory](lists_directory.md) and on the site's search page.
+
 ## Using with Radarr 🎬
 
 To use these lists in Radarr:

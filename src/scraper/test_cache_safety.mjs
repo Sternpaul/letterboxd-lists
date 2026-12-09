@@ -1,6 +1,7 @@
 import assert from 'assert';
 import { normalizeSlug, isCacheStale } from './utils.mjs';
 import { extractPostersFromHtml, isFilmBrowserSlug, csiUrlFor } from './fetch_list.mjs';
+import { subsetSizes, nominalSize, subsetOutputPath, parseDailyJsonFiles } from './make_subsets.mjs';
 
 console.log('\n🧪 Running Cache Safety & Zero-Omission Test Suite...\n');
 
@@ -302,6 +303,40 @@ test('Film browser slugs map to /csi/ fragment URLs and are detected', () => {
         csiUrlFor('films/popular/this/week/', 2),
         'https://letterboxd.com/csi/films/films-browser-list/popular/this/week/page/2/?esiAllowFilters=true'
     );
+});
+
+// ----------------------------------------------------
+// Smaller versions (halves/quarters) of ranked lists
+// ----------------------------------------------------
+test('Subset sizes: a half and a quarter (100 -> 50/25, 500 -> 250/125, 250 -> 125/60)', () => {
+    assert.deepStrictEqual(subsetSizes(100), [50, 25]);
+    assert.deepStrictEqual(subsetSizes(500), [250, 125]);
+    assert.deepStrictEqual(subsetSizes(250), [125, 60]);
+});
+
+test('Subset sizes: lists under 100 films get no smaller versions', () => {
+    assert.deepStrictEqual(subsetSizes(50), []);
+    assert.deepStrictEqual(subsetSizes(0), []);
+});
+
+test('Nominal size comes from the file name, so a list at 249 films keeps stable file names', () => {
+    assert.strictEqual(nominalSize('top-250-war-films.json', 249), 250);
+    assert.strictEqual(nominalSize('the-bfi-100-british-films.json', 100), 100);
+});
+
+test('Subset output paths: size folder, legacy top-50 paths preserved', () => {
+    assert.strictEqual(subsetOutputPath('top-250-war-films.json', 125), 'top-125/top-250-war-films-top125.json');
+    assert.strictEqual(subsetOutputPath('top-100-french-films.json', 50), 'top-100-french-films-top50.json');
+    assert.strictEqual(subsetOutputPath('top-100-french-films.json', 25), 'top-25/top-100-french-films-top25.json');
+});
+
+test('Daily list detection understands both scrape_list and node fetch_list.mjs lines', () => {
+    const yml = [
+        '          scrape_list official/list/a/ ../../public/a.json',
+        '          node fetch_list.mjs official/list/b/ ../../public/b.json 50',
+        '          node notify_discord.mjs'
+    ].join('\n');
+    assert.deepStrictEqual([...parseDailyJsonFiles(yml)], ['a.json', 'b.json']);
 });
 
 console.log(`\n🎉 All ${passedTests} tests passed successfully!\n`);

@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { parseDailyJsonFiles, planSubsets } from './make_subsets.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const scraperDir = __dirname;
@@ -32,11 +33,11 @@ if (fs.existsSync(ymlFile)) {
     ymlContent = fs.readFileSync(ymlFile, 'utf8');
 }
 
-const dailyJsonFiles = new Set();
-const matches = ymlContent.matchAll(/(?:node fetch_list\.mjs|scrape_list).*? \.\.\/\.\.\/public\/(.*?\.json)/g);
-for (const match of matches) {
-    dailyJsonFiles.add(match[1]);
-}
+const dailyJsonFiles = parseDailyJsonFiles(ymlContent);
+
+// Smaller versions (halves/quarters) derived from the daily lists by make_subsets.mjs
+const subsetPlan = planSubsets({ publicDir, dailyJsonFiles });
+const derivedJsonFiles = new Set(subsetPlan.map(p => p.output));
 
 // Lists scraped daily outside GitHub Actions (e.g. on a local machine, because Cloudflare blocks CI for them)
 const localDailyFile = path.join(scraperDir, 'local_daily_lists.txt');
@@ -104,7 +105,7 @@ for (const list of officialLists) {
                 status = "Failed 🚨";
             }
 
-            if (dailyJsonFiles.has(jsonName)) {
+            if (dailyJsonFiles.has(jsonName) || derivedJsonFiles.has(jsonName)) {
                 status = "Daily Sync 🟢";
             } else if (status !== "Failed 🚨") {
                 status = `Not actively scraped 📦`;
@@ -154,6 +155,34 @@ for (const jsonName of dailyJsonFiles) {
         lastScraped: (meta && typeof meta === 'object' ? meta.last_scraped : meta) || '-',
         lastUpdated: (meta && typeof meta === 'object' ? (meta.last_updated || meta.last_scraped) : meta) || '-'
     });
+}
+
+// Derived smaller versions (skip the ones already listed above, e.g. the legacy top-50 files)
+const officialNameByJson = new Map(officialLists.filter(l => l.jsonName).map(l => [l.jsonName, l.name]));
+const subsetRows = subsetPlan.filter(p => !listedJsonNames.has(p.output) && fs.existsSync(path.join(publicDir, p.output)));
+if (subsetRows.length > 0) {
+    md += `| **Smaller Versions** (first N films of the daily lists above) | | | | | |
+`;
+    for (const p of subsetRows) {
+        const baseName = (officialNameByJson.get(p.source) || titleCase(p.source)).replace(/ \((?:Full 100|Top \d+)\)$/, '');
+        const name = `${baseName} — Top ${p.size}`;
+        const meta = lastScrapedMap[p.source];
+        const scraped = (meta && typeof meta === 'object' ? meta.last_scraped : meta) || '-';
+        const updated = (meta && typeof meta === 'object' ? (meta.last_updated || meta.last_scraped) : meta) || '-';
+        const total = JSON.parse(fs.readFileSync(path.join(publicDir, p.output), 'utf8')).length;
+        md += `| ${name} | Daily Sync 🟢 | [RAW](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/master/public/${p.output}) | ${total} | ${scraped} | ${updated} |
+`;
+        siteEntries.push({
+            name,
+            category: 'Smaller Versions',
+            status: 'daily',
+            json: p.output,
+            letterboxd: null,
+            total,
+            lastScraped: scraped,
+            lastUpdated: updated
+        });
+    }
 }
 
 fs.writeFileSync(readmePath, md);

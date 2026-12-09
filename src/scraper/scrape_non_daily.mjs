@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { spawn } from 'child_process';
+import { parseDailyJsonFiles, planSubsets } from './make_subsets.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '../../');
@@ -29,13 +30,13 @@ for (let i = 0; i < args.length; i++) {
 }
 
 // 1. Identify Daily Sync JSON files from update_lists.yml
-const dailyJsonFiles = new Set();
+let dailyJsonFiles = new Set();
 if (fs.existsSync(ymlWorkflowPath)) {
-    const ymlContent = fs.readFileSync(ymlWorkflowPath, 'utf8');
-    const matches = ymlContent.matchAll(/(?:node fetch_list\.mjs|scrape_list).*? \.\.\/\.\.\/public\/(.*?\.json)/g);
-    for (const match of matches) {
-        dailyJsonFiles.add(match[1]);
-    }
+    dailyJsonFiles = parseDailyJsonFiles(fs.readFileSync(ymlWorkflowPath, 'utf8'));
+}
+// Files derived from the daily lists (e.g. the legacy -top50 files) are also maintained by the daily run
+for (const { output } of planSubsets({ publicDir: path.join(rootDir, 'public'), dailyJsonFiles })) {
+    dailyJsonFiles.add(output);
 }
 // Lists scraped daily outside GitHub Actions (e.g. on a local machine, because Cloudflare blocks CI for them)
 const localDailyFile = path.join(__dirname, 'local_daily_lists.txt');

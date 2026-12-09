@@ -40,9 +40,6 @@ jobs:
             FAILED_LISTS+=("$1")
             return 0
           }
-          scrape_list official/list/top-100-french-films/ ../../public/top-100-french-films-top50.json 50
-          scrape_list official/list/top-100-anime-films/ ../../public/top-100-anime-films-top50.json 50
-          # Full 100 versions (same slugs as the top-50 files above; listed after them so the Discord summary reports the full list)
           scrape_list official/list/top-100-french-films/ ../../public/top-100-french-films.json
           scrape_list official/list/top-100-anime-films/ ../../public/top-100-anime-films.json
           scrape_list gubarenko/list/the-bfi-100-british-films/ ../../public/the-bfi-100-british-films.json
@@ -113,6 +110,8 @@ jobs:
             # Letterboxd is probably down/blocking us if many lists fail: fail the job then.
             if [ ${#FAILED_LISTS[@]} -gt 5 ]; then exit 1; fi
           fi
+          # Smaller versions (halves/quarters, incl. the -top50 files) are cut from the lists scraped above
+          node make_subsets.mjs
           SKIPPED_LISTS="${FAILED_LISTS[*]}" node notify_discord.mjs
           node update_directory.mjs
           cp ../../src/index.html ../../index.html
@@ -130,7 +129,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f public/*.json
+          git add -f public/
           git add -f index.html
           git add src/scraper/last_scraped.json
           git add src/scraper/movie_cache.json
