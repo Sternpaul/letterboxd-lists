@@ -425,133 +425,84 @@
   ]
  },
  {
-  "name": "Top 250 Films of the 1970s",
+  "name": "Top 50 Films of the 1910s",
   "category": "By Decade",
   "status": "daily",
-  "json": "top-250-films-of-the-1970s.json",
-  "letterboxd": "https://boxd.it/TazAO",
-  "total": 250,
+  "json": "top-50-films-of-the-1910s.json",
+  "letterboxd": "https://boxd.it/UAArk",
+  "total": 50,
   "lastScraped": "2026-12-09",
   "lastUpdated": "2026-08-02",
   "smaller": [
    {
-    "size": 125,
-    "json": "top-125/top-250-films-of-the-1970s-top125.json",
-    "kind": "top"
-   },
-   {
-    "size": 60,
-    "json": "top-60/top-250-films-of-the-1970s-top60.json",
+    "size": 25,
+    "json": "top-25/top-50-films-of-the-1910s-top25.json",
     "kind": "top"
    }
   ]
  },
  {
-  "name": "Top 250 Films of the 2010s",
+  "name": "Top 100 Films of the 1920s",
   "category": "By Decade",
   "status": "daily",
-  "json": "top-250-films-of-the-2010s.json",
-  "letterboxd": "https://boxd.it/TacD6",
-  "total": 250,
+  "json": "top-100-films-of-the-1920s.json",
+  "letterboxd": "https://boxd.it/Us6fi",
+  "total": 100,
   "lastScraped": "2026-12-09",
   "lastUpdated": "2026-08-02",
   "smaller": [
    {
-    "size": 125,
-    "json": "top-125/top-250-films-of-the-2010s-top125.json",
+    "size": 50,
+    "json": "top-50/top-100-films-of-the-1920s-top50.json",
     "kind": "top"
    },
    {
-    "size": 60,
-    "json": "top-60/top-250-films-of-the-2010s-top60.json",
+    "size": 25,
+    "json": "top-25/top-100-films-of-the-1920s-top25.json",
     "kind": "top"
    }
   ]
  },
  {
-  "name": "Top 250 Films of the 1980s",
+  "name": "Top 250 Films of the 1930s",
   "category": "By Decade",
   "status": "daily",
-  "json": "top-250-films-of-the-1980s.json",
-  "letterboxd": "https://boxd.it/TauLC",
+  "json": "top-250-films-of-the-1930s.json",
+  "letterboxd": "https://boxd.it/UnfCU",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02",
+  "lastUpdated": "2026-11-16",
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-1980s-top125.json",
+    "json": "top-125/top-250-films-of-the-1930s-top125.json",
     "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-1980s-top60.json",
+    "json": "top-60/top-250-films-of-the-1930s-top60.json",
     "kind": "top"
    }
   ]
  },
  {
-  "name": "Top 250 Films of the 2020s",
+  "name": "Top 250 Films of the 1940s",
   "category": "By Decade",
   "status": "daily",
-  "json": "top-250-films-of-the-2020s.json",
-  "letterboxd": "https://boxd.it/Ta8Xw",
+  "json": "top-250-films-of-the-1940s.json",
+  "letterboxd": "https://boxd.it/UmsyE",
   "total": 250,
   "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-10-29",
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-2020s-top125.json",
+    "json": "top-125/top-250-films-of-the-1940s-top125.json",
     "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-2020s-top60.json",
-    "kind": "top"
-   }
-  ]
- },
- {
-  "name": "Top 250 Films of the 1990s",
-  "category": "By Decade",
-  "status": "daily",
-  "json": "top-250-films-of-the-1990s.json",
-  "letterboxd": "https://boxd.it/TamsW",
-  "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02",
-  "smaller": [
-   {
-    "size": 125,
-    "json": "top-125/top-250-films-of-the-1990s-top125.json",
-    "kind": "top"
-   },
-   {
-    "size": 60,
-    "json": "top-60/top-250-films-of-the-1990s-top60.json",
-    "kind": "top"
-   }
-  ]
- },
- {
-  "name": "Top 250 Films of the 2000s",
-  "category": "By Decade",
-  "status": "daily",
-  "json": "top-250-films-of-the-2000s.json",
-  "letterboxd": "https://boxd.it/TahIA",
-  "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-08-02",
-  "smaller": [
-   {
-    "size": 125,
-    "json": "top-125/top-250-films-of-the-2000s-top125.json",
-    "kind": "top"
-   },
-   {
-    "size": 60,
-    "json": "top-60/top-250-films-of-the-2000s-top60.json",
+    "json": "top-60/top-250-films-of-the-1940s-top60.json",
     "kind": "top"
    }
   ]
@@ -601,84 +552,133 @@
   ]
  },
  {
-  "name": "Top 250 Films of the 1940s",
+  "name": "Top 250 Films of the 1970s",
   "category": "By Decade",
   "status": "daily",
-  "json": "top-250-films-of-the-1940s.json",
-  "letterboxd": "https://boxd.it/UmsyE",
+  "json": "top-250-films-of-the-1970s.json",
+  "letterboxd": "https://boxd.it/TazAO",
   "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-29",
-  "smaller": [
-   {
-    "size": 125,
-    "json": "top-125/top-250-films-of-the-1940s-top125.json",
-    "kind": "top"
-   },
-   {
-    "size": 60,
-    "json": "top-60/top-250-films-of-the-1940s-top60.json",
-    "kind": "top"
-   }
-  ]
- },
- {
-  "name": "Top 250 Films of the 1930s",
-  "category": "By Decade",
-  "status": "daily",
-  "json": "top-250-films-of-the-1930s.json",
-  "letterboxd": "https://boxd.it/UnfCU",
-  "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-11-16",
-  "smaller": [
-   {
-    "size": 125,
-    "json": "top-125/top-250-films-of-the-1930s-top125.json",
-    "kind": "top"
-   },
-   {
-    "size": 60,
-    "json": "top-60/top-250-films-of-the-1930s-top60.json",
-    "kind": "top"
-   }
-  ]
- },
- {
-  "name": "Top 50 Films of the 1910s",
-  "category": "By Decade",
-  "status": "daily",
-  "json": "top-50-films-of-the-1910s.json",
-  "letterboxd": "https://boxd.it/UAArk",
-  "total": 50,
   "lastScraped": "2026-12-09",
   "lastUpdated": "2026-08-02",
   "smaller": [
    {
-    "size": 25,
-    "json": "top-25/top-50-films-of-the-1910s-top25.json",
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-1970s-top125.json",
+    "kind": "top"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-1970s-top60.json",
     "kind": "top"
    }
   ]
  },
  {
-  "name": "Top 100 Films of the 1920s",
+  "name": "Top 250 Films of the 1980s",
   "category": "By Decade",
   "status": "daily",
-  "json": "top-100-films-of-the-1920s.json",
-  "letterboxd": "https://boxd.it/Us6fi",
-  "total": 100,
+  "json": "top-250-films-of-the-1980s.json",
+  "letterboxd": "https://boxd.it/TauLC",
+  "total": 250,
   "lastScraped": "2026-12-09",
   "lastUpdated": "2026-08-02",
   "smaller": [
    {
-    "size": 50,
-    "json": "top-50/top-100-films-of-the-1920s-top50.json",
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-1980s-top125.json",
     "kind": "top"
    },
    {
-    "size": 25,
-    "json": "top-25/top-100-films-of-the-1920s-top25.json",
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-1980s-top60.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 250 Films of the 1990s",
+  "category": "By Decade",
+  "status": "daily",
+  "json": "top-250-films-of-the-1990s.json",
+  "letterboxd": "https://boxd.it/TamsW",
+  "total": 250,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-1990s-top125.json",
+    "kind": "top"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-1990s-top60.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 250 Films of the 2000s",
+  "category": "By Decade",
+  "status": "daily",
+  "json": "top-250-films-of-the-2000s.json",
+  "letterboxd": "https://boxd.it/TahIA",
+  "total": 250,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-2000s-top125.json",
+    "kind": "top"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-2000s-top60.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 250 Films of the 2010s",
+  "category": "By Decade",
+  "status": "daily",
+  "json": "top-250-films-of-the-2010s.json",
+  "letterboxd": "https://boxd.it/TacD6",
+  "total": 250,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-08-02",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-2010s-top125.json",
+    "kind": "top"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-2010s-top60.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 250 Films of the 2020s",
+  "category": "By Decade",
+  "status": "daily",
+  "json": "top-250-films-of-the-2020s.json",
+  "letterboxd": "https://boxd.it/Ta8Xw",
+  "total": 250,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-11-24",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-films-of-the-2020s-top125.json",
+    "kind": "top"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-films-of-the-2020s-top60.json",
     "kind": "top"
    }
   ]

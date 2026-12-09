@@ -21,10 +21,16 @@ if (fs.existsSync(officialListsPath)) {
 
 // official_lists.json is not ordered by category, so group the entries (stable, in order of first appearance)
 // instead of repeating category headers every time the category changes.
+// "By Decade" lists are shown oldest to newest (1910s ... 2020s); every other category keeps its file order.
+const decadeOf = (list) => list.category === 'By Decade'
+    ? parseInt((list.name.match(/\b(1[89]\d0|20\d0)s\b/) || [])[1], 10) || 0
+    : 0;
 const categoryOrder = [...new Set(officialLists.map(l => l.category))];
 officialLists = officialLists
     .map((list, index) => ({ list, index }))
-    .sort((a, b) => categoryOrder.indexOf(a.list.category) - categoryOrder.indexOf(b.list.category) || a.index - b.index)
+    .sort((a, b) => categoryOrder.indexOf(a.list.category) - categoryOrder.indexOf(b.list.category)
+        || decadeOf(a.list) - decadeOf(b.list)
+        || a.index - b.index)
     .map(x => x.list);
 
 let lastScrapedMap = {};
