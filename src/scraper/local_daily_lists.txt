@@ -1,0 +1,3 @@
+# JSON files scraped daily outside GitHub Actions (e.g. on a local machine, because Cloudflare blocks CI for them).
+# One file name per line. Used only to display "Daily Sync" in the directory and to skip them in scrape_non_daily.
+popular-this-week.json

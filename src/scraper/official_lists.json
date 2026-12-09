@@ -2056,6 +2056,14 @@
     "jsonName": "sternpaul-watchlist.json"
   },
   {
+    "category": "Other Hardcoded Lists",
+    "name": "Popular This Week (Home Page Trending)",
+    "shortUrl": "https://letterboxd.com/films/popular/this/week/",
+    "trueUrl": "https://letterboxd.com/films/popular/this/week/",
+    "trueSlug": "films/popular/this/week/",
+    "jsonName": "popular-this-week.json"
+  },
+  {
     "category": "Famous Community Lists",
     "name": "1001 Movies You Must See Before You Die",
     "shortUrl": "https://letterboxd.com/peterstanley/list/1001-movies-you-must-see-before-you-die/",

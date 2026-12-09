@@ -292,6 +292,7 @@ This document tracks all Official Letterboxd Lists and their sync status in this
 | **Other Hardcoded Lists** | | | | | |
 | [The Bfi 100 British Films](https://letterboxd.com/gubarenko/list/the-bfi-100-british-films/) | Daily Sync 🟢 | [RAW](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/master/public/the-bfi-100-british-films.json) | 100 | 2026-12-09 | 2026-05-26 |
 | [Watchlist](https://letterboxd.com/sternpaul/watchlist/) | Daily Sync 🟢 | [RAW](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/master/public/sternpaul-watchlist.json) | 745 | 2026-12-09 | 2026-12-09 |
+| [Popular This Week (Home Page Trending)](https://letterboxd.com/films/popular/this/week/) | Daily Sync 🟢 | [RAW](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/master/public/popular-this-week.json) | 100 | 2026-12-09 | 2026-12-09 |
 | **Famous Community Lists** | | | | | |
 | [1001 Movies You Must See Before You Die](https://letterboxd.com/peterstanley/list/1001-movies-you-must-see-before-you-die/) | Not actively scraped 📦 | [RAW](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/master/public/1001-movies-you-must-see-before-you-die.json) | 1265 | 2026-12-09 | 2026-12-09 |
 | [IMDb Top 250](https://letterboxd.com/dave/list/imdb-top-250/) | Not actively scraped 📦 | [RAW](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/master/public/imdb-top-250.json) | 250 | 2026-12-09 | 2026-12-09 |

@@ -37,6 +37,14 @@ if (fs.existsSync(ymlWorkflowPath)) {
         dailyJsonFiles.add(match[1]);
     }
 }
+// Lists scraped daily outside GitHub Actions (e.g. on a local machine, because Cloudflare blocks CI for them)
+const localDailyFile = path.join(__dirname, 'local_daily_lists.txt');
+if (fs.existsSync(localDailyFile)) {
+    for (const line of fs.readFileSync(localDailyFile, 'utf8').split('\n')) {
+        const name = line.trim();
+        if (name && !name.startsWith('#')) dailyJsonFiles.add(name);
+    }
+}
 
 // 2. Load all official and community lists
 if (!fs.existsSync(officialListsPath)) {

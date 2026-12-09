@@ -1,0 +1,3 @@
+# Image for local_daily.sh: Node + curl (curl is the fallback for Cloudflare-challenged fragment requests)
+FROM node:20-alpine
+RUN apk add --no-cache curl

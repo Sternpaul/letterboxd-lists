@@ -1,6 +1,6 @@
 import assert from 'assert';
 import { normalizeSlug, isCacheStale } from './utils.mjs';
-import { extractPostersFromHtml } from './fetch_list.mjs';
+import { extractPostersFromHtml, isFilmBrowserSlug, csiUrlFor } from './fetch_list.mjs';
 
 console.log('\n🧪 Running Cache Safety & Zero-Omission Test Suite...\n');
 
@@ -286,6 +286,22 @@ test('Regular list parsing: extracts main list items and ignores sidebar/footer 
         '/film/psycho/',
         '/film/the-shining/'
     ]);
+});
+
+// ----------------------------------------------------
+// TEST 8: Film browser (home page trending) fragment URLs
+// ----------------------------------------------------
+test('Film browser slugs map to /csi/ fragment URLs and are detected', () => {
+    assert.strictEqual(isFilmBrowserSlug('films/popular/this/week/'), true);
+    assert.strictEqual(isFilmBrowserSlug('official/list/letterboxds-top-500-films/'), false);
+    assert.strictEqual(
+        csiUrlFor('films/popular/this/week/', 1),
+        'https://letterboxd.com/csi/films/films-browser-list/popular/this/week/?esiAllowFilters=true'
+    );
+    assert.strictEqual(
+        csiUrlFor('films/popular/this/week/', 2),
+        'https://letterboxd.com/csi/films/films-browser-list/popular/this/week/page/2/?esiAllowFilters=true'
+    );
 });
 
 console.log(`\n🎉 All ${passedTests} tests passed successfully!\n`);

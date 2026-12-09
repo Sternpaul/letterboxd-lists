@@ -41,6 +41,8 @@ The following lists are currently tracked and updated automatically.
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-german-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-german-films.json)
 - **Sternpaul Watchlist** (`sternpaul-watchlist.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/sternpaul-watchlist.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/sternpaul-watchlist.json)
+- **Popular This Week (Home Page Trending)** (`popular-this-week.json` - top 100, scraped daily outside GitHub Actions because Cloudflare blocks film browser pages there)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/popular-this-week.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/popular-this-week.json)
 - **Top 250 Films by Heart Rate** (`top-250-films-by-heart-rate.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-films-by-heart-rate.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-films-by-heart-rate.json)
 - **Top 250 Documentary Films** (`top-250-documentary-films.json`)

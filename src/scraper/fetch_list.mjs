@@ -2,12 +2,14 @@ import * as cheerio from 'cheerio';
 import pLimit from 'p-limit';
 import fs from 'fs';
 import path from 'path';
+import { execFile } from 'child_process';
 import { fileURLToPath } from 'url';
 import {
     getMovieDetail,
     fetchWithRetry,
     LETTERBOXD_ORIGIN,
     NEXT_PAGE_REGEX,
+    DEFAULT_HEADERS,
     normalizeSlug,
     loadMovieCache,
     saveMovieCache,
@@ -70,8 +72,73 @@ export function extractPostersFromHtml(html) {
     return { posters, nextPage };
 }
 
+// Film browser pages (e.g. films/popular/this/week/) are JS shells whose poster
+// grid is a server-side /csi/ fragment. Those paths are Cloudflare-challenged for
+// datacenter IPs (e.g. GitHub Actions), so slugs under films/ are only scrapeable
+// from a non-datacenter IP. Never add them to the CI workflow.
+export function isFilmBrowserSlug(cleanSlug) {
+    return /^films\//.test(cleanSlug);
+}
+
+// films/popular/this/week/ (page 2) -> /csi/films/films-browser-list/popular/this/week/page/2/
+export function csiUrlFor(cleanSlug, page) {
+    const base = cleanSlug.replace(/\/+$/, '').replace(/^films\//, '');
+    const pagePath = page > 1 ? `${base}/page/${page}/` : `${base}/`;
+    return `${LETTERBOXD_ORIGIN}csi/films/films-browser-list/${pagePath}?esiAllowFilters=true`;
+}
+
+// Mimics the XHR the Letterboxd frontend makes. No cookies are needed.
+const CSI_HEADERS = {
+    'Accept': '*/*',
+    'Accept-Language': 'en-US,en;q=0.9',
+    'X-Requested-With': 'XMLHttpRequest',
+    'Sec-Fetch-Dest': 'empty',
+    'Sec-Fetch-Mode': 'cors',
+    'Sec-Fetch-Site': 'same-origin'
+};
+
+// If the egress TLS fingerprint is ever flagged for Node but not for curl, fall back to curl.
+function curlGet(url, referer) {
+    return new Promise((resolve, reject) => {
+        const args = ['-s', '-m', '30', '--compressed', '-w', '\n%{http_code}'];
+        for (const [k, v] of Object.entries(CSI_HEADERS)) args.push('-H', `${k}: ${v}`);
+        args.push('-H', `Referer: ${referer}`, '-A', DEFAULT_HEADERS['User-Agent'], url);
+        execFile('curl', args, { maxBuffer: 64 * 1024 * 1024 }, (err, stdout) => {
+            if (err) return reject(err);
+            const idx = stdout.lastIndexOf('\n');
+            const code = parseInt(stdout.slice(idx + 1), 10);
+            if (!code || code < 200 || code >= 300) {
+                return reject(new Error(`curl got HTTP ${code || 'unknown'} for ${url}`));
+            }
+            resolve(stdout.slice(0, idx));
+        });
+    });
+}
+
+async function fetchCsiFragment(cleanSlug, page) {
+    const csiUrl = csiUrlFor(cleanSlug, page);
+    const referer = `${LETTERBOXD_ORIGIN}${cleanSlug}`;
+    console.log(`Fetching CSI fragment: ${csiUrl}`);
+    try {
+        const { data } = await fetchWithRetry(csiUrl, { headers: { ...CSI_HEADERS, 'Referer': referer } }, 4);
+        return extractPostersFromHtml(data);
+    } catch (err) {
+        console.warn(`axios failed for CSI fragment (${err.message}); retrying via curl`);
+        return extractPostersFromHtml(await curlGet(csiUrl, referer));
+    }
+}
+
 async function fetchListPaginated(cleanSlug, page) {
-    const url = `${LETTERBOXD_ORIGIN}${cleanSlug}page/${page}/`;
+    if (isFilmBrowserSlug(cleanSlug)) {
+        try {
+            return await fetchCsiFragment(cleanSlug, page);
+        } catch (err) {
+            console.error(`Error fetching film browser page ${page}:`, err.message);
+            throw err;
+        }
+    }
+
+    const url =`${LETTERBOXD_ORIGIN}${cleanSlug}page/${page}/`;
     console.log(`Fetching list page: ${url}`);
 
     try {

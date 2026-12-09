@@ -38,6 +38,15 @@ for (const match of matches) {
     dailyJsonFiles.add(match[1]);
 }
 
+// Lists scraped daily outside GitHub Actions (e.g. on a local machine, because Cloudflare blocks CI for them)
+const localDailyFile = path.join(scraperDir, 'local_daily_lists.txt');
+if (fs.existsSync(localDailyFile)) {
+    for (const line of fs.readFileSync(localDailyFile, 'utf8').split('\n')) {
+        const name = line.trim();
+        if (name && !name.startsWith('#')) dailyJsonFiles.add(name);
+    }
+}
+
 // Generate the markdown table
 let md = "# Official Letterboxd Lists Directory\n\n";
 md += "This document tracks all Official Letterboxd Lists and their sync status in this repository. Use this reference to find the exact endpoints for Radarr.\n\n";
