@@ -11,11 +11,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-documentary-films-top125.json"
+    "json": "top-125/top-250-documentary-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-documentary-films-top60.json"
+    "json": "top-60/top-250-documentary-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -31,11 +33,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-with-the-most-fans-top125.json"
+    "json": "top-125/top-250-films-with-the-most-fans-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-with-the-most-fans-top60.json"
+    "json": "top-60/top-250-films-with-the-most-fans-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -51,11 +55,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-documentary-miniseries-top50.json"
+    "json": "top-50/top-100-documentary-miniseries-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-documentary-miniseries-top25.json"
+    "json": "top-25/top-100-documentary-miniseries-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -71,11 +77,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-animated-films-top125.json"
+    "json": "top-125/top-250-animated-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-animated-films-top60.json"
+    "json": "top-60/top-250-animated-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -91,11 +99,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-concert-films-top50.json"
+    "json": "top-50/top-100-concert-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-concert-films-top25.json"
+    "json": "top-25/top-100-concert-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -111,11 +121,13 @@
   "smaller": [
    {
     "size": 250,
-    "json": "top-250/letterboxds-top-500-films-top250.json"
+    "json": "top-250/letterboxds-top-500-films-top250.json",
+    "kind": "top"
    },
    {
     "size": 125,
-    "json": "top-125/letterboxds-top-500-films-top125.json"
+    "json": "top-125/letterboxds-top-500-films-top125.json",
+    "kind": "top"
    }
   ]
  },
@@ -131,11 +143,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-by-heart-rate-top125.json"
+    "json": "top-125/top-250-films-by-heart-rate-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-by-heart-rate-top60.json"
+    "json": "top-60/top-250-films-by-heart-rate-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -151,11 +165,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-short-films-top125.json"
+    "json": "top-125/top-250-short-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-short-films-top60.json"
+    "json": "top-60/top-250-short-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -171,11 +187,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-miniseries-top125.json"
+    "json": "top-125/top-250-miniseries-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-miniseries-top60.json"
+    "json": "top-60/top-250-miniseries-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -191,11 +209,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-comedy-specials-top50.json"
+    "json": "top-50/top-100-comedy-specials-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-comedy-specials-top25.json"
+    "json": "top-25/top-100-comedy-specials-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -211,7 +231,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-adult-films-top25.json"
+    "json": "top-25/top-50-adult-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -227,11 +248,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-pro-shot-theatre-films-top50.json"
+    "json": "top-50/top-100-pro-shot-theatre-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-pro-shot-theatre-films-top25.json"
+    "json": "top-25/top-100-pro-shot-theatre-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -247,11 +270,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-by-women-directors-top125.json"
+    "json": "top-125/top-250-films-by-women-directors-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-by-women-directors-top60.json"
+    "json": "top-60/top-250-films-by-women-directors-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -267,11 +292,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-by-trans-directors-top50.json"
+    "json": "top-50/top-100-films-by-trans-directors-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-by-trans-directors-top25.json"
+    "json": "top-25/top-100-films-by-trans-directors-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -287,11 +314,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-by-asian-women-directors-top50.json"
+    "json": "top-50/top-100-films-by-asian-women-directors-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-by-asian-women-directors-top25.json"
+    "json": "top-25/top-100-films-by-asian-women-directors-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -307,11 +336,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-by-black-directors-top125.json"
+    "json": "top-125/top-250-films-by-black-directors-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-by-black-directors-top60.json"
+    "json": "top-60/top-250-films-by-black-directors-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -327,11 +358,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-by-queer-directors-top125.json"
+    "json": "top-125/top-250-films-by-queer-directors-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-by-queer-directors-top60.json"
+    "json": "top-60/top-250-films-by-queer-directors-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -347,11 +380,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-popular-films-by-women-directors-top50.json"
+    "json": "top-50/top-100-popular-films-by-women-directors-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-popular-films-by-women-directors-top25.json"
+    "json": "top-25/top-100-popular-films-by-women-directors-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -367,7 +402,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-animated-films-by-women-directors-top25.json"
+    "json": "top-25/top-50-animated-films-by-women-directors-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -383,7 +419,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-horror-films-by-women-directors-top25.json"
+    "json": "top-25/top-50-horror-films-by-women-directors-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -399,11 +436,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-1970s-top125.json"
+    "json": "top-125/top-250-films-of-the-1970s-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-1970s-top60.json"
+    "json": "top-60/top-250-films-of-the-1970s-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -419,11 +458,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-2010s-top125.json"
+    "json": "top-125/top-250-films-of-the-2010s-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-2010s-top60.json"
+    "json": "top-60/top-250-films-of-the-2010s-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -439,11 +480,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-1980s-top125.json"
+    "json": "top-125/top-250-films-of-the-1980s-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-1980s-top60.json"
+    "json": "top-60/top-250-films-of-the-1980s-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -459,11 +502,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-2020s-top125.json"
+    "json": "top-125/top-250-films-of-the-2020s-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-2020s-top60.json"
+    "json": "top-60/top-250-films-of-the-2020s-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -479,11 +524,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-1990s-top125.json"
+    "json": "top-125/top-250-films-of-the-1990s-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-1990s-top60.json"
+    "json": "top-60/top-250-films-of-the-1990s-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -499,11 +546,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-2000s-top125.json"
+    "json": "top-125/top-250-films-of-the-2000s-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-2000s-top60.json"
+    "json": "top-60/top-250-films-of-the-2000s-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -519,11 +568,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-1950s-top125.json"
+    "json": "top-125/top-250-films-of-the-1950s-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-1950s-top60.json"
+    "json": "top-60/top-250-films-of-the-1950s-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -539,11 +590,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-1960s-top125.json"
+    "json": "top-125/top-250-films-of-the-1960s-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-1960s-top60.json"
+    "json": "top-60/top-250-films-of-the-1960s-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -559,11 +612,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-1940s-top125.json"
+    "json": "top-125/top-250-films-of-the-1940s-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-1940s-top60.json"
+    "json": "top-60/top-250-films-of-the-1940s-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -579,11 +634,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-of-the-1930s-top125.json"
+    "json": "top-125/top-250-films-of-the-1930s-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-of-the-1930s-top60.json"
+    "json": "top-60/top-250-films-of-the-1930s-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -599,7 +656,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-films-of-the-1910s-top25.json"
+    "json": "top-25/top-50-films-of-the-1910s-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -615,11 +673,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-of-the-1920s-top50.json"
+    "json": "top-50/top-100-films-of-the-1920s-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-of-the-1920s-top25.json"
+    "json": "top-25/top-100-films-of-the-1920s-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -635,11 +695,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-mystery-films-top125.json"
+    "json": "top-125/top-250-mystery-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-mystery-films-top60.json"
+    "json": "top-60/top-250-mystery-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -655,11 +717,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-horror-films-top125.json"
+    "json": "top-125/top-250-horror-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-horror-films-top60.json"
+    "json": "top-60/top-250-horror-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -675,11 +739,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-action-films-top125.json"
+    "json": "top-125/top-250-action-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-action-films-top60.json"
+    "json": "top-60/top-250-action-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -695,11 +761,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-live-action-fantasy-films-top50.json"
+    "json": "top-50/top-100-live-action-fantasy-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-live-action-fantasy-films-top25.json"
+    "json": "top-25/top-100-live-action-fantasy-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -715,11 +783,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-film-noir-films-top50.json"
+    "json": "top-50/top-100-film-noir-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-film-noir-films-top25.json"
+    "json": "top-25/top-100-film-noir-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -735,11 +805,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-musical-films-top125.json"
+    "json": "top-125/top-250-musical-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-musical-films-top60.json"
+    "json": "top-60/top-250-musical-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -755,11 +827,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-biographical-films-top125.json"
+    "json": "top-125/top-250-biographical-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-biographical-films-top60.json"
+    "json": "top-60/top-250-biographical-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -775,11 +849,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-crime-films-top125.json"
+    "json": "top-125/top-250-crime-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-crime-films-top60.json"
+    "json": "top-60/top-250-crime-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -795,11 +871,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-romantic-comedy-films-top125.json"
+    "json": "top-125/top-250-romantic-comedy-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-romantic-comedy-films-top60.json"
+    "json": "top-60/top-250-romantic-comedy-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -815,7 +893,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-heroic-bloodshed-films-top25.json"
+    "json": "top-25/top-50-heroic-bloodshed-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -831,11 +910,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-samurai-films-top50.json"
+    "json": "top-50/top-100-samurai-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-samurai-films-top25.json"
+    "json": "top-25/top-100-samurai-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -851,11 +932,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-100-anime-films-top50.json"
+    "json": "top-100-anime-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-anime-films-top25.json"
+    "json": "top-25/top-100-anime-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -871,11 +954,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-war-films-top125.json"
+    "json": "top-125/top-250-war-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-war-films-top60.json"
+    "json": "top-60/top-250-war-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -891,11 +976,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-sports-films-top50.json"
+    "json": "top-50/top-100-sports-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-sports-films-top25.json"
+    "json": "top-25/top-100-sports-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -911,11 +998,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-science-fiction-films-top125.json"
+    "json": "top-125/top-250-science-fiction-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-science-fiction-films-top60.json"
+    "json": "top-60/top-250-science-fiction-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -931,11 +1020,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-wuxia-films-top50.json"
+    "json": "top-50/top-100-wuxia-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-wuxia-films-top25.json"
+    "json": "top-25/top-100-wuxia-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -951,11 +1042,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-western-films-top50.json"
+    "json": "top-50/top-100-western-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-western-films-top25.json"
+    "json": "top-25/top-100-western-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -971,11 +1064,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-spy-films-top50.json"
+    "json": "top-50/top-100-spy-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-spy-films-top25.json"
+    "json": "top-25/top-100-spy-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -991,11 +1086,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-danish-films-top50.json"
+    "json": "top-50/top-100-danish-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-danish-films-top25.json"
+    "json": "top-25/top-100-danish-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1011,11 +1108,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-british-films-top50.json"
+    "json": "top-50/top-100-british-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-british-films-top25.json"
+    "json": "top-25/top-100-british-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1031,7 +1130,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-austrian-films-top25.json"
+    "json": "top-25/top-50-austrian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1047,7 +1147,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-chilean-films-top25.json"
+    "json": "top-25/top-50-chilean-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1063,11 +1164,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-canadian-films-top50.json"
+    "json": "top-50/top-100-canadian-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-canadian-films-top25.json"
+    "json": "top-25/top-100-canadian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1083,11 +1186,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-argentinian-films-top50.json"
+    "json": "top-50/top-100-argentinian-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-argentinian-films-top25.json"
+    "json": "top-25/top-100-argentinian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1103,11 +1208,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-czech-films-top50.json"
+    "json": "top-50/top-100-czech-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-czech-films-top25.json"
+    "json": "top-25/top-100-czech-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1123,11 +1230,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-brazilian-films-top125.json"
+    "json": "top-125/top-250-brazilian-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-brazilian-films-top60.json"
+    "json": "top-60/top-250-brazilian-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -1143,11 +1252,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-australian-films-top50.json"
+    "json": "top-50/top-100-australian-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-australian-films-top25.json"
+    "json": "top-25/top-100-australian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1163,7 +1274,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-chilean-documentary-films-top25.json"
+    "json": "top-25/top-50-chilean-documentary-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1179,11 +1291,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-german-films-top50.json"
+    "json": "top-50/top-100-german-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-german-films-top25.json"
+    "json": "top-25/top-100-german-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1199,11 +1313,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-hungarian-films-top50.json"
+    "json": "top-50/top-100-hungarian-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-hungarian-films-top25.json"
+    "json": "top-25/top-100-hungarian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1219,11 +1335,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-global-south-films-top125.json"
+    "json": "top-125/top-250-global-south-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-global-south-films-top60.json"
+    "json": "top-60/top-250-global-south-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -1239,11 +1357,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-filipino-films-top50.json"
+    "json": "top-50/top-100-filipino-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-filipino-films-top25.json"
+    "json": "top-25/top-100-filipino-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1259,7 +1379,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-georgian-films-top25.json"
+    "json": "top-25/top-50-georgian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1275,11 +1396,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-egyptian-films-top50.json"
+    "json": "top-50/top-100-egyptian-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-egyptian-films-top25.json"
+    "json": "top-25/top-100-egyptian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1295,7 +1418,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-finnish-films-top25.json"
+    "json": "top-25/top-50-finnish-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1311,11 +1435,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-dutch-films-top50.json"
+    "json": "top-50/top-100-dutch-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-dutch-films-top25.json"
+    "json": "top-25/top-100-dutch-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1331,11 +1457,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-100-french-films-top50.json"
+    "json": "top-100-french-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-french-films-top25.json"
+    "json": "top-25/top-100-french-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1351,7 +1479,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-estonian-films-top25.json"
+    "json": "top-25/top-50-estonian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1367,11 +1496,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-japanese-films-top50.json"
+    "json": "top-50/top-100-japanese-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-japanese-films-top25.json"
+    "json": "top-25/top-100-japanese-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1387,7 +1518,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-lithuanian-films-top25.json"
+    "json": "top-25/top-50-lithuanian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1403,11 +1535,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-latin-american-films-top125.json"
+    "json": "top-125/top-250-latin-american-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-latin-american-films-top60.json"
+    "json": "top-60/top-250-latin-american-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -1423,11 +1557,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-mexican-films-top125.json"
+    "json": "top-125/top-250-mexican-films-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-mexican-films-top60.json"
+    "json": "top-60/top-250-mexican-films-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -1443,7 +1579,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-latvian-films-top25.json"
+    "json": "top-25/top-50-latvian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1459,11 +1596,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-indonesian-films-top50.json"
+    "json": "top-50/top-100-indonesian-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-indonesian-films-top25.json"
+    "json": "top-25/top-100-indonesian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1479,11 +1618,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-iranian-films-top50.json"
+    "json": "top-50/top-100-iranian-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-iranian-films-top25.json"
+    "json": "top-25/top-100-iranian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1499,11 +1640,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-indian-films-top50.json"
+    "json": "top-50/top-100-indian-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-indian-films-top25.json"
+    "json": "top-25/top-100-indian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1519,11 +1662,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-italian-films-top50.json"
+    "json": "top-50/top-100-italian-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-italian-films-top25.json"
+    "json": "top-25/top-100-italian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1539,7 +1684,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-icelandic-films-top25.json"
+    "json": "top-25/top-50-icelandic-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1555,7 +1701,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-peruvian-films-top25.json"
+    "json": "top-25/top-50-peruvian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1571,11 +1718,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-south-korean-films-top50.json"
+    "json": "top-50/top-100-south-korean-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-south-korean-films-top25.json"
+    "json": "top-25/top-100-south-korean-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1591,11 +1740,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-swedish-films-top50.json"
+    "json": "top-50/top-100-swedish-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-swedish-films-top25.json"
+    "json": "top-25/top-100-swedish-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1611,11 +1762,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-spanish-films-top50.json"
+    "json": "top-50/top-100-spanish-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-spanish-films-top25.json"
+    "json": "top-25/top-100-spanish-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1631,11 +1784,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-sub-saharan-african-films-top50.json"
+    "json": "top-50/top-100-sub-saharan-african-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-sub-saharan-african-films-top25.json"
+    "json": "top-25/top-100-sub-saharan-african-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1651,11 +1806,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-romanian-films-top50.json"
+    "json": "top-50/top-100-romanian-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-romanian-films-top25.json"
+    "json": "top-25/top-100-romanian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1671,7 +1828,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-moroccan-films-top25.json"
+    "json": "top-25/top-50-moroccan-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1687,7 +1845,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-serbian-films-top25.json"
+    "json": "top-25/top-50-serbian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1703,11 +1862,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-polish-films-top50.json"
+    "json": "top-50/top-100-polish-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-polish-films-top25.json"
+    "json": "top-25/top-100-polish-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1723,7 +1884,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-new-zealand-films-top25.json"
+    "json": "top-25/top-50-new-zealand-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1739,7 +1901,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-ukrainian-films-top25.json"
+    "json": "top-25/top-50-ukrainian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1755,11 +1918,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-taiwanese-films-top50.json"
+    "json": "top-50/top-100-taiwanese-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-taiwanese-films-top25.json"
+    "json": "top-25/top-100-taiwanese-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1775,7 +1940,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-thai-films-top25.json"
+    "json": "top-25/top-50-thai-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1791,7 +1957,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-vietnamese-films-top25.json"
+    "json": "top-25/top-50-vietnamese-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1807,7 +1974,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-uruguayan-films-top25.json"
+    "json": "top-25/top-50-uruguayan-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1823,7 +1991,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-yugoslavian-films-top25.json"
+    "json": "top-25/top-50-yugoslavian-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1839,11 +2008,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-with-the-most-fans-by-he-pronoun-top50.json"
+    "json": "top-50/top-100-films-with-the-most-fans-by-he-pronoun-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-with-the-most-fans-by-he-pronoun-top25.json"
+    "json": "top-25/top-100-films-with-the-most-fans-by-he-pronoun-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1859,11 +2030,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-with-the-most-fans-by-she-pronoun-top50.json"
+    "json": "top-50/top-100-films-with-the-most-fans-by-she-pronoun-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-with-the-most-fans-by-she-pronoun-top25.json"
+    "json": "top-25/top-100-films-with-the-most-fans-by-she-pronoun-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1879,11 +2052,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-with-the-most-fans-by-ratio-top50.json"
+    "json": "top-50/top-100-films-with-the-most-fans-by-ratio-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-with-the-most-fans-by-ratio-top25.json"
+    "json": "top-25/top-100-films-with-the-most-fans-by-ratio-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1899,11 +2074,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-with-the-most-fans-by-ze-or-top50.json"
+    "json": "top-50/top-100-films-with-the-most-fans-by-ze-or-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-with-the-most-fans-by-ze-or-top25.json"
+    "json": "top-25/top-100-films-with-the-most-fans-by-ze-or-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1919,11 +2096,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-pre-1970s-films-with-the-most-fans-top125.json"
+    "json": "top-125/top-250-pre-1970s-films-with-the-most-fans-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-pre-1970s-films-with-the-most-fans-top60.json"
+    "json": "top-60/top-250-pre-1970s-films-with-the-most-fans-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -1939,11 +2118,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-documentary-films-with-the-most-fans-top50.json"
+    "json": "top-50/top-100-documentary-films-with-the-most-fans-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-documentary-films-with-the-most-fans-top25.json"
+    "json": "top-25/top-100-documentary-films-with-the-most-fans-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1959,11 +2140,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-with-the-most-fans-by-members-top50.json"
+    "json": "top-50/top-100-films-with-the-most-fans-by-members-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-with-the-most-fans-by-members-top25.json"
+    "json": "top-25/top-100-films-with-the-most-fans-by-members-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1979,11 +2162,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-of-the-2020s-with-the-most-top50.json"
+    "json": "top-50/top-100-films-of-the-2020s-with-the-most-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-of-the-2020s-with-the-most-top25.json"
+    "json": "top-25/top-100-films-of-the-2020s-with-the-most-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -1999,11 +2184,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-non-english-language-films-with-the-top125.json"
+    "json": "top-125/top-250-non-english-language-films-with-the-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-non-english-language-films-with-the-top60.json"
+    "json": "top-60/top-250-non-english-language-films-with-the-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -2019,11 +2206,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-below-average-films-with-the-most-top50.json"
+    "json": "top-50/top-100-below-average-films-with-the-most-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-below-average-films-with-the-most-top25.json"
+    "json": "top-25/top-100-below-average-films-with-the-most-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2039,11 +2228,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-with-the-most-fans-by-patron-top50.json"
+    "json": "top-50/top-100-films-with-the-most-fans-by-patron-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-with-the-most-fans-by-patron-top25.json"
+    "json": "top-25/top-100-films-with-the-most-fans-by-patron-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2059,11 +2250,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-with-the-most-fans-by-pro-members-top50.json"
+    "json": "top-50/top-100-films-with-the-most-fans-by-pro-members-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-with-the-most-fans-by-pro-members-top25.json"
+    "json": "top-25/top-100-films-with-the-most-fans-by-pro-members-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2079,11 +2272,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-with-the-most-fans-by-free-top50.json"
+    "json": "top-50/top-100-films-with-the-most-fans-by-free-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-with-the-most-fans-by-free-top25.json"
+    "json": "top-25/top-100-films-with-the-most-fans-by-free-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2099,11 +2294,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-horror-films-with-the-most-fans-top125.json"
+    "json": "top-125/top-250-horror-films-with-the-most-fans-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-horror-films-with-the-most-fans-top60.json"
+    "json": "top-60/top-250-horror-films-with-the-most-fans-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -2119,11 +2316,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-best-cinematography-oscar-nominees-top50.json"
+    "json": "top-50/top-100-best-cinematography-oscar-nominees-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-best-cinematography-oscar-nominees-top25.json"
+    "json": "top-25/top-100-best-cinematography-oscar-nominees-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2139,11 +2338,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-best-picture-oscar-nominees-with-top50.json"
+    "json": "top-50/top-100-best-picture-oscar-nominees-with-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-best-picture-oscar-nominees-with-top25.json"
+    "json": "top-25/top-100-best-picture-oscar-nominees-with-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2159,11 +2360,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-best-international-feature-oscar-top50.json"
+    "json": "top-50/top-100-best-international-feature-oscar-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-best-international-feature-oscar-top25.json"
+    "json": "top-25/top-100-best-international-feature-oscar-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2179,11 +2382,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-palme-dor-in-competition-nominees-top50.json"
+    "json": "top-50/top-100-palme-dor-in-competition-nominees-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-palme-dor-in-competition-nominees-top25.json"
+    "json": "top-25/top-100-palme-dor-in-competition-nominees-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2199,7 +2404,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-best-animated-feature-oscar-nominees-top25.json"
+    "json": "top-25/top-50-best-animated-feature-oscar-nominees-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2215,11 +2421,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-best-visual-effects-oscar-nominees-top50.json"
+    "json": "top-50/top-100-best-visual-effects-oscar-nominees-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-best-visual-effects-oscar-nominees-top25.json"
+    "json": "top-25/top-100-best-visual-effects-oscar-nominees-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2235,11 +2443,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-best-picture-nominees-with-the-most-top50.json"
+    "json": "top-50/top-100-best-picture-nominees-with-the-most-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-best-picture-nominees-with-the-most-top25.json"
+    "json": "top-25/top-100-best-picture-nominees-with-the-most-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2255,7 +2465,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-underseen-animated-films-top25.json"
+    "json": "top-25/top-50-underseen-animated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2271,7 +2482,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-underseen-films-by-women-directors-top25.json"
+    "json": "top-25/top-50-underseen-films-by-women-directors-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2287,11 +2499,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-underseen-films-top50.json"
+    "json": "top-50/top-100-underseen-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-underseen-films-top25.json"
+    "json": "top-25/top-100-underseen-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2307,11 +2521,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-underseen-documentaries-top50.json"
+    "json": "top-50/top-100-underseen-documentaries-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-underseen-documentaries-top25.json"
+    "json": "top-25/top-100-underseen-documentaries-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2327,7 +2543,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-underseen-films-by-black-directors-top25.json"
+    "json": "top-25/top-50-underseen-films-by-black-directors-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2343,7 +2560,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-underseen-science-fiction-films-top25.json"
+    "json": "top-25/top-50-underseen-science-fiction-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2359,7 +2577,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-underseen-horror-films-top25.json"
+    "json": "top-25/top-50-underseen-horror-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2375,11 +2594,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-fastest-films-to-one-million-watched-top50.json"
+    "json": "top-50/top-100-fastest-films-to-one-million-watched-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-fastest-films-to-one-million-watched-top25.json"
+    "json": "top-25/top-100-fastest-films-to-one-million-watched-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2395,7 +2616,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-films-on-letterboxd-video-store-top25.json"
+    "json": "top-25/top-50-films-on-letterboxd-video-store-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2411,11 +2633,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-films-on-the-most-watchlists-top50.json"
+    "json": "top-50/top-100-films-on-the-most-watchlists-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-films-on-the-most-watchlists-top25.json"
+    "json": "top-25/top-100-films-on-the-most-watchlists-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2431,7 +2655,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/the-best-best-picture-lineups-in-academy-top25.json"
+    "json": "top-25/the-best-best-picture-lineups-in-academy-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2447,11 +2672,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-above-150-minutes-in-runtime-top125.json"
+    "json": "top-125/top-250-films-above-150-minutes-in-runtime-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-above-150-minutes-in-runtime-top60.json"
+    "json": "top-60/top-250-films-above-150-minutes-in-runtime-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -2467,11 +2694,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/top-250-films-below-100-minutes-in-runtime-top125.json"
+    "json": "top-125/top-250-films-below-100-minutes-in-runtime-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/top-250-films-below-100-minutes-in-runtime-top60.json"
+    "json": "top-60/top-250-films-below-100-minutes-in-runtime-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -2487,7 +2716,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-films-on-the-most-watchlists-watchlist-top25.json"
+    "json": "top-25/top-50-films-on-the-most-watchlists-watchlist-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2503,7 +2733,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2023-highest-rated-films-top25.json"
+    "json": "top-25/2023-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2549,7 +2780,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2025-highest-rated-films-top25.json"
+    "json": "top-25/2025-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2565,7 +2797,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2022-highest-rated-films-top25.json"
+    "json": "top-25/2022-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2581,7 +2814,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2024-highest-rated-films-top25.json"
+    "json": "top-25/2024-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2607,7 +2841,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2020-highest-rated-films-top25.json"
+    "json": "top-25/2020-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2643,7 +2878,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2019-highest-rated-films-top25.json"
+    "json": "top-25/2019-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2669,7 +2905,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2021-highest-rated-films-top25.json"
+    "json": "top-25/2021-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2685,7 +2922,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2017-highest-rated-films-top25.json"
+    "json": "top-25/2017-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2701,7 +2939,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2016-highest-rated-films-top25.json"
+    "json": "top-25/2016-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2737,7 +2976,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2018-highest-rated-films-top25.json"
+    "json": "top-25/2018-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2763,7 +3003,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2014-highest-rated-films-top25.json"
+    "json": "top-25/2014-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2779,7 +3020,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2015-highest-rated-films-top25.json"
+    "json": "top-25/2015-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2795,7 +3037,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/2013-highest-rated-films-top25.json"
+    "json": "top-25/2013-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2811,7 +3054,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/midway-2020s-highest-rated-films-top25.json"
+    "json": "top-25/midway-2020s-highest-rated-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -2837,11 +3081,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-2010s-top-250-narrative-features-top125.json"
+    "json": "top-125/the-2010s-top-250-narrative-features-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-2010s-top-250-narrative-features-top60.json"
+    "json": "top-60/the-2010s-top-250-narrative-features-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3057,11 +3303,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2022-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2022-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2022-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2022-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3077,11 +3325,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2020-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2020-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2020-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2020-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3097,11 +3347,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-june-2023-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-june-2023-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-june-2023-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-june-2023-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3117,11 +3369,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2025-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2025-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2025-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2025-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3137,11 +3391,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2024-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2024-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2024-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2024-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3157,11 +3413,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-april-2022-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-april-2022-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-april-2022-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-april-2022-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3177,11 +3435,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2021-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2021-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2021-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2021-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3197,11 +3457,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2023-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2023-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2023-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2023-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3217,11 +3479,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2017-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2017-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2017-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2017-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3237,11 +3501,13 @@
   "smaller": [
    {
     "size": 500,
-    "json": "top-500/top-1000-horror-films-on-halloween-2024-top500.json"
+    "json": "top-500/top-1000-horror-films-on-halloween-2024-top500.json",
+    "kind": "top"
    },
    {
     "size": 250,
-    "json": "top-250/top-1000-horror-films-on-halloween-2024-top250.json"
+    "json": "top-250/top-1000-horror-films-on-halloween-2024-top250.json",
+    "kind": "top"
    }
   ]
  },
@@ -3257,11 +3523,13 @@
   "smaller": [
    {
     "size": 500,
-    "json": "top-500/top-1000-horror-films-on-halloween-2023-top500.json"
+    "json": "top-500/top-1000-horror-films-on-halloween-2023-top500.json",
+    "kind": "top"
    },
    {
     "size": 250,
-    "json": "top-250/top-1000-horror-films-on-halloween-2023-top250.json"
+    "json": "top-250/top-1000-horror-films-on-halloween-2023-top250.json",
+    "kind": "top"
    }
   ]
  },
@@ -3277,11 +3545,13 @@
   "smaller": [
    {
     "size": 500,
-    "json": "top-500/top-1000-horror-films-on-halloween-2022-top500.json"
+    "json": "top-500/top-1000-horror-films-on-halloween-2022-top500.json",
+    "kind": "top"
    },
    {
     "size": 250,
-    "json": "top-250/top-1000-horror-films-on-halloween-2022-top250.json"
+    "json": "top-250/top-1000-horror-films-on-halloween-2022-top250.json",
+    "kind": "top"
    }
   ]
  },
@@ -3297,11 +3567,13 @@
   "smaller": [
    {
     "size": 500,
-    "json": "top-500/top-1000-horror-films-on-halloween-2025-top500.json"
+    "json": "top-500/top-1000-horror-films-on-halloween-2025-top500.json",
+    "kind": "top"
    },
    {
     "size": 250,
-    "json": "top-250/top-1000-horror-films-on-halloween-2025-top250.json"
+    "json": "top-250/top-1000-horror-films-on-halloween-2025-top250.json",
+    "kind": "top"
    }
   ]
  },
@@ -3317,11 +3589,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2018-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2018-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2018-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2018-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3337,11 +3611,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-first-letterboxd-top-250-as-of-2013-top125.json"
+    "json": "top-125/the-first-letterboxd-top-250-as-of-2013-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-first-letterboxd-top-250-as-of-2013-top60.json"
+    "json": "top-60/the-first-letterboxd-top-250-as-of-2013-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3357,11 +3633,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2019-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2019-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2019-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2019-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3377,11 +3655,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2016-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2016-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2016-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2016-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3397,11 +3677,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/the-letterboxd-top-250-as-of-2015-top125.json"
+    "json": "top-125/the-letterboxd-top-250-as-of-2015-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/the-letterboxd-top-250-as-of-2015-top60.json"
+    "json": "top-60/the-letterboxd-top-250-as-of-2015-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3417,11 +3699,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-1-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-1-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-1-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-1-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3437,11 +3721,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3457,11 +3743,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-as-of-2019-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-as-of-2019-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-as-of-2019-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-as-of-2019-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3477,11 +3765,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-1-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-1-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-1-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-1-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3497,11 +3787,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-3-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-3-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-3-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-3-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3517,11 +3809,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-as-of-2018-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-as-of-2018-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-as-of-2018-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-as-of-2018-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3537,11 +3831,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-2-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-she-2-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-2-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-she-2-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3557,11 +3853,13 @@
   "smaller": [
    {
     "size": 500,
-    "json": "top-500/top-1000-horror-films-on-halloween-2021-top500.json"
+    "json": "top-500/top-1000-horror-films-on-halloween-2021-top500.json",
+    "kind": "top"
    },
    {
     "size": 250,
-    "json": "top-250/top-1000-horror-films-on-halloween-2021-top250.json"
+    "json": "top-250/top-1000-horror-films-on-halloween-2021-top250.json",
+    "kind": "top"
    }
   ]
  },
@@ -3577,11 +3875,13 @@
   "smaller": [
    {
     "size": 500,
-    "json": "top-500/top-1000-horror-films-on-halloween-2020-top500.json"
+    "json": "top-500/top-1000-horror-films-on-halloween-2020-top500.json",
+    "kind": "top"
    },
    {
     "size": 250,
-    "json": "top-250/top-1000-horror-films-on-halloween-2020-top250.json"
+    "json": "top-250/top-1000-horror-films-on-halloween-2020-top250.json",
+    "kind": "top"
    }
   ]
  },
@@ -3597,11 +3897,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-as-of-2022-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-as-of-2022-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-as-of-2022-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-as-of-2022-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3617,7 +3919,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3633,11 +3936,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-with-pronoun-ze-or-3-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-ze-or-3-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-3-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-3-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3653,11 +3958,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-with-pronoun-ze-or-2-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-ze-or-2-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-2-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-2-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3673,11 +3980,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-3-top50.json"
+    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-3-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-3-top25.json"
+    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-3-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3693,11 +4002,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-2-top50.json"
+    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-2-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-2-top25.json"
+    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-2-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3713,11 +4024,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-1-top50.json"
+    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-1-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-1-top25.json"
+    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-1-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3733,7 +4046,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-1-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-ze-or-1-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3749,11 +4063,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-4-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-4-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-4-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-4-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3769,11 +4085,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-2-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-2-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-2-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-2-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3789,11 +4107,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-3-top50.json"
+    "json": "top-50/most-fans-on-letterboxd-with-pronoun-he-as-3-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-3-top25.json"
+    "json": "top-25/most-fans-on-letterboxd-with-pronoun-he-as-3-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3809,7 +4129,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/low-rated-most-loved-top-50-by-highest-total-top25.json"
+    "json": "top-25/low-rated-most-loved-top-50-by-highest-total-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3825,11 +4146,13 @@
   "smaller": [
    {
     "size": 100,
-    "json": "top-100/letterboxd-in-lockdown-what-you-watched-during-top100.json"
+    "json": "top-100/letterboxd-in-lockdown-what-you-watched-during-top100.json",
+    "kind": "top"
    },
    {
     "size": 50,
-    "json": "top-50/letterboxd-in-lockdown-what-you-watched-during-top50.json"
+    "json": "top-50/letterboxd-in-lockdown-what-you-watched-during-top50.json",
+    "kind": "top"
    }
   ]
  },
@@ -3845,7 +4168,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/high-risers-the-50-biggest-ratings-rises-top25.json"
+    "json": "top-25/high-risers-the-50-biggest-ratings-rises-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3861,7 +4185,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/most-obsessively-rewatched-underseen-horror-top25.json"
+    "json": "top-25/most-obsessively-rewatched-underseen-horror-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3877,7 +4202,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/low-rated-most-loved-top-50-by-ratio-of-hearts-top25.json"
+    "json": "top-25/low-rated-most-loved-top-50-by-ratio-of-hearts-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3893,11 +4219,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/top-100-sony-pictures-films-as-of-2024-top50.json"
+    "json": "top-50/top-100-sony-pictures-films-as-of-2024-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/top-100-sony-pictures-films-as-of-2024-top25.json"
+    "json": "top-25/top-100-sony-pictures-films-as-of-2024-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3913,11 +4241,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-obsessively-rewatched-love-stories-as-top50.json"
+    "json": "top-50/most-obsessively-rewatched-love-stories-as-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-obsessively-rewatched-love-stories-as-top25.json"
+    "json": "top-25/most-obsessively-rewatched-love-stories-as-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3933,11 +4263,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-4-top50.json"
+    "json": "top-50/most-fans-per-viewer-on-letterboxd-as-of-4-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-4-top25.json"
+    "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-4-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -3953,11 +4285,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/most-obsessively-rewatched-horror-films-as-top125.json"
+    "json": "top-125/most-obsessively-rewatched-horror-films-as-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/most-obsessively-rewatched-horror-films-as-top60.json"
+    "json": "top-60/most-obsessively-rewatched-horror-films-as-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -3973,11 +4307,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-obsessively-rewatched-films-at-christmas-top50.json"
+    "json": "top-50/most-obsessively-rewatched-films-at-christmas-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-obsessively-rewatched-films-at-christmas-top25.json"
+    "json": "top-25/most-obsessively-rewatched-films-at-christmas-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4003,7 +4339,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-disney-live-action-features-top25.json"
+    "json": "top-25/top-50-disney-live-action-features-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4019,7 +4356,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/top-50-walt-disney-animation-studios-features-top25.json"
+    "json": "top-25/top-50-walt-disney-animation-studios-features-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4045,7 +4383,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/halloween-2019-most-rewatched-top25.json"
+    "json": "top-25/halloween-2019-most-rewatched-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4061,11 +4400,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/highest-rated-obsessively-rewatched-club-1-top50.json"
+    "json": "top-50/highest-rated-obsessively-rewatched-club-1-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/highest-rated-obsessively-rewatched-club-1-top25.json"
+    "json": "top-25/highest-rated-obsessively-rewatched-club-1-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4081,11 +4422,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/highest-rated-obsessively-rewatched-club-top50.json"
+    "json": "top-50/highest-rated-obsessively-rewatched-club-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/highest-rated-obsessively-rewatched-club-top25.json"
+    "json": "top-25/highest-rated-obsessively-rewatched-club-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4111,7 +4454,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/halloween-2019-first-time-watches-top25.json"
+    "json": "top-25/halloween-2019-first-time-watches-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4137,11 +4481,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-divisive-all-time-min-10000-ratings-top50.json"
+    "json": "top-50/most-divisive-all-time-min-10000-ratings-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-divisive-all-time-min-10000-ratings-top25.json"
+    "json": "top-25/most-divisive-all-time-min-10000-ratings-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4157,11 +4503,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/most-divisive-all-time-min-500-ratings-top50.json"
+    "json": "top-50/most-divisive-all-time-min-500-ratings-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/most-divisive-all-time-min-500-ratings-top25.json"
+    "json": "top-25/most-divisive-all-time-min-500-ratings-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4177,11 +4525,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/the-bfi-100-british-films-top50.json"
+    "json": "top-50/the-bfi-100-british-films-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/the-bfi-100-british-films-top25.json"
+    "json": "top-25/the-bfi-100-british-films-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4207,11 +4557,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/popular-this-week-top50.json"
+    "json": "top-50/popular-this-week-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/popular-this-week-top25.json"
+    "json": "top-25/popular-this-week-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4227,11 +4579,13 @@
   "smaller": [
    {
     "size": 500,
-    "json": "top-500/1001-movies-you-must-see-before-you-die-top500.json"
+    "json": "sample-500/1001-movies-you-must-see-before-you-die-sample500.json",
+    "kind": "sample"
    },
    {
     "size": 250,
-    "json": "top-250/1001-movies-you-must-see-before-you-die-top250.json"
+    "json": "sample-250/1001-movies-you-must-see-before-you-die-sample250.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4247,11 +4601,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/imdb-top-250-top125.json"
+    "json": "top-125/imdb-top-250-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/imdb-top-250-top60.json"
+    "json": "top-60/imdb-top-250-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -4267,11 +4623,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/sight-and-sounds-greatest-films-of-all-time-top125.json"
+    "json": "top-125/sight-and-sounds-greatest-films-of-all-time-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/sight-and-sounds-greatest-films-of-all-time-top60.json"
+    "json": "top-60/sight-and-sounds-greatest-films-of-all-time-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -4287,11 +4645,13 @@
   "smaller": [
    {
     "size": 500,
-    "json": "top-500/they-shoot-pictures-dont-they-1000-greatest-1-top500.json"
+    "json": "top-500/they-shoot-pictures-dont-they-1000-greatest-1-top500.json",
+    "kind": "top"
    },
    {
     "size": 250,
-    "json": "top-250/they-shoot-pictures-dont-they-1000-greatest-1-top250.json"
+    "json": "top-250/they-shoot-pictures-dont-they-1000-greatest-1-top250.json",
+    "kind": "top"
    }
   ]
  },
@@ -4307,11 +4667,13 @@
   "smaller": [
    {
     "size": 500,
-    "json": "top-500/edgar-wrights-1000-favorite-movies-top500.json"
+    "json": "sample-500/edgar-wrights-1000-favorite-movies-sample500.json",
+    "kind": "sample"
    },
    {
     "size": 250,
-    "json": "top-250/edgar-wrights-1000-favorite-movies-top250.json"
+    "json": "sample-250/edgar-wrights-1000-favorite-movies-sample250.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4327,11 +4689,13 @@
   "smaller": [
    {
     "size": 125,
-    "json": "top-125/reddit-r-movies-top-250-2019-edition-top125.json"
+    "json": "top-125/reddit-r-movies-top-250-2019-edition-top125.json",
+    "kind": "top"
    },
    {
     "size": 60,
-    "json": "top-60/reddit-r-movies-top-250-2019-edition-top60.json"
+    "json": "top-60/reddit-r-movies-top-250-2019-edition-top60.json",
+    "kind": "top"
    }
   ]
  },
@@ -4347,11 +4711,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/afi-100-years-100-movies-top50.json"
+    "json": "top-50/afi-100-years-100-movies-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/afi-100-years-100-movies-top25.json"
+    "json": "top-25/afi-100-years-100-movies-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4367,11 +4733,13 @@
   "smaller": [
    {
     "size": 1000,
-    "json": "top-1000/criterion-top1000.json"
+    "json": "sample-1000/criterion-sample1000.json",
+    "kind": "sample"
    },
    {
     "size": 500,
-    "json": "top-500/criterion-top500.json"
+    "json": "sample-500/criterion-sample500.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4387,11 +4755,13 @@
   "smaller": [
    {
     "size": 500,
-    "json": "top-500/letterboxds-1000-most-watched-films-top500.json"
+    "json": "top-500/letterboxds-1000-most-watched-films-top500.json",
+    "kind": "top"
    },
    {
     "size": 250,
-    "json": "top-250/letterboxds-1000-most-watched-films-top250.json"
+    "json": "top-250/letterboxds-1000-most-watched-films-top250.json",
+    "kind": "top"
    }
   ]
  },
@@ -4407,11 +4777,13 @@
   "smaller": [
    {
     "size": 375,
-    "json": "top-375/movies-everyone-should-watch-at-least-once-top375.json"
+    "json": "sample-375/movies-everyone-should-watch-at-least-once-sample375.json",
+    "kind": "sample"
    },
    {
     "size": 185,
-    "json": "top-185/movies-everyone-should-watch-at-least-once-top185.json"
+    "json": "sample-185/movies-everyone-should-watch-at-least-once-sample185.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4427,11 +4799,13 @@
   "smaller": [
    {
     "size": 75,
-    "json": "top-75/for-when-you-want-to-feel-something-top75.json"
+    "json": "sample-75/for-when-you-want-to-feel-something-sample75.json",
+    "kind": "sample"
    },
    {
     "size": 35,
-    "json": "top-35/for-when-you-want-to-feel-something-top35.json"
+    "json": "sample-35/for-when-you-want-to-feel-something-sample35.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4447,11 +4821,13 @@
   "smaller": [
    {
     "size": 150,
-    "json": "top-150/youre-not-the-same-person-once-the-film-has-top150.json"
+    "json": "sample-150/youre-not-the-same-person-once-the-film-has-sample150.json",
+    "kind": "sample"
    },
    {
     "size": 75,
-    "json": "top-75/youre-not-the-same-person-once-the-film-has-top75.json"
+    "json": "sample-75/youre-not-the-same-person-once-the-film-has-sample75.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4467,11 +4843,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/classic-movies-for-beginners-top50.json"
+    "json": "sample-50/classic-movies-for-beginners-sample50.json",
+    "kind": "sample"
    },
    {
     "size": 25,
-    "json": "top-25/classic-movies-for-beginners-top25.json"
+    "json": "sample-25/classic-movies-for-beginners-sample25.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4487,11 +4865,13 @@
   "smaller": [
    {
     "size": 1000,
-    "json": "top-1000/psychosexual-dramas-nihilistic-fever-dreams-top1000.json"
+    "json": "sample-1000/psychosexual-dramas-nihilistic-fever-dreams-sample1000.json",
+    "kind": "sample"
    },
    {
     "size": 500,
-    "json": "top-500/psychosexual-dramas-nihilistic-fever-dreams-top500.json"
+    "json": "sample-500/psychosexual-dramas-nihilistic-fever-dreams-sample500.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4507,11 +4887,13 @@
   "smaller": [
    {
     "size": 75,
-    "json": "top-75/comfort-movies-top75.json"
+    "json": "sample-75/comfort-movies-sample75.json",
+    "kind": "sample"
    },
    {
     "size": 35,
-    "json": "top-35/comfort-movies-top35.json"
+    "json": "sample-35/comfort-movies-sample35.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4527,11 +4909,13 @@
   "smaller": [
    {
     "size": 750,
-    "json": "top-750/what-is-reality-top750.json"
+    "json": "sample-750/what-is-reality-sample750.json",
+    "kind": "sample"
    },
    {
     "size": 375,
-    "json": "top-375/what-is-reality-top375.json"
+    "json": "sample-375/what-is-reality-sample375.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4547,11 +4931,13 @@
   "smaller": [
    {
     "size": 200,
-    "json": "top-200/anxiety-inducing-cinema-top200.json"
+    "json": "sample-200/anxiety-inducing-cinema-sample200.json",
+    "kind": "sample"
    },
    {
     "size": 100,
-    "json": "top-100/anxiety-inducing-cinema-top100.json"
+    "json": "sample-100/anxiety-inducing-cinema-sample100.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4577,11 +4963,13 @@
   "smaller": [
    {
     "size": 200,
-    "json": "top-200/the-life-of-the-mind-top200.json"
+    "json": "sample-200/the-life-of-the-mind-sample200.json",
+    "kind": "sample"
    },
    {
     "size": 100,
-    "json": "top-100/the-life-of-the-mind-top100.json"
+    "json": "sample-100/the-life-of-the-mind-sample100.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4607,11 +4995,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/the-numbers-all-time-worldwide-box-office-top50.json"
+    "json": "top-50/the-numbers-all-time-worldwide-box-office-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/the-numbers-all-time-worldwide-box-office-top25.json"
+    "json": "top-25/the-numbers-all-time-worldwide-box-office-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4627,7 +5017,8 @@
   "smaller": [
    {
     "size": 25,
-    "json": "top-25/oscar-winning-films-best-picture-top25.json"
+    "json": "sample-25/oscar-winning-films-best-picture-sample25.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4643,11 +5034,13 @@
   "smaller": [
    {
     "size": 250,
-    "json": "top-250/every-oscar-winning-movie-in-all-categories-top250.json"
+    "json": "sample-250/every-oscar-winning-movie-in-all-categories-sample250.json",
+    "kind": "sample"
    },
    {
     "size": 125,
-    "json": "top-125/every-oscar-winning-movie-in-all-categories-top125.json"
+    "json": "sample-125/every-oscar-winning-movie-in-all-categories-sample125.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4663,11 +5056,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/cannes-palme-dor-winners-top50.json"
+    "json": "sample-50/cannes-palme-dor-winners-sample50.json",
+    "kind": "sample"
    },
    {
     "size": 25,
-    "json": "top-25/cannes-palme-dor-winners-top25.json"
+    "json": "sample-25/cannes-palme-dor-winners-sample25.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4683,11 +5078,13 @@
   "smaller": [
    {
     "size": 150,
-    "json": "top-150/roger-eberts-great-movies-list-top150.json"
+    "json": "sample-150/roger-eberts-great-movies-list-sample150.json",
+    "kind": "sample"
    },
    {
     "size": 75,
-    "json": "top-75/roger-eberts-great-movies-list-top75.json"
+    "json": "sample-75/roger-eberts-great-movies-list-sample75.json",
+    "kind": "sample"
    }
   ]
  },
@@ -4703,11 +5100,13 @@
   "smaller": [
    {
     "size": 50,
-    "json": "top-50/nyt-100-best-movies-of-the-21st-century-top50.json"
+    "json": "top-50/nyt-100-best-movies-of-the-21st-century-top50.json",
+    "kind": "top"
    },
    {
     "size": 25,
-    "json": "top-25/nyt-100-best-movies-of-the-21st-century-top25.json"
+    "json": "top-25/nyt-100-best-movies-of-the-21st-century-top25.json",
+    "kind": "top"
    }
   ]
  },
@@ -4723,11 +5122,13 @@
   "smaller": [
    {
     "size": 250,
-    "json": "top-250/empire-500-greatest-movies-of-all-time-2008-top250.json"
+    "json": "top-250/empire-500-greatest-movies-of-all-time-2008-top250.json",
+    "kind": "top"
    },
    {
     "size": 125,
-    "json": "top-125/empire-500-greatest-movies-of-all-time-2008-top125.json"
+    "json": "top-125/empire-500-greatest-movies-of-all-time-2008-top125.json",
+    "kind": "top"
    }
   ]
  }

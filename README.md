@@ -268,22 +268,28 @@ The following lists are currently tracked and updated automatically.
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/empire-500-greatest-movies-of-all-time-2008.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/empire-500-greatest-movies-of-all-time-2008.json)
 
 
-## Smaller Versions of Ranked Lists ✂️
+## Smaller Versions of Every List ✂️
 
 Every list with at least 50 films (daily and manually scraped ones alike) also comes in smaller versions (a **half**, and from 100 films up also a **quarter**), so you can pick how many films to import into Radarr:
 
 | Full list | Smaller versions |
 | :--- | :--- |
-| Top 500 | Top 250 and Top 125 |
-| Top 250 | Top 125 and Top 60 |
-| Top 100 | Top 50 and Top 25 |
-| Top 50 | Top 25 |
+| Top 500 | 250 and 125 |
+| Top 250 | 125 and 60 |
+| Top 100 | 50 and 25 |
+| Top 50 | 25 |
 
-- The files live in size folders: `public/top-<size>/<list-name>-top<size>.json`, for example `public/top-125/top-250-war-films-top125.json`.
-- They are simply the **first N films of the full list** (same order), cut from the already-scraped file by `src/scraper/make_subsets.mjs`, so they cost no extra Letterboxd requests. Daily lists refresh theirs every day; manually scraped lists refresh theirs whenever you run the manual scrape (and in the daily run).
+There are two kinds, depending on whether the order of the list means "best first":
+
+- **Top N** (ranked lists, the vast majority): the **first N films of the full list**, in the same order, so a "Top 125" is the best 125. Files: `public/top-<size>/<list-name>-top<size>.json`, for example `public/top-125/top-250-war-films-top125.json`.
+- **Sample N** (lists that are *not* ranked: chronological or award lists such as the Oscar winners, Palme d'Or and 1001 Movies; Criterion and Roger Ebert, which follow spine/alphabetical order; and lists curated by a person such as Comfort Movies): a **stable random sample** of N films, kept in list order. "Stable" means the same films are picked every day until the list itself changes, and a sample of 25 is always part of the sample of 50. Files: `public/sample-<size>/<list-name>-sample<size>.json`. These lists are named in `UNRANKED_SOURCES` in `src/scraper/make_subsets.mjs`.
+
+Details:
+
+- Both kinds are cut from the already-scraped file by `src/scraper/make_subsets.mjs`, so they cost no extra Letterboxd requests. Daily lists refresh theirs every day; manually scraped lists refresh theirs whenever you run the manual scrape (and in the daily run).
 - Lists without a "Top N" in their name are cut from the nearest clean size below their film count (for example 2,215 films -> 2,000 -> 1,000 and 500). Lists with fewer than 50 films get no smaller versions.
 - The older `top-100-french-films-top50.json` and `top-100-anime-films-top50.json` URLs are unchanged; they are now produced the same way.
-- Each list's smaller versions are linked in the **Smaller Versions** column of the [Full Lists Directory](lists_directory.md) and on that list's card on the site's search page.
+- Each list's smaller versions are linked in the **Smaller Versions** column of the [Full Lists Directory](lists_directory.md) (samples are labelled "Sample") and on that list's card on the site's search page.
 
 ## Using with Radarr 🎬
 

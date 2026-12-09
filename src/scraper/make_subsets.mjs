@@ -1,16 +1,20 @@
-// Derives smaller versions (a half and a quarter) of every list in the repo (daily and manually scraped).
+// Derives smaller versions of every list in the repo (daily and manually scraped).
 //
-// The full lists are scraped from Letterboxd as usual; the smaller versions are just the first N
-// entries of the saved file, so they cost no extra requests and always keep the list order:
+// The full lists are scraped from Letterboxd as usual; the smaller versions are cut from the saved
+// file, so they cost no extra requests:
 //   Top 100 -> 50 and 25, Top 500 -> 250 and 125, Top 250 -> 125 and 60, Top 50 -> 25 (half only).
 //
-// Output: public/top-<size>/<source-name>-top<size>.json
-// A few outputs keep an older path (LEGACY_OUTPUTS) so existing Radarr URLs keep working.
+// Two kinds, depending on whether the list's order means "best first":
+//   top    ranked lists: the first N films, same order.   public/top-<size>/<name>-top<size>.json
+//   sample the lists in UNRANKED_SOURCES (chronological, alphabetical, curated): a stable pseudo-random
+//          sample of N films, kept in list order.          public/sample-<size>/<name>-sample<size>.json
+// A few top outputs keep an older path (LEGACY_OUTPUTS) so existing Radarr URLs keep working.
 //
 // Usage: node make_subsets.mjs
 
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -19,10 +23,37 @@ const defaultPublicDir = path.join(rootDir, 'public');
 const defaultWorkflowPath = path.join(rootDir, '.github/workflows/update_lists.yml');
 const defaultOfficialListsPath = path.join(__dirname, 'official_lists.json');
 
-// Lists that are not ranked, so cutting them down makes no sense.
+// Lists that get no smaller versions at all (not a list of films in a meaningful order, e.g. a personal watchlist).
 const EXCLUDED_SOURCES = new Set(['sternpaul-watchlist.json']);
 
-// Existing URLs that must stay where they are: source file -> { size: output path relative to public/ }
+// Lists whose order is NOT "best first" (chronological, alphabetical, spine number or curated by a person).
+// A "top N" cut of these would be an arbitrary slice, so they get stable samples instead. Every other list is
+// treated as ranked. Add a source file name here when a new list turns out to be unranked.
+const UNRANKED_SOURCES = new Set([
+    // chronological / award lists
+    '1001-movies-you-must-see-before-you-die.json',
+    'edgar-wrights-1000-favorite-movies.json',
+    'oscar-winning-films-best-picture.json',
+    'every-oscar-winning-movie-in-all-categories.json',
+    'cannes-palme-dor-winners.json',
+    // alphabetical / spine order
+    'roger-eberts-great-movies-list.json',
+    'criterion.json',
+    // curated by a person
+    'movies-everyone-should-watch-at-least-once.json',
+    'for-when-you-want-to-feel-something.json',
+    'youre-not-the-same-person-once-the-film-has.json',
+    'classic-movies-for-beginners.json',
+    'psychosexual-dramas-nihilistic-fever-dreams.json',
+    'comfort-movies.json',
+    'what-is-reality.json',
+    'anxiety-inducing-cinema.json',
+    'definitely-there-was-love-oh-but-the-circumstances.json',
+    'the-life-of-the-mind.json',
+    'sigma-movies.json'
+]);
+
+// Existing URLs that must stay where they are: source file -> { size: output path relative to public/ } (top only)
 const LEGACY_OUTPUTS = {
     'top-100-french-films.json': { 50: 'top-100-french-films-top50.json' },
     'top-100-anime-films.json': { 50: 'top-100-anime-films-top50.json' }
@@ -86,15 +117,41 @@ export function subsetSizes(nominal) {
     return [...new Set(sizes)].filter(s => s >= MIN_SUBSET_SIZE && s < nominal);
 }
 
-export function subsetOutputPath(sourceFile, size) {
-    const legacy = LEGACY_OUTPUTS[sourceFile]?.[size];
-    if (legacy) return legacy;
-    return `top-${size}/${sourceFile.replace(/\.json$/, '')}-top${size}.json`;
+/** 'sample' for the hardcoded unranked lists, 'top' (first N films) for everything else. */
+export function subsetKind(source) {
+    return UNRANKED_SOURCES.has(source) ? 'sample' : 'top';
+}
+
+/**
+ * A stable pseudo-random sample: the N films with the smallest hash of their slug, returned in list order.
+ * The same films are picked every day until the list itself changes (and a sample of 25 is always part of
+ * the sample of 50), so Radarr and the repository do not churn.
+ */
+export function selectSample(entries, size) {
+    const keyOf = (e) => String(e.clean_title || e.title);
+    const hashed = entries.map((entry, index) => ({
+        index,
+        hash: crypto.createHash('sha1').update(keyOf(entry)).digest('hex')
+    }));
+    hashed.sort((a, b) => (a.hash < b.hash ? -1 : a.hash > b.hash ? 1 : a.index - b.index));
+    return hashed
+        .slice(0, size)
+        .map(h => h.index)
+        .sort((a, b) => a - b)
+        .map(i => entries[i]);
+}
+
+export function subsetOutputPath(sourceFile, size, kind = 'top') {
+    if (kind === 'top') {
+        const legacy = LEGACY_OUTPUTS[sourceFile]?.[size];
+        if (legacy) return legacy;
+    }
+    return `${kind}-${size}/${sourceFile.replace(/\.json$/, '')}-${kind}${size}.json`;
 }
 
 /**
  * Works out which smaller versions to create from the source lists that exist in publicDir.
- * Returns [{ source, size, output, sourceCount }] (output is relative to publicDir, with / separators).
+ * Returns [{ source, size, kind, output, sourceCount }] (output is relative to publicDir, with / separators).
  */
 export function planSubsets({ publicDir = defaultPublicDir, sourceFiles }) {
     const plan = [];
@@ -103,18 +160,19 @@ export function planSubsets({ publicDir = defaultPublicDir, sourceFiles }) {
         const sourcePath = path.join(publicDir, source);
         if (!fs.existsSync(sourcePath)) continue;
 
-        let count;
+        let data;
         try {
-            const data = JSON.parse(fs.readFileSync(sourcePath, 'utf8'));
+            data = JSON.parse(fs.readFileSync(sourcePath, 'utf8'));
             if (!Array.isArray(data)) continue;
-            count = data.length;
         } catch (e) {
             continue;
         }
+        const count = data.length;
+        const kind = subsetKind(source);
 
         for (const size of subsetSizes(nominalSize(source, count))) {
             if (size > count) continue;
-            plan.push({ source, size, output: subsetOutputPath(source, size), sourceCount: count });
+            plan.push({ source, size, kind, output: subsetOutputPath(source, size, kind), sourceCount: count });
         }
     }
     return plan;
@@ -124,9 +182,11 @@ export function planSubsets({ publicDir = defaultPublicDir, sourceFiles }) {
 export function writeSubsets({ publicDir = defaultPublicDir, plan }) {
     let written = 0;
     const sources = new Map();
-    for (const { source, size, output } of plan) {
+    for (const { source, size, kind, output } of plan) {
         if (!sources.has(source)) sources.set(source, JSON.parse(fs.readFileSync(path.join(publicDir, source), 'utf8')));
-        const content = JSON.stringify(sources.get(source).slice(0, size), null, 2);
+        const entries = sources.get(source);
+        const subset = kind === 'sample' ? selectSample(entries, size) : entries.slice(0, size);
+        const content = JSON.stringify(subset, null, 2);
 
         const outPath = path.join(publicDir, output);
         fs.mkdirSync(path.dirname(outPath), { recursive: true });
@@ -139,11 +199,36 @@ export function writeSubsets({ publicDir = defaultPublicDir, plan }) {
     return written;
 }
 
+/**
+ * Deletes generated files in the top-<size>/ and sample-<size>/ folders that are no longer planned
+ * (e.g. the "top" versions of a list that turned out to be unranked). Only touches those folders.
+ * Returns the number of files removed.
+ */
+export function pruneStale({ publicDir = defaultPublicDir, plan }) {
+    const keep = new Set(plan.map(p => p.output));
+    let removed = 0;
+    for (const dir of fs.readdirSync(publicDir, { withFileTypes: true })) {
+        if (!dir.isDirectory() || !/^(top|sample)-\d+$/.test(dir.name)) continue;
+        const full = path.join(publicDir, dir.name);
+        for (const file of fs.readdirSync(full)) {
+            if (!/-(top|sample)\d+\.json$/.test(file)) continue;
+            if (!keep.has(`${dir.name}/${file}`)) {
+                fs.unlinkSync(path.join(full, file));
+                removed++;
+            }
+        }
+        if (fs.readdirSync(full).length === 0) fs.rmdirSync(full);
+    }
+    return removed;
+}
+
 const isMain = Boolean(process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]));
 if (isMain) {
     const yml = fs.existsSync(defaultWorkflowPath) ? fs.readFileSync(defaultWorkflowPath, 'utf8') : '';
     const official = fs.existsSync(defaultOfficialListsPath) ? JSON.parse(fs.readFileSync(defaultOfficialListsPath, 'utf8')) : [];
     const plan = planSubsets({ sourceFiles: getSubsetSources(yml, official) });
     const written = writeSubsets({ plan });
-    console.log(`Subsets: ${plan.length} smaller versions of ${new Set(plan.map(p => p.source)).size} lists (${written} written or updated).`);
+    const removed = plan.length > 0 ? pruneStale({ plan }) : 0; // never prune when nothing could be planned
+    const tops = plan.filter(p => p.kind === 'top').length;
+    console.log(`Subsets: ${tops} top + ${plan.length - tops} sample versions of ${new Set(plan.map(p => p.source)).size} lists (${written} written or updated, ${removed} stale removed).`);
 }

@@ -52,12 +52,16 @@ const variantsBySource = new Map();
 for (const p of subsetPlan) {
     if (!fs.existsSync(path.join(publicDir, p.output))) continue;
     if (!variantsBySource.has(p.source)) variantsBySource.set(p.source, []);
-    variantsBySource.get(p.source).push({ size: p.size, json: p.output });
+    variantsBySource.get(p.source).push({ size: p.size, json: p.output, kind: p.kind });
 }
 for (const list of variantsBySource.values()) list.sort((a, b) => b.size - a.size);
 const RAW_BASE = 'https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/master/public/';
-const variantsMarkdown = (jsonName) => (variantsBySource.get(jsonName) || [])
-    .map(v => `[${v.size}](${RAW_BASE}${v.json})`).join(' · ');
+const variantsMarkdown = (jsonName) => {
+    const variants = variantsBySource.get(jsonName) || [];
+    const links = variants.map(v => `[${v.size}](${RAW_BASE}${v.json})`).join(' · ');
+    // unranked lists get stable random samples instead of "top N" cuts
+    return variants.length > 0 && variants[0].kind === 'sample' ? `Sample: ${links}` : links;
+};
 
 // Lists scraped daily outside GitHub Actions (e.g. on a local machine, because Cloudflare blocks CI for them)
 const localDailyFile = path.join(scraperDir, 'local_daily_lists.txt');

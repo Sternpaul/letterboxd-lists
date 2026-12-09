@@ -232,10 +232,10 @@
                     const variants = el('div', { className: 'variants' }, [el('span', { textContent: 'Smaller versions:' })]);
                     for (const v of l.smaller) {
                         variants.append(el('span', {}, [
-                            `Top ${v.size} · `,
+                            `${v.kind === 'sample' ? 'Sample' : 'Top'} ${v.size} · `,
                             el('a', { href: 'public/' + v.json, target: '_blank', rel: 'noopener', textContent: 'view' }),
                             ' · ',
-                            copyButton(v.json, 'copy', `Copy the raw JSON URL of the Top ${v.size} version`)
+                            copyButton(v.json, 'copy', `Copy the raw JSON URL of the ${v.kind === 'sample' ? 'sample' : 'Top'} ${v.size} version`)
                         ]));
                     }
                     info.append(variants);

@@ -1,7 +1,7 @@
 import assert from 'assert';
 import { normalizeSlug, isCacheStale } from './utils.mjs';
 import { extractPostersFromHtml, isFilmBrowserSlug, csiUrlFor } from './fetch_list.mjs';
-import { subsetSizes, nominalSize, subsetOutputPath, parseDailyJsonFiles, getSubsetSources } from './make_subsets.mjs';
+import { subsetSizes, nominalSize, subsetOutputPath, subsetKind, selectSample, parseDailyJsonFiles, getSubsetSources } from './make_subsets.mjs';
 
 console.log('\n🧪 Running Cache Safety & Zero-Omission Test Suite...\n');
 
@@ -349,6 +349,26 @@ test('Subset sources: daily lists plus every official/manually scraped list, tag
         { name: 'no json file' }
     ];
     assert.deepStrictEqual([...getSubsetSources(yml, official)].sort(), ['a.json', 'b.json']);
+});
+
+test('Unranked lists get samples, everything else gets top cuts', () => {
+    assert.strictEqual(subsetKind('criterion.json'), 'sample');
+    assert.strictEqual(subsetKind('oscar-winning-films-best-picture.json'), 'sample');
+    assert.strictEqual(subsetKind('top-250-war-films.json'), 'top');
+    assert.strictEqual(subsetOutputPath('criterion.json', 500, 'sample'), 'sample-500/criterion-sample500.json');
+});
+
+test('Samples are stable, keep list order, and a smaller sample is part of a bigger one', () => {
+    const films = Array.from({ length: 200 }, (_, i) => ({ title: 'Film ' + i, clean_title: '/film/film-' + i + '/' }));
+    const s50 = selectSample(films, 50);
+    const s25 = selectSample(films, 25);
+    assert.strictEqual(s50.length, 50);
+    assert.deepStrictEqual(selectSample(films, 50), s50, 'same input gives the same sample');
+    assert.deepStrictEqual(s50.map(f => films.indexOf(f)), [...s50.map(f => films.indexOf(f))].sort((a, b) => a - b), 'list order kept');
+    assert.ok(s25.every(f => s50.includes(f)), 'sample of 25 is a subset of the sample of 50');
+    // dropping a film that was not picked does not change the sample
+    const unpicked = films.find(f => !s50.includes(f));
+    assert.deepStrictEqual(selectSample(films.filter(f => f !== unpicked), 50), s50);
 });
 
 test('Daily list detection understands both scrape_list and node fetch_list.mjs lines', () => {
