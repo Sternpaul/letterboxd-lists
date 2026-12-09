@@ -2,6 +2,8 @@ import * as cheerio from 'cheerio';
 import pLimit from 'p-limit';
 import fs from 'fs';
 import path from 'path';
+
+import { execFile } from 'child_process';
 import { fileURLToPath } from 'url';
 import {
     getMovieDetail,
@@ -9,6 +11,7 @@ import {
     createCookieJar,
     LETTERBOXD_ORIGIN,
     NEXT_PAGE_REGEX,
+    DEFAULT_HEADERS,
     normalizeSlug,
     loadMovieCache,
     saveMovieCache,
@@ -86,20 +89,53 @@ export function csiUrlFor(cleanSlug, page) {
     return `${LETTERBOXD_ORIGIN}csi/films/films-browser-list/${path}?esiAllowFilters=true`;
 }
 
-// The /csi/ fragment endpoint only requires the X-Requested-With header; no
-// cookies or prior page load needed (the shell page itself is Cloudflare-
-// challenged on datacenter IPs, which is why we go straight to the fragment).
+// Browser-grade headers for the /csi/ fragment request, mimicking the XHR the
+// Letterboxd frontend itself makes. No cookies are needed for this endpoint.
+const CSI_HEADERS = {
+    'Accept': '*/*',
+    'Accept-Language': 'en-US,en;q=0.9',
+    'X-Requested-With': 'XMLHttpRequest',
+    'Sec-Fetch-Dest': 'empty',
+    'Sec-Fetch-Mode': 'cors',
+    'Sec-Fetch-Site': 'same-origin',
+    'sec-ch-ua': '"Chromium";v="124", "Google Chrome";v="124", "Not-A.Brand";v="99"',
+    'sec-ch-ua-mobile': '?0',
+    'sec-ch-ua-platform': '"Windows"'
+};
+
+// The /films/ and /csi/ paths are Cloudflare-challenged for Node's TLS
+// fingerprint on datacenter IPs, while curl's fingerprint passes. So when the
+// axios attempt fails, retry the fragment through the curl binary.
+function curlGet(url, referer) {
+    return new Promise((resolve, reject) => {
+        const args = ['-s', '-m', '30', '--compressed', '-w', '\n%{http_code}'];
+        for (const [k, v] of Object.entries(CSI_HEADERS)) args.push('-H', `${k}: ${v}`);
+        args.push('-H', `Referer: ${referer}`, '-A', DEFAULT_HEADERS['User-Agent'], url);
+        execFile('curl', args, { maxBuffer: 64 * 1024 * 1024 }, (err, stdout) => {
+            if (err) return reject(err);
+            const idx = stdout.lastIndexOf('\n');
+            const code = parseInt(stdout.slice(idx + 1), 10);
+            if (!code || code < 200 || code >= 300) {
+                return reject(new Error(`curl got HTTP ${code || 'unknown'} for ${url}`));
+            }
+            resolve(stdout.slice(0, idx));
+        });
+    });
+}
+
 async function fetchCsiFragment(csiUrl, referer, cookieJar) {
     console.log(`Fetching CSI fragment: ${csiUrl}`);
-    const fragment = await fetchWithRetry(csiUrl, {
-        cookieJar,
-        headers: {
-            'Accept': 'text/html,*/*;q=0.8',
-            'X-Requested-With': 'XMLHttpRequest',
-            'Referer': referer
-        }
-    }, 4);
-    return extractPostersFromHtml(fragment.data);
+    try {
+        const fragment = await fetchWithRetry(csiUrl, {
+            cookieJar,
+            headers: { ...CSI_HEADERS, 'Referer': referer }
+        }, 4);
+        return extractPostersFromHtml(fragment.data);
+    } catch (err) {
+        console.warn(`axios failed for CSI fragment (${err.message}); retrying via curl`);
+        const html = await curlGet(csiUrl, referer);
+        return extractPostersFromHtml(html);
+    }
 }
 
 async function fetchListPaginated(cleanSlug, page, cookieJar) {
