@@ -105,6 +105,8 @@ jobs:
           scrape_list official/list/top-100-palme-dor-in-competition-nominees/ ../../public/top-100-palme-dor-in-competition-nominees.json
           scrape_list official/list/top-100-films-on-the-most-watchlists/ ../../public/top-100-films-on-the-most-watchlists.json
           scrape_list official/list/top-100-fastest-films-to-one-million-watched/ ../../public/top-100-fastest-films-to-one-million-watched.json
+          # Home page "Popular this week" trending rail (film browser page, scraped via its /csi/ fragment)
+          scrape_list films/popular/this/week/ ../../public/popular-this-week.json 100
           if [ ${#FAILED_LISTS[@]} -gt 0 ]; then
             echo "::warning::${#FAILED_LISTS[@]} list(s) failed and kept their previous data: ${FAILED_LISTS[*]}"
             # Letterboxd is probably down/blocking us if many lists fail: fail the job then.

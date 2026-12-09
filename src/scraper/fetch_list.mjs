@@ -6,6 +6,7 @@ import { fileURLToPath } from 'url';
 import {
     getMovieDetail,
     fetchWithRetry,
+    createCookieJar,
     LETTERBOXD_ORIGIN,
     NEXT_PAGE_REGEX,
     normalizeSlug,
@@ -70,14 +71,62 @@ export function extractPostersFromHtml(html) {
     return { posters, nextPage };
 }
 
-async function fetchListPaginated(cleanSlug, page) {
-    const url = `${LETTERBOXD_ORIGIN}${cleanSlug}page/${page}/`;
+// Film browser pages (e.g. /films/popular/) are JS shells: the poster grid is
+// lazy-loaded from a /csi/ fragment referenced by the .js-csi placeholder.
+export function extractCsiDataSrc(html) {
+    const $ = cheerio.load(html);
+    return $('.js-csi[data-src*="films-browser-list"]').attr('data-src') || null;
+}
+
+// Direct /csi/ fragment URL for a film browser page (used as fallback when the
+// shell page itself is Cloudflare-challenged but the fragment still answers).
+function csiUrlFor(cleanSlug, page) {
+    // /films/popular/this/week/page/2/ -> /csi/films/films-browser-list/popular/this/week/page/2/
+    const base = cleanSlug.replace(/\/+$/, '').replace(/^films\//, '');
+    const path = page > 1 ? `${base}/page/${page}/` : `${base}/`;
+    return `${LETTERBOXD_ORIGIN}csi/films/films-browser-list/${path}?esiAllowFilters=true`;
+}
+
+async function fetchCsiFragment(csiUrl, referer, cookieJar) {
+    console.log(`Following CSI fragment: ${csiUrl}`);
+    const fragment = await fetchWithRetry(csiUrl, {
+        cookieJar,
+        headers: {
+            'Accept': 'text/html,*/*;q=0.8',
+            'X-Requested-With': 'XMLHttpRequest',
+            'Referer': referer
+        }
+    }, 4);
+    return extractPostersFromHtml(fragment.data);
+}
+
+async function fetchListPaginated(cleanSlug, page, cookieJar) {
+    // Page 1 is the bare URL (page/1/ just redirects to it); later pages append page/N/
+    const url = `${LETTERBOXD_ORIGIN}${cleanSlug}${page > 1 ? `page/${page}/` : ''}`;
     console.log(`Fetching list page: ${url}`);
 
     try {
-        const { data } = await fetchWithRetry(url, {}, 4);
+        const { data } = await fetchWithRetry(url, { cookieJar }, 4);
+
+        // Productions-browser page: follow the /csi/ fragment with the session cookies
+        const csiSrc = extractCsiDataSrc(data);
+        if (csiSrc) {
+            return await fetchCsiFragment(new URL(csiSrc, LETTERBOXD_ORIGIN).href, url, cookieJar);
+        }
+
         return extractPostersFromHtml(data);
     } catch (err) {
+        // The film-browser shell can be challenged while /csi/ still answers with
+        // the session cookies collected earlier in this run: try the fragment directly.
+        if (cookieJar.header()) {
+            const csiUrl = csiUrlFor(cleanSlug, page);
+            console.warn(`Page fetch failed (${err.message}); retrying via CSI fragment ${csiUrl}`);
+            try {
+                return await fetchCsiFragment(csiUrl, url, cookieJar);
+            } catch (csiErr) {
+                console.error(`CSI fragment also failed for page ${page}:`, csiErr.message);
+            }
+        }
         console.error(`Error fetching list page ${page}:`, err.message);
         throw err;
     }
@@ -88,10 +137,11 @@ async function main(listSlug, outputFile, limitArg) {
     const cleanListSlug = listSlug.replace(/^\//, '');
     console.log(`Starting to scrape list: ${cleanListSlug}`);
     const slugs = [];
+    const cookieJar = createCookieJar();
     let next = 1;
-    
+
     while (next) {
-        const result = await fetchListPaginated(cleanListSlug, next);
+        const result = await fetchListPaginated(cleanListSlug, next, cookieJar);
         slugs.push(...result.posters);
         
         // If we hit or exceed our limit, we can stop paginating early
