@@ -11,6 +11,7 @@ const lastScrapedPath = path.join(scraperDir, 'last_scraped.json');
 const ymlFile = path.join(rootDir, '.github/workflows/update_lists.yml');
 const publicDir = path.join(rootDir, 'public');
 const readmePath = path.join(rootDir, 'lists_directory.md');
+const jsonIndexPath = path.join(rootDir, 'lists_directory.json');
 
 let officialLists = [];
 if (fs.existsSync(officialListsPath)) {
@@ -45,6 +46,8 @@ md += "| List Name | Status | JSON Endpoint | Total Items | Last Scraped | Last 
 md += "| :--- | :--- | :--- | :--- | :--- | :--- |\n";
 
 let currentCategory = '';
+const siteEntries = []; // machine-readable copy of the directory, rendered by index.html
+const listedJsonNames = new Set();
 
 for (const list of officialLists) {
     if (list.category !== currentCategory) {
@@ -106,8 +109,44 @@ for (const list of officialLists) {
         status = "Failed 🚨";
     }
 
+    if (jsonName && isSuccess) {
+        listedJsonNames.add(jsonName);
+        siteEntries.push({
+            name: list.name,
+            category: list.category,
+            status: status.includes('Daily') ? 'daily' : 'archived',
+            json: jsonName,
+            letterboxd: list.shortUrl,
+            total: Number(totalItems),
+            lastScraped: lastScraped,
+            lastUpdated: lastUpdated
+        });
+    }
+
     md += `| [${list.name}](${list.shortUrl}) | ${status} | ${endpointStr} | ${totalItems} | ${lastScraped} | ${lastUpdated} |\n`;
 }
 
+// Daily lists that are not part of official_lists.json (e.g. community lists, watchlist)
+const titleCase = (f) => f.replace(/\.json$/, '').split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+for (const jsonName of dailyJsonFiles) {
+    if (listedJsonNames.has(jsonName)) continue;
+    const filePath = path.join(publicDir, jsonName);
+    if (!fs.existsSync(filePath)) continue;
+    let total = null;
+    try { total = JSON.parse(fs.readFileSync(filePath, 'utf8')).length; } catch (e) {}
+    const meta = lastScrapedMap[jsonName];
+    siteEntries.push({
+        name: titleCase(jsonName),
+        category: 'Other Daily Lists',
+        status: 'daily',
+        json: jsonName,
+        letterboxd: null,
+        total,
+        lastScraped: (meta && typeof meta === 'object' ? meta.last_scraped : meta) || '-',
+        lastUpdated: (meta && typeof meta === 'object' ? (meta.last_updated || meta.last_scraped) : meta) || '-'
+    });
+}
+
 fs.writeFileSync(readmePath, md);
-console.log("Successfully generated lists_directory.md");
+fs.writeFileSync(jsonIndexPath, JSON.stringify(siteEntries, null, 1) + '\n');
+console.log(`Successfully generated lists_directory.md and lists_directory.json (${siteEntries.length} lists)`);
