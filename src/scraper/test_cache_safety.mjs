@@ -1,6 +1,6 @@
 import assert from 'assert';
 import { normalizeSlug, isCacheStale } from './utils.mjs';
-import { extractPostersFromHtml, extractCsiDataSrc } from './fetch_list.mjs';
+import { extractPostersFromHtml, extractCsiDataSrc, csiUrlFor } from './fetch_list.mjs';
 
 console.log('\n🧪 Running Cache Safety & Zero-Omission Test Suite...\n');
 
@@ -328,6 +328,20 @@ test('CSI fragment parsing: extracts poster slugs and next page from film browse
     const result = extractPostersFromHtml(mockCsiHtml);
     assert.deepStrictEqual(result.posters, ['/film/obsession-2025/', '/film/interstellar/'], 'Should extract CSI fragment poster slugs in order');
     assert.strictEqual(result.nextPage, 2, 'Should extract next page number from the fragment pagination');
+});
+
+// ----------------------------------------------------
+// TEST 10: CSI URL mapping for film browser pages
+// ----------------------------------------------------
+test('CSI URL mapping: /films/... slugs map to /csi/films/films-browser-list/... fragment URLs', () => {
+    assert.strictEqual(
+        csiUrlFor('films/popular/this/week/', 1),
+        'https://letterboxd.com/csi/films/films-browser-list/popular/this/week/?esiAllowFilters=true'
+    );
+    assert.strictEqual(
+        csiUrlFor('films/popular/this/week/', 2),
+        'https://letterboxd.com/csi/films/films-browser-list/popular/this/week/page/2/?esiAllowFilters=true'
+    );
 });
 
 console.log(`\n🎉 All ${passedTests} tests passed successfully!\n`);

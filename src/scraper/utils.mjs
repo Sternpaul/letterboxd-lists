@@ -78,8 +78,10 @@ function isRetryableError(err) {
 }
 
 /**
- * Minimal cookie jar so a scraping session can reuse the Cloudflare clearance
- * cookie Letterboxd sets on the first page load when calling /csi/ fragments.
+ * Minimal cookie jar so a scraping session can replay any cookies Letterboxd
+ * sets during the run (e.g. Cloudflare clearance) on subsequent requests.
+ * Not strictly required for /csi/ fragments (the X-Requested-With header is
+ * what unlocks them), but sent when available.
  */
 export function createCookieJar() {
     const jar = new Map();

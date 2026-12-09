@@ -78,17 +78,19 @@ export function extractCsiDataSrc(html) {
     return $('.js-csi[data-src*="films-browser-list"]').attr('data-src') || null;
 }
 
-// Direct /csi/ fragment URL for a film browser page (used as fallback when the
-// shell page itself is Cloudflare-challenged but the fragment still answers).
-function csiUrlFor(cleanSlug, page) {
+// Direct /csi/ fragment URL for a film browser page.
+export function csiUrlFor(cleanSlug, page) {
     // /films/popular/this/week/page/2/ -> /csi/films/films-browser-list/popular/this/week/page/2/
     const base = cleanSlug.replace(/\/+$/, '').replace(/^films\//, '');
     const path = page > 1 ? `${base}/page/${page}/` : `${base}/`;
     return `${LETTERBOXD_ORIGIN}csi/films/films-browser-list/${path}?esiAllowFilters=true`;
 }
 
+// The /csi/ fragment endpoint only requires the X-Requested-With header; no
+// cookies or prior page load needed (the shell page itself is Cloudflare-
+// challenged on datacenter IPs, which is why we go straight to the fragment).
 async function fetchCsiFragment(csiUrl, referer, cookieJar) {
-    console.log(`Following CSI fragment: ${csiUrl}`);
+    console.log(`Fetching CSI fragment: ${csiUrl}`);
     const fragment = await fetchWithRetry(csiUrl, {
         cookieJar,
         headers: {
@@ -103,12 +105,24 @@ async function fetchCsiFragment(csiUrl, referer, cookieJar) {
 async function fetchListPaginated(cleanSlug, page, cookieJar) {
     // Page 1 is the bare URL (page/1/ just redirects to it); later pages append page/N/
     const url = `${LETTERBOXD_ORIGIN}${cleanSlug}${page > 1 ? `page/${page}/` : ''}`;
+    const isFilmBrowser = cleanSlug.startsWith('films/');
+
+    // Film browser pages (/films/...) are JS shells; their poster grid is served
+    // by the /csi/ fragment endpoint, so go straight there.
+    if (isFilmBrowser) {
+        try {
+            return await fetchCsiFragment(csiUrlFor(cleanSlug, page), url, cookieJar);
+        } catch (err) {
+            console.warn(`CSI fragment failed (${err.message}); falling back to shell page ${url}`);
+        }
+    }
+
     console.log(`Fetching list page: ${url}`);
 
     try {
         const { data } = await fetchWithRetry(url, { cookieJar }, 4);
 
-        // Productions-browser page: follow the /csi/ fragment with the session cookies
+        // Productions-browser page: follow the /csi/ fragment referenced by the placeholder
         const csiSrc = extractCsiDataSrc(data);
         if (csiSrc) {
             return await fetchCsiFragment(new URL(csiSrc, LETTERBOXD_ORIGIN).href, url, cookieJar);
@@ -116,9 +130,9 @@ async function fetchListPaginated(cleanSlug, page, cookieJar) {
 
         return extractPostersFromHtml(data);
     } catch (err) {
-        // The film-browser shell can be challenged while /csi/ still answers with
-        // the session cookies collected earlier in this run: try the fragment directly.
-        if (cookieJar.header()) {
+        // Shell page challenged (e.g. Cloudflare on CI runners): the /csi/ fragment
+        // may still answer, so try it directly as a fallback.
+        if (isFilmBrowser || cookieJar.header()) {
             const csiUrl = csiUrlFor(cleanSlug, page);
             console.warn(`Page fetch failed (${err.message}); retrying via CSI fragment ${csiUrl}`);
             try {
