@@ -64,14 +64,6 @@
     "imdb_id": "tt35695538"
   },
   {
-    "title": "Get Out",
-    "release_year": "2017",
-    "clean_title": "/film/get-out-2017/",
-    "adult": false,
-    "id": 419430,
-    "imdb_id": "tt5052448"
-  },
-  {
     "title": "Camp de Thiaroye",
     "release_year": "1988",
     "clean_title": "/film/camp-de-thiaroye/",
@@ -80,12 +72,20 @@
     "imdb_id": "tt0092716"
   },
   {
-    "title": "West Indies: The Fugitive Slaves of Liberty",
-    "release_year": "1979",
-    "clean_title": "/film/west-indies-the-fugitive-slaves-of-liberty/",
+    "title": "Get Out",
+    "release_year": "2017",
+    "clean_title": "/film/get-out-2017/",
     "adult": false,
-    "id": 271858,
-    "imdb_id": "tt0080125"
+    "id": 419430,
+    "imdb_id": "tt5052448"
+  },
+  {
+    "title": "Mangrove",
+    "release_year": "2020",
+    "clean_title": "/film/mangrove-2020/",
+    "adult": false,
+    "id": 712168,
+    "imdb_id": "tt10551100"
   },
   {
     "title": "Sinners",
@@ -96,12 +96,12 @@
     "imdb_id": "tt31193180"
   },
   {
-    "title": "Mangrove",
-    "release_year": "2020",
-    "clean_title": "/film/mangrove-2020/",
+    "title": "West Indies: The Fugitive Slaves of Liberty",
+    "release_year": "1979",
+    "clean_title": "/film/west-indies-the-fugitive-slaves-of-liberty/",
     "adult": false,
-    "id": 712168,
-    "imdb_id": "tt10551100"
+    "id": 271858,
+    "imdb_id": "tt0080125"
   },
   {
     "title": "Black Girl",
@@ -144,14 +144,6 @@
     "imdb_id": "tt0118125"
   },
   {
-    "title": "Boyz n the Hood",
-    "release_year": "1991",
-    "clean_title": "/film/boyz-n-the-hood/",
-    "adult": false,
-    "id": 650,
-    "imdb_id": "tt0101507"
-  },
-  {
     "title": "Pariah",
     "release_year": "2011",
     "clean_title": "/film/pariah/",
@@ -160,12 +152,12 @@
     "imdb_id": "tt1233334"
   },
   {
-    "title": "Judas and the Black Messiah",
-    "release_year": "2021",
-    "clean_title": "/film/judas-and-the-black-messiah/",
+    "title": "Boyz n the Hood",
+    "release_year": "1991",
+    "clean_title": "/film/boyz-n-the-hood/",
     "adult": false,
-    "id": 583406,
-    "imdb_id": "tt9784798"
+    "id": 650,
+    "imdb_id": "tt0101507"
   },
   {
     "title": "Soleil O",
@@ -176,12 +168,12 @@
     "imdb_id": "tt0062285"
   },
   {
-    "title": "Looking for Langston",
-    "release_year": "1989",
-    "clean_title": "/film/looking-for-langston/",
+    "title": "Judas and the Black Messiah",
+    "release_year": "2021",
+    "clean_title": "/film/judas-and-the-black-messiah/",
     "adult": false,
-    "id": 32329,
-    "imdb_id": "tt0095545"
+    "id": 583406,
+    "imdb_id": "tt9784798"
   },
   {
     "title": "Personal Problems",
@@ -190,6 +182,14 @@
     "adult": false,
     "id": 353933,
     "imdb_id": "tt0285891"
+  },
+  {
+    "title": "Looking for Langston",
+    "release_year": "1989",
+    "clean_title": "/film/looking-for-langston/",
+    "adult": false,
+    "id": 32329,
+    "imdb_id": "tt0095545"
   },
   {
     "title": "Lovers Rock",
@@ -280,14 +280,6 @@
     "imdb_id": "tt0196848"
   },
   {
-    "title": "BlacKkKlansman",
-    "release_year": "2018",
-    "clean_title": "/film/blackkklansman/",
-    "adult": false,
-    "id": 487558,
-    "imdb_id": "tt7349662"
-  },
-  {
     "title": "Soul",
     "release_year": "2020",
     "clean_title": "/film/soul-2020/",
@@ -296,12 +288,20 @@
     "imdb_id": "tt2948372"
   },
   {
-    "title": "To Sleep with Anger",
-    "release_year": "1990",
-    "clean_title": "/film/to-sleep-with-anger/",
+    "title": "BlacKkKlansman",
+    "release_year": "2018",
+    "clean_title": "/film/blackkklansman/",
     "adult": false,
-    "id": 94725,
-    "imdb_id": "tt0100791"
+    "id": 487558,
+    "imdb_id": "tt7349662"
+  },
+  {
+    "title": "If I Go Will They Miss Me",
+    "release_year": "2026",
+    "clean_title": "/film/if-i-go-will-they-miss-me-2026/",
+    "adult": false,
+    "id": 1596248,
+    "imdb_id": "tt39151344"
   },
   {
     "title": "Goodbye Julia",
@@ -310,6 +310,14 @@
     "adult": false,
     "id": 1111750,
     "imdb_id": "tt14330672"
+  },
+  {
+    "title": "To Sleep with Anger",
+    "release_year": "1990",
+    "clean_title": "/film/to-sleep-with-anger/",
+    "adult": false,
+    "id": 94725,
+    "imdb_id": "tt0100791"
   },
   {
     "title": "Crooklyn",
@@ -328,6 +336,14 @@
     "imdb_id": "tt0107554"
   },
   {
+    "title": "Paid in Full",
+    "release_year": "2002",
+    "clean_title": "/film/paid-in-full-2002/",
+    "adult": false,
+    "id": 13098,
+    "imdb_id": "tt0259484"
+  },
+  {
     "title": "If Beale Street Could Talk",
     "release_year": "2018",
     "clean_title": "/film/if-beale-street-could-talk/",
@@ -336,20 +352,20 @@
     "imdb_id": "tt7125860"
   },
   {
-    "title": "Deep Cover",
-    "release_year": "1992",
-    "clean_title": "/film/deep-cover/",
-    "adult": false,
-    "id": 20676,
-    "imdb_id": "tt0104073"
-  },
-  {
     "title": "Rye Lane",
     "release_year": "2023",
     "clean_title": "/film/rye-lane/",
     "adult": false,
     "id": 1049638,
     "imdb_id": "tt15893750"
+  },
+  {
+    "title": "Deep Cover",
+    "release_year": "1992",
+    "clean_title": "/film/deep-cover/",
+    "adult": false,
+    "id": 20676,
+    "imdb_id": "tt0104073"
   },
   {
     "title": "Bless Their Little Hearts",
@@ -366,14 +382,6 @@
     "adult": false,
     "id": 128395,
     "imdb_id": "tt0067048"
-  },
-  {
-    "title": "Paid in Full",
-    "release_year": "2002",
-    "clean_title": "/film/paid-in-full-2002/",
-    "adult": false,
-    "id": 13098,
-    "imdb_id": "tt0259484"
   },
   {
     "title": "Bad Black",
@@ -408,6 +416,14 @@
     "imdb_id": "tt0215545"
   },
   {
+    "title": "Coach Carter",
+    "release_year": "2005",
+    "clean_title": "/film/coach-carter/",
+    "adult": false,
+    "id": 7214,
+    "imdb_id": "tt0393162"
+  },
+  {
     "title": "Sometimes in April",
     "release_year": "2005",
     "clean_title": "/film/sometimes-in-april/",
@@ -432,30 +448,6 @@
     "imdb_id": "tt10417622"
   },
   {
-    "title": "Losing Ground",
-    "release_year": "1982",
-    "clean_title": "/film/losing-ground/",
-    "adult": false,
-    "id": 273896,
-    "imdb_id": "tt0084269"
-  },
-  {
-    "title": "Coach Carter",
-    "release_year": "2005",
-    "clean_title": "/film/coach-carter/",
-    "adult": false,
-    "id": 7214,
-    "imdb_id": "tt0393162"
-  },
-  {
-    "title": "25th Hour",
-    "release_year": "2002",
-    "clean_title": "/film/25th-hour/",
-    "adult": false,
-    "id": 1429,
-    "imdb_id": "tt0307901"
-  },
-  {
     "title": "Color Book",
     "release_year": "2024",
     "clean_title": "/film/color-book/",
@@ -464,12 +456,12 @@
     "imdb_id": "tt32150360"
   },
   {
-    "title": "The Annihilation of Fish",
-    "release_year": "1999",
-    "clean_title": "/film/the-annihilation-of-fish/",
+    "title": "Losing Ground",
+    "release_year": "1982",
+    "clean_title": "/film/losing-ground/",
     "adult": false,
-    "id": 49796,
-    "imdb_id": "tt0212772"
+    "id": 273896,
+    "imdb_id": "tt0084269"
   },
   {
     "title": "On Becoming a Guinea Fowl",
@@ -480,12 +472,12 @@
     "imdb_id": "tt32083311"
   },
   {
-    "title": "One Way or Another",
-    "release_year": "1975",
-    "clean_title": "/film/one-way-or-another-1975/",
+    "title": "25th Hour",
+    "release_year": "2002",
+    "clean_title": "/film/25th-hour/",
     "adult": false,
-    "id": 162505,
-    "imdb_id": "tt0075915"
+    "id": 1429,
+    "imdb_id": "tt0307901"
   },
   {
     "title": "Mars One",
@@ -494,6 +486,22 @@
     "adult": false,
     "id": 913816,
     "imdb_id": "tt16377816"
+  },
+  {
+    "title": "The Annihilation of Fish",
+    "release_year": "1999",
+    "clean_title": "/film/the-annihilation-of-fish/",
+    "adult": false,
+    "id": 49796,
+    "imdb_id": "tt0212772"
+  },
+  {
+    "title": "One Way or Another",
+    "release_year": "1975",
+    "clean_title": "/film/one-way-or-another-1975/",
+    "adult": false,
+    "id": 162505,
+    "imdb_id": "tt0075915"
   },
   {
     "title": "Sambizanga",
@@ -512,22 +520,6 @@
     "imdb_id": "tt6213284"
   },
   {
-    "title": "The Story of a Three-Day Pass",
-    "release_year": "1967",
-    "clean_title": "/film/the-story-of-a-three-day-pass/",
-    "adult": false,
-    "id": 95954,
-    "imdb_id": "tt0063646"
-  },
-  {
-    "title": "If I Go Will They Miss Me",
-    "release_year": "2026",
-    "clean_title": "/film/if-i-go-will-they-miss-me-2026/",
-    "adult": false,
-    "id": 1596248,
-    "imdb_id": "tt39151344"
-  },
-  {
     "title": "Eve's Bayou",
     "release_year": "1997",
     "clean_title": "/film/eves-bayou/",
@@ -542,6 +534,14 @@
     "adult": false,
     "id": 27322,
     "imdb_id": "tt0119572"
+  },
+  {
+    "title": "The Story of a Three-Day Pass",
+    "release_year": "1967",
+    "clean_title": "/film/the-story-of-a-three-day-pass/",
+    "adult": false,
+    "id": 95954,
+    "imdb_id": "tt0063646"
   },
   {
     "title": "On the Count of Three",
@@ -560,12 +560,12 @@
     "imdb_id": "tt0075098"
   },
   {
-    "title": "Les Misérables",
-    "release_year": "2019",
-    "clean_title": "/film/les-miserables-2019/",
+    "title": "Precious",
+    "release_year": "2009",
+    "clean_title": "/film/precious-2009/",
     "adult": false,
-    "id": 586863,
-    "imdb_id": "tt10199590"
+    "id": 25793,
+    "imdb_id": "tt0929632"
   },
   {
     "title": "A Dessert for Constance",
@@ -574,6 +574,14 @@
     "adult": false,
     "id": 435987,
     "imdb_id": "tt0370036"
+  },
+  {
+    "title": "Les Misérables",
+    "release_year": "2019",
+    "clean_title": "/film/les-miserables-2019/",
+    "adult": false,
+    "id": 586863,
+    "imdb_id": "tt10199590"
   },
   {
     "title": "Creed",
@@ -592,20 +600,12 @@
     "imdb_id": "tt10551108"
   },
   {
-    "title": "Chameleon Street",
-    "release_year": "1989",
-    "clean_title": "/film/chameleon-street/",
+    "title": "Straight Outta Compton",
+    "release_year": "2015",
+    "clean_title": "/film/straight-outta-compton/",
     "adult": false,
-    "id": 102831,
-    "imdb_id": "tt0101561"
-  },
-  {
-    "title": "28 Years Later: The Bone Temple",
-    "release_year": "2026",
-    "clean_title": "/film/28-years-later-the-bone-temple/",
-    "adult": false,
-    "id": 1272837,
-    "imdb_id": "tt32141377"
+    "id": 277216,
+    "imdb_id": "tt1398426"
   },
   {
     "title": "Mandabi",
@@ -616,20 +616,28 @@
     "imdb_id": "tt0063268"
   },
   {
-    "title": "Straight Outta Compton",
-    "release_year": "2015",
-    "clean_title": "/film/straight-outta-compton/",
+    "title": "Chameleon Street",
+    "release_year": "1989",
+    "clean_title": "/film/chameleon-street/",
     "adult": false,
-    "id": 277216,
-    "imdb_id": "tt1398426"
+    "id": 102831,
+    "imdb_id": "tt0101561"
   },
   {
-    "title": "Precious",
-    "release_year": "2009",
-    "clean_title": "/film/precious-2009/",
+    "title": "Muna Moto",
+    "release_year": "1975",
+    "clean_title": "/film/muna-moto/",
     "adult": false,
-    "id": 25793,
-    "imdb_id": "tt0929632"
+    "id": 257803,
+    "imdb_id": "tt0073417"
+  },
+  {
+    "title": "28 Years Later: The Bone Temple",
+    "release_year": "2026",
+    "clean_title": "/film/28-years-later-the-bone-temple/",
+    "adult": false,
+    "id": 1272837,
+    "imdb_id": "tt32141377"
   },
   {
     "title": "Touki Bouki",
@@ -640,28 +648,12 @@
     "imdb_id": "tt0070820"
   },
   {
-    "title": "Selma",
-    "release_year": "2014",
-    "clean_title": "/film/selma/",
+    "title": "The Amazing Catfish",
+    "release_year": "2013",
+    "clean_title": "/film/the-amazing-catfish/",
     "adult": false,
-    "id": 273895,
-    "imdb_id": "tt1020072"
-  },
-  {
-    "title": "I Love Boosters",
-    "release_year": "2026",
-    "clean_title": "/film/i-love-boosters/",
-    "adult": false,
-    "id": 1227877,
-    "imdb_id": "tt30827810"
-  },
-  {
-    "title": "A Thousand and One",
-    "release_year": "2023",
-    "clean_title": "/film/a-thousand-and-one/",
-    "adult": false,
-    "id": 855263,
-    "imdb_id": "tt12427158"
+    "id": 215924,
+    "imdb_id": "tt2414046"
   },
   {
     "title": "Exhibiting Forgiveness",
@@ -672,12 +664,44 @@
     "imdb_id": "tt28523838"
   },
   {
+    "title": "Selma",
+    "release_year": "2014",
+    "clean_title": "/film/selma/",
+    "adult": false,
+    "id": 273895,
+    "imdb_id": "tt1020072"
+  },
+  {
+    "title": "A Thousand and One",
+    "release_year": "2023",
+    "clean_title": "/film/a-thousand-and-one/",
+    "adult": false,
+    "id": 855263,
+    "imdb_id": "tt12427158"
+  },
+  {
     "title": "Bamako",
     "release_year": "2006",
     "clean_title": "/film/bamako/",
     "adult": false,
     "id": 62652,
     "imdb_id": "tt0814666"
+  },
+  {
+    "title": "Coffee With Cinnamon",
+    "release_year": "2017",
+    "clean_title": "/film/coffee-with-cinnamon/",
+    "adult": false,
+    "id": 469915,
+    "imdb_id": "tt7414162"
+  },
+  {
+    "title": "I Love Boosters",
+    "release_year": "2026",
+    "clean_title": "/film/i-love-boosters/",
+    "adult": false,
+    "id": 1227877,
+    "imdb_id": "tt30827810"
   },
   {
     "title": "The Forty-Year-Old Version",
@@ -688,12 +712,12 @@
     "imdb_id": "tt10642834"
   },
   {
-    "title": "Coffee With Cinnamon",
-    "release_year": "2017",
-    "clean_title": "/film/coffee-with-cinnamon/",
+    "title": "Ben'Imana",
+    "release_year": "2026",
+    "clean_title": "/film/benimana/",
     "adult": false,
-    "id": 469915,
-    "imdb_id": "tt7414162"
+    "id": 1405200,
+    "imdb_id": "tt38820979"
   },
   {
     "title": "Mudbound",
@@ -712,14 +736,6 @@
     "imdb_id": "tt3409392"
   },
   {
-    "title": "Saint Omer",
-    "release_year": "2022",
-    "clean_title": "/film/saint-omer/",
-    "adult": false,
-    "id": 925943,
-    "imdb_id": "tt15376894"
-  },
-  {
     "title": "Set It Off",
     "release_year": "1996",
     "clean_title": "/film/set-it-off/",
@@ -728,12 +744,12 @@
     "imdb_id": "tt0117603"
   },
   {
-    "title": "Daughters of the Dust",
-    "release_year": "1991",
-    "clean_title": "/film/daughters-of-the-dust/",
+    "title": "Southpaw",
+    "release_year": "2015",
+    "clean_title": "/film/southpaw-2015/",
     "adult": false,
-    "id": 68427,
-    "imdb_id": "tt0104057"
+    "id": 307081,
+    "imdb_id": "tt1798684"
   },
   {
     "title": "D.E.B.S.",
@@ -744,28 +760,36 @@
     "imdb_id": "tt0367631"
   },
   {
+    "title": "Saint Omer",
+    "release_year": "2022",
+    "clean_title": "/film/saint-omer/",
+    "adult": false,
+    "id": 925943,
+    "imdb_id": "tt15376894"
+  },
+  {
+    "title": "Naked Acts",
+    "release_year": "1996",
+    "clean_title": "/film/naked-acts/",
+    "adult": false,
+    "id": 271680,
+    "imdb_id": "tt0119755"
+  },
+  {
+    "title": "Daughters of the Dust",
+    "release_year": "1991",
+    "clean_title": "/film/daughters-of-the-dust/",
+    "adult": false,
+    "id": 68427,
+    "imdb_id": "tt0104057"
+  },
+  {
     "title": "Eyimofe (This Is My Desire)",
     "release_year": "2020",
     "clean_title": "/film/eyimofe-this-is-my-desire/",
     "adult": false,
     "id": 665429,
     "imdb_id": "tt10365870"
-  },
-  {
-    "title": "Shame",
-    "release_year": "2011",
-    "clean_title": "/film/shame-2011/",
-    "adult": false,
-    "id": 76025,
-    "imdb_id": "tt1723811"
-  },
-  {
-    "title": "Southpaw",
-    "release_year": "2015",
-    "clean_title": "/film/southpaw-2015/",
-    "adult": false,
-    "id": 307081,
-    "imdb_id": "tt1798684"
   },
   {
     "title": "Mo' Better Blues",
@@ -784,12 +808,36 @@
     "imdb_id": "tt23561236"
   },
   {
+    "title": "White Chicks",
+    "release_year": "2004",
+    "clean_title": "/film/white-chicks/",
+    "adult": false,
+    "id": 12153,
+    "imdb_id": "tt0381707"
+  },
+  {
+    "title": "Shame",
+    "release_year": "2011",
+    "clean_title": "/film/shame-2011/",
+    "adult": false,
+    "id": 76025,
+    "imdb_id": "tt1723811"
+  },
+  {
     "title": "My Brother's Wedding",
     "release_year": "1983",
     "clean_title": "/film/my-brothers-wedding/",
     "adult": false,
     "id": 91735,
     "imdb_id": "tt0087763"
+  },
+  {
+    "title": "Magazine Dreams",
+    "release_year": "2023",
+    "clean_title": "/film/magazine-dreams/",
+    "adult": false,
+    "id": 784524,
+    "imdb_id": "tt13652142"
   },
   {
     "title": "Sorry to Bother You",
@@ -800,20 +848,12 @@
     "imdb_id": "tt5688932"
   },
   {
-    "title": "White Chicks",
-    "release_year": "2004",
-    "clean_title": "/film/white-chicks/",
+    "title": "Black Panther",
+    "release_year": "2018",
+    "clean_title": "/film/black-panther/",
     "adult": false,
-    "id": 12153,
-    "imdb_id": "tt0381707"
-  },
-  {
-    "title": "One False Move",
-    "release_year": "1991",
-    "clean_title": "/film/one-false-move/",
-    "adult": false,
-    "id": 21128,
-    "imdb_id": "tt0102592"
+    "id": 284054,
+    "imdb_id": "tt1825683"
   },
   {
     "title": "Watermelon Man",
@@ -832,44 +872,12 @@
     "imdb_id": "tt9620288"
   },
   {
-    "title": "Magazine Dreams",
-    "release_year": "2023",
-    "clean_title": "/film/magazine-dreams/",
+    "title": "Tales from the Hood",
+    "release_year": "1995",
+    "clean_title": "/film/tales-from-the-hood/",
     "adult": false,
-    "id": 784524,
-    "imdb_id": "tt13652142"
-  },
-  {
-    "title": "A Bruddah's Mind",
-    "release_year": "2020",
-    "clean_title": "/film/a-bruddahs-mind/",
-    "adult": false,
-    "id": 667241,
-    "imdb_id": "tt13229850"
-  },
-  {
-    "title": "Black Panther",
-    "release_year": "2018",
-    "clean_title": "/film/black-panther/",
-    "adult": false,
-    "id": 284054,
-    "imdb_id": "tt1825683"
-  },
-  {
-    "title": "Queen & Slim",
-    "release_year": "2019",
-    "clean_title": "/film/queen-slim/",
-    "adult": false,
-    "id": 536743,
-    "imdb_id": "tt8722346"
-  },
-  {
-    "title": "The Boy Who Harnessed the Wind",
-    "release_year": "2019",
-    "clean_title": "/film/the-boy-who-harnessed-the-wind/",
-    "adult": false,
-    "id": 491480,
-    "imdb_id": "tt7533152"
+    "id": 25066,
+    "imdb_id": "tt0114609"
   },
   {
     "title": "Snow on tha Bluff",
@@ -880,20 +888,44 @@
     "imdb_id": "tt1719634"
   },
   {
+    "title": "One False Move",
+    "release_year": "1991",
+    "clean_title": "/film/one-false-move/",
+    "adult": false,
+    "id": 21128,
+    "imdb_id": "tt0102592"
+  },
+  {
+    "title": "The Boy Who Harnessed the Wind",
+    "release_year": "2019",
+    "clean_title": "/film/the-boy-who-harnessed-the-wind/",
+    "adult": false,
+    "id": 491480,
+    "imdb_id": "tt7533152"
+  },
+  {
+    "title": "Queen & Slim",
+    "release_year": "2019",
+    "clean_title": "/film/queen-slim/",
+    "adult": false,
+    "id": 536743,
+    "imdb_id": "tt8722346"
+  },
+  {
+    "title": "A Bruddah's Mind",
+    "release_year": "2020",
+    "clean_title": "/film/a-bruddahs-mind/",
+    "adult": false,
+    "id": 667241,
+    "imdb_id": "tt13229850"
+  },
+  {
     "title": "Earth Mama",
     "release_year": "2023",
     "clean_title": "/film/earth-mama/",
     "adult": false,
     "id": 980537,
     "imdb_id": "tt18382328"
-  },
-  {
-    "title": "Tales from the Hood",
-    "release_year": "1995",
-    "clean_title": "/film/tales-from-the-hood/",
-    "adult": false,
-    "id": 25066,
-    "imdb_id": "tt0114609"
   },
   {
     "title": "Inside Man",
@@ -904,20 +936,20 @@
     "imdb_id": "tt0454848"
   },
   {
-    "title": "The Hate U Give",
-    "release_year": "2018",
-    "clean_title": "/film/the-hate-u-give/",
-    "adult": false,
-    "id": 470044,
-    "imdb_id": "tt5580266"
-  },
-  {
     "title": "Devil in a Blue Dress",
     "release_year": "1995",
     "clean_title": "/film/devil-in-a-blue-dress/",
     "adult": false,
     "id": 8512,
     "imdb_id": "tt0112857"
+  },
+  {
+    "title": "The Hate U Give",
+    "release_year": "2018",
+    "clean_title": "/film/the-hate-u-give/",
+    "adult": false,
+    "id": 470044,
+    "imdb_id": "tt5580266"
   },
   {
     "title": "They Cloned Tyrone",
@@ -928,12 +960,12 @@
     "imdb_id": "tt9873892"
   },
   {
-    "title": "Till",
-    "release_year": "2022",
-    "clean_title": "/film/till/",
+    "title": "Aya of Yop City",
+    "release_year": "2013",
+    "clean_title": "/film/aya-of-yop-city/",
     "adult": false,
-    "id": 854239,
-    "imdb_id": "tt4960748"
+    "id": 203715,
+    "imdb_id": "tt2077703"
   },
   {
     "title": "The Inevitable Defeat of Mister & Pete",
@@ -944,20 +976,20 @@
     "imdb_id": "tt2113075"
   },
   {
+    "title": "Till",
+    "release_year": "2022",
+    "clean_title": "/film/till/",
+    "adult": false,
+    "id": 854239,
+    "imdb_id": "tt4960748"
+  },
+  {
     "title": "The Woman King",
     "release_year": "2022",
     "clean_title": "/film/the-woman-king/",
     "adult": false,
     "id": 724495,
     "imdb_id": "tt8093700"
-  },
-  {
-    "title": "Aya of Yop City",
-    "release_year": "2013",
-    "clean_title": "/film/aya-of-yop-city/",
-    "adult": false,
-    "id": 203715,
-    "imdb_id": "tt2077703"
   },
   {
     "title": "Sankofa",
@@ -968,20 +1000,20 @@
     "imdb_id": "tt0108041"
   },
   {
-    "title": "Atlantics",
-    "release_year": "2019",
-    "clean_title": "/film/atlantics-2019/",
-    "adult": false,
-    "id": 496967,
-    "imdb_id": "tt10199586"
-  },
-  {
     "title": "Clockers",
     "release_year": "1995",
     "clean_title": "/film/clockers/",
     "adult": false,
     "id": 20649,
     "imdb_id": "tt0112688"
+  },
+  {
+    "title": "Atlantics",
+    "release_year": "2019",
+    "clean_title": "/film/atlantics-2019/",
+    "adult": false,
+    "id": 496967,
+    "imdb_id": "tt10199586"
   },
   {
     "title": "One Night in Miami...",
@@ -992,12 +1024,12 @@
     "imdb_id": "tt10612922"
   },
   {
-    "title": "Cooley High",
-    "release_year": "1975",
-    "clean_title": "/film/cooley-high/",
+    "title": "Rise of the Guardians",
+    "release_year": "2012",
+    "clean_title": "/film/rise-of-the-guardians/",
     "adult": false,
-    "id": 35711,
-    "imdb_id": "tt0072820"
+    "id": 81188,
+    "imdb_id": "tt1446192"
   },
   {
     "title": "Yeelen",
@@ -1008,12 +1040,12 @@
     "imdb_id": "tt0094349"
   },
   {
-    "title": "In the Heart of the World",
-    "release_year": "2019",
-    "clean_title": "/film/in-the-heart-of-the-world/",
+    "title": "The Five Heartbeats",
+    "release_year": "1991",
+    "clean_title": "/film/the-five-heartbeats/",
     "adult": false,
-    "id": 573661,
-    "imdb_id": "tt9646768"
+    "id": 29475,
+    "imdb_id": "tt0101891"
   },
   {
     "title": "Alma's Rainbow",
@@ -1024,20 +1056,12 @@
     "imdb_id": "tt0109085"
   },
   {
-    "title": "Lumumba",
-    "release_year": "2000",
-    "clean_title": "/film/lumumba/",
+    "title": "Cooley High",
+    "release_year": "1975",
+    "clean_title": "/film/cooley-high/",
     "adult": false,
-    "id": 55551,
-    "imdb_id": "tt0246765"
-  },
-  {
-    "title": "Jackie's Back!",
-    "release_year": "1999",
-    "clean_title": "/film/jackies-back/",
-    "adult": false,
-    "id": 41363,
-    "imdb_id": "tt0202409"
+    "id": 35711,
+    "imdb_id": "tt0072820"
   },
   {
     "title": "Young Soul Rebels",
@@ -1048,20 +1072,12 @@
     "imdb_id": "tt0103312"
   },
   {
-    "title": "Nope",
-    "release_year": "2022",
-    "clean_title": "/film/nope/",
+    "title": "In the Heart of the World",
+    "release_year": "2019",
+    "clean_title": "/film/in-the-heart-of-the-world/",
     "adult": false,
-    "id": 762504,
-    "imdb_id": "tt10954984"
-  },
-  {
-    "title": "Professor Marston and the Wonder Women",
-    "release_year": "2017",
-    "clean_title": "/film/professor-marston-and-the-wonder-women/",
-    "adult": false,
-    "id": 420622,
-    "imdb_id": "tt6133130"
+    "id": 573661,
+    "imdb_id": "tt9646768"
   },
   {
     "title": "Belly",
@@ -1080,22 +1096,6 @@
     "imdb_id": "tt0116404"
   },
   {
-    "title": "The Five Heartbeats",
-    "release_year": "1991",
-    "clean_title": "/film/the-five-heartbeats/",
-    "adult": false,
-    "id": 29475,
-    "imdb_id": "tt0101891"
-  },
-  {
-    "title": "Rise of the Guardians",
-    "release_year": "2012",
-    "clean_title": "/film/rise-of-the-guardians/",
-    "adult": false,
-    "id": 81188,
-    "imdb_id": "tt1446192"
-  },
-  {
     "title": "Hollywood Shuffle",
     "release_year": "1987",
     "clean_title": "/film/hollywood-shuffle/",
@@ -1104,12 +1104,20 @@
     "imdb_id": "tt0093200"
   },
   {
-    "title": "Love & Basketball",
-    "release_year": "2000",
-    "clean_title": "/film/love-basketball/",
+    "title": "Professor Marston and the Wonder Women",
+    "release_year": "2017",
+    "clean_title": "/film/professor-marston-and-the-wonder-women/",
     "adult": false,
-    "id": 14736,
-    "imdb_id": "tt0199725"
+    "id": 420622,
+    "imdb_id": "tt6133130"
+  },
+  {
+    "title": "Lumumba",
+    "release_year": "2000",
+    "clean_title": "/film/lumumba/",
+    "adult": false,
+    "id": 55551,
+    "imdb_id": "tt0246765"
   },
   {
     "title": "Trees of Peace",
@@ -1120,20 +1128,28 @@
     "imdb_id": "tt11316680"
   },
   {
+    "title": "Nope",
+    "release_year": "2022",
+    "clean_title": "/film/nope/",
+    "adult": false,
+    "id": 762504,
+    "imdb_id": "tt10954984"
+  },
+  {
+    "title": "Jackie's Back!",
+    "release_year": "1999",
+    "clean_title": "/film/jackies-back/",
+    "adult": false,
+    "id": 41363,
+    "imdb_id": "tt0202409"
+  },
+  {
     "title": "Top of the Heap",
     "release_year": "1972",
     "clean_title": "/film/top-of-the-heap/",
     "adult": false,
     "id": 96127,
     "imdb_id": "tt0180254"
-  },
-  {
-    "title": "The Day I Met You",
-    "release_year": "2023",
-    "clean_title": "/film/the-day-i-met-you/",
-    "adult": false,
-    "id": 1176508,
-    "imdb_id": "tt30005147"
   },
   {
     "title": "Fences",
@@ -1144,6 +1160,14 @@
     "imdb_id": "tt2671706"
   },
   {
+    "title": "Love & Basketball",
+    "release_year": "2000",
+    "clean_title": "/film/love-basketball/",
+    "adult": false,
+    "id": 14736,
+    "imdb_id": "tt0199725"
+  },
+  {
     "title": "The Great Debaters",
     "release_year": "2007",
     "clean_title": "/film/the-great-debaters/",
@@ -1152,12 +1176,12 @@
     "imdb_id": "tt0427309"
   },
   {
-    "title": "Long Way Home",
-    "release_year": "2018",
-    "clean_title": "/film/long-way-home/",
+    "title": "The Day I Met You",
+    "release_year": "2023",
+    "clean_title": "/film/the-day-i-met-you/",
     "adult": false,
-    "id": 535348,
-    "imdb_id": "tt8731138"
+    "id": 1176508,
+    "imdb_id": "tt30005147"
   },
   {
     "title": "Destiny",
@@ -1168,20 +1192,12 @@
     "imdb_id": "tt0118917"
   },
   {
-    "title": "He Got Game",
-    "release_year": "1998",
-    "clean_title": "/film/he-got-game/",
+    "title": "Dao",
+    "release_year": "2026",
+    "clean_title": "/film/dao-2026/",
     "adult": false,
-    "id": 9469,
-    "imdb_id": "tt0124718"
-  },
-  {
-    "title": "Rosewood",
-    "release_year": "1997",
-    "clean_title": "/film/rosewood/",
-    "adult": false,
-    "id": 25624,
-    "imdb_id": "tt0120036"
+    "id": 1135582,
+    "imdb_id": "tt32358921"
   },
   {
     "title": "Novitiate",
@@ -1192,6 +1208,14 @@
     "imdb_id": "tt4513316"
   },
   {
+    "title": "Rosewood",
+    "release_year": "1997",
+    "clean_title": "/film/rosewood/",
+    "adult": false,
+    "id": 25624,
+    "imdb_id": "tt0120036"
+  },
+  {
     "title": "Ganja & Hess",
     "release_year": "1973",
     "clean_title": "/film/ganja-hess/",
@@ -1200,12 +1224,20 @@
     "imdb_id": "tt0068619"
   },
   {
-    "title": "Dao",
-    "release_year": "2026",
-    "clean_title": "/film/dao-2026/",
+    "title": "He Got Game",
+    "release_year": "1998",
+    "clean_title": "/film/he-got-game/",
     "adult": false,
-    "id": 1135582,
-    "imdb_id": "tt32358921"
+    "id": 9469,
+    "imdb_id": "tt0124718"
+  },
+  {
+    "title": "Long Way Home",
+    "release_year": "2018",
+    "clean_title": "/film/long-way-home/",
+    "adult": false,
+    "id": 535348,
+    "imdb_id": "tt8731138"
   },
   {
     "title": "Ceddo",
@@ -1216,6 +1248,14 @@
     "imdb_id": "tt0077309"
   },
   {
+    "title": "Congo Boy",
+    "release_year": "2026",
+    "clean_title": "/film/congo-boy/",
+    "adult": false,
+    "id": 1666683,
+    "imdb_id": "tt41592086"
+  },
+  {
     "title": "The Learning Tree",
     "release_year": "1969",
     "clean_title": "/film/the-learning-tree/",
@@ -1224,12 +1264,12 @@
     "imdb_id": "tt0064579"
   },
   {
-    "title": "Us",
-    "release_year": "2019",
-    "clean_title": "/film/us-2019/",
+    "title": "A Dry White Season",
+    "release_year": "1989",
+    "clean_title": "/film/a-dry-white-season/",
     "adult": false,
-    "id": 458723,
-    "imdb_id": "tt6857112"
+    "id": 32075,
+    "imdb_id": "tt0097243"
   },
   {
     "title": "She's Gotta Have It",
@@ -1238,6 +1278,14 @@
     "adult": false,
     "id": 27995,
     "imdb_id": "tt0091939"
+  },
+  {
+    "title": "Us",
+    "release_year": "2019",
+    "clean_title": "/film/us-2019/",
+    "adult": false,
+    "id": 458723,
+    "imdb_id": "tt6857112"
   },
   {
     "title": "Buck and the Preacher",
@@ -1256,14 +1304,6 @@
     "imdb_id": "tt0318346"
   },
   {
-    "title": "Is God Is",
-    "release_year": "2026",
-    "clean_title": "/film/is-god-is/",
-    "adult": false,
-    "id": 1380316,
-    "imdb_id": "tt34379307"
-  },
-  {
     "title": "Residue",
     "release_year": "2020",
     "clean_title": "/film/residue-2020/",
@@ -1272,28 +1312,20 @@
     "imdb_id": "tt11568878"
   },
   {
-    "title": "A Dry White Season",
-    "release_year": "1989",
-    "clean_title": "/film/a-dry-white-season/",
-    "adult": false,
-    "id": 32075,
-    "imdb_id": "tt0097243"
-  },
-  {
-    "title": "Michael",
+    "title": "Animol",
     "release_year": "2026",
-    "clean_title": "/film/michael-2026/",
+    "clean_title": "/film/animol/",
     "adult": false,
-    "id": 936075,
-    "imdb_id": "tt11378946"
+    "id": 1425784,
+    "imdb_id": "tt33995791"
   },
   {
-    "title": "The Negotiator",
-    "release_year": "1998",
-    "clean_title": "/film/the-negotiator/",
+    "title": "Is God Is",
+    "release_year": "2026",
+    "clean_title": "/film/is-god-is/",
     "adult": false,
-    "id": 9631,
-    "imdb_id": "tt0120768"
+    "id": 1380316,
+    "imdb_id": "tt34379307"
   },
   {
     "title": "Antwone Fisher",
@@ -1304,20 +1336,28 @@
     "imdb_id": "tt0168786"
   },
   {
-    "title": "I Like It Like That",
-    "release_year": "1994",
-    "clean_title": "/film/i-like-it-like-that/",
+    "title": "The Negotiator",
+    "release_year": "1998",
+    "clean_title": "/film/the-negotiator/",
     "adult": false,
-    "id": 48992,
-    "imdb_id": "tt0110091"
+    "id": 9631,
+    "imdb_id": "tt0120768"
   },
   {
-    "title": "The Wood",
-    "release_year": "1999",
-    "clean_title": "/film/the-wood/",
+    "title": "Marie Madeleine",
+    "release_year": "2026",
+    "clean_title": "/film/marie-madeleine/",
     "adult": false,
-    "id": 16158,
-    "imdb_id": "tt0161100"
+    "id": 1660660,
+    "imdb_id": "tt42007280"
+  },
+  {
+    "title": "Friday",
+    "release_year": "1995",
+    "clean_title": "/film/friday/",
+    "adult": false,
+    "id": 10634,
+    "imdb_id": "tt0113118"
   },
   {
     "title": "Juice",
@@ -1336,20 +1376,12 @@
     "imdb_id": "tt1639901"
   },
   {
-    "title": "Friday",
-    "release_year": "1995",
-    "clean_title": "/film/friday/",
+    "title": "The Wood",
+    "release_year": "1999",
+    "clean_title": "/film/the-wood/",
     "adult": false,
-    "id": 10634,
-    "imdb_id": "tt0113118"
-  },
-  {
-    "title": "Farewell Amor",
-    "release_year": "2020",
-    "clean_title": "/film/farewell-amor/",
-    "adult": false,
-    "id": 653665,
-    "imdb_id": "tt11380884"
+    "id": 16158,
+    "imdb_id": "tt0161100"
   },
   {
     "title": "Living",
@@ -1358,6 +1390,38 @@
     "adult": false,
     "id": 760099,
     "imdb_id": "tt9051908"
+  },
+  {
+    "title": "Dead Presidents",
+    "release_year": "1995",
+    "clean_title": "/film/dead-presidents/",
+    "adult": false,
+    "id": 11443,
+    "imdb_id": "tt0112819"
+  },
+  {
+    "title": "Michael",
+    "release_year": "2026",
+    "clean_title": "/film/michael-2026/",
+    "adult": false,
+    "id": 936075,
+    "imdb_id": "tt11378946"
+  },
+  {
+    "title": "I Like It Like That",
+    "release_year": "1994",
+    "clean_title": "/film/i-like-it-like-that/",
+    "adult": false,
+    "id": 48992,
+    "imdb_id": "tt0110091"
+  },
+  {
+    "title": "Farewell Amor",
+    "release_year": "2020",
+    "clean_title": "/film/farewell-amor/",
+    "adult": false,
+    "id": 653665,
+    "imdb_id": "tt11380884"
   },
   {
     "title": "Lingui, the Sacred Bonds",
@@ -1376,30 +1440,6 @@
     "imdb_id": "tt8286894"
   },
   {
-    "title": "Brother",
-    "release_year": "2022",
-    "clean_title": "/film/brother-2022/",
-    "adult": false,
-    "id": 996569,
-    "imdb_id": "tt15474896"
-  },
-  {
-    "title": "Dead Presidents",
-    "release_year": "1995",
-    "clean_title": "/film/dead-presidents/",
-    "adult": false,
-    "id": 11443,
-    "imdb_id": "tt0112819"
-  },
-  {
-    "title": "Just Another Girl on the I.R.T.",
-    "release_year": "1992",
-    "clean_title": "/film/just-another-girl-on-the-irt/",
-    "adult": false,
-    "id": 124088,
-    "imdb_id": "tt0104575"
-  },
-  {
     "title": "Welcome II the Terrordome",
     "release_year": "1995",
     "clean_title": "/film/welcome-ii-the-terrordome/",
@@ -1416,12 +1456,36 @@
     "imdb_id": "tt0416212"
   },
   {
+    "title": "Brother",
+    "release_year": "2022",
+    "clean_title": "/film/brother-2022/",
+    "adult": false,
+    "id": 996569,
+    "imdb_id": "tt15474896"
+  },
+  {
+    "title": "Just Another Girl on the I.R.T.",
+    "release_year": "1992",
+    "clean_title": "/film/just-another-girl-on-the-irt/",
+    "adult": false,
+    "id": 124088,
+    "imdb_id": "tt0104575"
+  },
+  {
     "title": "Creed II",
     "release_year": "2018",
     "clean_title": "/film/creed-ii/",
     "adult": false,
     "id": 480530,
     "imdb_id": "tt6343314"
+  },
+  {
+    "title": "The Color Purple",
+    "release_year": "2023",
+    "clean_title": "/film/the-color-purple-2023/",
+    "adult": false,
+    "id": 558915,
+    "imdb_id": "tt1200263"
   },
   {
     "title": "Test Pattern",
@@ -1440,12 +1504,20 @@
     "imdb_id": "tt1825157"
   },
   {
-    "title": "The Color Purple",
-    "release_year": "2023",
-    "clean_title": "/film/the-color-purple-2023/",
+    "title": "Suncoast",
+    "release_year": "2024",
+    "clean_title": "/film/suncoast/",
     "adult": false,
-    "id": 558915,
-    "imdb_id": "tt1200263"
+    "id": 1014209,
+    "imdb_id": "tt13650742"
+  },
+  {
+    "title": "Clarissa",
+    "release_year": "2026",
+    "clean_title": "/film/clarissa-2026/",
+    "adult": false,
+    "id": 1630464,
+    "imdb_id": "tt33335610"
   },
   {
     "title": "The Village Next to Paradise",
@@ -1456,20 +1528,12 @@
     "imdb_id": "tt32046117"
   },
   {
-    "title": "Bruiser",
-    "release_year": "2022",
-    "clean_title": "/film/bruiser-2022/",
+    "title": "On Behalf of My Son",
+    "release_year": "2026",
+    "clean_title": "/film/on-behalf-of-my-son/",
     "adult": false,
-    "id": 1014566,
-    "imdb_id": "tt21833464"
-  },
-  {
-    "title": "Suncoast",
-    "release_year": "2024",
-    "clean_title": "/film/suncoast/",
-    "adult": false,
-    "id": 1014209,
-    "imdb_id": "tt13650742"
+    "id": 1307474,
+    "imdb_id": "tt33402927"
   },
   {
     "title": "Summer of Sam",
@@ -1478,6 +1542,22 @@
     "adult": false,
     "id": 10279,
     "imdb_id": "tt0162677"
+  },
+  {
+    "title": "Men of Honor",
+    "release_year": "2000",
+    "clean_title": "/film/men-of-honor/",
+    "adult": false,
+    "id": 11978,
+    "imdb_id": "tt0203019"
+  },
+  {
+    "title": "You Will Die at Twenty",
+    "release_year": "2019",
+    "clean_title": "/film/you-will-die-at-twenty/",
+    "adult": false,
+    "id": 617710,
+    "imdb_id": "tt9686154"
   },
   {
     "title": "Moffie",
@@ -1496,12 +1576,12 @@
     "imdb_id": "tt0367790"
   },
   {
-    "title": "You Will Die at Twenty",
-    "release_year": "2019",
-    "clean_title": "/film/you-will-die-at-twenty/",
+    "title": "Bruiser",
+    "release_year": "2022",
+    "clean_title": "/film/bruiser-2022/",
     "adult": false,
-    "id": 617710,
-    "imdb_id": "tt9686154"
+    "id": 1014566,
+    "imdb_id": "tt21833464"
   },
   {
     "title": "Miss Juneteenth",
@@ -1520,12 +1600,28 @@
     "imdb_id": "tt4218572"
   },
   {
-    "title": "Men of Honor",
-    "release_year": "2000",
-    "clean_title": "/film/men-of-honor/",
+    "title": "Roll Bounce",
+    "release_year": "2005",
+    "clean_title": "/film/roll-bounce/",
     "adult": false,
-    "id": 11978,
-    "imdb_id": "tt0203019"
+    "id": 14544,
+    "imdb_id": "tt0403455"
+  },
+  {
+    "title": "Our Father, the Devil",
+    "release_year": "2021",
+    "clean_title": "/film/our-father-the-devil/",
+    "adult": false,
+    "id": 854547,
+    "imdb_id": "tt13892558"
+  },
+  {
+    "title": "Mami Wata",
+    "release_year": "2023",
+    "clean_title": "/film/mami-wata-2023/",
+    "adult": false,
+    "id": 1013865,
+    "imdb_id": "tt6315898"
   },
   {
     "title": "Pretty Red Dress",
@@ -1544,14 +1640,6 @@
     "imdb_id": "tt11873472"
   },
   {
-    "title": "Mami Wata",
-    "release_year": "2023",
-    "clean_title": "/film/mami-wata-2023/",
-    "adult": false,
-    "id": 1013865,
-    "imdb_id": "tt6315898"
-  },
-  {
     "title": "Fear of a Black Hat",
     "release_year": "1993",
     "clean_title": "/film/fear-of-a-black-hat/",
@@ -1560,20 +1648,12 @@
     "imdb_id": "tt0106880"
   },
   {
-    "title": "Our Father, the Devil",
-    "release_year": "2021",
-    "clean_title": "/film/our-father-the-devil/",
+    "title": "ATL",
+    "release_year": "2006",
+    "clean_title": "/film/atl/",
     "adult": false,
-    "id": 854547,
-    "imdb_id": "tt13892558"
-  },
-  {
-    "title": "Roll Bounce",
-    "release_year": "2005",
-    "clean_title": "/film/roll-bounce/",
-    "adult": false,
-    "id": 14544,
-    "imdb_id": "tt0403455"
+    "id": 13960,
+    "imdb_id": "tt0466856"
   },
   {
     "title": "Origin",
@@ -1592,22 +1672,6 @@
     "imdb_id": "tt7802246"
   },
   {
-    "title": "ATL",
-    "release_year": "2006",
-    "clean_title": "/film/atl/",
-    "adult": false,
-    "id": 13960,
-    "imdb_id": "tt0466856"
-  },
-  {
-    "title": "The Harder They Fall",
-    "release_year": "2021",
-    "clean_title": "/film/the-harder-they-fall-2021/",
-    "adult": false,
-    "id": 618162,
-    "imdb_id": "tt10696784"
-  },
-  {
     "title": "Freda",
     "release_year": "2021",
     "clean_title": "/film/freda/",
@@ -1616,12 +1680,12 @@
     "imdb_id": "tt14775496"
   },
   {
-    "title": "Belle",
-    "release_year": "2013",
-    "clean_title": "/film/belle-2013/",
+    "title": "Mussum, o Filmis",
+    "release_year": "2023",
+    "clean_title": "/film/mussum-o-filmis/",
     "adult": false,
-    "id": 205601,
-    "imdb_id": "tt2404181"
+    "id": 937949,
+    "imdb_id": "tt18560202"
   },
   {
     "title": "B.A.P.S",
@@ -1632,6 +1696,30 @@
     "imdb_id": "tt0118663"
   },
   {
+    "title": "The Harder They Fall",
+    "release_year": "2021",
+    "clean_title": "/film/the-harder-they-fall-2021/",
+    "adult": false,
+    "id": 618162,
+    "imdb_id": "tt10696784"
+  },
+  {
+    "title": "Belle",
+    "release_year": "2013",
+    "clean_title": "/film/belle-2013/",
+    "adult": false,
+    "id": 205601,
+    "imdb_id": "tt2404181"
+  },
+  {
+    "title": "Dreamers",
+    "release_year": "2025",
+    "clean_title": "/film/dreamers-2025/",
+    "adult": false,
+    "id": 1417598,
+    "imdb_id": "tt32240190"
+  },
+  {
     "title": "Xala",
     "release_year": "1975",
     "clean_title": "/film/xala/",
@@ -1640,12 +1728,12 @@
     "imdb_id": "tt0073915"
   },
   {
-    "title": "Da 5 Bloods",
-    "release_year": "2020",
-    "clean_title": "/film/da-5-bloods/",
+    "title": "White House",
+    "release_year": "2024",
+    "clean_title": "/film/white-house-2024/",
     "adult": false,
-    "id": 581859,
-    "imdb_id": "tt9777644"
+    "id": 1256620,
+    "imdb_id": "tt27911484"
   },
   {
     "title": "Ma Rainey's Black Bottom",
@@ -1656,28 +1744,12 @@
     "imdb_id": "tt10514222"
   },
   {
-    "title": "Jungle Fever",
-    "release_year": "1991",
-    "clean_title": "/film/jungle-fever/",
+    "title": "Da 5 Bloods",
+    "release_year": "2020",
+    "clean_title": "/film/da-5-bloods/",
     "adult": false,
-    "id": 1713,
-    "imdb_id": "tt0102175"
-  },
-  {
-    "title": "Dope",
-    "release_year": "2015",
-    "clean_title": "/film/dope-2015/",
-    "adult": false,
-    "id": 308639,
-    "imdb_id": "tt3850214"
-  },
-  {
-    "title": "Tendaberry",
-    "release_year": "2024",
-    "clean_title": "/film/tendaberry/",
-    "adult": false,
-    "id": 1214504,
-    "imdb_id": "tt30320639"
+    "id": 581859,
+    "imdb_id": "tt9777644"
   },
   {
     "title": "Holiday Heart",
@@ -1688,20 +1760,20 @@
     "imdb_id": "tt0250425"
   },
   {
-    "title": "Petey Wheatstraw",
-    "release_year": "1977",
-    "clean_title": "/film/petey-wheatstraw/",
+    "title": "Jungle Fever",
+    "release_year": "1991",
+    "clean_title": "/film/jungle-fever/",
     "adult": false,
-    "id": 34792,
-    "imdb_id": "tt0078078"
+    "id": 1713,
+    "imdb_id": "tt0102175"
   },
   {
-    "title": "Talk to Me",
-    "release_year": "2007",
-    "clean_title": "/film/talk-to-me/",
+    "title": "Tendaberry",
+    "release_year": "2024",
+    "clean_title": "/film/tendaberry/",
     "adult": false,
-    "id": 6535,
-    "imdb_id": "tt0796368"
+    "id": 1214504,
+    "imdb_id": "tt30320639"
   },
   {
     "title": "One True Thing",
@@ -1712,28 +1784,36 @@
     "imdb_id": "tt0120776"
   },
   {
-    "title": "Clemency",
-    "release_year": "2019",
-    "clean_title": "/film/clemency/",
+    "title": "Dope",
+    "release_year": "2015",
+    "clean_title": "/film/dope-2015/",
     "adult": false,
-    "id": 565307,
-    "imdb_id": "tt5577494"
+    "id": 308639,
+    "imdb_id": "tt3850214"
   },
   {
-    "title": "The Burial of Kojo",
-    "release_year": "2018",
-    "clean_title": "/film/the-burial-of-kojo/",
+    "title": "Talk to Me",
+    "release_year": "2007",
+    "clean_title": "/film/talk-to-me/",
     "adult": false,
-    "id": 555605,
-    "imdb_id": "tt7497366"
+    "id": 6535,
+    "imdb_id": "tt0796368"
   },
   {
-    "title": "Girl 6",
-    "release_year": "1996",
-    "clean_title": "/film/girl-6/",
+    "title": "Petey Wheatstraw",
+    "release_year": "1977",
+    "clean_title": "/film/petey-wheatstraw/",
     "adult": false,
-    "id": 61752,
-    "imdb_id": "tt0116414"
+    "id": 34792,
+    "imdb_id": "tt0078078"
+  },
+  {
+    "title": "Rags",
+    "release_year": "2012",
+    "clean_title": "/film/rags/",
+    "adult": false,
+    "id": 110490,
+    "imdb_id": "tt1910605"
   },
   {
     "title": "The Equalizer",
@@ -1744,6 +1824,22 @@
     "imdb_id": "tt0455944"
   },
   {
+    "title": "Girl 6",
+    "release_year": "1996",
+    "clean_title": "/film/girl-6/",
+    "adult": false,
+    "id": 61752,
+    "imdb_id": "tt0116414"
+  },
+  {
+    "title": "Clemency",
+    "release_year": "2019",
+    "clean_title": "/film/clemency/",
+    "adult": false,
+    "id": 565307,
+    "imdb_id": "tt5577494"
+  },
+  {
     "title": "Swing Kids",
     "release_year": "1993",
     "clean_title": "/film/swing-kids/",
@@ -1752,12 +1848,12 @@
     "imdb_id": "tt0108265"
   },
   {
-    "title": "Middle of Nowhere",
-    "release_year": "2012",
-    "clean_title": "/film/middle-of-nowhere-2012/",
+    "title": "The Burial of Kojo",
+    "release_year": "2018",
+    "clean_title": "/film/the-burial-of-kojo/",
     "adult": false,
-    "id": 83588,
-    "imdb_id": "tt1211890"
+    "id": 555605,
+    "imdb_id": "tt7497366"
   },
   {
     "title": "The Bloodiest",
@@ -1776,12 +1872,20 @@
     "imdb_id": "tt5439812"
   },
   {
-    "title": "Rags",
-    "release_year": "2012",
-    "clean_title": "/film/rags/",
+    "title": "Marshall",
+    "release_year": "2017",
+    "clean_title": "/film/marshall/",
     "adult": false,
-    "id": 110490,
-    "imdb_id": "tt1910605"
+    "id": 392982,
+    "imdb_id": "tt5301662"
+  },
+  {
+    "title": "Middle of Nowhere",
+    "release_year": "2012",
+    "clean_title": "/film/middle-of-nowhere-2012/",
+    "adult": false,
+    "id": 83588,
+    "imdb_id": "tt1211890"
   },
   {
     "title": "Night of the Kings",
@@ -1792,12 +1896,12 @@
     "imdb_id": "tt8132778"
   },
   {
-    "title": "Marshall",
-    "release_year": "2017",
-    "clean_title": "/film/marshall/",
+    "title": "Shaft",
+    "release_year": "1971",
+    "clean_title": "/film/shaft/",
     "adult": false,
-    "id": 392982,
-    "imdb_id": "tt5301662"
+    "id": 482,
+    "imdb_id": "tt0067741"
   },
   {
     "title": "An Oversimplification of Her Beauty",
@@ -1808,28 +1912,12 @@
     "imdb_id": "tt2073520"
   },
   {
-    "title": "Shaft",
-    "release_year": "1971",
-    "clean_title": "/film/shaft/",
-    "adult": false,
-    "id": 482,
-    "imdb_id": "tt0067741"
-  },
-  {
     "title": "Trouble Man",
     "release_year": "1972",
     "clean_title": "/film/trouble-man/",
     "adult": false,
     "id": 21949,
     "imdb_id": "tt0069414"
-  },
-  {
-    "title": "Dear White People",
-    "release_year": "2014",
-    "clean_title": "/film/dear-white-people/",
-    "adult": false,
-    "id": 114750,
-    "imdb_id": "tt2235108"
   },
   {
     "title": "Imperial Dreams",
@@ -1840,12 +1928,20 @@
     "imdb_id": "tt3331028"
   },
   {
-    "title": "The Glass Shield",
-    "release_year": "1994",
-    "clean_title": "/film/the-glass-shield/",
+    "title": "The Butler",
+    "release_year": "2013",
+    "clean_title": "/film/the-butler/",
     "adult": false,
-    "id": 72031,
-    "imdb_id": "tt0109906"
+    "id": 132363,
+    "imdb_id": "tt1327773"
+  },
+  {
+    "title": "Dear White People",
+    "release_year": "2014",
+    "clean_title": "/film/dear-white-people/",
+    "adult": false,
+    "id": 114750,
+    "imdb_id": "tt2235108"
   },
   {
     "title": "Gridlock'd",
@@ -1856,12 +1952,12 @@
     "imdb_id": "tt0119225"
   },
   {
-    "title": "The Butler",
-    "release_year": "2013",
-    "clean_title": "/film/the-butler/",
+    "title": "The Glass Shield",
+    "release_year": "1994",
+    "clean_title": "/film/the-glass-shield/",
     "adult": false,
-    "id": 132363,
-    "imdb_id": "tt1327773"
+    "id": 72031,
+    "imdb_id": "tt0109906"
   },
   {
     "title": "Omen",
@@ -1872,36 +1968,20 @@
     "imdb_id": "tt21086802"
   },
   {
-    "title": "The Last Dragon",
-    "release_year": "1985",
-    "clean_title": "/film/the-last-dragon/",
-    "adult": false,
-    "id": 13938,
-    "imdb_id": "tt0089461"
-  },
-  {
-    "title": "Bessie",
-    "release_year": "2015",
-    "clean_title": "/film/bessie/",
-    "adult": false,
-    "id": 330544,
-    "imdb_id": "tt3704352"
-  },
-  {
-    "title": "Creed III",
-    "release_year": "2023",
-    "clean_title": "/film/creed-iii/",
-    "adult": false,
-    "id": 677179,
-    "imdb_id": "tt11145118"
-  },
-  {
     "title": "Harriet",
     "release_year": "2019",
     "clean_title": "/film/harriet/",
     "adult": false,
     "id": 506528,
     "imdb_id": "tt4648786"
+  },
+  {
+    "title": "The Last Dragon",
+    "release_year": "1985",
+    "clean_title": "/film/the-last-dragon/",
+    "adult": false,
+    "id": 13938,
+    "imdb_id": "tt0089461"
   },
   {
     "title": "Ruby Bridges",
@@ -1912,91 +1992,11 @@
     "imdb_id": "tt0138068"
   },
   {
-    "title": "Tales from the Crypt: Demon Knight",
-    "release_year": "1995",
-    "clean_title": "/film/tales-from-the-crypt-demon-knight/",
+    "title": "Our Secret",
+    "release_year": "2026",
+    "clean_title": "/film/our-secret-2026/",
     "adult": false,
-    "id": 9059,
-    "imdb_id": "tt0114608"
-  },
-  {
-    "title": "Within Our Gates",
-    "release_year": "1920",
-    "clean_title": "/film/within-our-gates/",
-    "adult": false,
-    "id": 77621,
-    "imdb_id": "tt0011870"
-  },
-  {
-    "title": "Soul Food",
-    "release_year": "1997",
-    "clean_title": "/film/soul-food/",
-    "adult": false,
-    "id": 29461,
-    "imdb_id": "tt0120169"
-  },
-  {
-    "title": "Law Abiding Citizen",
-    "release_year": "2009",
-    "clean_title": "/film/law-abiding-citizen/",
-    "adult": false,
-    "id": 22803,
-    "imdb_id": "tt1197624"
-  },
-  {
-    "title": "Cotton Comes to Harlem",
-    "release_year": "1970",
-    "clean_title": "/film/cotton-comes-to-harlem/",
-    "adult": false,
-    "id": 59917,
-    "imdb_id": "tt0065579"
-  },
-  {
-    "title": "Félicité",
-    "release_year": "2017",
-    "clean_title": "/film/felicite-2017/",
-    "adult": false,
-    "id": 436340,
-    "imdb_id": "tt5980798"
-  },
-  {
-    "title": "Saloum",
-    "release_year": "2021",
-    "clean_title": "/film/saloum/",
-    "adult": false,
-    "id": 858096,
-    "imdb_id": "tt10756184"
-  },
-  {
-    "title": "Sylvie's Love",
-    "release_year": "2020",
-    "clean_title": "/film/sylvies-love/",
-    "adult": false,
-    "id": 584288,
-    "imdb_id": "tt9827834"
-  },
-  {
-    "title": "Brown Sugar",
-    "release_year": "2002",
-    "clean_title": "/film/brown-sugar/",
-    "adult": false,
-    "id": 37964,
-    "imdb_id": "tt0297037"
-  },
-  {
-    "title": "The Burial",
-    "release_year": "2023",
-    "clean_title": "/film/the-burial/",
-    "adult": false,
-    "id": 763165,
-    "imdb_id": "tt5648882"
-  },
-  {
-    "title": "One of Them Days",
-    "release_year": "2025",
-    "clean_title": "/film/one-of-them-days/",
-    "adult": false,
-    "id": 1280672,
-    "imdb_id": "tt32221196"
+    "id": 1399253,
+    "imdb_id": "tt39382724"
   }
 ]

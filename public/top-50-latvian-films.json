@@ -136,6 +136,14 @@
     "imdb_id": "tt2516280"
   },
   {
+    "title": "A Postcard from Rome",
+    "release_year": "2024",
+    "clean_title": "/film/a-postcard-from-rome/",
+    "adult": false,
+    "id": 1070500,
+    "imdb_id": "tt30788360"
+  },
+  {
     "title": "Kolka Cool",
     "release_year": "2011",
     "clean_title": "/film/kolka-cool/",
@@ -144,12 +152,12 @@
     "imdb_id": "tt1674274"
   },
   {
-    "title": "A Postcard from Rome",
-    "release_year": "2024",
-    "clean_title": "/film/a-postcard-from-rome/",
+    "title": "Waterbomb for the Fat Tomcat",
+    "release_year": "2004",
+    "clean_title": "/film/waterbomb-for-the-fat-tomcat/",
     "adult": false,
-    "id": 1070500,
-    "imdb_id": "tt30788360"
+    "id": 224669,
+    "imdb_id": "tt0439862"
   },
   {
     "title": "Spider",
@@ -160,14 +168,6 @@
     "imdb_id": "tt0193660"
   },
   {
-    "title": "Devil's Servants",
-    "release_year": "1970",
-    "clean_title": "/film/devils-servants/",
-    "adult": false,
-    "id": 96353,
-    "imdb_id": "tt0314684"
-  },
-  {
     "title": "Gift for a Single Woman",
     "release_year": "1973",
     "clean_title": "/film/gift-for-a-single-woman/",
@@ -176,12 +176,12 @@
     "imdb_id": "tt1283895"
   },
   {
-    "title": "Waterbomb for the Fat Tomcat",
-    "release_year": "2004",
-    "clean_title": "/film/waterbomb-for-the-fat-tomcat/",
+    "title": "Devil's Servants",
+    "release_year": "1970",
+    "clean_title": "/film/devils-servants/",
     "adult": false,
-    "id": 224669,
-    "imdb_id": "tt0439862"
+    "id": 96353,
+    "imdb_id": "tt0314684"
   },
   {
     "title": "Flesh, Blood, Even a Heart",
@@ -200,6 +200,14 @@
     "imdb_id": "tt12354896"
   },
   {
+    "title": "Ulya",
+    "release_year": "2026",
+    "clean_title": "/film/ulya/",
+    "adult": false,
+    "id": 1490241,
+    "imdb_id": "tt26751523"
+  },
+  {
     "title": "Fallen",
     "release_year": "2005",
     "clean_title": "/film/fallen/",
@@ -214,14 +222,6 @@
     "adult": false,
     "id": 206930,
     "imdb_id": "tt0103971"
-  },
-  {
-    "title": "Ulya",
-    "release_year": "2026",
-    "clean_title": "/film/ulya/",
-    "adult": false,
-    "id": 1490241,
-    "imdb_id": "tt26751523"
   },
   {
     "title": "Apple in the River",
@@ -320,6 +320,14 @@
     "imdb_id": "tt30308333"
   },
   {
+    "title": "Kingpins",
+    "release_year": "2026",
+    "clean_title": "/film/kingpins-2026/",
+    "adult": false,
+    "id": 1702931,
+    "imdb_id": "tt38770018"
+  },
+  {
     "title": "The Swamp Wader",
     "release_year": "1966",
     "clean_title": "/film/the-swamp-wader/",
@@ -390,13 +398,5 @@
     "adult": false,
     "id": 658895,
     "imdb_id": "tt11493046"
-  },
-  {
-    "title": "Paradise 89",
-    "release_year": "2018",
-    "clean_title": "/film/paradise-89/",
-    "adult": false,
-    "id": 506792,
-    "imdb_id": "tt5924852"
   }
 ]

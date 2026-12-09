@@ -96,20 +96,20 @@
     "imdb_id": "tt0109830"
   },
   {
-    "title": "Fight Club",
-    "release_year": "1999",
-    "clean_title": "/film/fight-club/",
-    "adult": false,
-    "id": 550,
-    "imdb_id": "tt0137523"
-  },
-  {
     "title": "Inception",
     "release_year": "2010",
     "clean_title": "/film/inception/",
     "adult": false,
     "id": 27205,
     "imdb_id": "tt1375666"
+  },
+  {
+    "title": "Fight Club",
+    "release_year": "1999",
+    "clean_title": "/film/fight-club/",
+    "adult": false,
+    "id": 550,
+    "imdb_id": "tt0137523"
   },
   {
     "title": "The Empire Strikes Back",
@@ -240,20 +240,20 @@
     "imdb_id": "tt0076759"
   },
   {
-    "title": "Spirited Away",
-    "release_year": "2001",
-    "clean_title": "/film/spirited-away/",
-    "adult": false,
-    "id": 129,
-    "imdb_id": "tt0245429"
-  },
-  {
     "title": "Gladiator",
     "release_year": "2000",
     "clean_title": "/film/gladiator-2000/",
     "adult": false,
     "id": 98,
     "imdb_id": "tt0172495"
+  },
+  {
+    "title": "Spirited Away",
+    "release_year": "2001",
+    "clean_title": "/film/spirited-away/",
+    "adult": false,
+    "id": 129,
+    "imdb_id": "tt0245429"
   },
   {
     "title": "The Pianist",
@@ -440,14 +440,6 @@
     "imdb_id": "tt0910970"
   },
   {
-    "title": "City Lights",
-    "release_year": "1931",
-    "clean_title": "/film/city-lights/",
-    "adult": false,
-    "id": 901,
-    "imdb_id": "tt0021749"
-  },
-  {
     "title": "Apocalypse Now",
     "release_year": "1979",
     "clean_title": "/film/apocalypse-now/",
@@ -456,12 +448,12 @@
     "imdb_id": "tt0078788"
   },
   {
-    "title": "Memento",
-    "release_year": "2000",
-    "clean_title": "/film/memento/",
+    "title": "City Lights",
+    "release_year": "1931",
+    "clean_title": "/film/city-lights/",
     "adult": false,
-    "id": 77,
-    "imdb_id": "tt0209144"
+    "id": 901,
+    "imdb_id": "tt0021749"
   },
   {
     "title": "Avengers: Infinity War",
@@ -470,6 +462,14 @@
     "adult": false,
     "id": 299536,
     "imdb_id": "tt4154756"
+  },
+  {
+    "title": "Memento",
+    "release_year": "2000",
+    "clean_title": "/film/memento/",
+    "adult": false,
+    "id": 77,
+    "imdb_id": "tt0209144"
   },
   {
     "title": "Dune: Part Two",
@@ -486,14 +486,6 @@
     "adult": false,
     "id": 85,
     "imdb_id": "tt0082971"
-  },
-  {
-    "title": "The Odyssey",
-    "release_year": "2026",
-    "clean_title": "/film/the-odyssey-2026/",
-    "adult": false,
-    "id": 1368337,
-    "imdb_id": "tt33764258"
   },
   {
     "title": "Spider-Man: Into the Spider-Verse",
@@ -560,14 +552,6 @@
     "imdb_id": "tt0032553"
   },
   {
-    "title": "Aliens",
-    "release_year": "1986",
-    "clean_title": "/film/aliens/",
-    "adult": false,
-    "id": 679,
-    "imdb_id": "tt0090605"
-  },
-  {
     "title": "High and Low",
     "release_year": "1963",
     "clean_title": "/film/high-and-low/",
@@ -576,12 +560,12 @@
     "imdb_id": "tt0057565"
   },
   {
-    "title": "12th Fail",
-    "release_year": "2023",
-    "clean_title": "/film/12th-fail/",
+    "title": "Aliens",
+    "release_year": "1986",
+    "clean_title": "/film/aliens/",
     "adult": false,
-    "id": 1163258,
-    "imdb_id": "tt23849204"
+    "id": 679,
+    "imdb_id": "tt0090605"
   },
   {
     "title": "Avengers: Endgame",
@@ -598,6 +582,14 @@
     "adult": false,
     "id": 489,
     "imdb_id": "tt0119217"
+  },
+  {
+    "title": "12th Fail",
+    "release_year": "2023",
+    "clean_title": "/film/12th-fail/",
+    "adult": false,
+    "id": 1163258,
+    "imdb_id": "tt23849204"
   },
   {
     "title": "Coco",
@@ -648,12 +640,12 @@
     "imdb_id": "tt1187043"
   },
   {
-    "title": "Das Boot",
-    "release_year": "1981",
-    "clean_title": "/film/das-boot/",
+    "title": "Wildwood",
+    "release_year": "2026",
+    "clean_title": "/film/wildwood-2026/",
     "adult": false,
-    "id": 387,
-    "imdb_id": "tt0082096"
+    "id": 791523,
+    "imdb_id": "tt2056785"
   },
   {
     "title": "Braveheart",
@@ -664,12 +656,28 @@
     "imdb_id": "tt0112573"
   },
   {
+    "title": "Das Boot",
+    "release_year": "1981",
+    "clean_title": "/film/das-boot/",
+    "adult": false,
+    "id": 387,
+    "imdb_id": "tt0082096"
+  },
+  {
     "title": "Princess Mononoke",
     "release_year": "1997",
     "clean_title": "/film/princess-mononoke/",
     "adult": false,
     "id": 128,
     "imdb_id": "tt0119698"
+  },
+  {
+    "title": "Attack on Titan: THE LAST ATTACK",
+    "release_year": "2024",
+    "clean_title": "/film/attack-on-titan-the-last-attack/",
+    "adult": false,
+    "id": 1333100,
+    "imdb_id": "tt33175825"
   },
   {
     "title": "Oldboy",
@@ -694,6 +702,14 @@
     "adult": false,
     "id": 14,
     "imdb_id": "tt0169547"
+  },
+  {
+    "title": "The Odyssey",
+    "release_year": "2026",
+    "clean_title": "/film/the-odyssey-2026/",
+    "adult": false,
+    "id": 1368337,
+    "imdb_id": "tt33764258"
   },
   {
     "title": "Capernaum",
@@ -728,14 +744,6 @@
     "imdb_id": "tt7286456"
   },
   {
-    "title": "Attack on Titan: THE LAST ATTACK",
-    "release_year": "2024",
-    "clean_title": "/film/attack-on-titan-the-last-attack/",
-    "adult": false,
-    "id": 1333100,
-    "imdb_id": "tt33175825"
-  },
-  {
     "title": "Toy Story 3",
     "release_year": "2010",
     "clean_title": "/film/toy-story-3/",
@@ -760,20 +768,20 @@
     "imdb_id": "tt0091251"
   },
   {
-    "title": "Requiem for a Dream",
-    "release_year": "2000",
-    "clean_title": "/film/requiem-for-a-dream/",
-    "adult": false,
-    "id": 641,
-    "imdb_id": "tt0180093"
-  },
-  {
     "title": "Incendies",
     "release_year": "2010",
     "clean_title": "/film/incendies/",
     "adult": false,
     "id": 46738,
     "imdb_id": "tt1255953"
+  },
+  {
+    "title": "Requiem for a Dream",
+    "release_year": "2000",
+    "clean_title": "/film/requiem-for-a-dream/",
+    "adult": false,
+    "id": 641,
+    "imdb_id": "tt0180093"
   },
   {
     "title": "Ikiru",
@@ -832,20 +840,20 @@
     "imdb_id": "tt0086250"
   },
   {
-    "title": "Reservoir Dogs",
-    "release_year": "1992",
-    "clean_title": "/film/reservoir-dogs/",
-    "adult": false,
-    "id": 500,
-    "imdb_id": "tt0105236"
-  },
-  {
     "title": "Up",
     "release_year": "2009",
     "clean_title": "/film/up/",
     "adult": false,
     "id": 14160,
     "imdb_id": "tt1049413"
+  },
+  {
+    "title": "Reservoir Dogs",
+    "release_year": "1992",
+    "clean_title": "/film/reservoir-dogs/",
+    "adult": false,
+    "id": 500,
+    "imdb_id": "tt0105236"
   },
   {
     "title": "2001: A Space Odyssey",
@@ -888,20 +896,20 @@
     "imdb_id": "tt0093058"
   },
   {
-    "title": "A Separation",
-    "release_year": "2011",
-    "clean_title": "/film/a-separation/",
-    "adult": false,
-    "id": 60243,
-    "imdb_id": "tt1832382"
-  },
-  {
     "title": "I Swear",
     "release_year": "2025",
     "clean_title": "/film/i-swear/",
     "adult": false,
     "id": 1317149,
     "imdb_id": "tt31514146"
+  },
+  {
+    "title": "A Separation",
+    "release_year": "2011",
+    "clean_title": "/film/a-separation/",
+    "adult": false,
+    "id": 60243,
+    "imdb_id": "tt1832382"
   },
   {
     "title": "Die Hard",
@@ -912,28 +920,20 @@
     "imdb_id": "tt0095016"
   },
   {
+    "title": "Indiana Jones and the Last Crusade",
+    "release_year": "1989",
+    "clean_title": "/film/indiana-jones-and-the-last-crusade/",
+    "adult": false,
+    "id": 89,
+    "imdb_id": "tt0097576"
+  },
+  {
     "title": "M",
     "release_year": "1931",
     "clean_title": "/film/m/",
     "adult": false,
     "id": 832,
     "imdb_id": "tt0022100"
-  },
-  {
-    "title": "Amélie",
-    "release_year": "2001",
-    "clean_title": "/film/amelie/",
-    "adult": false,
-    "id": 194,
-    "imdb_id": "tt0211915"
-  },
-  {
-    "title": "Vertigo",
-    "release_year": "1958",
-    "clean_title": "/film/vertigo/",
-    "adult": false,
-    "id": 426,
-    "imdb_id": "tt0052357"
   },
   {
     "title": "To Kill a Mockingbird",
@@ -944,6 +944,14 @@
     "imdb_id": "tt0056592"
   },
   {
+    "title": "Amélie",
+    "release_year": "2001",
+    "clean_title": "/film/amelie/",
+    "adult": false,
+    "id": 194,
+    "imdb_id": "tt0211915"
+  },
+  {
     "title": "Citizen Kane",
     "release_year": "1941",
     "clean_title": "/film/citizen-kane/",
@@ -952,12 +960,12 @@
     "imdb_id": "tt0033467"
   },
   {
-    "title": "Indiana Jones and the Last Crusade",
-    "release_year": "1989",
-    "clean_title": "/film/indiana-jones-and-the-last-crusade/",
+    "title": "Vertigo",
+    "release_year": "1958",
+    "clean_title": "/film/vertigo/",
     "adult": false,
-    "id": 89,
-    "imdb_id": "tt0097576"
+    "id": 426,
+    "imdb_id": "tt0052357"
   },
   {
     "title": "The Sting",
@@ -968,36 +976,12 @@
     "imdb_id": "tt0070735"
   },
   {
-    "title": "A Clockwork Orange",
-    "release_year": "1971",
-    "clean_title": "/film/a-clockwork-orange/",
-    "adult": false,
-    "id": 185,
-    "imdb_id": "tt0066921"
-  },
-  {
-    "title": "Metropolis",
-    "release_year": "1927",
-    "clean_title": "/film/metropolis/",
-    "adult": false,
-    "id": 19,
-    "imdb_id": "tt0017136"
-  },
-  {
     "title": "The Truman Show",
     "release_year": "1998",
     "clean_title": "/film/the-truman-show/",
     "adult": false,
     "id": 37165,
     "imdb_id": "tt0120382"
-  },
-  {
-    "title": "1917",
-    "release_year": "2019",
-    "clean_title": "/film/1917/",
-    "adult": false,
-    "id": 530915,
-    "imdb_id": "tt8579674"
   },
   {
     "title": "The Wolf of Wall Street",
@@ -1008,12 +992,28 @@
     "imdb_id": "tt0993846"
   },
   {
-    "title": "Snatch",
-    "release_year": "2000",
-    "clean_title": "/film/snatch/",
+    "title": "A Clockwork Orange",
+    "release_year": "1971",
+    "clean_title": "/film/a-clockwork-orange/",
     "adult": false,
-    "id": 107,
-    "imdb_id": "tt0208092"
+    "id": 185,
+    "imdb_id": "tt0066921"
+  },
+  {
+    "title": "1917",
+    "release_year": "2019",
+    "clean_title": "/film/1917/",
+    "adult": false,
+    "id": 530915,
+    "imdb_id": "tt8579674"
+  },
+  {
+    "title": "Metropolis",
+    "release_year": "1927",
+    "clean_title": "/film/metropolis/",
+    "adult": false,
+    "id": 19,
+    "imdb_id": "tt0017136"
   },
   {
     "title": "Shutter Island",
@@ -1022,6 +1022,14 @@
     "adult": false,
     "id": 11324,
     "imdb_id": "tt1130884"
+  },
+  {
+    "title": "Snatch",
+    "release_year": "2000",
+    "clean_title": "/film/snatch/",
+    "adult": false,
+    "id": 107,
+    "imdb_id": "tt0208092"
   },
   {
     "title": "Downfall",
@@ -1064,14 +1072,6 @@
     "imdb_id": "tt0040522"
   },
   {
-    "title": "Woman in the Dunes",
-    "release_year": "1964",
-    "clean_title": "/film/woman-in-the-dunes/",
-    "adult": false,
-    "id": 16672,
-    "imdb_id": "tt0058625"
-  },
-  {
     "title": "Judgment at Nuremberg",
     "release_year": "1961",
     "clean_title": "/film/judgment-at-nuremberg/",
@@ -1112,12 +1112,12 @@
     "imdb_id": "tt0059578"
   },
   {
-    "title": "Hamilton",
-    "release_year": "2020",
-    "clean_title": "/film/hamilton-2020/",
+    "title": "Woman in the Dunes",
+    "release_year": "1964",
+    "clean_title": "/film/woman-in-the-dunes/",
     "adult": false,
-    "id": 556574,
-    "imdb_id": "tt8503618"
+    "id": 16672,
+    "imdb_id": "tt0058625"
   },
   {
     "title": "There Will Be Blood",
@@ -1126,6 +1126,14 @@
     "adult": false,
     "id": 7345,
     "imdb_id": "tt0469494"
+  },
+  {
+    "title": "Hamilton",
+    "release_year": "2020",
+    "clean_title": "/film/hamilton-2020/",
+    "adult": false,
+    "id": 556574,
+    "imdb_id": "tt8503618"
   },
   {
     "title": "Some Like It Hot",
@@ -1160,20 +1168,20 @@
     "imdb_id": "tt0167404"
   },
   {
-    "title": "The Kid",
-    "release_year": "1921",
-    "clean_title": "/film/the-kid/",
-    "adult": false,
-    "id": 10098,
-    "imdb_id": "tt0012349"
-  },
-  {
     "title": "All About Eve",
     "release_year": "1950",
     "clean_title": "/film/all-about-eve/",
     "adult": false,
     "id": 705,
     "imdb_id": "tt0042192"
+  },
+  {
+    "title": "The Kid",
+    "release_year": "1921",
+    "clean_title": "/film/the-kid/",
+    "adult": false,
+    "id": 10098,
+    "imdb_id": "tt0012349"
   },
   {
     "title": "Ran",
@@ -1184,20 +1192,20 @@
     "imdb_id": "tt0089881"
   },
   {
-    "title": "Casino",
-    "release_year": "1995",
-    "clean_title": "/film/casino/",
-    "adult": false,
-    "id": 524,
-    "imdb_id": "tt0112641"
-  },
-  {
     "title": "The Thing",
     "release_year": "1982",
     "clean_title": "/film/the-thing/",
     "adult": false,
     "id": 1091,
     "imdb_id": "tt0084787"
+  },
+  {
+    "title": "Prisoners",
+    "release_year": "2013",
+    "clean_title": "/film/prisoners/",
+    "adult": false,
+    "id": 146233,
+    "imdb_id": "tt1392214"
   },
   {
     "title": "No Country for Old Men",
@@ -1208,12 +1216,12 @@
     "imdb_id": "tt0477348"
   },
   {
-    "title": "Prisoners",
-    "release_year": "2013",
-    "clean_title": "/film/prisoners/",
+    "title": "Casino",
+    "release_year": "1995",
+    "clean_title": "/film/casino/",
     "adult": false,
-    "id": 146233,
-    "imdb_id": "tt1392214"
+    "id": 524,
+    "imdb_id": "tt0112641"
   },
   {
     "title": "Top Gun: Maverick",
@@ -1264,6 +1272,14 @@
     "imdb_id": "tt0347149"
   },
   {
+    "title": "Klaus",
+    "release_year": "2019",
+    "clean_title": "/film/klaus/",
+    "adult": false,
+    "id": 508965,
+    "imdb_id": "tt4729430"
+  },
+  {
     "title": "The Treasure of the Sierra Madre",
     "release_year": "1948",
     "clean_title": "/film/the-treasure-of-the-sierra-madre/",
@@ -1280,36 +1296,12 @@
     "imdb_id": "tt0266543"
   },
   {
-    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-    "release_year": "2025",
-    "clean_title": "/film/demon-slayer-kimetsu-no-yaiba-infinity-castle/",
-    "adult": false,
-    "id": 1311031,
-    "imdb_id": "tt32820897"
-  },
-  {
     "title": "Project Hail Mary",
     "release_year": "2026",
     "clean_title": "/film/project-hail-mary/",
     "adult": false,
     "id": 687163,
     "imdb_id": "tt12042730"
-  },
-  {
-    "title": "Klaus",
-    "release_year": "2019",
-    "clean_title": "/film/klaus/",
-    "adult": false,
-    "id": 508965,
-    "imdb_id": "tt4729430"
-  },
-  {
-    "title": "Yojimbo",
-    "release_year": "1961",
-    "clean_title": "/film/yojimbo/",
-    "adult": false,
-    "id": 11878,
-    "imdb_id": "tt0055630"
   },
   {
     "title": "The Elephant Man",
@@ -1320,12 +1312,28 @@
     "imdb_id": "tt0080678"
   },
   {
+    "title": "Yojimbo",
+    "release_year": "1961",
+    "clean_title": "/film/yojimbo/",
+    "adult": false,
+    "id": 11878,
+    "imdb_id": "tt0055630"
+  },
+  {
     "title": "The Great Escape",
     "release_year": "1963",
     "clean_title": "/film/the-great-escape/",
     "adult": false,
     "id": 5925,
     "imdb_id": "tt0057115"
+  },
+  {
+    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "release_year": "2025",
+    "clean_title": "/film/demon-slayer-kimetsu-no-yaiba-infinity-castle/",
+    "adult": false,
+    "id": 1311031,
+    "imdb_id": "tt32820897"
   },
   {
     "title": "Monty Python and the Holy Grail",
@@ -1400,28 +1408,12 @@
     "imdb_id": "tt0097165"
   },
   {
-    "title": "The Best of Youth",
-    "release_year": "2003",
-    "clean_title": "/film/the-best-of-youth/",
-    "adult": false,
-    "id": 11659,
-    "imdb_id": "tt0346336"
-  },
-  {
     "title": "Inside Out",
     "release_year": "2015",
     "clean_title": "/film/inside-out-2015/",
     "adult": false,
     "id": 150540,
     "imdb_id": "tt2096673"
-  },
-  {
-    "title": "Trainspotting",
-    "release_year": "1996",
-    "clean_title": "/film/trainspotting/",
-    "adult": false,
-    "id": 627,
-    "imdb_id": "tt0117951"
   },
   {
     "title": "Harry Potter and the Deathly Hallows: Part 2",
@@ -1432,12 +1424,36 @@
     "imdb_id": "tt1201607"
   },
   {
+    "title": "Trainspotting",
+    "release_year": "1996",
+    "clean_title": "/film/trainspotting/",
+    "adult": false,
+    "id": 627,
+    "imdb_id": "tt0117951"
+  },
+  {
     "title": "Three Billboards Outside Ebbing, Missouri",
     "release_year": "2017",
     "clean_title": "/film/three-billboards-outside-ebbing-missouri/",
     "adult": false,
     "id": 359940,
     "imdb_id": "tt5027774"
+  },
+  {
+    "title": "The Best of Youth",
+    "release_year": "2003",
+    "clean_title": "/film/the-best-of-youth/",
+    "adult": false,
+    "id": 11659,
+    "imdb_id": "tt0346336"
+  },
+  {
+    "title": "Barry Lyndon",
+    "release_year": "1975",
+    "clean_title": "/film/barry-lyndon/",
+    "adult": false,
+    "id": 3175,
+    "imdb_id": "tt0072684"
   },
   {
     "title": "The Bridge on the River Kwai",
@@ -1456,14 +1472,6 @@
     "imdb_id": "tt0042876"
   },
   {
-    "title": "Barry Lyndon",
-    "release_year": "1975",
-    "clean_title": "/film/barry-lyndon/",
-    "adult": false,
-    "id": 3175,
-    "imdb_id": "tt0072684"
-  },
-  {
     "title": "Ben-Hur",
     "release_year": "1959",
     "clean_title": "/film/ben-hur-1959/",
@@ -1480,20 +1488,20 @@
     "imdb_id": "tt29623480"
   },
   {
-    "title": "Warrior",
-    "release_year": "2011",
-    "clean_title": "/film/warrior/",
-    "adult": false,
-    "id": 59440,
-    "imdb_id": "tt1291584"
-  },
-  {
     "title": "Hacksaw Ridge",
     "release_year": "2016",
     "clean_title": "/film/hacksaw-ridge/",
     "adult": false,
     "id": 324786,
     "imdb_id": "tt2119532"
+  },
+  {
+    "title": "Warrior",
+    "release_year": "2011",
+    "clean_title": "/film/warrior/",
+    "adult": false,
+    "id": 59440,
+    "imdb_id": "tt1291584"
   },
   {
     "title": "Ratatouille",
@@ -1520,20 +1528,20 @@
     "imdb_id": "tt0405159"
   },
   {
-    "title": "Fargo",
-    "release_year": "1996",
-    "clean_title": "/film/fargo/",
-    "adult": false,
-    "id": 275,
-    "imdb_id": "tt0116282"
-  },
-  {
     "title": "Children of Heaven",
     "release_year": "1997",
     "clean_title": "/film/children-of-heaven/",
     "adult": false,
     "id": 21334,
     "imdb_id": "tt0118849"
+  },
+  {
+    "title": "Fargo",
+    "release_year": "1996",
+    "clean_title": "/film/fargo/",
+    "adult": false,
+    "id": 275,
+    "imdb_id": "tt0116282"
   },
   {
     "title": "My Neighbor Totoro",
@@ -1552,12 +1560,12 @@
     "imdb_id": "tt1205489"
   },
   {
-    "title": "Raging Bull",
-    "release_year": "1980",
-    "clean_title": "/film/raging-bull/",
+    "title": "How to Train Your Dragon",
+    "release_year": "2010",
+    "clean_title": "/film/how-to-train-your-dragon/",
     "adult": false,
-    "id": 1578,
-    "imdb_id": "tt0081398"
+    "id": 10191,
+    "imdb_id": "tt0892769"
   },
   {
     "title": "12 Years a Slave",
@@ -1568,20 +1576,20 @@
     "imdb_id": "tt2024544"
   },
   {
-    "title": "How to Train Your Dragon",
-    "release_year": "2010",
-    "clean_title": "/film/how-to-train-your-dragon/",
-    "adult": false,
-    "id": 10191,
-    "imdb_id": "tt0892769"
-  },
-  {
     "title": "Memories of Murder",
     "release_year": "2003",
     "clean_title": "/film/memories-of-murder/",
     "adult": false,
     "id": 11423,
     "imdb_id": "tt0353969"
+  },
+  {
+    "title": "Raging Bull",
+    "release_year": "1980",
+    "clean_title": "/film/raging-bull/",
+    "adult": false,
+    "id": 1578,
+    "imdb_id": "tt0081398"
   },
   {
     "title": "The Grand Budapest Hotel",
@@ -1592,20 +1600,20 @@
     "imdb_id": "tt2278388"
   },
   {
-    "title": "Before Sunrise",
-    "release_year": "1995",
-    "clean_title": "/film/before-sunrise/",
-    "adult": false,
-    "id": 76,
-    "imdb_id": "tt0112471"
-  },
-  {
     "title": "Monsters, Inc.",
     "release_year": "2001",
     "clean_title": "/film/monsters-inc/",
     "adult": false,
     "id": 585,
     "imdb_id": "tt0198781"
+  },
+  {
+    "title": "Before Sunrise",
+    "release_year": "1995",
+    "clean_title": "/film/before-sunrise/",
+    "adult": false,
+    "id": 76,
+    "imdb_id": "tt0112471"
   },
   {
     "title": "Blade Runner",
@@ -1616,20 +1624,20 @@
     "imdb_id": "tt0083658"
   },
   {
-    "title": "Gone Girl",
-    "release_year": "2014",
-    "clean_title": "/film/gone-girl/",
-    "adult": false,
-    "id": 210577,
-    "imdb_id": "tt2267998"
-  },
-  {
     "title": "Ford v Ferrari",
     "release_year": "2019",
     "clean_title": "/film/ford-v-ferrari/",
     "adult": false,
     "id": 359724,
     "imdb_id": "tt1950186"
+  },
+  {
+    "title": "Gone Girl",
+    "release_year": "2014",
+    "clean_title": "/film/gone-girl/",
+    "adult": false,
+    "id": 210577,
+    "imdb_id": "tt2267998"
   },
   {
     "title": "Jaws",
@@ -1640,20 +1648,20 @@
     "imdb_id": "tt0073195"
   },
   {
-    "title": "In the Name of the Father",
-    "release_year": "1993",
-    "clean_title": "/film/in-the-name-of-the-father-1993/",
-    "adult": false,
-    "id": 7984,
-    "imdb_id": "tt0107207"
-  },
-  {
     "title": "Chainsaw Man – The Movie: Reze Arc",
     "release_year": "2025",
     "clean_title": "/film/chainsaw-man-the-movie-reze-arc/",
     "adult": false,
     "id": 1218925,
     "imdb_id": "tt30472557"
+  },
+  {
+    "title": "In the Name of the Father",
+    "release_year": "1993",
+    "clean_title": "/film/in-the-name-of-the-father-1993/",
+    "adult": false,
+    "id": 7984,
+    "imdb_id": "tt0107207"
   },
   {
     "title": "Spider-Man: No Way Home",
@@ -1664,20 +1672,20 @@
     "imdb_id": "tt10872600"
   },
   {
-    "title": "Wild Tales",
-    "release_year": "2014",
-    "clean_title": "/film/wild-tales/",
-    "adult": false,
-    "id": 265195,
-    "imdb_id": "tt3011894"
-  },
-  {
     "title": "A Silent Voice: The Movie",
     "release_year": "2016",
     "clean_title": "/film/a-silent-voice-the-movie/",
     "adult": false,
     "id": 378064,
     "imdb_id": "tt5323662"
+  },
+  {
+    "title": "Wild Tales",
+    "release_year": "2014",
+    "clean_title": "/film/wild-tales/",
+    "adult": false,
+    "id": 265195,
+    "imdb_id": "tt3011894"
   },
   {
     "title": "The Gold Rush",
@@ -1688,14 +1696,6 @@
     "imdb_id": "tt0015864"
   },
   {
-    "title": "Sherlock Jr.",
-    "release_year": "1924",
-    "clean_title": "/film/sherlock-jr/",
-    "adult": false,
-    "id": 992,
-    "imdb_id": "tt0015324"
-  },
-  {
     "title": "Mary and Max",
     "release_year": "2009",
     "clean_title": "/film/mary-and-max/",
@@ -1704,28 +1704,12 @@
     "imdb_id": "tt0978762"
   },
   {
-    "title": "The Deer Hunter",
-    "release_year": "1978",
-    "clean_title": "/film/the-deer-hunter/",
+    "title": "Sherlock Jr.",
+    "release_year": "1924",
+    "clean_title": "/film/sherlock-jr/",
     "adult": false,
-    "id": 11778,
-    "imdb_id": "tt0077416"
-  },
-  {
-    "title": "Logan",
-    "release_year": "2017",
-    "clean_title": "/film/logan-2017/",
-    "adult": false,
-    "id": 263115,
-    "imdb_id": "tt3315342"
-  },
-  {
-    "title": "The Wages of Fear",
-    "release_year": "1953",
-    "clean_title": "/film/the-wages-of-fear/",
-    "adult": false,
-    "id": 204,
-    "imdb_id": "tt0046268"
+    "id": 992,
+    "imdb_id": "tt0015324"
   },
   {
     "title": "Rocky",
@@ -1744,6 +1728,30 @@
     "imdb_id": "tt0325980"
   },
   {
+    "title": "Logan",
+    "release_year": "2017",
+    "clean_title": "/film/logan-2017/",
+    "adult": false,
+    "id": 263115,
+    "imdb_id": "tt3315342"
+  },
+  {
+    "title": "The Deer Hunter",
+    "release_year": "1978",
+    "clean_title": "/film/the-deer-hunter/",
+    "adult": false,
+    "id": 11778,
+    "imdb_id": "tt0077416"
+  },
+  {
+    "title": "The Wages of Fear",
+    "release_year": "1953",
+    "clean_title": "/film/the-wages-of-fear/",
+    "adult": false,
+    "id": 204,
+    "imdb_id": "tt0046268"
+  },
+  {
     "title": "The General",
     "release_year": "1926",
     "clean_title": "/film/the-general/",
@@ -1760,36 +1768,12 @@
     "imdb_id": "tt0031679"
   },
   {
-    "title": "Tokyo Story",
-    "release_year": "1953",
-    "clean_title": "/film/tokyo-story/",
-    "adult": false,
-    "id": 18148,
-    "imdb_id": "tt0046438"
-  },
-  {
-    "title": "La Haine",
-    "release_year": "1995",
-    "clean_title": "/film/la-haine/",
-    "adult": false,
-    "id": 406,
-    "imdb_id": "tt0113247"
-  },
-  {
     "title": "Maharaja",
     "release_year": "2024",
     "clean_title": "/film/maharaja-2024/",
     "adult": false,
     "id": 1118224,
     "imdb_id": "tt26548265"
-  },
-  {
-    "title": "Spotlight",
-    "release_year": "2015",
-    "clean_title": "/film/spotlight/",
-    "adult": false,
-    "id": 314365,
-    "imdb_id": "tt1895587"
   },
   {
     "title": "The Sound of Music",
@@ -1808,28 +1792,36 @@
     "imdb_id": "tt15097216"
   },
   {
+    "title": "Tokyo Story",
+    "release_year": "1953",
+    "clean_title": "/film/tokyo-story/",
+    "adult": false,
+    "id": 18148,
+    "imdb_id": "tt0046438"
+  },
+  {
+    "title": "La Haine",
+    "release_year": "1995",
+    "clean_title": "/film/la-haine/",
+    "adult": false,
+    "id": 406,
+    "imdb_id": "tt0113247"
+  },
+  {
+    "title": "Spotlight",
+    "release_year": "2015",
+    "clean_title": "/film/spotlight/",
+    "adult": false,
+    "id": 314365,
+    "imdb_id": "tt1895587"
+  },
+  {
     "title": "The Terminator",
     "release_year": "1984",
     "clean_title": "/film/the-terminator/",
     "adult": false,
     "id": 218,
     "imdb_id": "tt0088247"
-  },
-  {
-    "title": "Wild Strawberries",
-    "release_year": "1957",
-    "clean_title": "/film/wild-strawberries/",
-    "adult": false,
-    "id": 614,
-    "imdb_id": "tt0050986"
-  },
-  {
-    "title": "On the Waterfront",
-    "release_year": "1954",
-    "clean_title": "/film/on-the-waterfront/",
-    "adult": false,
-    "id": 654,
-    "imdb_id": "tt0047296"
   },
   {
     "title": "The Best Years of Our Lives",
@@ -1840,6 +1832,14 @@
     "imdb_id": "tt0036868"
   },
   {
+    "title": "Wild Strawberries",
+    "release_year": "1957",
+    "clean_title": "/film/wild-strawberries/",
+    "adult": false,
+    "id": 614,
+    "imdb_id": "tt0050986"
+  },
+  {
     "title": "The Third Man",
     "release_year": "1949",
     "clean_title": "/film/the-third-man/",
@@ -1848,12 +1848,12 @@
     "imdb_id": "tt0041959"
   },
   {
-    "title": "The Big Lebowski",
-    "release_year": "1998",
-    "clean_title": "/film/the-big-lebowski/",
+    "title": "On the Waterfront",
+    "release_year": "1954",
+    "clean_title": "/film/on-the-waterfront/",
     "adult": false,
-    "id": 115,
-    "imdb_id": "tt0118715"
+    "id": 654,
+    "imdb_id": "tt0047296"
   },
   {
     "title": "The Incredibles",
@@ -1862,6 +1862,14 @@
     "adult": false,
     "id": 9806,
     "imdb_id": "tt0317705"
+  },
+  {
+    "title": "The Big Lebowski",
+    "release_year": "1998",
+    "clean_title": "/film/the-big-lebowski/",
+    "adult": false,
+    "id": 115,
+    "imdb_id": "tt0118715"
   },
   {
     "title": "Hachi: A Dog's Tale",
@@ -1888,20 +1896,20 @@
     "imdb_id": "tt0129167"
   },
   {
-    "title": "Room",
-    "release_year": "2015",
-    "clean_title": "/film/room-2015/",
-    "adult": false,
-    "id": 264644,
-    "imdb_id": "tt3170832"
-  },
-  {
     "title": "The Exorcist",
     "release_year": "1973",
     "clean_title": "/film/the-exorcist/",
     "adult": false,
     "id": 9552,
     "imdb_id": "tt0070047"
+  },
+  {
+    "title": "Room",
+    "release_year": "2015",
+    "clean_title": "/film/room-2015/",
+    "adult": false,
+    "id": 264644,
+    "imdb_id": "tt3170832"
   },
   {
     "title": "Hotel Rwanda",
@@ -1920,14 +1928,6 @@
     "imdb_id": "tt0091763"
   },
   {
-    "title": "The Seventh Seal",
-    "release_year": "1957",
-    "clean_title": "/film/the-seventh-seal/",
-    "adult": false,
-    "id": 490,
-    "imdb_id": "tt0050976"
-  },
-  {
     "title": "Rush",
     "release_year": "2013",
     "clean_title": "/film/rush-2013/",
@@ -1936,20 +1936,28 @@
     "imdb_id": "tt1979320"
   },
   {
-    "title": "Stand by Me",
-    "release_year": "1986",
-    "clean_title": "/film/stand-by-me/",
-    "adult": false,
-    "id": 235,
-    "imdb_id": "tt0092005"
-  },
-  {
     "title": "The Battle of Algiers",
     "release_year": "1966",
     "clean_title": "/film/the-battle-of-algiers/",
     "adult": false,
     "id": 17295,
     "imdb_id": "tt0058946"
+  },
+  {
+    "title": "The Seventh Seal",
+    "release_year": "1957",
+    "clean_title": "/film/the-seventh-seal/",
+    "adult": false,
+    "id": 490,
+    "imdb_id": "tt0050976"
+  },
+  {
+    "title": "Stand by Me",
+    "release_year": "1986",
+    "clean_title": "/film/stand-by-me/",
+    "adult": false,
+    "id": 235,
+    "imdb_id": "tt0092005"
   },
   {
     "title": "The Wizard of Oz",
@@ -1968,22 +1976,6 @@
     "imdb_id": "tt0476735"
   },
   {
-    "title": "The Chaos Class Failed the Class",
-    "release_year": "1976",
-    "clean_title": "/film/the-chaos-class-failed-the-class/",
-    "adult": false,
-    "id": 31534,
-    "imdb_id": "tt0252488"
-  },
-  {
-    "title": "The Passion of Joan of Arc",
-    "release_year": "1928",
-    "clean_title": "/film/the-passion-of-joan-of-arc/",
-    "adult": false,
-    "id": 780,
-    "imdb_id": "tt0019254"
-  },
-  {
     "title": "Drishyam",
     "release_year": "2015",
     "clean_title": "/film/drishyam-2015/",
@@ -1992,11 +1984,19 @@
     "imdb_id": "tt4430212"
   },
   {
-    "title": "Autumn Sonata",
-    "release_year": "1978",
-    "clean_title": "/film/autumn-sonata/",
+    "title": "96",
+    "release_year": "2018",
+    "clean_title": "/film/96-2018/",
     "adult": false,
-    "id": 12761,
-    "imdb_id": "tt0077711"
+    "id": 441717,
+    "imdb_id": "tt7019842"
+  },
+  {
+    "title": "Gangs of Wasseypur – Part 1",
+    "release_year": "2012",
+    "clean_title": "/film/gangs-of-wasseypur-part-1/",
+    "adult": false,
+    "id": 117691,
+    "imdb_id": "tt1954470"
   }
 ]

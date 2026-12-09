@@ -80,6 +80,14 @@
     "imdb_id": "tt0082317"
   },
   {
+    "title": "Manas",
+    "release_year": "2024",
+    "clean_title": "/film/manas/",
+    "adult": false,
+    "id": 1256408,
+    "imdb_id": "tt27911420"
+  },
+  {
     "title": "Invisible Life",
     "release_year": "2019",
     "clean_title": "/film/invisible-life/",
@@ -96,14 +104,6 @@
     "imdb_id": "tt0871896"
   },
   {
-    "title": "Manas",
-    "release_year": "2024",
-    "clean_title": "/film/manas/",
-    "adult": false,
-    "id": 1256408,
-    "imdb_id": "tt27911420"
-  },
-  {
     "title": "Basic Sanitation, the Movie",
     "release_year": "2007",
     "clean_title": "/film/basic-sanitation-the-movie/",
@@ -112,12 +112,12 @@
     "imdb_id": "tt0907134"
   },
   {
-    "title": "The Boy and the Wind",
-    "release_year": "1967",
-    "clean_title": "/film/the-boy-and-the-wind/",
+    "title": "Latin Blood – The Ballad of Ney Matogrosso",
+    "release_year": "2025",
+    "clean_title": "/film/latin-blood-the-ballad-of-ney-matogrosso/",
     "adult": false,
-    "id": 258109,
-    "imdb_id": "tt0144304"
+    "id": 1212121,
+    "imdb_id": "tt35301431"
   },
   {
     "title": "São Paulo, Incorporated",
@@ -128,12 +128,12 @@
     "imdb_id": "tt0195324"
   },
   {
-    "title": "Latin Blood – The Ballad of Ney Matogrosso",
-    "release_year": "2025",
-    "clean_title": "/film/latin-blood-the-ballad-of-ney-matogrosso/",
+    "title": "The Boy and the Wind",
+    "release_year": "1967",
+    "clean_title": "/film/the-boy-and-the-wind/",
     "adult": false,
-    "id": 1212121,
-    "imdb_id": "tt35301431"
+    "id": 258109,
+    "imdb_id": "tt0144304"
   },
   {
     "title": "Elite Squad",
@@ -160,14 +160,6 @@
     "imdb_id": "tt0367975"
   },
   {
-    "title": "Compasso de Espera",
-    "release_year": "1969",
-    "clean_title": "/film/compasso-de-espera/",
-    "adult": false,
-    "id": 327007,
-    "imdb_id": "tt0263314"
-  },
-  {
     "title": "To the Left of the Father",
     "release_year": "2001",
     "clean_title": "/film/to-the-left-of-the-father/",
@@ -176,12 +168,12 @@
     "imdb_id": "tt0241663"
   },
   {
-    "title": "Estômago: A Gastronomic Story",
-    "release_year": "2007",
-    "clean_title": "/film/estomago-a-gastronomic-story/",
+    "title": "Compasso de Espera",
+    "release_year": "1969",
+    "clean_title": "/film/compasso-de-espera/",
     "adult": false,
-    "id": 69335,
-    "imdb_id": "tt1039960"
+    "id": 327007,
+    "imdb_id": "tt0263314"
   },
   {
     "title": "My Sweet Orange Tree",
@@ -200,14 +192,6 @@
     "imdb_id": "tt0263124"
   },
   {
-    "title": "Foreign Land",
-    "release_year": "1995",
-    "clean_title": "/film/foreign-land/",
-    "adult": false,
-    "id": 57811,
-    "imdb_id": "tt0114651"
-  },
-  {
     "title": "The Man Who Copied",
     "release_year": "2003",
     "clean_title": "/film/the-man-who-copied/",
@@ -216,12 +200,20 @@
     "imdb_id": "tt0367859"
   },
   {
-    "title": "The Guns",
-    "release_year": "1964",
-    "clean_title": "/film/the-guns/",
+    "title": "Foreign Land",
+    "release_year": "1995",
+    "clean_title": "/film/foreign-land/",
     "adult": false,
-    "id": 194853,
-    "imdb_id": "tt0058122"
+    "id": 57811,
+    "imdb_id": "tt0114651"
+  },
+  {
+    "title": "Estômago: A Gastronomic Story",
+    "release_year": "2007",
+    "clean_title": "/film/estomago-a-gastronomic-story/",
+    "adult": false,
+    "id": 69335,
+    "imdb_id": "tt1039960"
   },
   {
     "title": "Rio, 100 Degrees F°",
@@ -232,12 +224,28 @@
     "imdb_id": "tt0048572"
   },
   {
+    "title": "The Guns",
+    "release_year": "1964",
+    "clean_title": "/film/the-guns/",
+    "adult": false,
+    "id": 194853,
+    "imdb_id": "tt0058122"
+  },
+  {
     "title": "Saint Bernard",
     "release_year": "1972",
     "clean_title": "/film/saint-bernard-1972/",
     "adult": false,
     "id": 253380,
     "imdb_id": "tt0185714"
+  },
+  {
+    "title": "Gugu's World",
+    "release_year": "2026",
+    "clean_title": "/film/gugus-world/",
+    "adult": false,
+    "id": 1393615,
+    "imdb_id": "tt11826250"
   },
   {
     "title": "The Son of a Thousand Men",
@@ -256,20 +264,20 @@
     "imdb_id": "tt3183630"
   },
   {
-    "title": "Case of the Naves Brothers",
-    "release_year": "1967",
-    "clean_title": "/film/case-of-the-naves-brothers/",
-    "adult": false,
-    "id": 117453,
-    "imdb_id": "tt0139927"
-  },
-  {
     "title": "Buccaneer Soul",
     "release_year": "1993",
     "clean_title": "/film/buccaneer-soul/",
     "adult": false,
     "id": 183023,
     "imdb_id": "tt0109084"
+  },
+  {
+    "title": "Case of the Naves Brothers",
+    "release_year": "1967",
+    "clean_title": "/film/case-of-the-naves-brothers/",
+    "adult": false,
+    "id": 117453,
+    "imdb_id": "tt0139927"
   },
   {
     "title": "Elite Squad: The Enemy Within",
@@ -304,20 +312,20 @@
     "imdb_id": "tt0261082"
   },
   {
+    "title": "Assault on the Pay Train",
+    "release_year": "1962",
+    "clean_title": "/film/assault-on-the-pay-train/",
+    "adult": false,
+    "id": 86379,
+    "imdb_id": "tt0056582"
+  },
+  {
     "title": "No way, Spider",
     "release_year": "1970",
     "clean_title": "/film/no-way-spider/",
     "adult": false,
     "id": 186735,
     "imdb_id": "tt0260354"
-  },
-  {
-    "title": "Reflections of a Blender",
-    "release_year": "2010",
-    "clean_title": "/film/reflections-of-a-blender/",
-    "adult": false,
-    "id": 158921,
-    "imdb_id": "tt1442578"
   },
   {
     "title": "The Deceased",
@@ -328,14 +336,6 @@
     "imdb_id": "tt0059163"
   },
   {
-    "title": "Assault on the Pay Train",
-    "release_year": "1962",
-    "clean_title": "/film/assault-on-the-pay-train/",
-    "adult": false,
-    "id": 86379,
-    "imdb_id": "tt0056582"
-  },
-  {
     "title": "The Amulet of Ogum",
     "release_year": "1974",
     "clean_title": "/film/the-amulet-of-ogum/",
@@ -344,12 +344,28 @@
     "imdb_id": "tt0071137"
   },
   {
+    "title": "Reflections of a Blender",
+    "release_year": "2010",
+    "clean_title": "/film/reflections-of-a-blender/",
+    "adult": false,
+    "id": 158921,
+    "imdb_id": "tt1442578"
+  },
+  {
     "title": "Entranced Earth",
     "release_year": "1967",
     "clean_title": "/film/entranced-earth/",
     "adult": false,
     "id": 67062,
     "imdb_id": "tt0062352"
+  },
+  {
+    "title": "Nise: The Heart of Madness",
+    "release_year": "2015",
+    "clean_title": "/film/nise-the-heart-of-madness/",
+    "adult": false,
+    "id": 363103,
+    "imdb_id": "tt2168180"
   },
   {
     "title": "Bacurau",
@@ -368,20 +384,20 @@
     "imdb_id": "tt0291003"
   },
   {
-    "title": "Nise: The Heart of Madness",
-    "release_year": "2015",
-    "clean_title": "/film/nise-the-heart-of-madness/",
-    "adult": false,
-    "id": 363103,
-    "imdb_id": "tt2168180"
-  },
-  {
     "title": "The Kiss",
     "release_year": "1981",
     "clean_title": "/film/the-kiss-1981/",
     "adult": false,
     "id": 183855,
     "imdb_id": "tt0088784"
+  },
+  {
+    "title": "Malu",
+    "release_year": "2024",
+    "clean_title": "/film/malu-2024/",
+    "adult": false,
+    "id": 1214489,
+    "imdb_id": "tt28500076"
   },
   {
     "title": "Bingo: The King of the Mornings",
@@ -392,12 +408,12 @@
     "imdb_id": "tt6293516"
   },
   {
-    "title": "Malu",
+    "title": "Chuck Billy and The Marvelous Guava Tree",
     "release_year": "2024",
-    "clean_title": "/film/malu-2024/",
+    "clean_title": "/film/chuck-billy-and-the-marvelous-guava-tree/",
     "adult": false,
-    "id": 1214489,
-    "imdb_id": "tt28500076"
+    "id": 935766,
+    "imdb_id": "tt30868610"
   },
   {
     "title": "The Nature of Invisible Things",
@@ -424,14 +440,6 @@
     "imdb_id": "tt4574562"
   },
   {
-    "title": "Chuck Billy and The Marvelous Guava Tree",
-    "release_year": "2024",
-    "clean_title": "/film/chuck-billy-and-the-marvelous-guava-tree/",
-    "adult": false,
-    "id": 935766,
-    "imdb_id": "tt30868610"
-  },
-  {
     "title": "The Red Light Bandit",
     "release_year": "1968",
     "clean_title": "/film/the-red-light-bandit/",
@@ -448,20 +456,20 @@
     "imdb_id": "tt0178585"
   },
   {
-    "title": "The Age of the Earth",
-    "release_year": "1980",
-    "clean_title": "/film/the-age-of-the-earth/",
-    "adult": false,
-    "id": 76816,
-    "imdb_id": "tt0080910"
-  },
-  {
     "title": "Love Me Forever or Never",
     "release_year": "1986",
     "clean_title": "/film/love-me-forever-or-never/",
     "adult": false,
     "id": 74649,
     "imdb_id": "tt0122480"
+  },
+  {
+    "title": "The Age of the Earth",
+    "release_year": "1980",
+    "clean_title": "/film/the-age-of-the-earth/",
+    "adult": false,
+    "id": 76816,
+    "imdb_id": "tt0080910"
   },
   {
     "title": "The Hour and Turn of Augusto Matraga",
@@ -472,6 +480,14 @@
     "imdb_id": "tt0059281"
   },
   {
+    "title": "Mars One",
+    "release_year": "2022",
+    "clean_title": "/film/mars-one/",
+    "adult": false,
+    "id": 913816,
+    "imdb_id": "tt16377816"
+  },
+  {
     "title": "Copacabana Mon Amour",
     "release_year": "1970",
     "clean_title": "/film/copacabana-mon-amour/",
@@ -480,12 +496,12 @@
     "imdb_id": "tt0259944"
   },
   {
-    "title": "Mars One",
-    "release_year": "2022",
-    "clean_title": "/film/mars-one/",
+    "title": "All the Women in the World",
+    "release_year": "1966",
+    "clean_title": "/film/all-the-women-in-the-world/",
     "adult": false,
-    "id": 913816,
-    "imdb_id": "tt16377816"
+    "id": 251766,
+    "imdb_id": "tt0145532"
   },
   {
     "title": "Tocaia no Asfalto",
@@ -512,14 +528,6 @@
     "imdb_id": "tt2861532"
   },
   {
-    "title": "The Margin",
-    "release_year": "1967",
-    "clean_title": "/film/the-margin/",
-    "adult": false,
-    "id": 183678,
-    "imdb_id": "tt0144295"
-  },
-  {
     "title": "Men and Women",
     "release_year": "1964",
     "clean_title": "/film/men-and-women-1964/",
@@ -528,12 +536,12 @@
     "imdb_id": "tt0189814"
   },
   {
-    "title": "All the Women in the World",
-    "release_year": "1966",
-    "clean_title": "/film/all-the-women-in-the-world/",
+    "title": "The Margin",
+    "release_year": "1967",
+    "clean_title": "/film/the-margin/",
     "adult": false,
-    "id": 251766,
-    "imdb_id": "tt0145532"
+    "id": 183678,
+    "imdb_id": "tt0144295"
   },
   {
     "title": "Araby",
@@ -560,6 +568,14 @@
     "imdb_id": "tt0317887"
   },
   {
+    "title": "The Woman of Everyone",
+    "release_year": "1969",
+    "clean_title": "/film/the-woman-of-everyone/",
+    "adult": false,
+    "id": 192566,
+    "imdb_id": "tt0145100"
+  },
+  {
     "title": "Ó Paí, Ó: Look at This",
     "release_year": "2007",
     "clean_title": "/film/o-pai-o-look-at-this/",
@@ -576,20 +592,20 @@
     "imdb_id": "tt11275354"
   },
   {
-    "title": "The Woman of Everyone",
-    "release_year": "1969",
-    "clean_title": "/film/the-woman-of-everyone/",
+    "title": "Nosso Sonho",
+    "release_year": "2023",
+    "clean_title": "/film/nosso-sonho/",
     "adult": false,
-    "id": 192566,
-    "imdb_id": "tt0145100"
+    "id": 947457,
+    "imdb_id": "tt15060662"
   },
   {
-    "title": "The Priest and the Girl",
-    "release_year": "1966",
-    "clean_title": "/film/the-priest-and-the-girl/",
+    "title": "I Travel Because I Have to, I Come Back Because I Love You",
+    "release_year": "2009",
+    "clean_title": "/film/i-travel-because-i-have-to-i-come-back-because-i-love-you/",
     "adult": false,
-    "id": 119023,
-    "imdb_id": "tt0059560"
+    "id": 87199,
+    "imdb_id": "tt1500761"
   },
   {
     "title": "Turma da Mônica em Cine Gibi: O Filme",
@@ -600,12 +616,28 @@
     "imdb_id": "tt0418602"
   },
   {
-    "title": "I Travel Because I Have to, I Come Back Because I Love You",
-    "release_year": "2009",
-    "clean_title": "/film/i-travel-because-i-have-to-i-come-back-because-i-love-you/",
+    "title": "My Mom Is a Character 3",
+    "release_year": "2019",
+    "clean_title": "/film/my-mom-is-a-character-3/",
     "adult": false,
-    "id": 87199,
-    "imdb_id": "tt1500761"
+    "id": 620683,
+    "imdb_id": "tt10611372"
+  },
+  {
+    "title": "Same Old West",
+    "release_year": "2024",
+    "clean_title": "/film/same-old-west/",
+    "adult": false,
+    "id": 1314750,
+    "imdb_id": "tt12636944"
+  },
+  {
+    "title": "The Priest and the Girl",
+    "release_year": "1966",
+    "clean_title": "/film/the-priest-and-the-girl/",
+    "adult": false,
+    "id": 119023,
+    "imdb_id": "tt0059560"
   },
   {
     "title": "The Sign of Chaos",
@@ -624,20 +656,12 @@
     "imdb_id": "tt0314009"
   },
   {
-    "title": "Same Old West",
-    "release_year": "2024",
-    "clean_title": "/film/same-old-west/",
+    "title": "The History of Eternity",
+    "release_year": "2014",
+    "clean_title": "/film/the-history-of-eternity/",
     "adult": false,
-    "id": 1314750,
-    "imdb_id": "tt12636944"
-  },
-  {
-    "title": "Nosso Sonho",
-    "release_year": "2023",
-    "clean_title": "/film/nosso-sonho/",
-    "adult": false,
-    "id": 947457,
-    "imdb_id": "tt15060662"
+    "id": 288286,
+    "imdb_id": "tt3565050"
   },
   {
     "title": "Black Orpheus",
@@ -648,20 +672,12 @@
     "imdb_id": "tt0053146"
   },
   {
-    "title": "My Mom Is a Character 3",
-    "release_year": "2019",
-    "clean_title": "/film/my-mom-is-a-character-3/",
+    "title": "Little Tragedies",
+    "release_year": "2026",
+    "clean_title": "/film/little-tragedies-2026/",
     "adult": false,
-    "id": 620683,
-    "imdb_id": "tt10611372"
-  },
-  {
-    "title": "The History of Eternity",
-    "release_year": "2014",
-    "clean_title": "/film/the-history-of-eternity/",
-    "adult": false,
-    "id": 288286,
-    "imdb_id": "tt3565050"
+    "id": 1628720,
+    "imdb_id": "tt39582189"
   },
   {
     "title": "The Secret Agent",
@@ -680,44 +696,12 @@
     "imdb_id": "tt0201450"
   },
   {
-    "title": "The Devil Queen",
-    "release_year": "1974",
-    "clean_title": "/film/the-devil-queen/",
-    "adult": false,
-    "id": 259881,
-    "imdb_id": "tt0189039"
-  },
-  {
-    "title": "Porto das Caixas",
-    "release_year": "1963",
-    "clean_title": "/film/porto-das-caixas/",
-    "adult": false,
-    "id": 194978,
-    "imdb_id": "tt0145401"
-  },
-  {
     "title": "Um Homem sem Importância",
     "release_year": "1971",
     "clean_title": "/film/um-homem-sem-importancia/",
     "adult": false,
     "id": 358986,
     "imdb_id": "tt0201282"
-  },
-  {
-    "title": "Gugu's World",
-    "release_year": "2026",
-    "clean_title": "/film/gugus-world/",
-    "adult": false,
-    "id": 1393615,
-    "imdb_id": "tt11826250"
-  },
-  {
-    "title": "The Empire of Desire",
-    "release_year": "1981",
-    "clean_title": "/film/the-empire-of-desire/",
-    "adult": false,
-    "id": 163252,
-    "imdb_id": "tt0197577"
   },
   {
     "title": "My Mom Is a Character",
@@ -728,12 +712,12 @@
     "imdb_id": "tt2464018"
   },
   {
-    "title": "The Seamstress",
-    "release_year": "2017",
-    "clean_title": "/film/the-seamstress-2017/",
+    "title": "Porto das Caixas",
+    "release_year": "1963",
+    "clean_title": "/film/porto-das-caixas/",
     "adult": false,
-    "id": 475756,
-    "imdb_id": "tt7308092"
+    "id": 194978,
+    "imdb_id": "tt0145401"
   },
   {
     "title": "The Inheritance",
@@ -744,12 +728,12 @@
     "imdb_id": "tt0065831"
   },
   {
-    "title": "Extremes of Pleasure",
-    "release_year": "1984",
-    "clean_title": "/film/extremes-of-pleasure/",
+    "title": "The Devil Queen",
+    "release_year": "1974",
+    "clean_title": "/film/the-devil-queen/",
     "adult": false,
-    "id": 383019,
-    "imdb_id": "tt0259301"
+    "id": 259881,
+    "imdb_id": "tt0189039"
   },
   {
     "title": "The Palace of Angels",
@@ -760,20 +744,12 @@
     "imdb_id": "tt0189887"
   },
   {
-    "title": "Razor in the Flesh",
-    "release_year": "1969",
-    "clean_title": "/film/razor-in-the-flesh/",
+    "title": "The Empire of Desire",
+    "release_year": "1981",
+    "clean_title": "/film/the-empire-of-desire/",
     "adult": false,
-    "id": 216583,
-    "imdb_id": "tt0184772"
-  },
-  {
-    "title": "Antonio das Mortes",
-    "release_year": "1969",
-    "clean_title": "/film/antonio-das-mortes/",
-    "adult": false,
-    "id": 74349,
-    "imdb_id": "tt0064256"
+    "id": 163252,
+    "imdb_id": "tt0197577"
   },
   {
     "title": "Marighella",
@@ -782,6 +758,30 @@
     "adult": false,
     "id": 500458,
     "imdb_id": "tt7825208"
+  },
+  {
+    "title": "Extremes of Pleasure",
+    "release_year": "1984",
+    "clean_title": "/film/extremes-of-pleasure/",
+    "adult": false,
+    "id": 383019,
+    "imdb_id": "tt0259301"
+  },
+  {
+    "title": "The Seamstress",
+    "release_year": "2017",
+    "clean_title": "/film/the-seamstress-2017/",
+    "adult": false,
+    "id": 475756,
+    "imdb_id": "tt7308092"
+  },
+  {
+    "title": "Four Days in September",
+    "release_year": "1997",
+    "clean_title": "/film/four-days-in-september/",
+    "adult": false,
+    "id": 21253,
+    "imdb_id": "tt0119815"
   },
   {
     "title": "The Murdered House",
@@ -800,12 +800,12 @@
     "imdb_id": "tt7414162"
   },
   {
-    "title": "Four Days in September",
-    "release_year": "1997",
-    "clean_title": "/film/four-days-in-september/",
+    "title": "Antonio das Mortes",
+    "release_year": "1969",
+    "clean_title": "/film/antonio-das-mortes/",
     "adult": false,
-    "id": 21253,
-    "imdb_id": "tt0119815"
+    "id": 74349,
+    "imdb_id": "tt0064256"
   },
   {
     "title": "Tattoo",
@@ -816,6 +816,14 @@
     "imdb_id": "tt2746176"
   },
   {
+    "title": "Razor in the Flesh",
+    "release_year": "1969",
+    "clean_title": "/film/razor-in-the-flesh/",
+    "adult": false,
+    "id": 216583,
+    "imdb_id": "tt0184772"
+  },
+  {
     "title": "The Death and Life of a Severino: In Cartoon",
     "release_year": "2011",
     "clean_title": "/film/the-death-and-life-of-a-severino-in-cartoon/",
@@ -824,12 +832,44 @@
     "imdb_id": "tt1832406"
   },
   {
+    "title": "Under Pressure",
+    "release_year": "2016",
+    "clean_title": "/film/under-pressure-2016/",
+    "adult": false,
+    "id": 417587,
+    "imdb_id": "tt5259978"
+  },
+  {
+    "title": "Bye Bye Brazil",
+    "release_year": "1980",
+    "clean_title": "/film/bye-bye-brazil/",
+    "adult": false,
+    "id": 42167,
+    "imdb_id": "tt0080482"
+  },
+  {
     "title": "Hour of the Star",
     "release_year": "1985",
     "clean_title": "/film/hour-of-the-star/",
     "adult": false,
     "id": 42031,
     "imdb_id": "tt0089297"
+  },
+  {
+    "title": "Love for Sale",
+    "release_year": "2006",
+    "clean_title": "/film/love-for-sale-2006/",
+    "adult": false,
+    "id": 95342,
+    "imdb_id": "tt0841175"
+  },
+  {
+    "title": "Cinema, Aspirins and Vultures",
+    "release_year": "2005",
+    "clean_title": "/film/cinema-aspirins-and-vultures/",
+    "adult": false,
+    "id": 43420,
+    "imdb_id": "tt0373760"
   },
   {
     "title": "Monica and Friends: Lessons",
@@ -846,14 +886,6 @@
     "adult": false,
     "id": 576880,
     "imdb_id": "tt12115032"
-  },
-  {
-    "title": "Under Pressure",
-    "release_year": "2016",
-    "clean_title": "/film/under-pressure-2016/",
-    "adult": false,
-    "id": 417587,
-    "imdb_id": "tt5259978"
   },
   {
     "title": "The Asphalt Kiss",
@@ -880,44 +912,12 @@
     "imdb_id": "tt0260893"
   },
   {
-    "title": "Cinema, Aspirins and Vultures",
-    "release_year": "2005",
-    "clean_title": "/film/cinema-aspirins-and-vultures/",
-    "adult": false,
-    "id": 43420,
-    "imdb_id": "tt0373760"
-  },
-  {
     "title": "Barren Lives",
     "release_year": "1963",
     "clean_title": "/film/barren-lives/",
     "adult": false,
     "id": 836,
     "imdb_id": "tt0057654"
-  },
-  {
-    "title": "Love for Sale",
-    "release_year": "2006",
-    "clean_title": "/film/love-for-sale-2006/",
-    "adult": false,
-    "id": 95342,
-    "imdb_id": "tt0841175"
-  },
-  {
-    "title": "Bye Bye Brazil",
-    "release_year": "1980",
-    "clean_title": "/film/bye-bye-brazil/",
-    "adult": false,
-    "id": 42167,
-    "imdb_id": "tt0080482"
-  },
-  {
-    "title": "The House of Sand",
-    "release_year": "2005",
-    "clean_title": "/film/the-house-of-sand/",
-    "adult": false,
-    "id": 29262,
-    "imdb_id": "tt0373747"
   },
   {
     "title": "Angels of the Night",
@@ -928,12 +928,28 @@
     "imdb_id": "tt0139857"
   },
   {
+    "title": "The House of Sand",
+    "release_year": "2005",
+    "clean_title": "/film/the-house-of-sand/",
+    "adult": false,
+    "id": 29262,
+    "imdb_id": "tt0373747"
+  },
+  {
     "title": "Memories of Prison",
     "release_year": "1984",
     "clean_title": "/film/memories-of-prison/",
     "adult": false,
     "id": 135624,
     "imdb_id": "tt0087709"
+  },
+  {
+    "title": "Until Sbornia Do Us Part",
+    "release_year": "2013",
+    "clean_title": "/film/until-sbornia-do-us-part/",
+    "adult": false,
+    "id": 230310,
+    "imdb_id": "tt2322316"
   },
   {
     "title": "Black God, White Devil",
@@ -944,12 +960,12 @@
     "imdb_id": "tt0058006"
   },
   {
-    "title": "Until Sbornia Do Us Part",
-    "release_year": "2013",
-    "clean_title": "/film/until-sbornia-do-us-part/",
+    "title": "Girls from ABC",
+    "release_year": "2003",
+    "clean_title": "/film/girls-from-abc/",
     "adult": false,
-    "id": 230310,
-    "imdb_id": "tt2322316"
+    "id": 77707,
+    "imdb_id": "tt0327451"
   },
   {
     "title": "The Fall",
@@ -968,12 +984,12 @@
     "imdb_id": "tt0022080"
   },
   {
-    "title": "Golden Mouth",
-    "release_year": "1963",
-    "clean_title": "/film/golden-mouth/",
+    "title": "Loveling",
+    "release_year": "2018",
+    "clean_title": "/film/loveling/",
     "adult": false,
-    "id": 146905,
-    "imdb_id": "tt0056876"
+    "id": 490039,
+    "imdb_id": "tt5707048"
   },
   {
     "title": "Bar Esperanza",
@@ -984,36 +1000,20 @@
     "imdb_id": "tt0085216"
   },
   {
-    "title": "Killed the Family and Went to the Movies",
-    "release_year": "1969",
-    "clean_title": "/film/killed-the-family-and-went-to-the-movies-1969/",
+    "title": "Golden Mouth",
+    "release_year": "1963",
+    "clean_title": "/film/golden-mouth/",
     "adult": false,
-    "id": 175125,
-    "imdb_id": "tt0158766"
+    "id": 146905,
+    "imdb_id": "tt0056876"
   },
   {
-    "title": "Loveling",
-    "release_year": "2018",
-    "clean_title": "/film/loveling/",
+    "title": "Last Stop 174",
+    "release_year": "2008",
+    "clean_title": "/film/last-stop-174/",
     "adult": false,
-    "id": 490039,
-    "imdb_id": "tt5707048"
-  },
-  {
-    "title": "Girls from ABC",
-    "release_year": "2003",
-    "clean_title": "/film/girls-from-abc/",
-    "adult": false,
-    "id": 77707,
-    "imdb_id": "tt0327451"
-  },
-  {
-    "title": "Kiss of the Spider Woman",
-    "release_year": "1985",
-    "clean_title": "/film/kiss-of-the-spider-woman/",
-    "adult": false,
-    "id": 11703,
-    "imdb_id": "tt0089424"
+    "id": 20268,
+    "imdb_id": "tt1280567"
   },
   {
     "title": "Rio 2096: A Story of Love and Fury",
@@ -1024,12 +1024,28 @@
     "imdb_id": "tt2231208"
   },
   {
-    "title": "Last Stop 174",
-    "release_year": "2008",
-    "clean_title": "/film/last-stop-174/",
+    "title": "Captains of the Sands",
+    "release_year": "2011",
+    "clean_title": "/film/captains-of-the-sands/",
     "adult": false,
-    "id": 20268,
-    "imdb_id": "tt1280567"
+    "id": 84106,
+    "imdb_id": "tt1828148"
+  },
+  {
+    "title": "Killed the Family and Went to the Movies",
+    "release_year": "1969",
+    "clean_title": "/film/killed-the-family-and-went-to-the-movies-1969/",
+    "adult": false,
+    "id": 175125,
+    "imdb_id": "tt0158766"
+  },
+  {
+    "title": "Kiss of the Spider Woman",
+    "release_year": "1985",
+    "clean_title": "/film/kiss-of-the-spider-woman/",
+    "adult": false,
+    "id": 11703,
+    "imdb_id": "tt0089424"
   },
   {
     "title": "Island",
@@ -1048,20 +1064,12 @@
     "imdb_id": "tt1921043"
   },
   {
-    "title": "Aunt Virginia",
-    "release_year": "2023",
-    "clean_title": "/film/aunt-virginia/",
-    "adult": false,
-    "id": 928864,
-    "imdb_id": "tt28582081"
-  },
-  {
-    "title": "The Blue Trail",
+    "title": "Vitória",
     "release_year": "2025",
-    "clean_title": "/film/the-blue-trail/",
+    "clean_title": "/film/vitoria-2025/",
     "adult": false,
-    "id": 1172265,
-    "imdb_id": "tt35340614"
+    "id": 1043808,
+    "imdb_id": "tt26675379"
   },
   {
     "title": "The Prophet of Hunger",
@@ -1072,20 +1080,12 @@
     "imdb_id": "tt0187427"
   },
   {
-    "title": "Vitória",
-    "release_year": "2025",
-    "clean_title": "/film/vitoria-2025/",
+    "title": "Satan's Feats in the Village of Take-and-Bring",
+    "release_year": "1967",
+    "clean_title": "/film/satans-feats-in-the-village-of-take-and-bring/",
     "adult": false,
-    "id": 1043808,
-    "imdb_id": "tt26675379"
-  },
-  {
-    "title": "Journey to the End of the World",
-    "release_year": "1968",
-    "clean_title": "/film/journey-to-the-end-of-the-world/",
-    "adult": false,
-    "id": 355495,
-    "imdb_id": "tt0145560"
+    "id": 327330,
+    "imdb_id": "tt0200978"
   },
   {
     "title": "Sweet Thieves",
@@ -1096,20 +1096,28 @@
     "imdb_id": "tt0187229"
   },
   {
-    "title": "A Bruddah's Mind",
-    "release_year": "2020",
-    "clean_title": "/film/a-bruddahs-mind/",
+    "title": "Journey to the End of the World",
+    "release_year": "1968",
+    "clean_title": "/film/journey-to-the-end-of-the-world/",
     "adult": false,
-    "id": 667241,
-    "imdb_id": "tt13229850"
+    "id": 355495,
+    "imdb_id": "tt0145560"
   },
   {
-    "title": "Captains of the Sands",
-    "release_year": "2011",
-    "clean_title": "/film/captains-of-the-sands/",
+    "title": "The Blue Trail",
+    "release_year": "2025",
+    "clean_title": "/film/the-blue-trail/",
     "adult": false,
-    "id": 84106,
-    "imdb_id": "tt1828148"
+    "id": 1172265,
+    "imdb_id": "tt35340614"
+  },
+  {
+    "title": "Aunt Virginia",
+    "release_year": "2023",
+    "clean_title": "/film/aunt-virginia/",
+    "adult": false,
+    "id": 928864,
+    "imdb_id": "tt28582081"
   },
   {
     "title": "The Night of the Scarecrow",
@@ -1120,28 +1128,20 @@
     "imdb_id": "tt0071921"
   },
   {
-    "title": "Satan's Feats in the Village of Take-and-Bring",
-    "release_year": "1967",
-    "clean_title": "/film/satans-feats-in-the-village-of-take-and-bring/",
-    "adult": false,
-    "id": 327330,
-    "imdb_id": "tt0200978"
-  },
-  {
-    "title": "O Homem do Sputnik",
+    "title": "The Man of the Sputnik",
     "release_year": "1959",
-    "clean_title": "/film/o-homem-do-sputnik/",
+    "clean_title": "/film/the-man-of-the-sputnik/",
     "adult": false,
     "id": 194734,
     "imdb_id": "tt0191187"
   },
   {
-    "title": "Lucio Flavio",
-    "release_year": "1977",
-    "clean_title": "/film/lucio-flavio/",
+    "title": "A Bruddah's Mind",
+    "release_year": "2020",
+    "clean_title": "/film/a-bruddahs-mind/",
     "adult": false,
-    "id": 178032,
-    "imdb_id": "tt0077878"
+    "id": 667241,
+    "imdb_id": "tt13229850"
   },
   {
     "title": "The Man from the Future",
@@ -1152,6 +1152,14 @@
     "imdb_id": "tt2027178"
   },
   {
+    "title": "Lucio Flavio",
+    "release_year": "1977",
+    "clean_title": "/film/lucio-flavio/",
+    "adult": false,
+    "id": 178032,
+    "imdb_id": "tt0077878"
+  },
+  {
     "title": "Pacarrete",
     "release_year": "2019",
     "clean_title": "/film/pacarrete/",
@@ -1160,12 +1168,12 @@
     "imdb_id": "tt5622284"
   },
   {
-    "title": "The Dare",
-    "release_year": "1965",
-    "clean_title": "/film/the-dare/",
+    "title": "Stolen Dreams",
+    "release_year": "2009",
+    "clean_title": "/film/stolen-dreams/",
     "adult": false,
-    "id": 194980,
-    "imdb_id": "tt0191947"
+    "id": 45170,
+    "imdb_id": "tt1513914"
   },
   {
     "title": "Heart and Guts",
@@ -1174,6 +1182,14 @@
     "adult": false,
     "id": 338657,
     "imdb_id": "tt0139961"
+  },
+  {
+    "title": "The Dare",
+    "release_year": "1965",
+    "clean_title": "/film/the-dare/",
+    "adult": false,
+    "id": 194980,
+    "imdb_id": "tt0191947"
   },
   {
     "title": "De Onde Eu Te Vejo",
@@ -1192,28 +1208,12 @@
     "imdb_id": "tt2043879"
   },
   {
-    "title": "Stolen Dreams",
-    "release_year": "2009",
-    "clean_title": "/film/stolen-dreams/",
-    "adult": false,
-    "id": 45170,
-    "imdb_id": "tt1513914"
-  },
-  {
     "title": "City of Men",
     "release_year": "2007",
     "clean_title": "/film/city-of-men/",
     "adult": false,
     "id": 7343,
     "imdb_id": "tt0870090"
-  },
-  {
-    "title": "The Big City",
-    "release_year": "1966",
-    "clean_title": "/film/the-big-city-1966/",
-    "adult": false,
-    "id": 181092,
-    "imdb_id": "tt0060473"
   },
   {
     "title": "Bob Spit: We Do Not Like People",
@@ -1224,14 +1224,6 @@
     "imdb_id": "tt10376010"
   },
   {
-    "title": "The Year My Parents Went on Vacation",
-    "release_year": "2006",
-    "clean_title": "/film/the-year-my-parents-went-on-vacation/",
-    "adult": false,
-    "id": 14421,
-    "imdb_id": "tt0857355"
-  },
-  {
     "title": "Romance",
     "release_year": "2008",
     "clean_title": "/film/romance/",
@@ -1240,12 +1232,20 @@
     "imdb_id": "tt0884177"
   },
   {
-    "title": "Sweet Mother",
-    "release_year": "2012",
-    "clean_title": "/film/sweet-mother-2012/",
+    "title": "The Year My Parents Went on Vacation",
+    "release_year": "2006",
+    "clean_title": "/film/the-year-my-parents-went-on-vacation/",
     "adult": false,
-    "id": 156031,
-    "imdb_id": "tt2701150"
+    "id": 14421,
+    "imdb_id": "tt0857355"
+  },
+  {
+    "title": "The Big City",
+    "release_year": "1966",
+    "clean_title": "/film/the-big-city-1966/",
+    "adult": false,
+    "id": 181092,
+    "imdb_id": "tt0060473"
   },
   {
     "title": "She and I",
@@ -1256,14 +1256,6 @@
     "imdb_id": "tt10863980"
   },
   {
-    "title": "The Best Mother in the World",
-    "release_year": "2025",
-    "clean_title": "/film/the-best-mother-in-the-world/",
-    "adult": false,
-    "id": 1208758,
-    "imdb_id": "tt35453979"
-  },
-  {
     "title": "Bittersweet Rain",
     "release_year": "2022",
     "clean_title": "/film/bittersweet-rain/",
@@ -1272,60 +1264,20 @@
     "imdb_id": "tt23036540"
   },
   {
-    "title": "O Vigilante",
-    "release_year": "1992",
-    "clean_title": "/film/o-vigilante/",
+    "title": "The Best Mother in the World",
+    "release_year": "2025",
+    "clean_title": "/film/the-best-mother-in-the-world/",
     "adult": false,
-    "id": 183035,
-    "imdb_id": "tt0337412"
+    "id": 1208758,
+    "imdb_id": "tt35453979"
   },
   {
-    "title": "Charcoal",
-    "release_year": "2022",
-    "clean_title": "/film/charcoal-2022/",
+    "title": "Sweet Mother",
+    "release_year": "2012",
+    "clean_title": "/film/sweet-mother-2012/",
     "adult": false,
-    "id": 872989,
-    "imdb_id": "tt21637282"
-  },
-  {
-    "title": "The Conspirators",
-    "release_year": "1972",
-    "clean_title": "/film/the-conspirators-1972/",
-    "adult": false,
-    "id": 74441,
-    "imdb_id": "tt0068739"
-  },
-  {
-    "title": "Sea of Roses",
-    "release_year": "1977",
-    "clean_title": "/film/sea-of-roses/",
-    "adult": false,
-    "id": 236310,
-    "imdb_id": "tt0179964"
-  },
-  {
-    "title": "Carnival Is Over",
-    "release_year": "2024",
-    "clean_title": "/film/carnival-is-over/",
-    "adult": false,
-    "id": 1115187,
-    "imdb_id": "tt31332352"
-  },
-  {
-    "title": "Iracema",
-    "release_year": "1975",
-    "clean_title": "/film/iracema/",
-    "adult": false,
-    "id": 116146,
-    "imdb_id": "tt0126968"
-  },
-  {
-    "title": "In the Heart of the World",
-    "release_year": "2019",
-    "clean_title": "/film/in-the-heart-of-the-world/",
-    "adult": false,
-    "id": 573661,
-    "imdb_id": "tt9646768"
+    "id": 156031,
+    "imdb_id": "tt2701150"
   },
   {
     "title": "Verônica",
@@ -1336,12 +1288,44 @@
     "imdb_id": "tt1392261"
   },
   {
-    "title": "My Grandfather Is a Nihonjin",
-    "release_year": "2025",
-    "clean_title": "/film/my-grandfather-is-a-nihonjin/",
+    "title": "O Vigilante",
+    "release_year": "1992",
+    "clean_title": "/film/o-vigilante/",
     "adult": false,
-    "id": 1453589,
-    "imdb_id": "tt36640006"
+    "id": 183035,
+    "imdb_id": "tt0337412"
+  },
+  {
+    "title": "Sea of Roses",
+    "release_year": "1977",
+    "clean_title": "/film/sea-of-roses/",
+    "adult": false,
+    "id": 236310,
+    "imdb_id": "tt0179964"
+  },
+  {
+    "title": "The Conspirators",
+    "release_year": "1972",
+    "clean_title": "/film/the-conspirators-1972/",
+    "adult": false,
+    "id": 74441,
+    "imdb_id": "tt0068739"
+  },
+  {
+    "title": "Charcoal",
+    "release_year": "2022",
+    "clean_title": "/film/charcoal-2022/",
+    "adult": false,
+    "id": 872989,
+    "imdb_id": "tt21637282"
+  },
+  {
+    "title": "Carnival Is Over",
+    "release_year": "2024",
+    "clean_title": "/film/carnival-is-over/",
+    "adult": false,
+    "id": 1115187,
+    "imdb_id": "tt31332352"
   },
   {
     "title": "Pureza",
@@ -1352,12 +1336,12 @@
     "imdb_id": "tt8697222"
   },
   {
-    "title": "The First Fallen",
-    "release_year": "2021",
-    "clean_title": "/film/the-first-fallen/",
+    "title": "After Eight... Forever",
+    "release_year": "1987",
+    "clean_title": "/film/after-eight-forever/",
     "adult": false,
-    "id": 762792,
-    "imdb_id": "tt15823516"
+    "id": 229483,
+    "imdb_id": "tt0180184"
   },
   {
     "title": "Dona Flor and Her Two Husbands",
@@ -1368,12 +1352,28 @@
     "imdb_id": "tt0077452"
   },
   {
-    "title": "Amor, Palavra Prostituta",
-    "release_year": "1982",
-    "clean_title": "/film/amor-palavra-prostituta/",
+    "title": "The First Fallen",
+    "release_year": "2021",
+    "clean_title": "/film/the-first-fallen/",
     "adult": false,
-    "id": 167463,
-    "imdb_id": "tt0078769"
+    "id": 762792,
+    "imdb_id": "tt15823516"
+  },
+  {
+    "title": "In the Heart of the World",
+    "release_year": "2019",
+    "clean_title": "/film/in-the-heart-of-the-world/",
+    "adult": false,
+    "id": 573661,
+    "imdb_id": "tt9646768"
+  },
+  {
+    "title": "Mango Yellow",
+    "release_year": "2002",
+    "clean_title": "/film/mango-yellow/",
+    "adult": false,
+    "id": 80426,
+    "imdb_id": "tt0333074"
   },
   {
     "title": "The Goddesses",
@@ -1384,12 +1384,20 @@
     "imdb_id": "tt0189477"
   },
   {
-    "title": "The Men I Had",
-    "release_year": "1973",
-    "clean_title": "/film/the-men-i-had/",
+    "title": "Amor, Palavra Prostituta",
+    "release_year": "1982",
+    "clean_title": "/film/amor-palavra-prostituta/",
     "adult": false,
-    "id": 286643,
-    "imdb_id": "tt0204383"
+    "id": 167463,
+    "imdb_id": "tt0078769"
+  },
+  {
+    "title": "My Grandfather Is a Nihonjin",
+    "release_year": "2025",
+    "clean_title": "/film/my-grandfather-is-a-nihonjin/",
+    "adult": false,
+    "id": 1453589,
+    "imdb_id": "tt36640006"
   },
   {
     "title": "The Turning Wind",
@@ -1398,22 +1406,6 @@
     "adult": false,
     "id": 66184,
     "imdb_id": "tt0055776"
-  },
-  {
-    "title": "Amélia",
-    "release_year": "2000",
-    "clean_title": "/film/amelia-2000/",
-    "adult": false,
-    "id": 258436,
-    "imdb_id": "tt0258413"
-  },
-  {
-    "title": "After Eight... Forever",
-    "release_year": "1987",
-    "clean_title": "/film/after-eight-forever/",
-    "adult": false,
-    "id": 229483,
-    "imdb_id": "tt0180184"
   },
   {
     "title": "Force of the Senses",
@@ -1432,20 +1424,28 @@
     "imdb_id": "tt0195063"
   },
   {
-    "title": "Mango Yellow",
-    "release_year": "2002",
-    "clean_title": "/film/mango-yellow/",
+    "title": "Amélia",
+    "release_year": "2000",
+    "clean_title": "/film/amelia-2000/",
     "adult": false,
-    "id": 80426,
-    "imdb_id": "tt0333074"
+    "id": 258436,
+    "imdb_id": "tt0258413"
   },
   {
-    "title": "Go To Work You Bum!",
+    "title": "The Men I Had",
     "release_year": "1973",
-    "clean_title": "/film/go-to-work-you-bum/",
+    "clean_title": "/film/the-men-i-had/",
     "adult": false,
-    "id": 319990,
-    "imdb_id": "tt0143972"
+    "id": 286643,
+    "imdb_id": "tt0204383"
+  },
+  {
+    "title": "Iracema",
+    "release_year": "1975",
+    "clean_title": "/film/iracema/",
+    "adult": false,
+    "id": 116146,
+    "imdb_id": "tt0126968"
   },
   {
     "title": "The Storytellers",
@@ -1456,12 +1456,28 @@
     "imdb_id": "tt0355809"
   },
   {
+    "title": "Go To Work You Bum!",
+    "release_year": "1973",
+    "clean_title": "/film/go-to-work-you-bum/",
+    "adult": false,
+    "id": 319990,
+    "imdb_id": "tt0143972"
+  },
+  {
     "title": "Memoirs of a Strangler of Blondes",
     "release_year": "1971",
     "clean_title": "/film/memoirs-of-a-strangler-of-blondes/",
     "adult": false,
     "id": 249556,
     "imdb_id": "tt0182314"
+  },
+  {
+    "title": "Traveller",
+    "release_year": "1998",
+    "clean_title": "/film/traveller-1998/",
+    "adult": false,
+    "id": 180662,
+    "imdb_id": "tt0192743"
   },
   {
     "title": "The Day I Met You",
@@ -1472,12 +1488,12 @@
     "imdb_id": "tt30005147"
   },
   {
-    "title": "Long Way Home",
-    "release_year": "2018",
-    "clean_title": "/film/long-way-home/",
+    "title": "Light in the Tropics",
+    "release_year": "2020",
+    "clean_title": "/film/light-in-the-tropics/",
     "adult": false,
-    "id": 535348,
-    "imdb_id": "tt8731138"
+    "id": 665406,
+    "imdb_id": "tt9790536"
   },
   {
     "title": "Power Alley",
@@ -1486,14 +1502,6 @@
     "adult": false,
     "id": 1008568,
     "imdb_id": "tt10037498"
-  },
-  {
-    "title": "Light in the Tropics",
-    "release_year": "2020",
-    "clean_title": "/film/light-in-the-tropics/",
-    "adult": false,
-    "id": 665406,
-    "imdb_id": "tt9790536"
   },
   {
     "title": "The Dead and the Others",
@@ -1512,22 +1520,6 @@
     "imdb_id": "tt0142085"
   },
   {
-    "title": "Traveller",
-    "release_year": "1998",
-    "clean_title": "/film/traveller-1998/",
-    "adult": false,
-    "id": 180662,
-    "imdb_id": "tt0192743"
-  },
-  {
-    "title": "Entrei em Pânico ao Saber o que Vocês Fizeram na Sexta-feira 13 do Verão Passado",
-    "release_year": "2001",
-    "clean_title": "/film/entrei-em-panico-ao-saber-o-que-voces-fizeram/",
-    "adult": false,
-    "id": 472185,
-    "imdb_id": "tt2756880"
-  },
-  {
     "title": "The Clown's Daughter",
     "release_year": "2022",
     "clean_title": "/film/the-clowns-daughter/",
@@ -1536,20 +1528,12 @@
     "imdb_id": "tt25383368"
   },
   {
-    "title": "A Grande Feira",
-    "release_year": "1961",
-    "clean_title": "/film/a-grande-feira/",
+    "title": "Long Way Home",
+    "release_year": "2018",
+    "clean_title": "/film/long-way-home/",
     "adult": false,
-    "id": 195576,
-    "imdb_id": "tt0140084"
-  },
-  {
-    "title": "The Lyre of Delight",
-    "release_year": "1978",
-    "clean_title": "/film/the-lyre-of-delight/",
-    "adult": false,
-    "id": 194849,
-    "imdb_id": "tt0074804"
+    "id": 535348,
+    "imdb_id": "tt8731138"
   },
   {
     "title": "The Brave Warrior",
@@ -1560,52 +1544,12 @@
     "imdb_id": "tt0184303"
   },
   {
-    "title": "Daughters of Fire",
-    "release_year": "1978",
-    "clean_title": "/film/daughters-of-fire/",
+    "title": "Entrei em Pânico ao Saber o que Vocês Fizeram na Sexta-feira 13 do Verão Passado",
+    "release_year": "2001",
+    "clean_title": "/film/entrei-em-panico-ao-saber-o-que-voces-fizeram/",
     "adult": false,
-    "id": 195471,
-    "imdb_id": "tt0236215"
-  },
-  {
-    "title": "SuperOutro",
-    "release_year": "1989",
-    "clean_title": "/film/superoutro/",
-    "adult": false,
-    "id": 114597,
-    "imdb_id": "tt0455211"
-  },
-  {
-    "title": "One Is Few, Two Would Fill",
-    "release_year": "1970",
-    "clean_title": "/film/one-is-few-two-would-fill/",
-    "adult": false,
-    "id": 463131,
-    "imdb_id": "tt0314817"
-  },
-  {
-    "title": "The Machine",
-    "release_year": "2005",
-    "clean_title": "/film/the-machine-2005/",
-    "adult": false,
-    "id": 55253,
-    "imdb_id": "tt0457076"
-  },
-  {
-    "title": "Everything's Alright",
-    "release_year": "1978",
-    "clean_title": "/film/everythings-alright/",
-    "adult": false,
-    "id": 257157,
-    "imdb_id": "tt0185733"
-  },
-  {
-    "title": "To the End",
-    "release_year": "2020",
-    "clean_title": "/film/to-the-end/",
-    "adult": false,
-    "id": 667242,
-    "imdb_id": "tt11721070"
+    "id": 472185,
+    "imdb_id": "tt2756880"
   },
   {
     "title": "Quilombo",
@@ -1616,12 +1560,76 @@
     "imdb_id": "tt0091816"
   },
   {
+    "title": "A Grande Feira",
+    "release_year": "1961",
+    "clean_title": "/film/a-grande-feira/",
+    "adult": false,
+    "id": 195576,
+    "imdb_id": "tt0140084"
+  },
+  {
+    "title": "The Riverbank",
+    "release_year": "2026",
+    "clean_title": "/film/the-riverbank-2026/",
+    "adult": false,
+    "id": 1405205,
+    "imdb_id": "tt33037670"
+  },
+  {
     "title": "My Mom Is a Character 2",
     "release_year": "2016",
     "clean_title": "/film/my-mom-is-a-character-2/",
     "adult": false,
     "id": 227932,
     "imdb_id": "tt3212812"
+  },
+  {
+    "title": "The Lyre of Delight",
+    "release_year": "1978",
+    "clean_title": "/film/the-lyre-of-delight/",
+    "adult": false,
+    "id": 194849,
+    "imdb_id": "tt0074804"
+  },
+  {
+    "title": "The Machine",
+    "release_year": "2005",
+    "clean_title": "/film/the-machine-2005/",
+    "adult": false,
+    "id": 55253,
+    "imdb_id": "tt0457076"
+  },
+  {
+    "title": "SuperOutro",
+    "release_year": "1989",
+    "clean_title": "/film/superoutro/",
+    "adult": false,
+    "id": 114597,
+    "imdb_id": "tt0455211"
+  },
+  {
+    "title": "Everything's Alright",
+    "release_year": "1978",
+    "clean_title": "/film/everythings-alright/",
+    "adult": false,
+    "id": 257157,
+    "imdb_id": "tt0185733"
+  },
+  {
+    "title": "One Is Few, Two Would Fill",
+    "release_year": "1970",
+    "clean_title": "/film/one-is-few-two-would-fill/",
+    "adult": false,
+    "id": 463131,
+    "imdb_id": "tt0314817"
+  },
+  {
+    "title": "To the End",
+    "release_year": "2020",
+    "clean_title": "/film/to-the-end/",
+    "adult": false,
+    "id": 667242,
+    "imdb_id": "tt11721070"
   },
   {
     "title": "Linha de Passe",
@@ -1632,6 +1640,14 @@
     "imdb_id": "tt0803029"
   },
   {
+    "title": "Daughters of Fire",
+    "release_year": "1978",
+    "clean_title": "/film/daughters-of-fire/",
+    "adult": false,
+    "id": 195471,
+    "imdb_id": "tt0236215"
+  },
+  {
     "title": "Bizarre Fish from the Abyssal Zone",
     "release_year": "2023",
     "clean_title": "/film/bizarre-fish-from-the-abyssal-zone/",
@@ -1640,52 +1656,12 @@
     "imdb_id": "tt32146385"
   },
   {
-    "title": "Carnaval Atlântida",
-    "release_year": "1952",
-    "clean_title": "/film/carnaval-atlantida/",
+    "title": "Son of a Bitch",
+    "release_year": "2026",
+    "clean_title": "/film/son-of-a-bitch/",
     "adult": false,
-    "id": 194728,
-    "imdb_id": "tt0181998"
-  },
-  {
-    "title": "Once Upon a Time in Rio",
-    "release_year": "2008",
-    "clean_title": "/film/once-upon-a-time-in-rio/",
-    "adult": false,
-    "id": 39393,
-    "imdb_id": "tt1174691"
-  },
-  {
-    "title": "The Oyster and the Wind",
-    "release_year": "1997",
-    "clean_title": "/film/the-oyster-and-the-wind/",
-    "adult": false,
-    "id": 194858,
-    "imdb_id": "tt0117264"
-  },
-  {
-    "title": "Mangúe-Bangúe",
-    "release_year": "1971",
-    "clean_title": "/film/mangue-bangue/",
-    "adult": false,
-    "id": 273670,
-    "imdb_id": "tt0190549"
-  },
-  {
-    "title": "Death and Life Madalena",
-    "release_year": "2025",
-    "clean_title": "/film/death-and-life-madalena/",
-    "adult": false,
-    "id": 1480321,
-    "imdb_id": "tt37186231"
-  },
-  {
-    "title": "Summer Showers",
-    "release_year": "1978",
-    "clean_title": "/film/summer-showers/",
-    "adult": false,
-    "id": 242319,
-    "imdb_id": "tt0080534"
+    "id": 1263313,
+    "imdb_id": "tt43596754"
   },
   {
     "title": "Salomé",
@@ -1696,12 +1672,36 @@
     "imdb_id": "tt34954646"
   },
   {
-    "title": "Portrait of a Certain Orient",
-    "release_year": "2024",
-    "clean_title": "/film/portrait-of-a-certain-orient/",
+    "title": "Carnaval Atlântida",
+    "release_year": "1952",
+    "clean_title": "/film/carnaval-atlantida/",
     "adult": false,
-    "id": 1219606,
-    "imdb_id": "tt30768102"
+    "id": 194728,
+    "imdb_id": "tt0181998"
+  },
+  {
+    "title": "Mangúe-Bangúe",
+    "release_year": "1971",
+    "clean_title": "/film/mangue-bangue/",
+    "adult": false,
+    "id": 273670,
+    "imdb_id": "tt0190549"
+  },
+  {
+    "title": "Once Upon a Time in Rio",
+    "release_year": "2008",
+    "clean_title": "/film/once-upon-a-time-in-rio/",
+    "adult": false,
+    "id": 39393,
+    "imdb_id": "tt1174691"
+  },
+  {
+    "title": "Summer Showers",
+    "release_year": "1978",
+    "clean_title": "/film/summer-showers/",
+    "adult": false,
+    "id": 242319,
+    "imdb_id": "tt0080534"
   },
   {
     "title": "My Name Is Tonho",
@@ -1712,28 +1712,20 @@
     "imdb_id": "tt0183512"
   },
   {
-    "title": "The Man of the Year",
-    "release_year": "2003",
-    "clean_title": "/film/the-man-of-the-year/",
+    "title": "Portrait of a Certain Orient",
+    "release_year": "2024",
+    "clean_title": "/film/portrait-of-a-certain-orient/",
     "adult": false,
-    "id": 8441,
-    "imdb_id": "tt0312773"
+    "id": 1219606,
+    "imdb_id": "tt30768102"
   },
   {
-    "title": "The Lady from the Shanghai Cinema",
-    "release_year": "1987",
-    "clean_title": "/film/the-lady-from-the-shanghai-cinema/",
+    "title": "The Oyster and the Wind",
+    "release_year": "1997",
+    "clean_title": "/film/the-oyster-and-the-wind/",
     "adult": false,
-    "id": 70147,
-    "imdb_id": "tt0092818"
-  },
-  {
-    "title": "Toll",
-    "release_year": "2023",
-    "clean_title": "/film/toll-2023/",
-    "adult": false,
-    "id": 925113,
-    "imdb_id": "tt13846480"
+    "id": 194858,
+    "imdb_id": "tt0117264"
   },
   {
     "title": "The Story of Me",
@@ -1752,148 +1744,20 @@
     "imdb_id": "tt27502245"
   },
   {
-    "title": "Fulaninha",
-    "release_year": "1986",
-    "clean_title": "/film/fulaninha/",
+    "title": "Toll",
+    "release_year": "2023",
+    "clean_title": "/film/toll-2023/",
     "adult": false,
-    "id": 191235,
-    "imdb_id": "tt0139227"
+    "id": 925113,
+    "imdb_id": "tt13846480"
   },
   {
-    "title": "The Seven Kittens",
-    "release_year": "1980",
-    "clean_title": "/film/the-seven-kittens/",
+    "title": "The Lady from the Shanghai Cinema",
+    "release_year": "1987",
+    "clean_title": "/film/the-lady-from-the-shanghai-cinema/",
     "adult": false,
-    "id": 186411,
-    "imdb_id": "tt0140543"
-  },
-  {
-    "title": "7 Prisoners",
-    "release_year": "2021",
-    "clean_title": "/film/7-prisoners/",
-    "adult": false,
-    "id": 785538,
-    "imdb_id": "tt14168118"
-  },
-  {
-    "title": "Through Ernesto's Eyes",
-    "release_year": "2019",
-    "clean_title": "/film/through-ernestos-eyes/",
-    "adult": false,
-    "id": 631188,
-    "imdb_id": "tt11136510"
-  },
-  {
-    "title": "Betânia",
-    "release_year": "2024",
-    "clean_title": "/film/betania/",
-    "adult": false,
-    "id": 1217804,
-    "imdb_id": "tt21443754"
-  },
-  {
-    "title": "The Bloody Exorcism of Coffin Joe",
-    "release_year": "1974",
-    "clean_title": "/film/the-bloody-exorcism-of-coffin-joe/",
-    "adult": false,
-    "id": 127832,
-    "imdb_id": "tt0071479"
-  },
-  {
-    "title": "My Own Private Hell",
-    "release_year": "2018",
-    "clean_title": "/film/my-own-private-hell/",
-    "adult": false,
-    "id": 471291,
-    "imdb_id": "tt7895852"
-  },
-  {
-    "title": "The Grand Moment",
-    "release_year": "1958",
-    "clean_title": "/film/the-grand-moment/",
-    "adult": false,
-    "id": 194778,
-    "imdb_id": "tt0049275"
-  },
-  {
-    "title": "Knitting",
-    "release_year": "2021",
-    "clean_title": "/film/knitting-2021/",
-    "adult": false,
-    "id": 853667,
-    "imdb_id": "tt11106034"
-  },
-  {
-    "title": "This Night I'll Possess Your Corpse",
-    "release_year": "1967",
-    "clean_title": "/film/this-night-ill-possess-your-corpse/",
-    "adult": false,
-    "id": 30914,
-    "imdb_id": "tt0060380"
-  },
-  {
-    "title": "The Lion Has Seven Heads",
-    "release_year": "1970",
-    "clean_title": "/film/the-lion-has-seven-heads/",
-    "adult": false,
-    "id": 186908,
-    "imdb_id": "tt0064582"
-  },
-  {
-    "title": "Necropolis Symphony",
-    "release_year": "2014",
-    "clean_title": "/film/necropolis-symphony/",
-    "adult": false,
-    "id": 288436,
-    "imdb_id": "tt3906650"
-  },
-  {
-    "title": "Rio Babilonia",
-    "release_year": "1982",
-    "clean_title": "/film/rio-babilonia/",
-    "adult": false,
-    "id": 152242,
-    "imdb_id": "tt0143837"
-  },
-  {
-    "title": "Câncer",
-    "release_year": "1972",
-    "clean_title": "/film/cancer/",
-    "adult": false,
-    "id": 255927,
-    "imdb_id": "tt0068333"
-  },
-  {
-    "title": "Os Normais: O Filme",
-    "release_year": "2003",
-    "clean_title": "/film/os-normais-o-filme/",
-    "adult": false,
-    "id": 37050,
-    "imdb_id": "tt0351459"
-  },
-  {
-    "title": "Drained",
-    "release_year": "2006",
-    "clean_title": "/film/drained/",
-    "adult": false,
-    "id": 40860,
-    "imdb_id": "tt0489458"
-  },
-  {
-    "title": "Baptism of Blood",
-    "release_year": "2007",
-    "clean_title": "/film/baptism-of-blood-2007/",
-    "adult": false,
-    "id": 35967,
-    "imdb_id": "tt0478978"
-  },
-  {
-    "title": "The Nutty Boy",
-    "release_year": "1995",
-    "clean_title": "/film/the-nutty-boy/",
-    "adult": false,
-    "id": 51184,
-    "imdb_id": "tt0257909"
+    "id": 70147,
+    "imdb_id": "tt0092818"
   },
   {
     "title": "California",
@@ -1904,52 +1768,132 @@
     "imdb_id": "tt4532634"
   },
   {
-    "title": "The Ballroom",
+    "title": "The Man of the Year",
+    "release_year": "2003",
+    "clean_title": "/film/the-man-of-the-year/",
+    "adult": false,
+    "id": 8441,
+    "imdb_id": "tt0312773"
+  },
+  {
+    "title": "Through Ernesto's Eyes",
+    "release_year": "2019",
+    "clean_title": "/film/through-ernestos-eyes/",
+    "adult": false,
+    "id": 631188,
+    "imdb_id": "tt11136510"
+  },
+  {
+    "title": "7 Prisoners",
+    "release_year": "2021",
+    "clean_title": "/film/7-prisoners/",
+    "adult": false,
+    "id": 785538,
+    "imdb_id": "tt14168118"
+  },
+  {
+    "title": "Fulaninha",
+    "release_year": "1986",
+    "clean_title": "/film/fulaninha/",
+    "adult": false,
+    "id": 191235,
+    "imdb_id": "tt0139227"
+  },
+  {
+    "title": "This Night I'll Possess Your Corpse",
+    "release_year": "1967",
+    "clean_title": "/film/this-night-ill-possess-your-corpse/",
+    "adult": false,
+    "id": 30914,
+    "imdb_id": "tt0060380"
+  },
+  {
+    "title": "The Seven Kittens",
+    "release_year": "1980",
+    "clean_title": "/film/the-seven-kittens/",
+    "adult": false,
+    "id": 186411,
+    "imdb_id": "tt0140543"
+  },
+  {
+    "title": "Necropolis Symphony",
+    "release_year": "2014",
+    "clean_title": "/film/necropolis-symphony/",
+    "adult": false,
+    "id": 288436,
+    "imdb_id": "tt3906650"
+  },
+  {
+    "title": "Baptism of Blood",
     "release_year": "2007",
-    "clean_title": "/film/the-ballroom/",
+    "clean_title": "/film/baptism-of-blood-2007/",
     "adult": false,
-    "id": 74294,
-    "imdb_id": "tt0977642"
+    "id": 35967,
+    "imdb_id": "tt0478978"
   },
   {
-    "title": "Red Carpet",
-    "release_year": "2005",
-    "clean_title": "/film/red-carpet-2005/",
+    "title": "Knitting",
+    "release_year": "2021",
+    "clean_title": "/film/knitting-2021/",
     "adult": false,
-    "id": 24510,
-    "imdb_id": "tt0810096"
+    "id": 853667,
+    "imdb_id": "tt11106034"
   },
   {
-    "title": "All That You Could Be",
-    "release_year": "2023",
-    "clean_title": "/film/all-that-you-could-be-2023/",
+    "title": "The Grand Moment",
+    "release_year": "1958",
+    "clean_title": "/film/the-grand-moment/",
     "adult": false,
-    "id": 1142867,
-    "imdb_id": "tt32611733"
+    "id": 194778,
+    "imdb_id": "tt0049275"
   },
   {
-    "title": "A Strange Path",
-    "release_year": "2023",
-    "clean_title": "/film/a-strange-path/",
+    "title": "Rio Babilonia",
+    "release_year": "1982",
+    "clean_title": "/film/rio-babilonia/",
     "adult": false,
-    "id": 1025311,
-    "imdb_id": "tt22127138"
+    "id": 152242,
+    "imdb_id": "tt0143837"
   },
   {
-    "title": "Five Times Favela",
-    "release_year": "1962",
-    "clean_title": "/film/cinco-vezes-favela/",
+    "title": "The Nutty Boy",
+    "release_year": "1995",
+    "clean_title": "/film/the-nutty-boy/",
     "adult": false,
-    "id": 253374,
-    "imdb_id": "tt0055287"
+    "id": 51184,
+    "imdb_id": "tt0257909"
   },
   {
-    "title": "Angels of the Sun",
-    "release_year": "2006",
-    "clean_title": "/film/angels-of-the-sun/",
+    "title": "The Lion Has Seven Heads",
+    "release_year": "1970",
+    "clean_title": "/film/the-lion-has-seven-heads/",
     "adult": false,
-    "id": 37993,
-    "imdb_id": "tt0847154"
+    "id": 186908,
+    "imdb_id": "tt0064582"
+  },
+  {
+    "title": "Betânia",
+    "release_year": "2024",
+    "clean_title": "/film/betania/",
+    "adult": false,
+    "id": 1217804,
+    "imdb_id": "tt21443754"
+  },
+  {
+    "title": "My Own Private Hell",
+    "release_year": "2018",
+    "clean_title": "/film/my-own-private-hell/",
+    "adult": false,
+    "id": 471291,
+    "imdb_id": "tt7895852"
+  },
+  {
+    "title": "Os Normais: O Filme",
+    "release_year": "2003",
+    "clean_title": "/film/os-normais-o-filme/",
+    "adult": false,
+    "id": 37050,
+    "imdb_id": "tt0351459"
   },
   {
     "title": "That Damned Meat",
@@ -1960,28 +1904,84 @@
     "imdb_id": "tt0138596"
   },
   {
-    "title": "Lilian M: Confidential Report",
-    "release_year": "1975",
-    "clean_title": "/film/lilian-m-confidential-report/",
+    "title": "The Bloody Exorcism of Coffin Joe",
+    "release_year": "1974",
+    "clean_title": "/film/the-bloody-exorcism-of-coffin-joe/",
     "adult": false,
-    "id": 121294,
-    "imdb_id": "tt0071757"
+    "id": 127832,
+    "imdb_id": "tt0071479"
   },
   {
-    "title": "Vera",
-    "release_year": "1986",
-    "clean_title": "/film/vera-1986/",
+    "title": "Red Carpet",
+    "release_year": "2005",
+    "clean_title": "/film/red-carpet-2005/",
     "adult": false,
-    "id": 251165,
-    "imdb_id": "tt0094248"
+    "id": 24510,
+    "imdb_id": "tt0810096"
   },
   {
-    "title": "Treason",
-    "release_year": "1998",
-    "clean_title": "/film/treason-1998-1/",
+    "title": "The Ballroom",
+    "release_year": "2007",
+    "clean_title": "/film/the-ballroom/",
     "adult": false,
-    "id": 272149,
-    "imdb_id": "tt0166851"
+    "id": 74294,
+    "imdb_id": "tt0977642"
+  },
+  {
+    "title": "Câncer",
+    "release_year": "1972",
+    "clean_title": "/film/cancer/",
+    "adult": false,
+    "id": 255927,
+    "imdb_id": "tt0068333"
+  },
+  {
+    "title": "The Angel Was Born",
+    "release_year": "1969",
+    "clean_title": "/film/the-angel-was-born/",
+    "adult": false,
+    "id": 86238,
+    "imdb_id": "tt0064029"
+  },
+  {
+    "title": "Angels of the Sun",
+    "release_year": "2006",
+    "clean_title": "/film/angels-of-the-sun/",
+    "adult": false,
+    "id": 37993,
+    "imdb_id": "tt0847154"
+  },
+  {
+    "title": "A Strange Path",
+    "release_year": "2023",
+    "clean_title": "/film/a-strange-path/",
+    "adult": false,
+    "id": 1025311,
+    "imdb_id": "tt22127138"
+  },
+  {
+    "title": "All That You Could Be",
+    "release_year": "2023",
+    "clean_title": "/film/all-that-you-could-be-2023/",
+    "adult": false,
+    "id": 1142867,
+    "imdb_id": "tt32611733"
+  },
+  {
+    "title": "Drained",
+    "release_year": "2006",
+    "clean_title": "/film/drained/",
+    "adult": false,
+    "id": 40860,
+    "imdb_id": "tt0489458"
+  },
+  {
+    "title": "Five Times Favela",
+    "release_year": "1962",
+    "clean_title": "/film/cinco-vezes-favela/",
+    "adult": false,
+    "id": 253374,
+    "imdb_id": "tt0055287"
   },
   {
     "title": "Kid",
@@ -1992,11 +1992,11 @@
     "imdb_id": "tt5032522"
   },
   {
-    "title": "Hard Labor",
-    "release_year": "2011",
-    "clean_title": "/film/hard-labor/",
+    "title": "Death and Life Madalena",
+    "release_year": "2025",
+    "clean_title": "/film/death-and-life-madalena/",
     "adult": false,
-    "id": 96001,
-    "imdb_id": "tt1686328"
+    "id": 1480321,
+    "imdb_id": "tt37186231"
   }
 ]
