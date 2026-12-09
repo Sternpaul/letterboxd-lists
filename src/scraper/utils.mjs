@@ -78,33 +78,9 @@ function isRetryableError(err) {
 }
 
 /**
- * Minimal cookie jar so a scraping session can reuse the Cloudflare clearance
- * cookie Letterboxd sets on the first page load when calling /csi/ fragments.
- */
-export function createCookieJar() {
-    const jar = new Map();
-    return {
-        absorb(headers) {
-            const setCookies = headers && headers['set-cookie'];
-            if (!setCookies) return;
-            for (const raw of Array.isArray(setCookies) ? setCookies : [setCookies]) {
-                const pair = String(raw).split(';')[0];
-                const eq = pair.indexOf('=');
-                if (eq > 0) jar.set(pair.slice(0, eq).trim(), pair.slice(eq + 1).trim());
-            }
-        },
-        header() {
-            return [...jar.entries()].map(([k, v]) => `${k}=${v}`).join('; ');
-        }
-    };
-}
-
-/**
  * Fetch a URL with automatic retries, exponential backoff, IPv4 agent, and timeout.
- * Pass { cookieJar } to replay cookies across requests of one scraping session.
  */
 export async function fetchWithRetry(url, options = {}, maxRetries = 3) {
-    const { cookieJar, headers: extraHeaders, ...rest } = options;
     const config = {
         url,
         method: options.method || 'GET',
@@ -113,22 +89,15 @@ export async function fetchWithRetry(url, options = {}, maxRetries = 3) {
         timeout: options.timeout || 20000,
         headers: {
             ...DEFAULT_HEADERS,
-            ...(extraHeaders || {})
+            ...(options.headers || {})
         },
-        ...rest
+        ...options
     };
 
     for (let attempt = 1; attempt <= maxRetries; attempt++) {
-        if (cookieJar) {
-            const cookie = cookieJar.header();
-            if (cookie) config.headers.Cookie = cookie;
-        }
         try {
-            const response = await axios(config);
-            if (cookieJar) cookieJar.absorb(response.headers);
-            return response;
+            return await axios(config);
         } catch (err) {
-            if (cookieJar && err.response) cookieJar.absorb(err.response.headers);
             const isLast = attempt === maxRetries;
             const retryable = isRetryableError(err);
 
