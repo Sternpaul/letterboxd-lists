@@ -32,7 +32,7 @@ for (let i = 0; i < args.length; i++) {
 const dailyJsonFiles = new Set();
 if (fs.existsSync(ymlWorkflowPath)) {
     const ymlContent = fs.readFileSync(ymlWorkflowPath, 'utf8');
-    const matches = ymlContent.matchAll(/node fetch_list\.mjs.*? \.\.\/\.\.\/public\/(.*?\.json)/g);
+    const matches = ymlContent.matchAll(/(?:node fetch_list\.mjs|scrape_list).*? \.\.\/\.\.\/public\/(.*?\.json)/g);
     for (const match of matches) {
         dailyJsonFiles.add(match[1]);
     }

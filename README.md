@@ -180,6 +180,18 @@ The following lists are currently tracked and updated automatically.
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/the-life-of-the-mind.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/the-life-of-the-mind.json)
 - **Sigma movies** (`sigma-movies.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/sigma-movies.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/sigma-movies.json)
+- **Oscar-Winning Films: Best Picture (Every Winner)** (`oscar-winning-films-best-picture.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/oscar-winning-films-best-picture.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/oscar-winning-films-best-picture.json)
+- **Every Oscar-Winning Movie in All Categories** (`every-oscar-winning-movie-in-all-categories.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/every-oscar-winning-movie-in-all-categories.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/every-oscar-winning-movie-in-all-categories.json)
+- **Cannes Palme d'Or Winners** (`cannes-palme-dor-winners.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/cannes-palme-dor-winners.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/cannes-palme-dor-winners.json)
+- **Roger Ebert's Great Movies** (`roger-eberts-great-movies-list.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/roger-eberts-great-movies-list.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/roger-eberts-great-movies-list.json)
+- **The New York Times' 100 Best Movies of the 21st Century** (`nyt-100-best-movies-of-the-21st-century.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/nyt-100-best-movies-of-the-21st-century.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/nyt-100-best-movies-of-the-21st-century.json)
+- **Empire's 500 Greatest Movies of All Time (2008)** (`empire-500-greatest-movies-of-all-time-2008.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/empire-500-greatest-movies-of-all-time-2008.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/empire-500-greatest-movies-of-all-time-2008.json)
 
 
 ## Using with Radarr 🎬
@@ -266,7 +278,7 @@ This regenerates `lists_directory.md` with updated counts, sync statuses, and la
 ### 5. Adding a New List to Daily Automation
 To schedule a list for automatic daily updates:
 1. Open `.github/workflows/update_lists.yml`.
-2. Add a new `node fetch_list.mjs ...` line under the **Fetch and filter lists** step.
+2. Add a new `scrape_list ...` line (same arguments as `node fetch_list.mjs`; it retries failed scrapes) under the **Fetch and filter lists** step.
 3. Run `node update_directory.mjs` to promote the list from `Not actively scraped 📦` to `Daily Sync 🟢`.
 
 ### 6. Scrape Non-Daily Lists Locally
