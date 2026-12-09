@@ -385,6 +385,7 @@ test('Official feed discovery: parses the RSS, ignores known lists and classifie
 
     assert.deepStrictEqual(classifyList('December Leaderboard: Most Anticipated Movies of 2026'), { category: 'Most Anticipated Leaderboard', name: '2026 December (Most Anticipated)' });
     assert.deepStrictEqual(classifyList('November Report 2026: Top 25 films of the year so far'), { category: 'Top Films Report', name: '2026 November' });
+    assert.deepStrictEqual(classifyList('Top 1,000 Horror Films on Halloween 2026'), { category: 'Archived Lists', name: 'Top Horror Films on Halloween 2026' });
     assert.strictEqual(classifyList('Top 250 Swedish Films').category, 'By Country & Region');
     assert.strictEqual(classifyList('Top 250 Horror Films').category, 'New Official Lists');
 });

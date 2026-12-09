@@ -1220,6 +1220,40 @@
   ]
  },
  {
+  "name": "Top 50 Courtroom Drama Films",
+  "category": "By Genre & Style",
+  "status": "archived",
+  "json": "top-50-courtroom-drama-films.json",
+  "letterboxd": "https://boxd.it/WQNd6",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-courtroom-drama-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Slasher Films",
+  "category": "By Genre & Style",
+  "status": "archived",
+  "json": "top-50-slasher-films.json",
+  "letterboxd": "https://boxd.it/XwiPM",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-slasher-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
   "name": "Top 100 Danish Films",
   "category": "By Country & Region",
   "status": "daily",
@@ -2233,6 +2267,140 @@
   ]
  },
  {
+  "name": "Top 50 Armenian Films",
+  "category": "By Country & Region",
+  "status": "archived",
+  "json": "top-50-armenian-films.json",
+  "letterboxd": "https://boxd.it/W6BgA",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-armenian-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Azerbaijani Films",
+  "category": "By Country & Region",
+  "status": "archived",
+  "json": "top-50-azerbaijani-films.json",
+  "letterboxd": "https://boxd.it/WoK4Y",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-azerbaijani-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Colombian Films",
+  "category": "By Country & Region",
+  "status": "archived",
+  "json": "top-50-colombian-films.json",
+  "letterboxd": "https://boxd.it/Wzy40",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-colombian-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 100 Greek Films",
+  "category": "By Country & Region",
+  "status": "archived",
+  "json": "top-100-greek-films.json",
+  "letterboxd": "https://boxd.it/WphlS",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-greek-films-top50.json",
+    "kind": "top"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-greek-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Kazakh Films",
+  "category": "By Country & Region",
+  "status": "archived",
+  "json": "top-50-kazakh-films.json",
+  "letterboxd": "https://boxd.it/WoFeE",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/top-50-kazakh-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 100 Norwegian Films",
+  "category": "By Country & Region",
+  "status": "archived",
+  "json": "top-100-norwegian-films.json",
+  "letterboxd": "https://boxd.it/Wpjiw",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-norwegian-films-top50.json",
+    "kind": "top"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-norwegian-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 100 Turkish Films",
+  "category": "By Country & Region",
+  "status": "archived",
+  "json": "top-100-turkish-films.json",
+  "letterboxd": "https://boxd.it/WpjEi",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-turkish-films-top50.json",
+    "kind": "top"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-turkish-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
   "name": "Top 100 Films with the Most Fans by “He” Pronoun",
   "category": "Most Fans Lists",
   "status": "daily",
@@ -2961,6 +3129,50 @@
    {
     "size": 25,
     "json": "top-25/top-50-films-on-the-most-watchlists-watchlist-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 50 Most Obsessively Rewatched Underseen Horror Films",
+  "category": "Miscellaneous",
+  "status": "archived",
+  "json": "most-obsessively-rewatched-underseen-horror.json",
+  "letterboxd": "https://boxd.it/pnu6q",
+  "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "top-25/most-obsessively-rewatched-underseen-horror-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 250 Most Obsessively Rewatched Horror Films",
+  "category": "Miscellaneous",
+  "status": "archived",
+  "json": "most-obsessively-rewatched-horror-films-as.json",
+  "letterboxd": "https://boxd.it/pntCU",
+  "total": 250,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-10-08",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/most-obsessively-rewatched-horror-films-as-top125.json",
+    "kind": "top"
+   },
+   {
+    "size": 60,
+    "json": "top-60/most-obsessively-rewatched-horror-films-as-top60.json",
+    "kind": "top"
+   },
+   {
+    "size": 30,
+    "json": "top-30/most-obsessively-rewatched-horror-films-as-top30.json",
     "kind": "top"
    }
   ]
@@ -4603,23 +4815,6 @@
   ]
  },
  {
-  "name": "Most Obsessively Rewatched Underseen Horror Films 2023",
-  "category": "Archived Lists",
-  "status": "archived",
-  "json": "most-obsessively-rewatched-underseen-horror.json",
-  "letterboxd": "https://boxd.it/pnu6q",
-  "total": 50,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08",
-  "smaller": [
-   {
-    "size": 25,
-    "json": "top-25/most-obsessively-rewatched-underseen-horror-top25.json",
-    "kind": "top"
-   }
-  ]
- },
- {
   "name": "Low Rated, Most Loved by ratio of hearts to low-likes 2023",
   "category": "Archived Lists",
   "status": "archived",
@@ -4698,33 +4893,6 @@
    {
     "size": 25,
     "json": "top-25/most-fans-per-viewer-on-letterboxd-as-of-4-top25.json",
-    "kind": "top"
-   }
-  ]
- },
- {
-  "name": "Most Obsessively Rewatched Horror Films 2023",
-  "category": "Archived Lists",
-  "status": "archived",
-  "json": "most-obsessively-rewatched-horror-films-as.json",
-  "letterboxd": "https://boxd.it/pntCU",
-  "total": 250,
-  "lastScraped": "2026-12-09",
-  "lastUpdated": "2026-10-08",
-  "smaller": [
-   {
-    "size": 125,
-    "json": "top-125/most-obsessively-rewatched-horror-films-as-top125.json",
-    "kind": "top"
-   },
-   {
-    "size": 60,
-    "json": "top-60/most-obsessively-rewatched-horror-films-as-top60.json",
-    "kind": "top"
-   },
-   {
-    "size": 30,
-    "json": "top-30/most-obsessively-rewatched-horror-films-as-top30.json",
     "kind": "top"
    }
   ]
@@ -4943,6 +5111,33 @@
    {
     "size": 25,
     "json": "top-25/most-divisive-all-time-min-500-ratings-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top Horror Films on Halloween 2026",
+  "category": "Archived Lists",
+  "status": "archived",
+  "json": "top-1000-horror-films-on-halloween-2026.json",
+  "letterboxd": "https://boxd.it/YjyoU",
+  "total": 1000,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 500,
+    "json": "top-500/top-1000-horror-films-on-halloween-2026-top500.json",
+    "kind": "top"
+   },
+   {
+    "size": 250,
+    "json": "top-250/top-1000-horror-films-on-halloween-2026-top250.json",
+    "kind": "top"
+   },
+   {
+    "size": 125,
+    "json": "top-125/top-1000-horror-films-on-halloween-2026-top125.json",
     "kind": "top"
    }
   ]

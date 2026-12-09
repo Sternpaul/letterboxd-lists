@@ -91,6 +91,8 @@ export function classifyList(title) {
     if (leaderboard) return { category: 'Most Anticipated Leaderboard', name: `${leaderboard[2]} ${leaderboard[1]} (Most Anticipated)` };
     const report = title.match(/^(\w+) Report (\d{4}): Top 25/);
     if (report) return { category: 'Top Films Report', name: `${report[2]} ${report[1]}` };
+    const halloween = title.match(/^Top 1,?000 Horror Films on Halloween (\d{4})/);
+    if (halloween) return { category: 'Archived Lists', name: `Top Horror Films on Halloween ${halloween[1]}` };
     if (/\bFilms of the (1[89]|20)\d0s\b/.test(title)) return { category: 'By Decade', name: title };
     // "Top 250 Swedish Films": a single nationality word (-ish, -ese, -ian, -an, -ch, -ic, -i) is a country list
     const country = title.match(/^Top \d+ ([A-Z][a-z]+) Films$/);

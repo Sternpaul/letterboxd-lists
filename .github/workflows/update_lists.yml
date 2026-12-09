@@ -97,6 +97,16 @@ jobs:
           scrape_list official/list/top-100-south-korean-films/ ../../public/top-100-south-korean-films.json
           scrape_list official/list/top-100-spanish-films/ ../../public/top-100-spanish-films.json
           scrape_list official/list/top-250-swedish-films/ ../../public/top-250-swedish-films.json
+          scrape_list official/list/top-50-catalan-films/ ../../public/top-50-catalan-films.json
+          scrape_list official/list/top-100-belgian-films/ ../../public/top-100-belgian-films.json
+          scrape_list official/list/top-100-hong-kong-films/ ../../public/top-100-hong-kong-films.json
+          scrape_list official/list/top-50-armenian-films/ ../../public/top-50-armenian-films.json
+          scrape_list official/list/top-50-azerbaijani-films/ ../../public/top-50-azerbaijani-films.json
+          scrape_list official/list/top-50-colombian-films/ ../../public/top-50-colombian-films.json
+          scrape_list official/list/top-100-greek-films/ ../../public/top-100-greek-films.json
+          scrape_list official/list/top-50-kazakh-films/ ../../public/top-50-kazakh-films.json
+          scrape_list official/list/top-100-norwegian-films/ ../../public/top-100-norwegian-films.json
+          scrape_list official/list/top-100-turkish-films/ ../../public/top-100-turkish-films.json
           scrape_list official/list/top-50-chilean-films/ ../../public/top-50-chilean-films.json
           scrape_list official/list/top-100-argentinian-films/ ../../public/top-100-argentinian-films.json
           scrape_list official/list/top-100-czech-films/ ../../public/top-100-czech-films.json
