@@ -2390,6 +2390,16 @@
   "lastUpdated": "2026-12-09"
  },
  {
+  "name": "Popular This Week (Home Page Trending)",
+  "category": "Other Hardcoded Lists",
+  "status": "daily",
+  "json": "popular-this-week.json",
+  "letterboxd": "https://letterboxd.com/films/popular/this/week/",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
+ },
+ {
   "name": "1001 Movies You Must See Before You Die",
   "category": "Famous Community Lists",
   "status": "archived",

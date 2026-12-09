@@ -1,6 +1,6 @@
 import assert from 'assert';
 import { normalizeSlug, isCacheStale } from './utils.mjs';
-import { extractPostersFromHtml } from './fetch_list.mjs';
+import { extractPostersFromHtml, extractCsiDataSrc } from './fetch_list.mjs';
 
 console.log('\n🧪 Running Cache Safety & Zero-Omission Test Suite...\n');
 
@@ -286,6 +286,48 @@ test('Regular list parsing: extracts main list items and ignores sidebar/footer 
         '/film/psycho/',
         '/film/the-shining/'
     ]);
+});
+
+// ----------------------------------------------------
+// TEST 8: Film browser shell page exposes its /csi/ fragment URL
+// ----------------------------------------------------
+test('Productions-browser shell: extracts the films-browser-list CSI data-src', () => {
+    const mockBrowserHtml = `
+        <div class="productions-browser-list">
+            <div class="csi js-csi " data-src="/csi/films/films-browser-list/popular/this/week/?esiAllowFilters=true" data-on-load=""></div>
+        </div>
+    `;
+
+    assert.strictEqual(
+        extractCsiDataSrc(mockBrowserHtml),
+        '/csi/films/films-browser-list/popular/this/week/?esiAllowFilters=true',
+        'Should extract the CSI data-src from the js-csi placeholder'
+    );
+    assert.strictEqual(extractCsiDataSrc('<ul class="poster-list"><li class="posteritem"></li></ul>'), null, 'Regular list pages have no CSI data-src');
+});
+
+// ----------------------------------------------------
+// TEST 9: /csi/ film browser fragment parsing (ul.poster-list -p70 -grid)
+// ----------------------------------------------------
+test('CSI fragment parsing: extracts poster slugs and next page from film browser fragment', () => {
+    const mockCsiHtml = `
+        <ul class="poster-list -p70 -grid">
+            <li class="posteritem" data-average-rating="4.04">
+                <div class="react-component" data-component-class="LazyPoster" data-item-slug="obsession-2025" data-item-link="/film/obsession-2025/" data-target-link="/film/obsession-2025/"></div>
+            </li>
+            <li class="posteritem" data-average-rating="4.31">
+                <div class="react-component" data-component-class="LazyPoster" data-item-slug="interstellar" data-item-link="/film/interstellar/" data-target-link="/film/interstellar/"></div>
+            </li>
+        </ul>
+        <div class="pagination">
+            <div class="paginate-nextprev paginate-disabled"><span class="previous">Previous</span></div>
+            <div class="paginate-nextprev"><a class="next" href="/films/popular/this/week/page/2/">Next</a></div>
+        </div>
+    `;
+
+    const result = extractPostersFromHtml(mockCsiHtml);
+    assert.deepStrictEqual(result.posters, ['/film/obsession-2025/', '/film/interstellar/'], 'Should extract CSI fragment poster slugs in order');
+    assert.strictEqual(result.nextPage, 2, 'Should extract next page number from the fragment pagination');
 });
 
 console.log(`\n🎉 All ${passedTests} tests passed successfully!\n`);
