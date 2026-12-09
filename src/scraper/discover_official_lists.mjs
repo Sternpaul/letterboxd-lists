@@ -11,6 +11,8 @@
 // Usage: node discover_official_lists.mjs            (RSS feed)
 //        node discover_official_lists.mjs --backfill (additionally every month of the current year by slug pattern)
 //        node discover_official_lists.mjs --dry-run  (only report, change nothing)
+//        node discover_official_lists.mjs --slug top-100-hong-kong-films [--slug ...]  (add specific official lists the
+//        feed does not show, e.g. older ones that have never been added)
 
 import fs from 'fs';
 import path from 'path';
@@ -131,6 +133,8 @@ export function findNewItems(items, knownSlugs) {
 async function entryFromSlug(slug, title) {
     const { data } = await fetchWithRetry(`https://letterboxd.com/${slug}`, {}, 2);
     const $ = cheerio.load(data);
+    title = title || ($('meta[property="og:title"]').attr('content') || '').trim();
+    if (!title) throw new Error('list page has no title');
     const { category, name } = classifyList(title);
     return {
         category,
@@ -203,6 +207,20 @@ if (isMain) {
         }
     } catch (e) {
         console.log(`Could not read the official feed (${e.message}); nothing discovered this time.`);
+    }
+
+    // 1b. lists named on the command line
+    const wanted = process.argv.flatMap((arg, i) => (arg === '--slug' && process.argv[i + 1] ? [process.argv[i + 1]] : []));
+    for (const w of wanted) {
+        const slug = `official/list/${w.replace(/^.*\/official\/list\//, '').replace(/^official\/list\//, '').replace(/\/$/, '')}/`;
+        if ([...lists, ...found].some(l => l.trueSlug === slug)) { console.log(`  already known: ${slug}`); continue; }
+        try {
+            const entry = await entryFromSlug(slug);
+            console.log(`  found: [${entry.category}] ${entry.name} -> ${entry.trueSlug}`);
+            found.push(entry);
+        } catch (e) {
+            console.log(`  could not read ${slug}: ${e.message}`);
+        }
     }
 
     // 2. optional catch-up by slug pattern for the monthly lists

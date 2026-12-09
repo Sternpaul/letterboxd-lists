@@ -2211,6 +2211,28 @@
   ]
  },
  {
+  "name": "Top 100 Hong Kong Films",
+  "category": "By Country & Region",
+  "status": "archived",
+  "json": "top-100-hong-kong-films.json",
+  "letterboxd": "https://boxd.it/XmAai",
+  "total": 100,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/top-100-hong-kong-films-top50.json",
+    "kind": "top"
+   },
+   {
+    "size": 25,
+    "json": "top-25/top-100-hong-kong-films-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
   "name": "Top 100 Films with the Most Fans by “He” Pronoun",
   "category": "Most Fans Lists",
   "status": "daily",
