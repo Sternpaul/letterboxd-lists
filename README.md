@@ -23,8 +23,12 @@ The following lists are currently tracked and updated automatically.
 
 - **Top 100 French Films** (`top-100-french-films-top50.json` - limited to 50 items)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-french-films-top50.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-french-films-top50.json)
+- **Top 100 French Films (Full 100)** (`top-100-french-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-french-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-french-films.json)
 - **Top 100 Anime Films** (`top-100-anime-films-top50.json` - limited to 50 items)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-anime-films-top50.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-anime-films-top50.json)
+- **Top 100 Anime Films (Full 100)** (`top-100-anime-films.json`)
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-anime-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-anime-films.json)
 - **The BFI 100 British Films** (`the-bfi-100-british-films.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/the-bfi-100-british-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/the-bfi-100-british-films.json)
 - **Top 100 Best Picture Nominees With The Most Fans** (`top-100-best-picture-nominees-with-the-most.json`)

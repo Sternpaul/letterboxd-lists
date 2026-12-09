@@ -42,6 +42,9 @@ jobs:
           }
           scrape_list official/list/top-100-french-films/ ../../public/top-100-french-films-top50.json 50
           scrape_list official/list/top-100-anime-films/ ../../public/top-100-anime-films-top50.json 50
+          # Full 100 versions (same slugs as the top-50 files above; listed after them so the Discord summary reports the full list)
+          scrape_list official/list/top-100-french-films/ ../../public/top-100-french-films.json
+          scrape_list official/list/top-100-anime-films/ ../../public/top-100-anime-films.json
           scrape_list gubarenko/list/the-bfi-100-british-films/ ../../public/the-bfi-100-british-films.json
           scrape_list official/list/top-100-best-picture-oscar-nominees-with/ ../../public/top-100-best-picture-nominees-with-the-most.json
           scrape_list official/list/top-250-films-with-the-most-fans/ ../../public/top-250-films-with-the-most-fans.json

@@ -430,12 +430,22 @@
   "lastUpdated": "2026-09-13"
  },
  {
-  "name": "Top 100 Anime Films",
+  "name": "Top 100 Anime Films (Top 50)",
   "category": "By Genre & Style",
   "status": "daily",
   "json": "top-100-anime-films-top50.json",
   "letterboxd": "https://boxd.it/nSkXI",
   "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
+ },
+ {
+  "name": "Top 100 Anime Films (Full 100)",
+  "category": "By Genre & Style",
+  "status": "daily",
+  "json": "top-100-anime-films.json",
+  "letterboxd": "https://boxd.it/nSkXI",
+  "total": 100,
   "lastScraped": "2026-12-09",
   "lastUpdated": "2026-12-09"
  },
@@ -680,12 +690,22 @@
   "lastUpdated": "2026-10-10"
  },
  {
-  "name": "Top 100 French Films",
+  "name": "Top 100 French Films (Top 50)",
   "category": "By Country & Region",
   "status": "daily",
   "json": "top-100-french-films-top50.json",
   "letterboxd": "https://boxd.it/1JadY",
   "total": 50,
+  "lastScraped": "2026-12-09",
+  "lastUpdated": "2026-12-09"
+ },
+ {
+  "name": "Top 100 French Films (Full 100)",
+  "category": "By Country & Region",
+  "status": "daily",
+  "json": "top-100-french-films.json",
+  "letterboxd": "https://boxd.it/1JadY",
+  "total": 100,
   "lastScraped": "2026-12-09",
   "lastUpdated": "2026-12-09"
  },
