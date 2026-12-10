@@ -48,20 +48,20 @@
     "imdb_id": "tt0063633"
   },
   {
-    "title": "Cure",
-    "release_year": "1997",
-    "clean_title": "/film/cure/",
-    "adult": false,
-    "id": 36095,
-    "imdb_id": "tt0123948"
-  },
-  {
     "title": "The Devils",
     "release_year": "1971",
     "clean_title": "/film/the-devils/",
     "adult": false,
     "id": 31767,
     "imdb_id": "tt0066993"
+  },
+  {
+    "title": "Cure",
+    "release_year": "1997",
+    "clean_title": "/film/cure/",
+    "adult": false,
+    "id": 36095,
+    "imdb_id": "tt0123948"
   },
   {
     "title": "The Night of the Hunter",
@@ -112,20 +112,20 @@
     "imdb_id": "tt0063522"
   },
   {
-    "title": "Coraline",
-    "release_year": "2009",
-    "clean_title": "/film/coraline/",
-    "adult": false,
-    "id": 14836,
-    "imdb_id": "tt0327597"
-  },
-  {
     "title": "Vampire Hunter D: Bloodlust",
     "release_year": "2000",
     "clean_title": "/film/vampire-hunter-d-bloodlust/",
     "adult": false,
     "id": 15999,
     "imdb_id": "tt0216651"
+  },
+  {
+    "title": "Coraline",
+    "release_year": "2009",
+    "clean_title": "/film/coraline/",
+    "adult": false,
+    "id": 14836,
+    "imdb_id": "tt0327597"
   },
   {
     "title": "What Ever Happened to Baby Jane?",
@@ -392,20 +392,20 @@
     "imdb_id": "tt5700672"
   },
   {
-    "title": "The Lighthouse",
-    "release_year": "2019",
-    "clean_title": "/film/the-lighthouse-2019/",
-    "adult": false,
-    "id": 503919,
-    "imdb_id": "tt7984734"
-  },
-  {
     "title": "Misery",
     "release_year": "1990",
     "clean_title": "/film/misery/",
     "adult": false,
     "id": 1700,
     "imdb_id": "tt0100157"
+  },
+  {
+    "title": "The Lighthouse",
+    "release_year": "2019",
+    "clean_title": "/film/the-lighthouse-2019/",
+    "adult": false,
+    "id": 503919,
+    "imdb_id": "tt7984734"
   },
   {
     "title": "The Fly",
@@ -432,14 +432,6 @@
     "imdb_id": "tt0076162"
   },
   {
-    "title": "Godzilla Minus Zero",
-    "release_year": "2026",
-    "clean_title": "/film/godzilla-minus-zero/",
-    "adult": false,
-    "id": 1381071,
-    "imdb_id": "tt34384661"
-  },
-  {
     "title": "Evil Dead II",
     "release_year": "1987",
     "clean_title": "/film/evil-dead-ii/",
@@ -454,6 +446,14 @@
     "adult": false,
     "id": 16307,
     "imdb_id": "tt0070917"
+  },
+  {
+    "title": "Godzilla Minus Zero",
+    "release_year": "2026",
+    "clean_title": "/film/godzilla-minus-zero/",
+    "adult": false,
+    "id": 1381071,
+    "imdb_id": "tt34384661"
   },
   {
     "title": "Beauty and the Beast",

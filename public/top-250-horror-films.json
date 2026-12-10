@@ -48,20 +48,20 @@
     "imdb_id": "tt0063633"
   },
   {
-    "title": "Cure",
-    "release_year": "1997",
-    "clean_title": "/film/cure/",
-    "adult": false,
-    "id": 36095,
-    "imdb_id": "tt0123948"
-  },
-  {
     "title": "The Devils",
     "release_year": "1971",
     "clean_title": "/film/the-devils/",
     "adult": false,
     "id": 31767,
     "imdb_id": "tt0066993"
+  },
+  {
+    "title": "Cure",
+    "release_year": "1997",
+    "clean_title": "/film/cure/",
+    "adult": false,
+    "id": 36095,
+    "imdb_id": "tt0123948"
   },
   {
     "title": "The Night of the Hunter",
@@ -112,20 +112,20 @@
     "imdb_id": "tt0063522"
   },
   {
-    "title": "Coraline",
-    "release_year": "2009",
-    "clean_title": "/film/coraline/",
-    "adult": false,
-    "id": 14836,
-    "imdb_id": "tt0327597"
-  },
-  {
     "title": "Vampire Hunter D: Bloodlust",
     "release_year": "2000",
     "clean_title": "/film/vampire-hunter-d-bloodlust/",
     "adult": false,
     "id": 15999,
     "imdb_id": "tt0216651"
+  },
+  {
+    "title": "Coraline",
+    "release_year": "2009",
+    "clean_title": "/film/coraline/",
+    "adult": false,
+    "id": 14836,
+    "imdb_id": "tt0327597"
   },
   {
     "title": "What Ever Happened to Baby Jane?",
@@ -392,20 +392,20 @@
     "imdb_id": "tt5700672"
   },
   {
-    "title": "The Lighthouse",
-    "release_year": "2019",
-    "clean_title": "/film/the-lighthouse-2019/",
-    "adult": false,
-    "id": 503919,
-    "imdb_id": "tt7984734"
-  },
-  {
     "title": "Misery",
     "release_year": "1990",
     "clean_title": "/film/misery/",
     "adult": false,
     "id": 1700,
     "imdb_id": "tt0100157"
+  },
+  {
+    "title": "The Lighthouse",
+    "release_year": "2019",
+    "clean_title": "/film/the-lighthouse-2019/",
+    "adult": false,
+    "id": 503919,
+    "imdb_id": "tt7984734"
   },
   {
     "title": "The Fly",
@@ -432,14 +432,6 @@
     "imdb_id": "tt0076162"
   },
   {
-    "title": "Godzilla Minus Zero",
-    "release_year": "2026",
-    "clean_title": "/film/godzilla-minus-zero/",
-    "adult": false,
-    "id": 1381071,
-    "imdb_id": "tt34384661"
-  },
-  {
     "title": "Evil Dead II",
     "release_year": "1987",
     "clean_title": "/film/evil-dead-ii/",
@@ -454,6 +446,14 @@
     "adult": false,
     "id": 16307,
     "imdb_id": "tt0070917"
+  },
+  {
+    "title": "Godzilla Minus Zero",
+    "release_year": "2026",
+    "clean_title": "/film/godzilla-minus-zero/",
+    "adult": false,
+    "id": 1381071,
+    "imdb_id": "tt34384661"
   },
   {
     "title": "Beauty and the Beast",
@@ -600,20 +600,20 @@
     "imdb_id": "tt0073582"
   },
   {
-    "title": "Jaws",
-    "release_year": "1975",
-    "clean_title": "/film/jaws/",
-    "adult": false,
-    "id": 578,
-    "imdb_id": "tt0073195"
-  },
-  {
     "title": "Little Shop of Horrors",
     "release_year": "1986",
     "clean_title": "/film/little-shop-of-horrors/",
     "adult": false,
     "id": 10776,
     "imdb_id": "tt0091419"
+  },
+  {
+    "title": "Jaws",
+    "release_year": "1975",
+    "clean_title": "/film/jaws/",
+    "adult": false,
+    "id": 578,
+    "imdb_id": "tt0073195"
   },
   {
     "title": "Repulsion",
@@ -744,20 +744,20 @@
     "imdb_id": "tt0091474"
   },
   {
-    "title": "Videodrome",
-    "release_year": "1983",
-    "clean_title": "/film/videodrome/",
-    "adult": false,
-    "id": 837,
-    "imdb_id": "tt0086541"
-  },
-  {
     "title": "The Tenant",
     "release_year": "1976",
     "clean_title": "/film/the-tenant/",
     "adult": false,
     "id": 11482,
     "imdb_id": "tt0074811"
+  },
+  {
+    "title": "Videodrome",
+    "release_year": "1983",
+    "clean_title": "/film/videodrome/",
+    "adult": false,
+    "id": 837,
+    "imdb_id": "tt0086541"
   },
   {
     "title": "The Snow Woman",
@@ -776,14 +776,6 @@
     "imdb_id": "tt0304262"
   },
   {
-    "title": "Dead Ringers",
-    "release_year": "1988",
-    "clean_title": "/film/dead-ringers/",
-    "adult": false,
-    "id": 9540,
-    "imdb_id": "tt0094964"
-  },
-  {
     "title": "Morgiana",
     "release_year": "1972",
     "clean_title": "/film/morgiana/",
@@ -792,12 +784,12 @@
     "imdb_id": "tt0124012"
   },
   {
-    "title": "Tetsuo: The Iron Man",
-    "release_year": "1989",
-    "clean_title": "/film/tetsuo-the-iron-man/",
+    "title": "Dead Ringers",
+    "release_year": "1988",
+    "clean_title": "/film/dead-ringers/",
     "adult": false,
-    "id": 41428,
-    "imdb_id": "tt0096251"
+    "id": 9540,
+    "imdb_id": "tt0094964"
   },
   {
     "title": "Bramayugam",
@@ -806,6 +798,14 @@
     "adult": false,
     "id": 1166133,
     "imdb_id": "tt27431598"
+  },
+  {
+    "title": "Tetsuo: The Iron Man",
+    "release_year": "1989",
+    "clean_title": "/film/tetsuo-the-iron-man/",
+    "adult": false,
+    "id": 41428,
+    "imdb_id": "tt0096251"
   },
   {
     "title": "Dead Talents Society",
@@ -1024,20 +1024,20 @@
     "imdb_id": "tt0762073"
   },
   {
-    "title": "Clearcut",
-    "release_year": "1991",
-    "clean_title": "/film/clearcut/",
-    "adult": false,
-    "id": 116494,
-    "imdb_id": "tt0101592"
-  },
-  {
     "title": "Elvira: Mistress of the Dark",
     "release_year": "1988",
     "clean_title": "/film/elvira-mistress-of-the-dark/",
     "adult": false,
     "id": 5680,
     "imdb_id": "tt0095088"
+  },
+  {
+    "title": "Clearcut",
+    "release_year": "1991",
+    "clean_title": "/film/clearcut/",
+    "adult": false,
+    "id": 116494,
+    "imdb_id": "tt0101592"
   },
   {
     "title": "Death Becomes Her",
@@ -1096,14 +1096,6 @@
     "imdb_id": "tt0088993"
   },
   {
-    "title": "The Hunchback of Notre Dame",
-    "release_year": "1939",
-    "clean_title": "/film/the-hunchback-of-notre-dame-1939/",
-    "adult": false,
-    "id": 31685,
-    "imdb_id": "tt0031455"
-  },
-  {
     "title": "The Haunting",
     "release_year": "1963",
     "clean_title": "/film/the-haunting/",
@@ -1118,6 +1110,14 @@
     "adult": false,
     "id": 791177,
     "imdb_id": "tt10168670"
+  },
+  {
+    "title": "The Hunchback of Notre Dame",
+    "release_year": "1939",
+    "clean_title": "/film/the-hunchback-of-notre-dame-1939/",
+    "adult": false,
+    "id": 31685,
+    "imdb_id": "tt0031455"
   },
   {
     "title": "Don't Look Now",
@@ -1184,20 +1184,20 @@
     "imdb_id": "tt8359848"
   },
   {
-    "title": "Dr. Jekyll and Mr. Hyde",
-    "release_year": "1931",
-    "clean_title": "/film/dr-jekyll-and-mr-hyde-1931/",
-    "adult": false,
-    "id": 3019,
-    "imdb_id": "tt0022835"
-  },
-  {
     "title": "Dead of Night",
     "release_year": "1945",
     "clean_title": "/film/dead-of-night/",
     "adult": false,
     "id": 13581,
     "imdb_id": "tt0037635"
+  },
+  {
+    "title": "Dr. Jekyll and Mr. Hyde",
+    "release_year": "1931",
+    "clean_title": "/film/dr-jekyll-and-mr-hyde-1931/",
+    "adult": false,
+    "id": 3019,
+    "imdb_id": "tt0022835"
   },
   {
     "title": "Vampyr",
@@ -1224,20 +1224,20 @@
     "imdb_id": "tt0068732"
   },
   {
-    "title": "American Psycho",
-    "release_year": "2000",
-    "clean_title": "/film/american-psycho/",
-    "adult": false,
-    "id": 1359,
-    "imdb_id": "tt0144084"
-  },
-  {
     "title": "Dante's Inferno",
     "release_year": "1911",
     "clean_title": "/film/dantes-inferno-1911/",
     "adult": false,
     "id": 70512,
     "imdb_id": "tt0002130"
+  },
+  {
+    "title": "American Psycho",
+    "release_year": "2000",
+    "clean_title": "/film/american-psycho/",
+    "adult": false,
+    "id": 1359,
+    "imdb_id": "tt0144084"
   },
   {
     "title": "Halloween",
@@ -1264,20 +1264,20 @@
     "imdb_id": "tt0103874"
   },
   {
-    "title": "The Demon",
-    "release_year": "1963",
-    "clean_title": "/film/the-demon-1963/",
-    "adult": false,
-    "id": 138765,
-    "imdb_id": "tt0167886"
-  },
-  {
     "title": "The Phantom of the Opera",
     "release_year": "1925",
     "clean_title": "/film/the-phantom-of-the-opera/",
     "adult": false,
     "id": 964,
     "imdb_id": "tt0016220"
+  },
+  {
+    "title": "The Demon",
+    "release_year": "1963",
+    "clean_title": "/film/the-demon-1963/",
+    "adult": false,
+    "id": 138765,
+    "imdb_id": "tt0167886"
   },
   {
     "title": "Retribution",
@@ -1288,20 +1288,20 @@
     "imdb_id": "tt0843302"
   },
   {
-    "title": "Little Otik",
-    "release_year": "2000",
-    "clean_title": "/film/little-otik/",
-    "adult": false,
-    "id": 18939,
-    "imdb_id": "tt0228687"
-  },
-  {
     "title": "Tenebre",
     "release_year": "1982",
     "clean_title": "/film/tenebre/",
     "adult": false,
     "id": 29702,
     "imdb_id": "tt0084777"
+  },
+  {
+    "title": "Little Otik",
+    "release_year": "2000",
+    "clean_title": "/film/little-otik/",
+    "adult": false,
+    "id": 18939,
+    "imdb_id": "tt0228687"
   },
   {
     "title": "The Birds",
@@ -1336,14 +1336,6 @@
     "imdb_id": "tt0058213"
   },
   {
-    "title": "Resident Evil",
-    "release_year": "2026",
-    "clean_title": "/film/resident-evil-2026/",
-    "adult": false,
-    "id": 1423191,
-    "imdb_id": "tt35538033"
-  },
-  {
     "title": "Suspiria",
     "release_year": "2018",
     "clean_title": "/film/suspiria-2018/",
@@ -1366,6 +1358,14 @@
     "adult": false,
     "id": 28055,
     "imdb_id": "tt0058567"
+  },
+  {
+    "title": "Resident Evil",
+    "release_year": "2026",
+    "clean_title": "/film/resident-evil-2026/",
+    "adult": false,
+    "id": 1423191,
+    "imdb_id": "tt35538033"
   },
   {
     "title": "Tales from the Hood",
@@ -1392,20 +1392,20 @@
     "imdb_id": "tt0092273"
   },
   {
-    "title": "The Substance",
-    "release_year": "2024",
-    "clean_title": "/film/the-substance/",
-    "adult": false,
-    "id": 933260,
-    "imdb_id": "tt17526714"
-  },
-  {
     "title": "Gamera 2: Attack of Legion",
     "release_year": "1996",
     "clean_title": "/film/gamera-2-attack-of-legion/",
     "adult": false,
     "id": 59480,
     "imdb_id": "tt0116390"
+  },
+  {
+    "title": "The Substance",
+    "release_year": "2024",
+    "clean_title": "/film/the-substance/",
+    "adult": false,
+    "id": 933260,
+    "imdb_id": "tt17526714"
   },
   {
     "title": "The Fall of the House of Usher",
@@ -1440,12 +1440,12 @@
     "imdb_id": "tt0087800"
   },
   {
-    "title": "Clayface",
-    "release_year": "2026",
-    "clean_title": "/film/clayface/",
+    "title": "Frenzy",
+    "release_year": "1972",
+    "clean_title": "/film/frenzy/",
     "adult": false,
-    "id": 1400940,
-    "imdb_id": "tt34890576"
+    "id": 573,
+    "imdb_id": "tt0068611"
   },
   {
     "title": "Martin",
@@ -1454,14 +1454,6 @@
     "adult": false,
     "id": 26517,
     "imdb_id": "tt0077914"
-  },
-  {
-    "title": "Frenzy",
-    "release_year": "1972",
-    "clean_title": "/film/frenzy/",
-    "adult": false,
-    "id": 573,
-    "imdb_id": "tt0068611"
   },
   {
     "title": "The Bird with the Crystal Plumage",
@@ -1480,6 +1472,14 @@
     "imdb_id": "tt0106308"
   },
   {
+    "title": "Altered States",
+    "release_year": "1980",
+    "clean_title": "/film/altered-states/",
+    "adult": false,
+    "id": 11542,
+    "imdb_id": "tt0080360"
+  },
+  {
     "title": "Pearl",
     "release_year": "2022",
     "clean_title": "/film/pearl-2022/",
@@ -1488,12 +1488,12 @@
     "imdb_id": "tt18925334"
   },
   {
-    "title": "Altered States",
-    "release_year": "1980",
-    "clean_title": "/film/altered-states/",
+    "title": "Clayface",
+    "release_year": "2026",
+    "clean_title": "/film/clayface/",
     "adult": false,
-    "id": 11542,
-    "imdb_id": "tt0080360"
+    "id": 1400940,
+    "imdb_id": "tt34890576"
   },
   {
     "title": "Tumbbad",
@@ -1528,14 +1528,6 @@
     "imdb_id": "tt0155278"
   },
   {
-    "title": "Cold Fish",
-    "release_year": "2010",
-    "clean_title": "/film/cold-fish/",
-    "adult": false,
-    "id": 68341,
-    "imdb_id": "tt1632547"
-  },
-  {
     "title": "Strange Circus",
     "release_year": "2005",
     "clean_title": "/film/strange-circus/",
@@ -1544,12 +1536,12 @@
     "imdb_id": "tt0492784"
   },
   {
-    "title": "Pulse",
-    "release_year": "2001",
-    "clean_title": "/film/pulse-2001/",
+    "title": "Cold Fish",
+    "release_year": "2010",
+    "clean_title": "/film/cold-fish/",
     "adult": false,
-    "id": 27324,
-    "imdb_id": "tt0286751"
+    "id": 68341,
+    "imdb_id": "tt1632547"
   },
   {
     "title": "White Dog",
@@ -1558,6 +1550,14 @@
     "adult": false,
     "id": 47955,
     "imdb_id": "tt0084899"
+  },
+  {
+    "title": "Pulse",
+    "release_year": "2001",
+    "clean_title": "/film/pulse-2001/",
+    "adult": false,
+    "id": 27324,
+    "imdb_id": "tt0286751"
   },
   {
     "title": "Poison for the Fairies",
@@ -1584,20 +1584,20 @@
     "imdb_id": "tt0011237"
   },
   {
-    "title": "Saw",
-    "release_year": "2004",
-    "clean_title": "/film/saw/",
-    "adult": false,
-    "id": 176,
-    "imdb_id": "tt0387564"
-  },
-  {
     "title": "Encounters of the Spooky Kind",
     "release_year": "1980",
     "clean_title": "/film/encounters-of-the-spooky-kind/",
     "adult": false,
     "id": 15724,
     "imdb_id": "tt0080827"
+  },
+  {
+    "title": "Saw",
+    "release_year": "2004",
+    "clean_title": "/film/saw/",
+    "adult": false,
+    "id": 176,
+    "imdb_id": "tt0387564"
   },
   {
     "title": "The Day of the Beast",
@@ -1632,20 +1632,20 @@
     "imdb_id": "tt0361668"
   },
   {
-    "title": "The Lost Boys",
-    "release_year": "1987",
-    "clean_title": "/film/the-lost-boys/",
-    "adult": false,
-    "id": 1547,
-    "imdb_id": "tt0093437"
-  },
-  {
     "title": "I Walked with a Zombie",
     "release_year": "1943",
     "clean_title": "/film/i-walked-with-a-zombie/",
     "adult": false,
     "id": 27130,
     "imdb_id": "tt0036027"
+  },
+  {
+    "title": "The Lost Boys",
+    "release_year": "1987",
+    "clean_title": "/film/the-lost-boys/",
+    "adult": false,
+    "id": 1547,
+    "imdb_id": "tt0093437"
   },
   {
     "title": "Gemini",
@@ -1704,20 +1704,20 @@
     "imdb_id": "tt0024188"
   },
   {
-    "title": "You Won't Be Alone",
-    "release_year": "2022",
-    "clean_title": "/film/you-wont-be-alone/",
-    "adult": false,
-    "id": 883083,
-    "imdb_id": "tt8296030"
-  },
-  {
     "title": "Tucker and Dale vs. Evil",
     "release_year": "2010",
     "clean_title": "/film/tucker-and-dale-vs-evil/",
     "adult": false,
     "id": 46838,
     "imdb_id": "tt1465522"
+  },
+  {
+    "title": "You Won't Be Alone",
+    "release_year": "2022",
+    "clean_title": "/film/you-wont-be-alone/",
+    "adult": false,
+    "id": 883083,
+    "imdb_id": "tt8296030"
   },
   {
     "title": "Cat People",
@@ -1728,20 +1728,20 @@
     "imdb_id": "tt0034587"
   },
   {
-    "title": "Mr. Vampire",
-    "release_year": "1985",
-    "clean_title": "/film/mr-vampire/",
-    "adult": false,
-    "id": 67342,
-    "imdb_id": "tt0089371"
-  },
-  {
     "title": "The Devil's Advocate",
     "release_year": "1997",
     "clean_title": "/film/the-devils-advocate/",
     "adult": false,
     "id": 1813,
     "imdb_id": "tt0118971"
+  },
+  {
+    "title": "Mr. Vampire",
+    "release_year": "1985",
+    "clean_title": "/film/mr-vampire/",
+    "adult": false,
+    "id": 67342,
+    "imdb_id": "tt0089371"
   },
   {
     "title": "Raw",
@@ -1776,20 +1776,20 @@
     "imdb_id": "tt0103919"
   },
   {
-    "title": "Nope",
-    "release_year": "2022",
-    "clean_title": "/film/nope/",
-    "adult": false,
-    "id": 762504,
-    "imdb_id": "tt10954984"
-  },
-  {
     "title": "Ginger Snaps",
     "release_year": "2000",
     "clean_title": "/film/ginger-snaps/",
     "adult": false,
     "id": 9871,
     "imdb_id": "tt0210070"
+  },
+  {
+    "title": "Nope",
+    "release_year": "2022",
+    "clean_title": "/film/nope/",
+    "adult": false,
+    "id": 762504,
+    "imdb_id": "tt10954984"
   },
   {
     "title": "Arundhati",
@@ -1824,20 +1824,20 @@
     "imdb_id": "tt1646959"
   },
   {
-    "title": "Singapore Sling",
-    "release_year": "1990",
-    "clean_title": "/film/singapore-sling/",
-    "adult": false,
-    "id": 1560,
-    "imdb_id": "tt0100623"
-  },
-  {
     "title": "Nosferatu",
     "release_year": "2024",
     "clean_title": "/film/nosferatu-2024/",
     "adult": false,
     "id": 426063,
     "imdb_id": "tt5040012"
+  },
+  {
+    "title": "Singapore Sling",
+    "release_year": "1990",
+    "clean_title": "/film/singapore-sling/",
+    "adult": false,
+    "id": 1560,
+    "imdb_id": "tt0100623"
   },
   {
     "title": "Theatre of Blood",
@@ -1856,14 +1856,6 @@
     "imdb_id": "tt0094849"
   },
   {
-    "title": "The Ugly Stepsister",
-    "release_year": "2025",
-    "clean_title": "/film/the-ugly-stepsister/",
-    "adult": false,
-    "id": 1284120,
-    "imdb_id": "tt29344903"
-  },
-  {
     "title": "Ganja & Hess",
     "release_year": "1973",
     "clean_title": "/film/ganja-hess/",
@@ -1872,20 +1864,20 @@
     "imdb_id": "tt0068619"
   },
   {
+    "title": "The Ugly Stepsister",
+    "release_year": "2025",
+    "clean_title": "/film/the-ugly-stepsister/",
+    "adult": false,
+    "id": 1284120,
+    "imdb_id": "tt29344903"
+  },
+  {
     "title": "Opera",
     "release_year": "1987",
     "clean_title": "/film/opera/",
     "adult": false,
     "id": 20115,
     "imdb_id": "tt0093677"
-  },
-  {
-    "title": "Pizza",
-    "release_year": "2012",
-    "clean_title": "/film/pizza-2012/",
-    "adult": false,
-    "id": 139357,
-    "imdb_id": "tt2585562"
   },
   {
     "title": "The Orphanage",
@@ -1902,6 +1894,14 @@
     "adult": false,
     "id": 46767,
     "imdb_id": "tt0090197"
+  },
+  {
+    "title": "Pizza",
+    "release_year": "2012",
+    "clean_title": "/film/pizza-2012/",
+    "adult": false,
+    "id": 139357,
+    "imdb_id": "tt2585562"
   },
   {
     "title": "The Conjuring",
@@ -1976,20 +1976,20 @@
     "imdb_id": "tt0058333"
   },
   {
-    "title": "Pisaasu",
-    "release_year": "2014",
-    "clean_title": "/film/pisaasu/",
-    "adult": false,
-    "id": 311155,
-    "imdb_id": "tt4290746"
-  },
-  {
     "title": "The Hidden",
     "release_year": "1987",
     "clean_title": "/film/the-hidden/",
     "adult": false,
     "id": 12476,
     "imdb_id": "tt0093185"
+  },
+  {
+    "title": "Pisaasu",
+    "release_year": "2014",
+    "clean_title": "/film/pisaasu/",
+    "adult": false,
+    "id": 311155,
+    "imdb_id": "tt4290746"
   },
   {
     "title": "The Blob",
