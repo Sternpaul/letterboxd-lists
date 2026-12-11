@@ -8,6 +8,7 @@ import { scoreConsensus, CANON_SOURCES, MIN_APPEARANCES } from './build_consensu
 import { shardFor, isIndexSource, buildIndex } from './build_film_index.mjs';
 import { csvField, toCsv, isCsvSource } from './make_trakt_csv.mjs';
 import { daysBetween, staleColor, makeBadge } from './generate_status.mjs';
+import { collectArchiveMonths, historyForList, moversForList, makeTitleResolver } from './build_rank_history.mjs';
 import { daysAgo, utcToday } from './derived_products.mjs';
 
 console.log('\n🧪 Running Derived Products Test Suite...\n');
@@ -341,6 +342,95 @@ test('Badges use the shields.io endpoint schema', () => {
         makeBadge({ label: 'last sync', message: '2026-12-12', color: 'green' }),
         { schemaVersion: 1, label: 'last sync', message: '2026-12-12', color: 'green', cacheSeconds: 3600 }
     );
+});
+
+// ---------------------------------------------------------------
+// build_rank_history.mjs (rank history + movers)
+// ---------------------------------------------------------------
+
+const MONTHS = ['2026-08', '2026-09', '2026-10', '2026-11'];
+
+test('Rank histories align to the global month timeline with nulls for absence', () => {
+    const monthFiles = [
+        [film('a', 'A', '2001', 11), film('b', 'B', '2002', 22)],
+        [film('b', 'B', '2002', 0), film('a', 'A', '2001', 11)],
+        null,
+        [film('a', 'A', '2001', 11), film('c', 'C', '2003', 33)]
+    ];
+    const history = historyForList({ jsonName: 'top-250-test-films.json', months: MONTHS, monthFiles });
+    assert.strictEqual(history.ranked, true);
+    assert.deepStrictEqual(history.months, MONTHS);
+    assert.deepStrictEqual(history.films['a'], [1, 2, null, 1]);
+    assert.deepStrictEqual(history.films['b'], [2, 1, null, null]);
+    assert.deepStrictEqual(history.films['c'], [null, null, null, 2]);
+    // titles are resolved from the snapshots, not stored in the slim history
+    const titleOf = makeTitleResolver(monthFiles);
+    assert.strictEqual(titleOf('c'), 'C');
+    assert.strictEqual(titleOf('b'), 'B');
+});
+
+test('Unranked lists and lists with fewer than two snapshots are handled', () => {
+    assert.strictEqual(historyForList({ jsonName: 'x.json', months: MONTHS, monthFiles: [null, null, [film('a', 'A')], null] }), null, 'single snapshot: no history');
+    const unranked = historyForList({ jsonName: 'criterion.json', months: MONTHS, monthFiles: [[film('a', 'A')], [film('a', 'A'), film('b', 'B')], null, null] });
+    assert.strictEqual(unranked.ranked, false, 'subsetKind convention: sample lists are unranked');
+});
+
+test('Movers: climbers, droppers, entries and exits; small rank changes are noise', () => {
+    // 20 slots, identical fillers in both months so only the named films move
+    const mk = (positions) => {
+        const arr = Array.from({ length: 20 }, (_, i) => film('filler-' + (i + 1), 'F' + (i + 1)));
+        for (const [slug, pos] of Object.entries(positions)) arr[pos - 1] = film(slug, slug.toUpperCase());
+        return arr;
+    };
+    const monthFiles = [
+        null,
+        mk({ dropper: 1, gone: 2, stayer: 3, small: 4, climber: 20 }),
+        null,
+        mk({ dropper: 20, climber: 1, 'new': 2, stayer: 3, small: 4 })
+    ];
+    const history = historyForList({ jsonName: 'top-250-test-films.json', months: MONTHS, monthFiles });
+    const titleOf = (slug) => slug.toUpperCase();
+    const movers = moversForList(history, titleOf);
+    assert.strictEqual(movers.month, '2026-11');
+    assert.strictEqual(movers.previous_month, '2026-09');
+    assert.deepStrictEqual(movers.climbers, [{ title: 'CLIMBER', slug: 'climber', from: 20, to: 1, delta: 19 }]);
+    assert.deepStrictEqual(movers.droppers, [{ title: 'DROPPER', slug: 'dropper', from: 1, to: 20, delta: -19 }]);
+    assert.deepStrictEqual(movers.entries, [{ title: 'NEW', slug: 'new', position: 2 }]);
+    assert.deepStrictEqual(movers.exits, [{ title: 'GONE', slug: 'gone', previous_position: 2 }]);
+    assert.ok(!movers.climbers.some(c => c.slug === 'small' || c.slug === 'stayer'), 'unmoved films are noise');
+});
+
+test('A film returning after an absence is an entry, not a climber', () => {
+    const monthFiles = [
+        [film('returning', 'R'), film('x1', 'X1'), film('x2', 'X2')],
+        [film('a', 'A'), film('b', 'B')],
+        null,
+        [film('b', 'B'), film('a', 'A'), film('returning', 'R')]
+    ];
+    const history = historyForList({ jsonName: 'top-250-test-films.json', months: MONTHS, monthFiles });
+    const movers = moversForList(history, (slug) => slug.toUpperCase());
+    assert.deepStrictEqual(movers.entries, [{ title: 'RETURNING', slug: 'returning', position: 3 }]);
+    assert.strictEqual(movers.climbers.length, 0, 'a one-place move is below the noise threshold');
+    assert.strictEqual(movers.exits.length, 0);
+});
+
+test('Unranked lists get entries/exits only; archive months are collected sorted', () => {
+    const monthFiles = [
+        [film('a', 'A')],
+        [film('a', 'A'), film('b', 'B')],
+        null,
+        [film('c', 'C')]
+    ];
+    const history = historyForList({ jsonName: 'criterion.json', months: MONTHS, monthFiles });
+    const movers = moversForList(history, (slug) => slug);
+    assert.ok(!('climbers' in movers) && !('droppers' in movers), 'climbers are meaningless for unranked lists');
+    assert.ok(movers.entries.length > 0 && movers.exits.length > 0);
+
+    const dir = tmp();
+    fs.mkdirSync(path.join(dir, '2026-10'));
+    fs.mkdirSync(path.join(dir, '2026-08'));
+    fs.writeFileSync(path.join(dir, 'README.md'), 'not a month');
+    assert.deepStrictEqual(collectArchiveMonths(dir), ['2026-08', '2026-10']);
 });
 
 console.log(`\n🎉 All ${passedTests} derived product tests passed!\n`);

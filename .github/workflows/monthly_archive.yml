@@ -53,12 +53,17 @@ jobs:
           fi
           echo "Executing: $CMD"
           eval $CMD
+          # Rank history + movers digest from the archives (a failure must not fail the archive)
+          node build_rank_history.mjs || echo "::warning::rank history build failed"
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
 
       - name: Commit and push changes
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add -f archives/
+          git add -f public/rank-history/
           git commit -m "Archive: monthly snapshot update" || echo "No archive changes to commit"
           git pull --rebase --autostash origin master
           git push origin master

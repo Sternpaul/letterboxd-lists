@@ -1,0 +1,933 @@
+{
+  "list": "top-100-british-films.json",
+  "ranked": true,
+  "months": [
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "films": {
+    "1917": [
+      null,
+      null,
+      null,
+      27,
+      27,
+      27,
+      27
+    ],
+    "lawrence-of-arabia": [
+      null,
+      null,
+      null,
+      1,
+      1,
+      1,
+      1
+    ],
+    "barry-lyndon": [
+      null,
+      null,
+      null,
+      2,
+      2,
+      2,
+      2
+    ],
+    "the-red-shoes": [
+      null,
+      null,
+      null,
+      3,
+      3,
+      3,
+      3
+    ],
+    "brief-encounter": [
+      null,
+      null,
+      null,
+      4,
+      4,
+      4,
+      4
+    ],
+    "the-prestige": [
+      null,
+      null,
+      null,
+      5,
+      5,
+      5,
+      5
+    ],
+    "children-of-men": [
+      null,
+      null,
+      null,
+      6,
+      6,
+      6,
+      6
+    ],
+    "the-father-2020": [
+      null,
+      null,
+      null,
+      7,
+      7,
+      7,
+      7
+    ],
+    "secrets-lies": [
+      null,
+      null,
+      null,
+      8,
+      8,
+      8,
+      8
+    ],
+    "a-matter-of-life-and-death": [
+      null,
+      null,
+      null,
+      9,
+      9,
+      9,
+      9
+    ],
+    "i-swear": [
+      null,
+      null,
+      null,
+      10,
+      10,
+      10,
+      10
+    ],
+    "the-bridge-on-the-river-kwai": [
+      null,
+      null,
+      null,
+      11,
+      11,
+      11,
+      11
+    ],
+    "the-third-man": [
+      null,
+      null,
+      null,
+      12,
+      12,
+      12,
+      12
+    ],
+    "kes": [
+      null,
+      null,
+      null,
+      13,
+      13,
+      13,
+      13
+    ],
+    "the-life-and-death-of-colonel-blimp": [
+      null,
+      null,
+      null,
+      14,
+      14,
+      14,
+      14
+    ],
+    "trainspotting": [
+      null,
+      null,
+      null,
+      15,
+      15,
+      15,
+      15
+    ],
+    "the-devils": [
+      null,
+      null,
+      null,
+      16,
+      16,
+      16,
+      16
+    ],
+    "aftersun": [
+      null,
+      null,
+      null,
+      17,
+      17,
+      17,
+      17
+    ],
+    "hamnet": [
+      null,
+      null,
+      null,
+      18,
+      18,
+      18,
+      18
+    ],
+    "threads": [
+      null,
+      null,
+      null,
+      19,
+      19,
+      19,
+      19
+    ],
+    "the-cook-the-thief-his-wife-her-lover": [
+      null,
+      null,
+      null,
+      20,
+      20,
+      20,
+      20
+    ],
+    "pride-2014": [
+      null,
+      null,
+      null,
+      21,
+      21,
+      21,
+      21
+    ],
+    "pink-floyd-the-wall": [
+      null,
+      null,
+      null,
+      22,
+      22,
+      22,
+      22
+    ],
+    "monty-python-and-the-holy-grail": [
+      null,
+      null,
+      null,
+      23,
+      24,
+      24,
+      24
+    ],
+    "harry-potter-and-the-prisoner-of-azkaban": [
+      null,
+      null,
+      null,
+      24,
+      23,
+      23,
+      23
+    ],
+    "pride-prejudice": [
+      null,
+      null,
+      null,
+      25,
+      25,
+      25,
+      25
+    ],
+    "billy-elliot": [
+      null,
+      null,
+      null,
+      26,
+      26,
+      26,
+      26
+    ],
+    "in-bruges": [
+      null,
+      null,
+      null,
+      28,
+      28,
+      28,
+      28
+    ],
+    "the-servant": [
+      null,
+      null,
+      null,
+      29,
+      29,
+      29,
+      29
+    ],
+    "the-banshees-of-inisherin": [
+      null,
+      null,
+      null,
+      30,
+      null,
+      null,
+      null
+    ],
+    "the-innocents": [
+      null,
+      null,
+      null,
+      31,
+      30,
+      30,
+      30
+    ],
+    "paddington-2": [
+      null,
+      null,
+      null,
+      32,
+      31,
+      31,
+      31
+    ],
+    "brazil": [
+      null,
+      null,
+      null,
+      33,
+      32,
+      32,
+      32
+    ],
+    "a-clockwork-orange": [
+      null,
+      null,
+      null,
+      34,
+      33,
+      33,
+      33
+    ],
+    "this-is-england": [
+      null,
+      null,
+      null,
+      35,
+      34,
+      34,
+      34
+    ],
+    "about-time": [
+      null,
+      null,
+      null,
+      36,
+      35,
+      35,
+      35
+    ],
+    "hot-fuzz": [
+      null,
+      null,
+      null,
+      37,
+      36,
+      36,
+      36
+    ],
+    "the-war-game": [
+      null,
+      null,
+      null,
+      38,
+      37,
+      37,
+      37
+    ],
+    "the-hill": [
+      null,
+      null,
+      null,
+      39,
+      38,
+      38,
+      38
+    ],
+    "ratcatcher": [
+      null,
+      null,
+      null,
+      40,
+      39,
+      39,
+      39
+    ],
+    "kind-hearts-and-coronets": [
+      null,
+      null,
+      null,
+      41,
+      40,
+      40,
+      40
+    ],
+    "the-lion-in-winter": [
+      null,
+      null,
+      null,
+      42,
+      42,
+      42,
+      42
+    ],
+    "snatch": [
+      null,
+      null,
+      null,
+      43,
+      41,
+      41,
+      41
+    ],
+    "casino-royale-2006": [
+      null,
+      null,
+      null,
+      44,
+      43,
+      43,
+      43
+    ],
+    "sleuth": [
+      null,
+      null,
+      null,
+      45,
+      44,
+      44,
+      44
+    ],
+    "looking-for-langston": [
+      null,
+      null,
+      null,
+      46,
+      47,
+      47,
+      47
+    ],
+    "i-daniel-blake": [
+      null,
+      null,
+      null,
+      47,
+      48,
+      48,
+      48
+    ],
+    "harry-potter-and-the-deathly-hallows-part-2": [
+      null,
+      null,
+      null,
+      48,
+      45,
+      45,
+      45
+    ],
+    "the-plague-dogs": [
+      null,
+      null,
+      null,
+      49,
+      46,
+      46,
+      46
+    ],
+    "loving-vincent": [
+      null,
+      null,
+      null,
+      50,
+      49,
+      49,
+      49
+    ],
+    "night-and-the-city": [
+      null,
+      null,
+      null,
+      51,
+      50,
+      50,
+      50
+    ],
+    "peeping-tom": [
+      null,
+      null,
+      null,
+      52,
+      52,
+      52,
+      52
+    ],
+    "lock-stock-and-two-smoking-barrels": [
+      null,
+      null,
+      null,
+      53,
+      51,
+      51,
+      51
+    ],
+    "hunger": [
+      null,
+      null,
+      null,
+      54,
+      54,
+      54,
+      54
+    ],
+    "when-the-wind-blows": [
+      null,
+      null,
+      null,
+      55,
+      53,
+      53,
+      53
+    ],
+    "atonement": [
+      null,
+      null,
+      null,
+      56,
+      55,
+      55,
+      55
+    ],
+    "babylon": [
+      null,
+      null,
+      null,
+      57,
+      56,
+      56,
+      56
+    ],
+    "the-browning-version": [
+      null,
+      null,
+      null,
+      58,
+      57,
+      57,
+      57
+    ],
+    "another-year": [
+      null,
+      null,
+      null,
+      59,
+      58,
+      58,
+      58
+    ],
+    "the-favourite": [
+      null,
+      null,
+      null,
+      60,
+      59,
+      59,
+      59
+    ],
+    "distant-voices-still-lives": [
+      null,
+      null,
+      null,
+      61,
+      60,
+      60,
+      60
+    ],
+    "life-of-brian": [
+      null,
+      null,
+      null,
+      62,
+      61,
+      61,
+      61
+    ],
+    "doctor-zhivago": [
+      null,
+      null,
+      null,
+      63,
+      62,
+      62,
+      62
+    ],
+    "the-terence-davies-trilogy": [
+      null,
+      null,
+      null,
+      64,
+      63,
+      63,
+      63
+    ],
+    "boiling-point-2021": [
+      null,
+      null,
+      null,
+      65,
+      64,
+      64,
+      64
+    ],
+    "black-narcissus": [
+      null,
+      null,
+      null,
+      66,
+      65,
+      65,
+      65
+    ],
+    "naked": [
+      null,
+      null,
+      null,
+      67,
+      66,
+      66,
+      66
+    ],
+    "the-persecution-and-assassination-of-jean": [
+      null,
+      null,
+      null,
+      68,
+      68,
+      68,
+      68
+    ],
+    "the-wicker-man": [
+      null,
+      null,
+      null,
+      69,
+      67,
+      67,
+      67
+    ],
+    "slumdog-millionaire": [
+      null,
+      null,
+      null,
+      70,
+      69,
+      69,
+      69
+    ],
+    "an-adventure-in-space-and-time": [
+      null,
+      null,
+      null,
+      71,
+      70,
+      70,
+      70
+    ],
+    "the-remains-of-the-day": [
+      null,
+      null,
+      null,
+      72,
+      71,
+      71,
+      71
+    ],
+    "gods-own-country-2017": [
+      null,
+      null,
+      null,
+      73,
+      72,
+      72,
+      72
+    ],
+    "road-1987": [
+      null,
+      null,
+      null,
+      74,
+      78,
+      78,
+      78
+    ],
+    "victim": [
+      null,
+      null,
+      null,
+      75,
+      74,
+      74,
+      74
+    ],
+    "skyfall": [
+      null,
+      null,
+      null,
+      76,
+      73,
+      73,
+      73
+    ],
+    "withnail-i": [
+      null,
+      null,
+      null,
+      77,
+      75,
+      75,
+      75
+    ],
+    "the-long-day-closes": [
+      null,
+      null,
+      null,
+      78,
+      79,
+      79,
+      79
+    ],
+    "scum": [
+      null,
+      null,
+      null,
+      79,
+      77,
+      77,
+      77
+    ],
+    "yellow-submarine": [
+      null,
+      null,
+      null,
+      80,
+      76,
+      76,
+      76
+    ],
+    "sorry-we-missed-you": [
+      null,
+      null,
+      null,
+      81,
+      80,
+      80,
+      80
+    ],
+    "the-killing-fields": [
+      null,
+      null,
+      null,
+      82,
+      81,
+      81,
+      81
+    ],
+    "sexy-beast": [
+      null,
+      null,
+      null,
+      83,
+      82,
+      82,
+      82
+    ],
+    "all-of-us-strangers": [
+      null,
+      null,
+      null,
+      84,
+      83,
+      83,
+      83
+    ],
+    "help-2021": [
+      null,
+      null,
+      null,
+      85,
+      84,
+      84,
+      84
+    ],
+    "my-left-foot-the-story-of-christy-brown": [
+      null,
+      null,
+      null,
+      86,
+      null,
+      null,
+      null
+    ],
+    "ethel-ernest": [
+      null,
+      null,
+      null,
+      87,
+      85,
+      85,
+      85
+    ],
+    "shaun-of-the-dead": [
+      null,
+      null,
+      null,
+      88,
+      88,
+      88,
+      88
+    ],
+    "a-night-to-remember": [
+      null,
+      null,
+      null,
+      89,
+      86,
+      86,
+      86
+    ],
+    "drowning-by-numbers": [
+      null,
+      null,
+      null,
+      90,
+      87,
+      87,
+      87
+    ],
+    "vera-drake": [
+      null,
+      null,
+      null,
+      91,
+      89,
+      89,
+      89
+    ],
+    "the-long-good-friday": [
+      null,
+      null,
+      null,
+      92,
+      90,
+      90,
+      90
+    ],
+    "control-2007": [
+      null,
+      null,
+      null,
+      93,
+      91,
+      91,
+      91
+    ],
+    "bunny-lake-is-missing": [
+      null,
+      null,
+      null,
+      94,
+      93,
+      93,
+      93
+    ],
+    "culloden": [
+      null,
+      null,
+      null,
+      95,
+      92,
+      92,
+      92
+    ],
+    "summerland-2020": [
+      null,
+      null,
+      null,
+      96,
+      94,
+      94,
+      94
+    ],
+    "weekend-2011": [
+      null,
+      null,
+      null,
+      97,
+      96,
+      96,
+      96
+    ],
+    "high-hopes": [
+      null,
+      null,
+      null,
+      98,
+      95,
+      95,
+      95
+    ],
+    "conclave": [
+      null,
+      null,
+      null,
+      99,
+      97,
+      97,
+      97
+    ],
+    "a-cottage-on-dartmoor": [
+      null,
+      null,
+      null,
+      100,
+      98,
+      98,
+      98
+    ],
+    "corpse-bride": [
+      null,
+      null,
+      null,
+      null,
+      99,
+      99,
+      99
+    ],
+    "odd-man-out": [
+      null,
+      null,
+      null,
+      null,
+      100,
+      100,
+      100
+    ]
+  }
+}

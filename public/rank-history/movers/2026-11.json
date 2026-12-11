@@ -1,0 +1,2962 @@
+{
+  "month": "2026-11",
+  "generated_at": "2026-12-11",
+  "lists": [
+    {
+      "list": "letterboxds-top-500-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "All of a Sudden",
+          "slug": "all-of-a-sudden-2026",
+          "from": 376,
+          "to": 283,
+          "delta": 93
+        },
+        {
+          "title": "Dorothy",
+          "slug": "dorothy-2026",
+          "from": 475,
+          "to": 442,
+          "delta": 33
+        },
+        {
+          "title": "Big World",
+          "slug": "big-world-2024",
+          "from": 316,
+          "to": 297,
+          "delta": 19
+        },
+        {
+          "title": "Meiyazhagan",
+          "slug": "meiyazhagan",
+          "from": 246,
+          "to": 230,
+          "delta": 16
+        },
+        {
+          "title": "Azur & Asmar: The Princes' Quest",
+          "slug": "azur-asmar-the-princes-quest",
+          "from": 305,
+          "to": 292,
+          "delta": 13
+        },
+        {
+          "title": "Turtles Can Fly",
+          "slug": "turtles-can-fly",
+          "from": 264,
+          "to": 252,
+          "delta": 12
+        },
+        {
+          "title": "La Bola Negra",
+          "slug": "la-bola-negra",
+          "from": 45,
+          "to": 34,
+          "delta": 11
+        },
+        {
+          "title": "Investigation of a Citizen Above Suspicion",
+          "slug": "investigation-of-a-citizen-above-suspicion",
+          "from": 336,
+          "to": 326,
+          "delta": 10
+        },
+        {
+          "title": "The Taste of Tea",
+          "slug": "the-taste-of-tea",
+          "from": 321,
+          "to": 311,
+          "delta": 10
+        },
+        {
+          "title": "The Children's Hour",
+          "slug": "the-childrens-hour",
+          "from": 319,
+          "to": 309,
+          "delta": 10
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Wildwood",
+          "slug": "wildwood-2026",
+          "from": 35,
+          "to": 94,
+          "delta": -59
+        },
+        {
+          "title": "On the Waterfront",
+          "slug": "on-the-waterfront",
+          "from": 437,
+          "to": 465,
+          "delta": -28
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "slug": "nirvanna-the-band-the-show-the-movie",
+          "from": 328,
+          "to": 341,
+          "delta": -13
+        },
+        {
+          "title": "Oppenheimer",
+          "slug": "oppenheimer-2023",
+          "from": 453,
+          "to": 466,
+          "delta": -13
+        },
+        {
+          "title": "The Exterminating Angel",
+          "slug": "the-exterminating-angel",
+          "from": 480,
+          "to": 492,
+          "delta": -12
+        },
+        {
+          "title": "Sunrise: A Song of Two Humans",
+          "slug": "sunrise-a-song-of-two-humans",
+          "from": 415,
+          "to": 426,
+          "delta": -11
+        },
+        {
+          "title": "Raging Bull",
+          "slug": "raging-bull",
+          "from": 324,
+          "to": 334,
+          "delta": -10
+        },
+        {
+          "title": "PlayTime",
+          "slug": "playtime",
+          "from": 368,
+          "to": 378,
+          "delta": -10
+        },
+        {
+          "title": "Pixote",
+          "slug": "pixote",
+          "from": 381,
+          "to": 391,
+          "delta": -10
+        },
+        {
+          "title": "Hiroshima Mon Amour",
+          "slug": "hiroshima-mon-amour",
+          "from": 486,
+          "to": 496,
+          "delta": -10
+        }
+      ],
+      "entries": [
+        {
+          "title": "Club Kid",
+          "slug": "club-kid",
+          "position": 43
+        },
+        {
+          "title": "Baththa",
+          "slug": "baththa",
+          "position": 336
+        },
+        {
+          "title": "Iron Boy",
+          "slug": "iron-boy",
+          "position": 419
+        }
+      ],
+      "exits": [
+        {
+          "title": "The Gold Rush",
+          "slug": "the-gold-rush",
+          "previous_position": 497
+        },
+        {
+          "title": "3 Women",
+          "slug": "3-women",
+          "previous_position": 496
+        },
+        {
+          "title": "The Conversation",
+          "slug": "the-conversation",
+          "previous_position": 491
+        }
+      ],
+      "entries_total": 3,
+      "exits_total": 3
+    },
+    {
+      "list": "top-100-anime-films-top50.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
+          "slug": "chiikawa-the-movie-the-secret-of-the-mermaid",
+          "from": 48,
+          "to": 35,
+          "delta": 13
+        }
+      ],
+      "droppers": [],
+      "entries": [
+        {
+          "title": "Mononoke the Movie: Chapter III - The Curse of the Serpent",
+          "slug": "mononoke-the-movie-chapter-iii-the-curse",
+          "position": 33
+        }
+      ],
+      "exits": [
+        {
+          "title": "given the Movie: To the Sea",
+          "slug": "given-the-movie-to-the-sea",
+          "previous_position": 50
+        }
+      ],
+      "entries_total": 1,
+      "exits_total": 1
+    },
+    {
+      "list": "top-100-canadian-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [],
+      "droppers": [
+        {
+          "title": "New Waterford Girl",
+          "slug": "new-waterford-girl",
+          "from": 81,
+          "to": 87,
+          "delta": -6
+        },
+        {
+          "title": "Enemy",
+          "slug": "enemy",
+          "from": 89,
+          "to": 95,
+          "delta": -6
+        },
+        {
+          "title": "The Barbarian Invasions",
+          "slug": "the-barbarian-invasions",
+          "from": 54,
+          "to": 59,
+          "delta": -5
+        },
+        {
+          "title": "You're Sleeping, Nicole",
+          "slug": "youre-sleeping-nicole",
+          "from": 62,
+          "to": 67,
+          "delta": -5
+        },
+        {
+          "title": "The Merry World of Leopold Z",
+          "slug": "the-merry-world-of-leopold-z",
+          "from": 74,
+          "to": 79,
+          "delta": -5
+        },
+        {
+          "title": "The True Nature of Bernadette",
+          "slug": "the-true-nature-of-bernadette",
+          "from": 84,
+          "to": 89,
+          "delta": -5
+        },
+        {
+          "title": "Winter Kept Us Warm",
+          "slug": "winter-kept-us-warm",
+          "from": 88,
+          "to": 93,
+          "delta": -5
+        }
+      ],
+      "entries": [
+        {
+          "title": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
+          "slug": "castration-movie-chapter-iii-junior-ghosts",
+          "position": 4
+        },
+        {
+          "title": "Castration Movie Anthology i. Traps",
+          "slug": "castration-movie-anthology-i-traps",
+          "position": 10
+        },
+        {
+          "title": "Castration Movie Anthology ii. The Best of Both Worlds",
+          "slug": "castration-movie-anthology-ii-the-best-of",
+          "position": 11
+        },
+        {
+          "title": "Rhymes for Young Ghouls",
+          "slug": "rhymes-for-young-ghouls",
+          "position": 85
+        }
+      ],
+      "exits": [
+        {
+          "title": "Dead of Night",
+          "slug": "dead-of-night-1974",
+          "previous_position": 97
+        },
+        {
+          "title": "Family Viewing",
+          "slug": "family-viewing",
+          "previous_position": 98
+        },
+        {
+          "title": "The Little Girl Who Lives Down the Lane",
+          "slug": "the-little-girl-who-lives-down-the-lane",
+          "previous_position": 99
+        },
+        {
+          "title": "The Decline of the American Empire",
+          "slug": "the-decline-of-the-american-empire",
+          "previous_position": 100
+        }
+      ],
+      "entries_total": 4,
+      "exits_total": 4
+    },
+    {
+      "list": "top-100-comedy-specials.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Deniz Göktaş: Selam Selam",
+          "slug": "deniz-goktas-selam-selam",
+          "from": 90,
+          "to": 80,
+          "delta": 10
+        }
+      ],
+      "droppers": [],
+      "entries": [
+        {
+          "title": "Kate Berlant: Parmesan",
+          "slug": "kate-berlant-parmesan",
+          "position": 40
+        }
+      ],
+      "exits": [
+        {
+          "title": "Caleb Hearon: Model Comedian",
+          "slug": "caleb-hearon-model-comedian",
+          "previous_position": 99
+        }
+      ],
+      "entries_total": 1,
+      "exits_total": 1
+    },
+    {
+      "list": "top-100-documentary-miniseries.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Secrets of the Bees",
+          "slug": "secrets-of-the-bees",
+          "from": 77,
+          "to": 54,
+          "delta": 23
+        },
+        {
+          "title": "Once Upon a Time in Northern Ireland",
+          "slug": "once-upon-a-time-in-northern-ireland",
+          "from": 41,
+          "to": 32,
+          "delta": 9
+        },
+        {
+          "title": "Apocalypse: World War I",
+          "slug": "apocalypse-world-war-i",
+          "from": 74,
+          "to": 69,
+          "delta": 5
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Pee-wee as Himself",
+          "slug": "pee-wee-as-himself-1",
+          "from": 60,
+          "to": 70,
+          "delta": -10
+        },
+        {
+          "title": "Fishing with John",
+          "slug": "fishing-with-john",
+          "from": 63,
+          "to": 72,
+          "delta": -9
+        },
+        {
+          "title": "Secrets of the Whales",
+          "slug": "secrets-of-the-whales",
+          "from": 59,
+          "to": 67,
+          "delta": -8
+        },
+        {
+          "title": "Shifty",
+          "slug": "shifty-2025-1",
+          "from": 69,
+          "to": 76,
+          "delta": -7
+        },
+        {
+          "title": "All Watched Over by Machines of Loving Grace",
+          "slug": "all-watched-over-by-machines-of-loving-grace",
+          "from": 78,
+          "to": 85,
+          "delta": -7
+        },
+        {
+          "title": "Jazz",
+          "slug": "jazz",
+          "from": 76,
+          "to": 83,
+          "delta": -7
+        },
+        {
+          "title": "10 Years with Hayao Miyazaki",
+          "slug": "10-years-with-hayao-miyazaki",
+          "from": 81,
+          "to": 88,
+          "delta": -7
+        },
+        {
+          "title": "Self-Portrait as a Coffee Pot",
+          "slug": "self-portrait-as-a-coffee-pot-2024",
+          "from": 85,
+          "to": 92,
+          "delta": -7
+        },
+        {
+          "title": "Muhammad Ali",
+          "slug": "muhammad-ali",
+          "from": 58,
+          "to": 64,
+          "delta": -6
+        },
+        {
+          "title": "The Last Movie Stars",
+          "slug": "the-last-movie-stars",
+          "from": 68,
+          "to": 74,
+          "delta": -6
+        }
+      ],
+      "entries": [
+        {
+          "title": "Cunk on Earth",
+          "slug": "cunk-on-earth",
+          "position": 29
+        },
+        {
+          "title": "Cunk on Britain",
+          "slug": "cunk-on-britain",
+          "position": 45
+        },
+        {
+          "title": "70 Up",
+          "slug": "70-up",
+          "position": 62
+        },
+        {
+          "title": "Hope on the Street",
+          "slug": "hope-on-the-street",
+          "position": 82
+        },
+        {
+          "title": "Double Fine PsychOdyssey",
+          "slug": "double-fine-psychodyssey-2023",
+          "position": 84
+        }
+      ],
+      "exits": [
+        {
+          "title": "Varda by Agnès",
+          "slug": "varda-by-agnes",
+          "previous_position": 97
+        },
+        {
+          "title": "Agnès Varda: From Here to There",
+          "slug": "agnes-varda-from-here-to-there",
+          "previous_position": 92
+        },
+        {
+          "title": "Attenborough's Life in Colour",
+          "slug": "attenboroughs-life-in-colour",
+          "previous_position": 99
+        },
+        {
+          "title": "The Zen Diaries of Garry Shandling",
+          "slug": "the-zen-diaries-of-garry-shandling",
+          "previous_position": 100
+        },
+        {
+          "title": "The Trials of Gabriel Fernandez",
+          "slug": "the-trials-of-gabriel-fernandez",
+          "previous_position": 98
+        }
+      ],
+      "entries_total": 5,
+      "exits_total": 5
+    },
+    {
+      "list": "top-100-fastest-films-to-one-million-watched.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [],
+      "droppers": [
+        {
+          "title": "Dune",
+          "slug": "dune-2021",
+          "from": 90,
+          "to": 95,
+          "delta": -5
+        },
+        {
+          "title": "Civil War",
+          "slug": "civil-war-2024",
+          "from": 91,
+          "to": 96,
+          "delta": -5
+        },
+        {
+          "title": "No Other Choice",
+          "slug": "no-other-choice-2025",
+          "from": 92,
+          "to": 97,
+          "delta": -5
+        },
+        {
+          "title": "We Live in Time",
+          "slug": "we-live-in-time",
+          "from": 93,
+          "to": 98,
+          "delta": -5
+        },
+        {
+          "title": "Twisters",
+          "slug": "twisters",
+          "from": 94,
+          "to": 99,
+          "delta": -5
+        },
+        {
+          "title": "Furiosa: A Mad Max Saga",
+          "slug": "furiosa-a-mad-max-saga",
+          "from": 95,
+          "to": 100,
+          "delta": -5
+        }
+      ],
+      "entries": [
+        {
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "slug": "the-hunger-games-sunrise-on-the-reaping",
+          "position": 3
+        },
+        {
+          "title": "You Can See Everything",
+          "slug": "you-can-see-everything",
+          "position": 28
+        },
+        {
+          "title": "Primetime",
+          "slug": "primetime-2026",
+          "position": 31
+        },
+        {
+          "title": "Supergirl",
+          "slug": "supergirl-2026",
+          "position": 61
+        },
+        {
+          "title": "28 Years Later: The Bone Temple",
+          "slug": "28-years-later-the-bone-temple",
+          "position": 94
+        }
+      ],
+      "exits": [
+        {
+          "title": "Trap",
+          "slug": "trap-2024",
+          "previous_position": 96
+        },
+        {
+          "title": "The Holdovers",
+          "slug": "the-holdovers",
+          "previous_position": 97
+        },
+        {
+          "title": "Puss in Boots: The Last Wish",
+          "slug": "puss-in-boots-the-last-wish",
+          "previous_position": 98
+        },
+        {
+          "title": "No Hard Feelings",
+          "slug": "no-hard-feelings-2023",
+          "previous_position": 99
+        },
+        {
+          "title": "Society of the Snow",
+          "slug": "society-of-the-snow",
+          "previous_position": 100
+        }
+      ],
+      "entries_total": 5,
+      "exits_total": 5
+    },
+    {
+      "list": "top-100-french-films-top50.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Ernest & Celestine",
+          "slug": "ernest-celestine",
+          "from": 37,
+          "to": 29,
+          "delta": 8
+        },
+        {
+          "title": "Persepolis",
+          "slug": "persepolis",
+          "from": 23,
+          "to": 17,
+          "delta": 6
+        },
+        {
+          "title": "Amélie",
+          "slug": "amelie",
+          "from": 28,
+          "to": 23,
+          "delta": 5
+        },
+        {
+          "title": "Le Bonheur",
+          "slug": "happiness-1965",
+          "from": 46,
+          "to": 41,
+          "delta": 5
+        }
+      ],
+      "droppers": [
+        {
+          "title": "La Belle Noiseuse",
+          "slug": "la-belle-noiseuse",
+          "from": 21,
+          "to": 31,
+          "delta": -10
+        },
+        {
+          "title": "Princes and Princesses",
+          "slug": "princes-and-princesses",
+          "from": 36,
+          "to": 44,
+          "delta": -8
+        },
+        {
+          "title": "The Mother and the Whore",
+          "slug": "the-mother-and-the-whore",
+          "from": 35,
+          "to": 40,
+          "delta": -5
+        },
+        {
+          "title": "Three Colours: Blue",
+          "slug": "three-colours-blue",
+          "from": 42,
+          "to": 47,
+          "delta": -5
+        }
+      ],
+      "entries": [
+        {
+          "title": "Iron Boy",
+          "slug": "iron-boy",
+          "position": 38
+        },
+        {
+          "title": "Little Amélie or the Character of Rain",
+          "slug": "little-amelie-or-the-character-of-rain",
+          "position": 48
+        }
+      ],
+      "exits": [
+        {
+          "title": "The Diving Bell and the Butterfly",
+          "slug": "the-diving-bell-and-the-butterfly",
+          "previous_position": 48
+        },
+        {
+          "title": "Beau Travail",
+          "slug": "beau-travail",
+          "previous_position": 49
+        }
+      ],
+      "entries_total": 2,
+      "exits_total": 2
+    },
+    {
+      "list": "top-100-german-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [],
+      "droppers": [],
+      "entries": [
+        {
+          "title": "Joan of Arc of Mongolia",
+          "slug": "joan-of-arc-of-mongolia",
+          "position": 66
+        }
+      ],
+      "exits": [
+        {
+          "title": "Johanna d’Arc of Mongolia",
+          "slug": "johanna-darc-of-mongolia",
+          "previous_position": 66
+        }
+      ],
+      "entries_total": 1,
+      "exits_total": 1
+    },
+    {
+      "list": "top-100-italian-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "A Drama of Jealousy (and other things)",
+          "slug": "a-drama-of-jealousy-and-other-things",
+          "from": 87,
+          "to": 78,
+          "delta": 9
+        },
+        {
+          "title": "What Time Is It?",
+          "slug": "what-time-is-it",
+          "from": 98,
+          "to": 89,
+          "delta": 9
+        }
+      ],
+      "droppers": [],
+      "entries": [],
+      "exits": [],
+      "entries_total": 0,
+      "exits_total": 0
+    },
+    {
+      "list": "top-100-south-korean-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [],
+      "droppers": [
+        {
+          "title": "Dongju: The Portrait of a Poet",
+          "slug": "dongju-the-portrait-of-a-poet",
+          "from": 74,
+          "to": 81,
+          "delta": -7
+        },
+        {
+          "title": "Thirst",
+          "slug": "thirst-2009",
+          "from": 72,
+          "to": 78,
+          "delta": -6
+        },
+        {
+          "title": "Good News",
+          "slug": "good-news-2025",
+          "from": 84,
+          "to": 89,
+          "delta": -5
+        }
+      ],
+      "entries": [
+        {
+          "title": "My Beautiful Days",
+          "slug": "my-beautiful-days",
+          "position": 98
+        },
+        {
+          "title": "Possible Love",
+          "slug": "possible-love",
+          "position": 12
+        },
+        {
+          "title": "Pawn",
+          "slug": "pawn-2020",
+          "position": 76
+        }
+      ],
+      "exits": [
+        {
+          "title": "3670",
+          "slug": "3670",
+          "previous_position": 95
+        },
+        {
+          "title": "Oki's Movie",
+          "slug": "okis-movie",
+          "previous_position": 100
+        },
+        {
+          "title": "A Brand New Life",
+          "slug": "a-brand-new-life",
+          "previous_position": 98
+        }
+      ],
+      "entries_total": 3,
+      "exits_total": 3
+    },
+    {
+      "list": "top-100-swedish-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "The Simple-Minded Murderer",
+          "slug": "the-simple-minded-murderer",
+          "from": 52,
+          "to": 45,
+          "delta": 7
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Aniara",
+          "slug": "aniara-2018",
+          "from": 99,
+          "to": 114,
+          "delta": -15
+        },
+        {
+          "title": "To Joy",
+          "slug": "to-joy",
+          "from": 98,
+          "to": 113,
+          "delta": -15
+        },
+        {
+          "title": "Night Games",
+          "slug": "night-games",
+          "from": 100,
+          "to": 115,
+          "delta": -15
+        },
+        {
+          "title": "The Baby Carriage",
+          "slug": "the-baby-carriage-1963",
+          "from": 93,
+          "to": 107,
+          "delta": -14
+        },
+        {
+          "title": "The Parson's Widow",
+          "slug": "the-parsons-widow",
+          "from": 84,
+          "to": 97,
+          "delta": -13
+        },
+        {
+          "title": "The Rite",
+          "slug": "the-rite",
+          "from": 96,
+          "to": 109,
+          "delta": -13
+        },
+        {
+          "title": "The Girl Who Kicked the Hornet's Nest",
+          "slug": "the-girl-who-kicked-the-hornets-nest",
+          "from": 95,
+          "to": 108,
+          "delta": -13
+        },
+        {
+          "title": "Pure",
+          "slug": "pure-2010-1",
+          "from": 97,
+          "to": 110,
+          "delta": -13
+        },
+        {
+          "title": "Miss Julie",
+          "slug": "miss-julie",
+          "from": 83,
+          "to": 94,
+          "delta": -11
+        },
+        {
+          "title": "Kevlar Soul",
+          "slug": "kevlar-soul",
+          "from": 92,
+          "to": 103,
+          "delta": -11
+        }
+      ],
+      "entries": [
+        {
+          "title": "1939",
+          "slug": "1939",
+          "position": 214
+        },
+        {
+          "title": "Je m'appelle Agneta",
+          "slug": "je-mappelle-agneta",
+          "position": 112
+        },
+        {
+          "title": "Loranga, Masarin & Dartanjang",
+          "slug": "loranga-masarin-dartanjang",
+          "position": 56
+        },
+        {
+          "title": "Adult Supervision",
+          "slug": "adult-supervision",
+          "position": 73
+        },
+        {
+          "title": "Pettson and Findus",
+          "slug": "pettson-and-findus",
+          "position": 78
+        },
+        {
+          "title": "Two People",
+          "slug": "two-people",
+          "position": 82
+        },
+        {
+          "title": "Pettson & Findus - Kattonauten",
+          "slug": "pettson-findus-kattonauten",
+          "position": 83
+        },
+        {
+          "title": "The Great Adventure",
+          "slug": "the-great-adventure",
+          "position": 85
+        },
+        {
+          "title": "Pettson & Findus: The Santa Machine",
+          "slug": "pettson-findus-the-santa-machine",
+          "position": 90
+        },
+        {
+          "title": "Ben & Gunnar: A Small Film About Male Friendship",
+          "slug": "ben-gunnar-a-small-film-about-male-friendship",
+          "position": 93
+        },
+        {
+          "title": "The Doll",
+          "slug": "the-doll-1962-1",
+          "position": 95
+        },
+        {
+          "title": "Johan Falk: The End",
+          "slug": "johan-falk-the-end",
+          "position": 100
+        },
+        {
+          "title": "Ordet",
+          "slug": "ordet-1943",
+          "position": 102
+        },
+        {
+          "title": "The Dog Hotel",
+          "slug": "the-dog-hotel",
+          "position": 105
+        },
+        {
+          "title": "The Ox",
+          "slug": "the-ox",
+          "position": 106
+        },
+        {
+          "title": "Who Saw Him Die?",
+          "slug": "who-saw-him-die",
+          "position": 111
+        },
+        {
+          "title": "Bloody Men",
+          "slug": "bloody-men",
+          "position": 116
+        },
+        {
+          "title": "Run Uje Run",
+          "slug": "run-uje-run",
+          "position": 117
+        },
+        {
+          "title": "Kan du vissla Johanna?",
+          "slug": "kan-du-vissla-johanna",
+          "position": 118
+        },
+        {
+          "title": "The Saga of Gösta Berling",
+          "slug": "the-saga-of-gosta-berling",
+          "position": 119
+        },
+        {
+          "title": "Patrik, Age 1.5",
+          "slug": "patrik-age-15",
+          "position": 120
+        },
+        {
+          "title": "Dunderklumpen!",
+          "slug": "dunderklumpen",
+          "position": 121
+        },
+        {
+          "title": "The Girl Who Played with Fire",
+          "slug": "the-girl-who-played-with-fire",
+          "position": 122
+        },
+        {
+          "title": "Waiting Women",
+          "slug": "waiting-women",
+          "position": 123
+        },
+        {
+          "title": "A Summer Tale",
+          "slug": "a-summer-tale",
+          "position": 124
+        }
+      ],
+      "exits": [],
+      "entries_total": 150,
+      "exits_total": 0
+    },
+    {
+      "list": "top-250-action-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "The Lego Batman Movie",
+          "slug": "the-lego-batman-movie",
+          "from": 140,
+          "to": 109,
+          "delta": 31
+        },
+        {
+          "title": "Rangasthalam",
+          "slug": "rangasthalam",
+          "from": 224,
+          "to": 210,
+          "delta": 14
+        },
+        {
+          "title": "Kammatti Paadam",
+          "slug": "kammatti-paadam",
+          "from": 238,
+          "to": 228,
+          "delta": 10
+        },
+        {
+          "title": "Magadheera",
+          "slug": "magadheera",
+          "from": 240,
+          "to": 230,
+          "delta": 10
+        },
+        {
+          "title": "Ayyappanum Koshiyum",
+          "slug": "ayyappanum-koshiyum",
+          "from": 250,
+          "to": 240,
+          "delta": 10
+        },
+        {
+          "title": "Khaleja",
+          "slug": "khaleja",
+          "from": 211,
+          "to": 203,
+          "delta": 8
+        },
+        {
+          "title": "Pokiri",
+          "slug": "pokiri",
+          "from": 145,
+          "to": 138,
+          "delta": 7
+        },
+        {
+          "title": "Velaiyilla Pattathari",
+          "slug": "velaiyilla-pattathari",
+          "from": 87,
+          "to": 81,
+          "delta": 6
+        },
+        {
+          "title": "Kireedam",
+          "slug": "kireedam-1989",
+          "from": 38,
+          "to": 33,
+          "delta": 5
+        },
+        {
+          "title": "Ayan",
+          "slug": "ayan",
+          "from": 196,
+          "to": 191,
+          "delta": 5
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Padayappa",
+          "slug": "padayappa",
+          "from": 117,
+          "to": 139,
+          "delta": -22
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "slug": "your-mother-your-mother-your-mother",
+          "from": 129,
+          "to": 142,
+          "delta": -13
+        },
+        {
+          "title": "Spider-Man: Brand New Day",
+          "slug": "spider-man-brand-new-day",
+          "from": 93,
+          "to": 101,
+          "delta": -8
+        },
+        {
+          "title": "Aadukalam",
+          "slug": "aadukalam",
+          "from": 121,
+          "to": 129,
+          "delta": -8
+        },
+        {
+          "title": "Scott Pilgrim vs. the World",
+          "slug": "scott-pilgrim-vs-the-world",
+          "from": 190,
+          "to": 198,
+          "delta": -8
+        },
+        {
+          "title": "Batman: The Dark Knight Returns, Part 1",
+          "slug": "batman-the-dark-knight-returns-part-1",
+          "from": 237,
+          "to": 245,
+          "delta": -8
+        },
+        {
+          "title": "Green Snake",
+          "slug": "green-snake",
+          "from": 108,
+          "to": 115,
+          "delta": -7
+        },
+        {
+          "title": "Ghilli",
+          "slug": "ghilli",
+          "from": 138,
+          "to": 145,
+          "delta": -7
+        },
+        {
+          "title": "The Terminator",
+          "slug": "the-terminator",
+          "from": 198,
+          "to": 205,
+          "delta": -7
+        },
+        {
+          "title": "Raining in the Mountain",
+          "slug": "raining-in-the-mountain",
+          "from": 201,
+          "to": 208,
+          "delta": -7
+        }
+      ],
+      "entries": [
+        {
+          "title": "Sorcerer",
+          "slug": "sorcerer",
+          "position": 19
+        },
+        {
+          "title": "Baththa",
+          "slug": "baththa",
+          "position": 23
+        },
+        {
+          "title": "Vampire Hunter D: Bloodlust",
+          "slug": "vampire-hunter-d-bloodlust",
+          "position": 32
+        },
+        {
+          "title": "C.I.D. Moosa",
+          "slug": "cid-moosa",
+          "position": 103
+        },
+        {
+          "title": "The Blues Brothers",
+          "slug": "the-blues-brothers",
+          "position": 106
+        },
+        {
+          "title": "Iphigenia",
+          "slug": "iphigenia",
+          "position": 168
+        },
+        {
+          "title": "Okkadu",
+          "slug": "okkadu",
+          "position": 249
+        }
+      ],
+      "exits": [
+        {
+          "title": "Vada Chennai",
+          "slug": "vada-chennai",
+          "previous_position": 20
+        },
+        {
+          "title": "Hundreds of Beavers",
+          "slug": "hundreds-of-beavers",
+          "previous_position": 47
+        },
+        {
+          "title": "Cecil B. Demented",
+          "slug": "cecil-b-demented",
+          "previous_position": 168
+        },
+        {
+          "title": "Jeremiah Johnson",
+          "slug": "jeremiah-johnson",
+          "previous_position": 220
+        },
+        {
+          "title": "Throw Down",
+          "slug": "throw-down",
+          "previous_position": 243
+        },
+        {
+          "title": "Dirty Harry",
+          "slug": "dirty-harry",
+          "previous_position": 249
+        },
+        {
+          "title": "Ninja Scroll",
+          "slug": "ninja-scroll",
+          "previous_position": 246
+        }
+      ],
+      "entries_total": 7,
+      "exits_total": 7
+    },
+    {
+      "list": "top-250-animated-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
+          "slug": "chiikawa-the-movie-the-secret-of-the-mermaid",
+          "from": 65,
+          "to": 53,
+          "delta": 12
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Mulan",
+          "slug": "mulan",
+          "from": 46,
+          "to": 226,
+          "delta": -180
+        },
+        {
+          "title": "Forgotten Island",
+          "slug": "forgotten-island-2026",
+          "from": 144,
+          "to": 170,
+          "delta": -26
+        },
+        {
+          "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+          "slug": "teenage-mutant-ninja-turtles-mutant-mayhem",
+          "from": 220,
+          "to": 234,
+          "delta": -14
+        },
+        {
+          "title": "The Hunchback of Notre Dame",
+          "slug": "the-hunchback-of-notre-dame-1996",
+          "from": 219,
+          "to": 230,
+          "delta": -11
+        },
+        {
+          "title": "From Up on Poppy Hill",
+          "slug": "from-up-on-poppy-hill",
+          "from": 222,
+          "to": 233,
+          "delta": -11
+        },
+        {
+          "title": "Predator: Killer of Killers",
+          "slug": "predator-killer-of-killers",
+          "from": 224,
+          "to": 235,
+          "delta": -11
+        },
+        {
+          "title": "One Hundred and One Dalmatians",
+          "slug": "one-hundred-and-one-dalmatians",
+          "from": 225,
+          "to": 236,
+          "delta": -11
+        },
+        {
+          "title": "Ultraman: Rising",
+          "slug": "ultraman-rising",
+          "from": 231,
+          "to": 242,
+          "delta": -11
+        },
+        {
+          "title": "Patlabor: The Movie",
+          "slug": "patlabor-the-movie",
+          "from": 236,
+          "to": 247,
+          "delta": -11
+        },
+        {
+          "title": "Neo Tokyo",
+          "slug": "neo-tokyo",
+          "from": 238,
+          "to": 249,
+          "delta": -11
+        }
+      ],
+      "entries": [
+        {
+          "title": "Wildwood",
+          "slug": "wildwood-2026",
+          "position": 3
+        },
+        {
+          "title": "Crayon Shinchan the Movie: The Storm Called: The Adult Empire Strikes Back",
+          "slug": "crayon-shinchan-the-movie-the-storm-called-2001",
+          "position": 49
+        },
+        {
+          "title": "Iron Boy",
+          "slug": "iron-boy",
+          "position": 50
+        },
+        {
+          "title": "Coyote vs. Acme",
+          "slug": "coyote-vs-acme",
+          "position": 202
+        },
+        {
+          "title": "Detective Conan: The Last Wizard of the Century",
+          "slug": "detective-conan-the-last-wizard-of-the-century",
+          "position": 203
+        },
+        {
+          "title": "Detective Conan: Captured in Her Eyes",
+          "slug": "detective-conan-captured-in-her-eyes",
+          "position": 209
+        },
+        {
+          "title": "Dead Leaves",
+          "slug": "dead-leaves",
+          "position": 212
+        },
+        {
+          "title": "Kase-san and Morning Glories",
+          "slug": "kase-san-and-morning-glories",
+          "position": 216
+        },
+        {
+          "title": "American Pop",
+          "slug": "american-pop",
+          "position": 217
+        },
+        {
+          "title": "Sailor Moon R: The Movie - The Promise of the Rose",
+          "slug": "sailor-moon-r-the-movie-the-promise-of-the",
+          "position": 223
+        },
+        {
+          "title": "Long Way North",
+          "slug": "long-way-north",
+          "position": 244
+        }
+      ],
+      "exits": [
+        {
+          "title": "Avatar Aang: The Last Airbender",
+          "slug": "avatar-aang-the-last-airbender",
+          "previous_position": 240
+        },
+        {
+          "title": "Moana",
+          "slug": "moana-2016",
+          "previous_position": 244
+        },
+        {
+          "title": "The Case of Hana & Alice",
+          "slug": "the-case-of-hana-alice",
+          "previous_position": 239
+        },
+        {
+          "title": "How to Train Your Dragon: The Hidden World",
+          "slug": "how-to-train-your-dragon-the-hidden-world",
+          "previous_position": 245
+        },
+        {
+          "title": "Ride Your Wave",
+          "slug": "ride-your-wave",
+          "previous_position": 243
+        },
+        {
+          "title": "The Colors Within",
+          "slug": "the-colors-within",
+          "previous_position": 242
+        },
+        {
+          "title": "The Little Mermaid",
+          "slug": "the-little-mermaid",
+          "previous_position": 246
+        },
+        {
+          "title": "The Jungle Book",
+          "slug": "the-jungle-book",
+          "previous_position": 247
+        },
+        {
+          "title": "Pom Poko",
+          "slug": "pom-poko",
+          "previous_position": 249
+        },
+        {
+          "title": "A Cat in Paris",
+          "slug": "a-cat-in-paris",
+          "previous_position": 248
+        },
+        {
+          "title": "April and the Extraordinary World",
+          "slug": "april-and-the-extraordinary-world",
+          "previous_position": 250
+        }
+      ],
+      "entries_total": 11,
+      "exits_total": 11
+    },
+    {
+      "list": "top-250-documentary-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [],
+      "droppers": [
+        {
+          "title": "The History of Concrete",
+          "slug": "the-history-of-concrete",
+          "from": 201,
+          "to": 234,
+          "delta": -33
+        },
+        {
+          "title": "Exit Through the Gift Shop",
+          "slug": "exit-through-the-gift-shop",
+          "from": 216,
+          "to": 224,
+          "delta": -8
+        },
+        {
+          "title": "Babilônia 2000",
+          "slug": "babilonia-2000",
+          "from": 174,
+          "to": 181,
+          "delta": -7
+        },
+        {
+          "title": "Woodlands Dark and Days Bewitched: A History of Folk Horror",
+          "slug": "woodlands-dark-and-days-bewitched-a-history-of-folk-horror",
+          "from": 203,
+          "to": 210,
+          "delta": -7
+        },
+        {
+          "title": "Brazilian Holocaust",
+          "slug": "brazilian-holocaust",
+          "from": 189,
+          "to": 196,
+          "delta": -7
+        },
+        {
+          "title": "The Hour of the Furnaces",
+          "slug": "the-hour-of-the-furnaces",
+          "from": 172,
+          "to": 179,
+          "delta": -7
+        },
+        {
+          "title": "Eno",
+          "slug": "eno-2024",
+          "from": 159,
+          "to": 165,
+          "delta": -6
+        },
+        {
+          "title": "Dig!",
+          "slug": "dig",
+          "from": 180,
+          "to": 186,
+          "delta": -6
+        },
+        {
+          "title": "Ex Libris: The New York Public Library",
+          "slug": "ex-libris-the-new-york-public-library",
+          "from": 193,
+          "to": 199,
+          "delta": -6
+        },
+        {
+          "title": "The Fog of War",
+          "slug": "the-fog-of-war",
+          "from": 202,
+          "to": 208,
+          "delta": -6
+        }
+      ],
+      "entries": [
+        {
+          "title": "Whispers in the Woods",
+          "slug": "whispers-in-the-woods-2025",
+          "position": 250
+        },
+        {
+          "title": "The Battle of Chile: Part III",
+          "slug": "the-battle-of-chile-part-iii",
+          "position": 85
+        },
+        {
+          "title": "Deaf President Now!",
+          "slug": "deaf-president-now",
+          "position": 109
+        },
+        {
+          "title": "28 Up",
+          "slug": "28-up",
+          "position": 122
+        },
+        {
+          "title": "Strange Journey: The Story of Rocky Horror",
+          "slug": "strange-journey-the-story-of-rocky-horror",
+          "position": 187
+        },
+        {
+          "title": "Breadcrumb Trail",
+          "slug": "breadcrumb-trail",
+          "position": 204
+        }
+      ],
+      "exits": [
+        {
+          "title": "Ritas",
+          "slug": "ritas",
+          "previous_position": 250
+        },
+        {
+          "title": "From the East",
+          "slug": "from-the-east",
+          "previous_position": 246
+        },
+        {
+          "title": "Boys State",
+          "slug": "boys-state",
+          "previous_position": 249
+        },
+        {
+          "title": "Billy & Molly: An Otter Love Story",
+          "slug": "billy-molly-an-otter-love-story",
+          "previous_position": 247
+        },
+        {
+          "title": "My Best Fiend",
+          "slug": "my-best-fiend",
+          "previous_position": 248
+        },
+        {
+          "title": "The Alpinist",
+          "slug": "the-alpinist",
+          "previous_position": 245
+        }
+      ],
+      "entries_total": 6,
+      "exits_total": 6
+    },
+    {
+      "list": "top-250-films-of-the-2020s.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "La Gradiva",
+          "slug": "la-gradiva",
+          "from": 92,
+          "to": 65,
+          "delta": 27
+        },
+        {
+          "title": "A Place for Her",
+          "slug": "a-place-for-her",
+          "from": 131,
+          "to": 114,
+          "delta": 17
+        },
+        {
+          "title": "All of a Sudden",
+          "slug": "all-of-a-sudden-2026",
+          "from": 40,
+          "to": 26,
+          "delta": 14
+        },
+        {
+          "title": "Iron Boy",
+          "slug": "iron-boy",
+          "from": 53,
+          "to": 41,
+          "delta": 12
+        },
+        {
+          "title": "Club Kid",
+          "slug": "club-kid",
+          "from": 13,
+          "to": 2,
+          "delta": 11
+        },
+        {
+          "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
+          "slug": "chiikawa-the-movie-the-secret-of-the-mermaid",
+          "from": 55,
+          "to": 49,
+          "delta": 6
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Sense and Sensibility",
+          "slug": "sense-and-sensibility-2026",
+          "from": 138,
+          "to": 178,
+          "delta": -40
+        },
+        {
+          "title": "The Invite",
+          "slug": "the-invite-2026",
+          "from": 174,
+          "to": 204,
+          "delta": -30
+        },
+        {
+          "title": "Bethlehem Kudumba Unit",
+          "slug": "bethlehem-kudumba-unit",
+          "from": 225,
+          "to": 248,
+          "delta": -23
+        },
+        {
+          "title": "Jim Queen",
+          "slug": "jim-queen",
+          "from": 149,
+          "to": 172,
+          "delta": -23
+        },
+        {
+          "title": "Mukundan Unni Associates™",
+          "slug": "mukundan-unni-associates",
+          "from": 202,
+          "to": 220,
+          "delta": -18
+        },
+        {
+          "title": "Poor Things",
+          "slug": "poor-things-2023",
+          "from": 199,
+          "to": 216,
+          "delta": -17
+        },
+        {
+          "title": "Beyond the Infinite Two Minutes",
+          "slug": "beyond-the-infinite-two-minutes",
+          "from": 211,
+          "to": 227,
+          "delta": -16
+        },
+        {
+          "title": "The Boy and the Heron",
+          "slug": "the-boy-and-the-heron",
+          "from": 213,
+          "to": 228,
+          "delta": -15
+        },
+        {
+          "title": "Prayers for the Stolen",
+          "slug": "prayers-for-the-stolen",
+          "from": 210,
+          "to": 225,
+          "delta": -15
+        },
+        {
+          "title": "Spider-Man: Brand New Day",
+          "slug": "spider-man-brand-new-day",
+          "from": 116,
+          "to": 130,
+          "delta": -14
+        }
+      ],
+      "entries": [
+        {
+          "title": "Wild Horse Nine",
+          "slug": "wild-horse-nine",
+          "position": 52
+        },
+        {
+          "title": "Possible Love",
+          "slug": "possible-love",
+          "position": 54
+        },
+        {
+          "title": "Mononoke the Movie: Chapter II - The Ashes of Rage",
+          "slug": "mononoke-the-movie-chapter-ii-the-ashes-of",
+          "position": 94
+        },
+        {
+          "title": "The Debut",
+          "slug": "the-debut-2026",
+          "position": 99
+        },
+        {
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "slug": "the-hunger-games-sunrise-on-the-reaping",
+          "position": 115
+        },
+        {
+          "title": "Gugu's World",
+          "slug": "gugus-world",
+          "position": 136
+        },
+        {
+          "title": "Godzilla Minus Zero",
+          "slug": "godzilla-minus-zero",
+          "position": 153
+        },
+        {
+          "title": "Look Back",
+          "slug": "look-back-2026",
+          "position": 156
+        },
+        {
+          "title": "Scene",
+          "slug": "scene-2026",
+          "position": 181
+        },
+        {
+          "title": "Ghosts: The Possession of Button House",
+          "slug": "ghosts-the-possession-of-button-house",
+          "position": 182
+        },
+        {
+          "title": "If I Go Will They Miss Me",
+          "slug": "if-i-go-will-they-miss-me-2026",
+          "position": 183
+        },
+        {
+          "title": "Coward",
+          "slug": "coward-2026",
+          "position": 186
+        }
+      ],
+      "exits": [
+        {
+          "title": "The Blue Caftan",
+          "slug": "the-blue-caftan",
+          "previous_position": 242
+        },
+        {
+          "title": "Rental Family",
+          "slug": "rental-family-2025",
+          "previous_position": 241
+        },
+        {
+          "title": "Balan - The Boy",
+          "slug": "balan-the-boy",
+          "previous_position": 244
+        },
+        {
+          "title": "Ninjababy",
+          "slug": "ninjababy",
+          "previous_position": 245
+        },
+        {
+          "title": "All We Imagine as Light",
+          "slug": "all-we-imagine-as-light",
+          "previous_position": 247
+        },
+        {
+          "title": "Scrapper",
+          "slug": "scrapper-2023",
+          "previous_position": 249
+        },
+        {
+          "title": "The Souvenir: Part II",
+          "slug": "the-souvenir-part-ii",
+          "previous_position": 250
+        },
+        {
+          "title": "Soorarai Pottru",
+          "slug": "soorarai-pottru",
+          "previous_position": 248
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "slug": "your-mother-your-mother-your-mother",
+          "previous_position": 161
+        },
+        {
+          "title": "Forgotten Island",
+          "slug": "forgotten-island-2026",
+          "previous_position": 226
+        },
+        {
+          "title": "Flies",
+          "slug": "flies-2026",
+          "previous_position": 243
+        },
+        {
+          "title": "Rose",
+          "slug": "rose-2026",
+          "previous_position": 246
+        }
+      ],
+      "entries_total": 12,
+      "exits_total": 12
+    },
+    {
+      "list": "top-250-films-with-the-most-fans.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Eyes Wide Shut",
+          "slug": "eyes-wide-shut",
+          "from": 172,
+          "to": 163,
+          "delta": 9
+        },
+        {
+          "title": "To All the Boys I've Loved Before",
+          "slug": "to-all-the-boys-ive-loved-before",
+          "from": 169,
+          "to": 161,
+          "delta": 8
+        },
+        {
+          "title": "Harry Potter and the Goblet of Fire",
+          "slug": "harry-potter-and-the-goblet-of-fire",
+          "from": 221,
+          "to": 213,
+          "delta": 8
+        },
+        {
+          "title": "Guardians of the Galaxy",
+          "slug": "guardians-of-the-galaxy",
+          "from": 237,
+          "to": 229,
+          "delta": 8
+        },
+        {
+          "title": "The Hunger Games",
+          "slug": "the-hunger-games",
+          "from": 115,
+          "to": 108,
+          "delta": 7
+        },
+        {
+          "title": "Spider-Man: Brand New Day",
+          "slug": "spider-man-brand-new-day",
+          "from": 155,
+          "to": 148,
+          "delta": 7
+        },
+        {
+          "title": "Corpse Bride",
+          "slug": "corpse-bride",
+          "from": 140,
+          "to": 134,
+          "delta": 6
+        },
+        {
+          "title": "Waves",
+          "slug": "waves-2019",
+          "from": 132,
+          "to": 127,
+          "delta": 5
+        },
+        {
+          "title": "The Maze Runner",
+          "slug": "the-maze-runner",
+          "from": 162,
+          "to": 157,
+          "delta": 5
+        },
+        {
+          "title": "The Conjuring",
+          "slug": "the-conjuring",
+          "from": 226,
+          "to": 221,
+          "delta": 5
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Her",
+          "slug": "her",
+          "from": 163,
+          "to": 172,
+          "delta": -9
+        },
+        {
+          "title": "Chungking Express",
+          "slug": "chungking-express",
+          "from": 129,
+          "to": 136,
+          "delta": -7
+        },
+        {
+          "title": "But I'm a Cheerleader",
+          "slug": "but-im-a-cheerleader",
+          "from": 128,
+          "to": 135,
+          "delta": -7
+        },
+        {
+          "title": "The Handmaiden",
+          "slug": "the-handmaiden",
+          "from": 141,
+          "to": 147,
+          "delta": -6
+        },
+        {
+          "title": "Fallen Angels",
+          "slug": "fallen-angels",
+          "from": 167,
+          "to": 173,
+          "delta": -6
+        },
+        {
+          "title": "Barbie",
+          "slug": "barbie",
+          "from": 243,
+          "to": 248,
+          "delta": -5
+        }
+      ],
+      "entries": [
+        {
+          "title": "Priscilla",
+          "slug": "priscilla",
+          "position": 250
+        }
+      ],
+      "exits": [
+        {
+          "title": "Shrek",
+          "slug": "shrek",
+          "previous_position": 249
+        }
+      ],
+      "entries_total": 1,
+      "exits_total": 1
+    },
+    {
+      "list": "top-250-horror-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [],
+      "droppers": [
+        {
+          "title": "Clayface",
+          "slug": "clayface",
+          "from": 157,
+          "to": 180,
+          "delta": -23
+        },
+        {
+          "title": "Resident Evil",
+          "slug": "resident-evil-2026",
+          "from": 155,
+          "to": 168,
+          "delta": -13
+        },
+        {
+          "title": "Tetsuo: The Iron Man",
+          "slug": "tetsuo-the-iron-man",
+          "from": 96,
+          "to": 101,
+          "delta": -5
+        },
+        {
+          "title": "A Page of Madness",
+          "slug": "a-page-of-madness",
+          "from": 132,
+          "to": 137,
+          "delta": -5
+        },
+        {
+          "title": "The Boxer's Omen",
+          "slug": "the-boxers-omen",
+          "from": 131,
+          "to": 136,
+          "delta": -5
+        },
+        {
+          "title": "Halloween",
+          "slug": "halloween-1978",
+          "from": 151,
+          "to": 156,
+          "delta": -5
+        }
+      ],
+      "entries": [
+        {
+          "title": "Gamera 2: Attack of Legion",
+          "slug": "gamera-2-attack-of-legion",
+          "position": 176
+        },
+        {
+          "title": "Godzilla Minus Zero",
+          "slug": "godzilla-minus-zero",
+          "position": 53
+        },
+        {
+          "title": "Unicorn Wars",
+          "slug": "unicorn-wars",
+          "position": 249
+        }
+      ],
+      "exits": [
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "slug": "teenage-sex-and-death-at-camp-miasma",
+          "previous_position": 244
+        },
+        {
+          "title": "Gamera 2: Advent of Legion",
+          "slug": "gamera-2-advent-of-legion",
+          "previous_position": 176
+        },
+        {
+          "title": "Pisaasu",
+          "slug": "pisaasu",
+          "previous_position": 250
+        }
+      ],
+      "entries_total": 3,
+      "exits_total": 3
+    },
+    {
+      "list": "top-250-miniseries.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Querer",
+          "slug": "querer-2024",
+          "from": 171,
+          "to": 145,
+          "delta": 26
+        },
+        {
+          "title": "Twelve Letters",
+          "slug": "twelve-letters",
+          "from": 178,
+          "to": 161,
+          "delta": 17
+        },
+        {
+          "title": "CITY THE ANIMATION",
+          "slug": "city-the-animation",
+          "from": 246,
+          "to": 229,
+          "delta": 17
+        },
+        {
+          "title": "Kamen Rider Build",
+          "slug": "kamen-rider-build-2017",
+          "from": 216,
+          "to": 201,
+          "delta": 15
+        },
+        {
+          "title": "The Long, Long Holiday",
+          "slug": "the-long-long-holiday",
+          "from": 128,
+          "to": 117,
+          "delta": 11
+        },
+        {
+          "title": "BEGINS ≠ YOUTH",
+          "slug": "begins-youth",
+          "from": 230,
+          "to": 220,
+          "delta": 10
+        },
+        {
+          "title": "JoJo's Bizarre Adventure: Stone Ocean",
+          "slug": "jojos-bizarre-adventure-stone-ocean",
+          "from": 175,
+          "to": 168,
+          "delta": 7
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Four Hands, Two Sonatas",
+          "slug": "four-hands-two-sonatas",
+          "from": 154,
+          "to": 170,
+          "delta": -16
+        },
+        {
+          "title": "Love Upon a Time",
+          "slug": "love-upon-a-time",
+          "from": 149,
+          "to": 162,
+          "delta": -13
+        },
+        {
+          "title": "Go for It, Nakamura-kun!!",
+          "slug": "go-for-it-nakamura-kun",
+          "from": 236,
+          "to": 248,
+          "delta": -12
+        },
+        {
+          "title": "When Oranges Fall",
+          "slug": "when-oranges-fall-2026",
+          "from": 183,
+          "to": 194,
+          "delta": -11
+        },
+        {
+          "title": "Manoel’s Destinies",
+          "slug": "manoels-destinies",
+          "from": 166,
+          "to": 176,
+          "delta": -10
+        },
+        {
+          "title": "Unnatural",
+          "slug": "unnatural-2018",
+          "from": 155,
+          "to": 164,
+          "delta": -9
+        },
+        {
+          "title": "The Gay and Wondrous Life of Caleb Gallo",
+          "slug": "the-gay-and-wondrous-life-of-caleb-gallo",
+          "from": 127,
+          "to": 135,
+          "delta": -8
+        },
+        {
+          "title": "Berlin Alexanderplatz",
+          "slug": "berlin-alexanderplatz",
+          "from": 168,
+          "to": 175,
+          "delta": -7
+        },
+        {
+          "title": "A Small Light",
+          "slug": "a-small-light",
+          "from": 164,
+          "to": 171,
+          "delta": -7
+        },
+        {
+          "title": "Long Vacation",
+          "slug": "long-vacation",
+          "from": 150,
+          "to": 157,
+          "delta": -7
+        }
+      ],
+      "entries": [
+        {
+          "title": "100 Days of Deception",
+          "slug": "100-days-of-deception",
+          "position": 21
+        },
+        {
+          "title": "Sunshine through the Rain",
+          "slug": "sunshine-through-the-rain",
+          "position": 102
+        },
+        {
+          "title": "False Memory",
+          "slug": "false-memory-2026",
+          "position": 122
+        },
+        {
+          "title": "Mr. Fanboy",
+          "slug": "mr-fanboy",
+          "position": 231
+        }
+      ],
+      "exits": [
+        {
+          "title": "Cunk on Earth",
+          "slug": "cunk-on-earth",
+          "previous_position": 94
+        },
+        {
+          "title": "Kamen Rider Kuuga",
+          "slug": "kamen-rider-kuuga",
+          "previous_position": 170
+        },
+        {
+          "title": "North & South",
+          "slug": "north-south",
+          "previous_position": 249
+        },
+        {
+          "title": "The Makanai: Cooking for the Maiko House",
+          "slug": "the-makanai-cooking-for-the-maiko-house",
+          "previous_position": 250
+        }
+      ],
+      "entries_total": 4,
+      "exits_total": 4
+    },
+    {
+      "list": "top-250-musical-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Mama",
+          "slug": "mama-1977",
+          "from": 96,
+          "to": 81,
+          "delta": 15
+        },
+        {
+          "title": "Guide",
+          "slug": "guide",
+          "from": 83,
+          "to": 73,
+          "delta": 10
+        },
+        {
+          "title": "Ulidavaru Kandanthe",
+          "slug": "ulidavaru-kandanthe",
+          "from": 200,
+          "to": 191,
+          "delta": 9
+        },
+        {
+          "title": "Zero Patience",
+          "slug": "zero-patience",
+          "from": 237,
+          "to": 228,
+          "delta": 9
+        },
+        {
+          "title": "My Little Pony: Equestria Girls",
+          "slug": "my-little-pony-equestria-girls",
+          "from": 130,
+          "to": 122,
+          "delta": 8
+        },
+        {
+          "title": "The Gypsy Camp Vanishes Into the Blue",
+          "slug": "the-gypsy-camp-vanishes-into-the-blue",
+          "from": 184,
+          "to": 176,
+          "delta": 8
+        },
+        {
+          "title": "The Boy Friend",
+          "slug": "the-boy-friend",
+          "from": 108,
+          "to": 101,
+          "delta": 7
+        },
+        {
+          "title": "The Last Unicorn",
+          "slug": "the-last-unicorn",
+          "from": 104,
+          "to": 97,
+          "delta": 7
+        },
+        {
+          "title": "The Book of Life",
+          "slug": "the-book-of-life-2014",
+          "from": 119,
+          "to": 112,
+          "delta": 7
+        },
+        {
+          "title": "Jack and the Cuckoo-Clock Heart",
+          "slug": "jack-and-the-cuckoo-clock-heart",
+          "from": 124,
+          "to": 117,
+          "delta": 7
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Rockstar",
+          "slug": "rockstar",
+          "from": 211,
+          "to": 222,
+          "delta": -11
+        }
+      ],
+      "entries": [
+        {
+          "title": "Cosmic Princess Kaguya!",
+          "slug": "cosmic-princess-kaguya",
+          "position": 123
+        },
+        {
+          "title": "Canary",
+          "slug": "canary-2018",
+          "position": 211
+        },
+        {
+          "title": "Muppet Treasure Island",
+          "slug": "muppet-treasure-island",
+          "position": 249
+        },
+        {
+          "title": "Pippin",
+          "slug": "pippin",
+          "position": 250
+        }
+      ],
+      "exits": [
+        {
+          "title": "Some Like It Hot",
+          "slug": "some-like-it-hot",
+          "previous_position": 4
+        },
+        {
+          "title": "RRR",
+          "slug": "rrr",
+          "previous_position": 10
+        },
+        {
+          "title": "What a Way to Go!",
+          "slug": "what-a-way-to-go",
+          "previous_position": 78
+        },
+        {
+          "title": "The Smiling Lieutenant",
+          "slug": "the-smiling-lieutenant",
+          "previous_position": 250
+        }
+      ],
+      "entries_total": 4,
+      "exits_total": 4
+    },
+    {
+      "list": "top-250-mystery-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Shutter Island",
+          "slug": "shutter-island",
+          "from": 33,
+          "to": 26,
+          "delta": 7
+        },
+        {
+          "title": "All the President's Men",
+          "slug": "all-the-presidents-men",
+          "from": 34,
+          "to": 29,
+          "delta": 5
+        }
+      ],
+      "droppers": [
+        {
+          "title": "The Return",
+          "slug": "the-return",
+          "from": 28,
+          "to": 36,
+          "delta": -8
+        },
+        {
+          "title": "In a Lonely Place",
+          "slug": "in-a-lonely-place",
+          "from": 27,
+          "to": 34,
+          "delta": -7
+        },
+        {
+          "title": "Rashomon",
+          "slug": "rashomon",
+          "from": 26,
+          "to": 31,
+          "delta": -5
+        }
+      ],
+      "entries": [],
+      "exits": [],
+      "entries_total": 0,
+      "exits_total": 0
+    },
+    {
+      "list": "top-250-romantic-comedy-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Joni's Promise",
+          "slug": "jonis-promise",
+          "from": 111,
+          "to": 93,
+          "delta": 18
+        },
+        {
+          "title": "Ayan",
+          "slug": "ayan",
+          "from": 127,
+          "to": 117,
+          "delta": 10
+        },
+        {
+          "title": "Nuvvu Naaku Nachav",
+          "slug": "nuvvu-naaku-nachav",
+          "from": 51,
+          "to": 42,
+          "delta": 9
+        },
+        {
+          "title": "My Mother's Castle",
+          "slug": "my-mothers-castle",
+          "from": 108,
+          "to": 102,
+          "delta": 6
+        },
+        {
+          "title": "Rang De Basanti",
+          "slug": "rang-de-basanti",
+          "from": 159,
+          "to": 153,
+          "delta": 6
+        },
+        {
+          "title": "A Drama of Jealousy (and other things)",
+          "slug": "a-drama-of-jealousy-and-other-things",
+          "from": 118,
+          "to": 113,
+          "delta": 5
+        },
+        {
+          "title": "Together",
+          "slug": "together-2000",
+          "from": 131,
+          "to": 126,
+          "delta": 5
+        },
+        {
+          "title": "We Are Not Angels",
+          "slug": "we-are-not-angels",
+          "from": 197,
+          "to": 192,
+          "delta": 5
+        },
+        {
+          "title": "Strictly Ballroom",
+          "slug": "strictly-ballroom",
+          "from": 203,
+          "to": 198,
+          "delta": 5
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Finding Emily",
+          "slug": "finding-emily",
+          "from": 191,
+          "to": 205,
+          "delta": -14
+        },
+        {
+          "title": "The Invite",
+          "slug": "the-invite-2026",
+          "from": 90,
+          "to": 101,
+          "delta": -11
+        },
+        {
+          "title": "Le Plaisir",
+          "slug": "le-plaisir",
+          "from": 101,
+          "to": 108,
+          "delta": -7
+        },
+        {
+          "title": "Poor Things",
+          "slug": "poor-things-2023",
+          "from": 104,
+          "to": 110,
+          "delta": -6
+        }
+      ],
+      "entries": [
+        {
+          "title": "Love and Death",
+          "slug": "love-and-death",
+          "position": 131
+        },
+        {
+          "title": "Wristcutters: A Love Story",
+          "slug": "wristcutters-a-love-story",
+          "position": 242
+        }
+      ],
+      "exits": [
+        {
+          "title": "Paterson",
+          "slug": "paterson",
+          "previous_position": 121
+        },
+        {
+          "title": "The Great Muppet Caper",
+          "slug": "the-great-muppet-caper",
+          "previous_position": 213
+        }
+      ],
+      "entries_total": 2,
+      "exits_total": 2
+    },
+    {
+      "list": "top-250-science-fiction-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "The Hunger Games: Catching Fire",
+          "slug": "the-hunger-games-catching-fire",
+          "from": 86,
+          "to": 72,
+          "delta": 14
+        },
+        {
+          "title": "Doraemon: Nobita's Dinosaur",
+          "slug": "doraemon-nobitas-dinosaur-2006",
+          "from": 176,
+          "to": 168,
+          "delta": 8
+        },
+        {
+          "title": "Doraemon: Nobita's Secret Gadget Museum",
+          "slug": "doraemon-nobitas-secret-gadget-museum",
+          "from": 243,
+          "to": 235,
+          "delta": 8
+        },
+        {
+          "title": "Miracle Mile",
+          "slug": "miracle-mile",
+          "from": 163,
+          "to": 156,
+          "delta": 7
+        },
+        {
+          "title": "Escape from the 21st Century",
+          "slug": "escape-from-the-21st-century",
+          "from": 244,
+          "to": 238,
+          "delta": 6
+        },
+        {
+          "title": "X-Men: Days of Future Past",
+          "slug": "x-men-days-of-future-past",
+          "from": 233,
+          "to": 228,
+          "delta": 5
+        }
+      ],
+      "droppers": [
+        {
+          "title": "Resident Evil",
+          "slug": "resident-evil-2026",
+          "from": 219,
+          "to": 236,
+          "delta": -17
+        },
+        {
+          "title": "The Substance",
+          "slug": "the-substance",
+          "from": 237,
+          "to": 245,
+          "delta": -8
+        },
+        {
+          "title": "Videodrome",
+          "slug": "videodrome",
+          "from": 132,
+          "to": 139,
+          "delta": -7
+        },
+        {
+          "title": "Furiosa: A Mad Max Saga",
+          "slug": "furiosa-a-mad-max-saga",
+          "from": 201,
+          "to": 208,
+          "delta": -7
+        },
+        {
+          "title": "Sunshine",
+          "slug": "sunshine-2007",
+          "from": 227,
+          "to": 234,
+          "delta": -7
+        },
+        {
+          "title": "After Yang",
+          "slug": "after-yang",
+          "from": 161,
+          "to": 167,
+          "delta": -6
+        },
+        {
+          "title": "Superman",
+          "slug": "superman-2025",
+          "from": 167,
+          "to": 173,
+          "delta": -6
+        },
+        {
+          "title": "Repo Man",
+          "slug": "repo-man",
+          "from": 234,
+          "to": 240,
+          "delta": -6
+        },
+        {
+          "title": "Poor Things",
+          "slug": "poor-things-2023",
+          "from": 109,
+          "to": 114,
+          "delta": -5
+        },
+        {
+          "title": "RoboCop",
+          "slug": "robocop",
+          "from": 110,
+          "to": 115,
+          "delta": -5
+        }
+      ],
+      "entries": [
+        {
+          "title": "Gamera 2: Attack of Legion",
+          "slug": "gamera-2-attack-of-legion",
+          "position": 247
+        },
+        {
+          "title": "Godzilla Minus Zero",
+          "slug": "godzilla-minus-zero",
+          "position": 87
+        },
+        {
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "slug": "the-hunger-games-sunrise-on-the-reaping",
+          "position": 96
+        },
+        {
+          "title": "Chronovisor",
+          "slug": "chronovisor",
+          "position": 190
+        }
+      ],
+      "exits": [
+        {
+          "title": "April and the Extraordinary World",
+          "slug": "april-and-the-extraordinary-world",
+          "previous_position": 250
+        },
+        {
+          "title": "The Man from the Future",
+          "slug": "the-man-from-the-future",
+          "previous_position": 248
+        },
+        {
+          "title": "Gamera 2: Advent of Legion",
+          "slug": "gamera-2-advent-of-legion",
+          "previous_position": 246
+        },
+        {
+          "title": "Clayface",
+          "slug": "clayface",
+          "previous_position": 216
+        }
+      ],
+      "entries_total": 4,
+      "exits_total": 4
+    },
+    {
+      "list": "top-250-short-films.json",
+      "month": "2026-11",
+      "previous_month": "2026-10",
+      "climbers": [
+        {
+          "title": "Cocoon",
+          "slug": "cocoon-2026-1",
+          "from": 103,
+          "to": 64,
+          "delta": 39
+        },
+        {
+          "title": "The African Tale",
+          "slug": "the-african-tale",
+          "from": 235,
+          "to": 209,
+          "delta": 26
+        },
+        {
+          "title": "Sapovnela",
+          "slug": "sapovnela",
+          "from": 181,
+          "to": 168,
+          "delta": 13
+        },
+        {
+          "title": "If You Don't Like It, Look Away",
+          "slug": "if-you-dont-like-it-look-away",
+          "from": 194,
+          "to": 184,
+          "delta": 10
+        },
+        {
+          "title": "Why, Charlie Brown, Why?",
+          "slug": "why-charlie-brown-why",
+          "from": 223,
+          "to": 215,
+          "delta": 8
+        },
+        {
+          "title": "Highway",
+          "slug": "highway-2014-2",
+          "from": 200,
+          "to": 192,
+          "delta": 8
+        },
+        {
+          "title": "Palestinian Women",
+          "slug": "palestinian-women",
+          "from": 205,
+          "to": 197,
+          "delta": 8
+        },
+        {
+          "title": "No",
+          "slug": "no-2022-1",
+          "from": 16,
+          "to": 10,
+          "delta": 6
+        },
+        {
+          "title": "Le Parc aux Cerfs",
+          "slug": "le-parc-aux-cerfs",
+          "from": 45,
+          "to": 39,
+          "delta": 6
+        },
+        {
+          "title": "Birdsong",
+          "slug": "birdsong-2022",
+          "from": 167,
+          "to": 161,
+          "delta": 6
+        }
+      ],
+      "droppers": [
+        {
+          "title": "On Memory",
+          "slug": "on-memory-2021",
+          "from": 172,
+          "to": 190,
+          "delta": -18
+        },
+        {
+          "title": "The Piano Tuner",
+          "slug": "the-piano-tuner",
+          "from": 221,
+          "to": 238,
+          "delta": -17
+        },
+        {
+          "title": "Outer Space",
+          "slug": "outer-space",
+          "from": 219,
+          "to": 234,
+          "delta": -15
+        },
+        {
+          "title": "Winter in Prostokvashino",
+          "slug": "winter-in-prostokvashino",
+          "from": 187,
+          "to": 201,
+          "delta": -14
+        },
+        {
+          "title": "Tribute to Zgougou the Cat",
+          "slug": "tribute-to-zgougou-the-cat",
+          "from": 188,
+          "to": 202,
+          "delta": -14
+        },
+        {
+          "title": "Scars We Love",
+          "slug": "scars-we-love",
+          "from": 168,
+          "to": 182,
+          "delta": -14
+        },
+        {
+          "title": "Solid Serenade",
+          "slug": "solid-serenade",
+          "from": 212,
+          "to": 226,
+          "delta": -14
+        },
+        {
+          "title": "Winnie-the-Pooh Goes Visiting",
+          "slug": "winnie-the-pooh-goes-visiting",
+          "from": 136,
+          "to": 149,
+          "delta": -13
+        },
+        {
+          "title": "Too Many Cooks",
+          "slug": "too-many-cooks-2014",
+          "from": 224,
+          "to": 237,
+          "delta": -13
+        },
+        {
+          "title": "Street of Crocodiles",
+          "slug": "street-of-crocodiles",
+          "from": 230,
+          "to": 243,
+          "delta": -13
+        }
+      ],
+      "entries": [
+        {
+          "title": "Living with a Visionary",
+          "slug": "living-with-a-visionary",
+          "position": 47
+        },
+        {
+          "title": "We Were Here",
+          "slug": "we-were-here-2026",
+          "position": 59
+        },
+        {
+          "title": "Gemma",
+          "slug": "gemma-2026",
+          "position": 115
+        },
+        {
+          "title": "Snoopy Presents: 12 Days of Snoopy",
+          "slug": "snoopy-presents-12-days-of-snoopy",
+          "position": 132
+        },
+        {
+          "title": "Olinda's Golden Arches",
+          "slug": "olindas-golden-arches",
+          "position": 143
+        },
+        {
+          "title": "Beirut, My City",
+          "slug": "beirut-my-city",
+          "position": 159
+        },
+        {
+          "title": "Tsuna and Tsrutsuna",
+          "slug": "tsuna-and-tsrutsuna",
+          "position": 170
+        },
+        {
+          "title": "Threnody",
+          "slug": "threnody-2004",
+          "position": 236
+        }
+      ],
+      "exits": [
+        {
+          "title": "PAPERS",
+          "slug": "papers-1991",
+          "previous_position": 244
+        },
+        {
+          "title": "Three from Prostokvashino",
+          "slug": "three-from-prostokvashino",
+          "previous_position": 241
+        },
+        {
+          "title": "The Dam Keeper",
+          "slug": "the-dam-keeper",
+          "previous_position": 243
+        },
+        {
+          "title": "Now!",
+          "slug": "now",
+          "previous_position": 247
+        },
+        {
+          "title": "No Crying at the Dinner Table",
+          "slug": "no-crying-at-the-dinner-table",
+          "previous_position": 249
+        },
+        {
+          "title": "The Pink Phink",
+          "slug": "the-pink-phink",
+          "previous_position": 246
+        },
+        {
+          "title": "Absolute Majority",
+          "slug": "absolute-majority",
+          "previous_position": 248
+        },
+        {
+          "title": "Brouillard #14",
+          "slug": "brouillard-14",
+          "previous_position": 250
+        }
+      ],
+      "entries_total": 8,
+      "exits_total": 8
+    }
+  ]
+}
