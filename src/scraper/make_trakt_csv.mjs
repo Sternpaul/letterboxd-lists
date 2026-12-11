@@ -64,6 +64,7 @@ if (isMain) {
             console.warn(`Trakt CSV: could not parse ${entry.name}: ${e.message}`);
             continue;
         }
+        if (!Array.isArray(films)) continue; // root .json files that are not lists (e.g. status.json)
         const csvName = entry.name.replace(/\.json$/, '.csv');
         produced.add(csvName);
         if (writeIfChanged(path.join(traktDir, csvName), toCsv(films, { isShow }))) written++;
