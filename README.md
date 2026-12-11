@@ -298,6 +298,17 @@ These lists refresh automatically in their season only (a `seasonal_scrape_list`
 Out of season the JSON files simply keep their last state, and the [Full Lists Directory](lists_directory.md) shows them as **Seasonal 📦** (and as **Seasonal Sync 🟢** during their active months).
 
 
+## The Website 🌐
+
+The GitHub Pages site at [sternpaul.github.io/letterboxd-lists](https://sternpaul.github.io/letterboxd-lists/) is a static, no-build-step vanilla JS app with four views (deep-linkable by query string, so nothing 404s):
+
+- **Directory** (`/`) — every tracked list with search, category/status filters and one-click copy of the raw JSON URL for Radarr.
+- **List detail** (`?list=<list>.json`) — the films of a list with Letterboxd/TMDb/IMDb links, unresolved-id markers, movement badges (▲/▼/new from the rank history), and copy buttons for the raw, Pages and jsDelivr endpoints of the list and its smaller versions.
+- **Find a film** (`?film=`) — search all ~15k tracked films by title and see which lists contain a film, at which position. The first search lazy-loads the film index shards (about 5 MB).
+- **Movers** (`?movers`) — the newest monthly movers digest: biggest climbers/droppers, entries and exits per list.
+
+It also has a dark mode (follows your system preference, toggle persists) and a `noscript` fallback that links the raw endpoints. The site source lives in `src/site/` (`index.html` + `assets/style.css` + `assets/app.js`); the workflow copies it to the repository root on every run, so **edit `src/site/`, never the root copy**. Serve the repository root locally (`python -m http.server`) to develop — the page fetches its data over HTTP and will not work from `file://`.
+
 ## Smaller Versions of Every List ✂️
 
 Every list with at least 50 films (daily and manually scraped ones alike) also comes in smaller versions (a **half**, from 100 films up also a **quarter**, and from 250 films up also an **eighth**), so you can pick how many films to import into Radarr:
