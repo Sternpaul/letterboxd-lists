@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { execSync } from 'child_process';
+import { DERIVED_ROOT_FILES } from './derived_products.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -65,7 +66,9 @@ function archiveCurrentPublic(month) {
         return 0;
     }
 
-    const files = fs.readdirSync(publicDir).filter(f => f.endsWith('.json'));
+    // Derived root files (new-entries-this-week, consensus canon) would freeze stale snapshots
+    // into the archive: they are recomputed daily and are not point-in-time lists.
+    const files = fs.readdirSync(publicDir).filter(f => f.endsWith('.json') && !DERIVED_ROOT_FILES.has(f));
     let copied = 0;
 
     for (const file of files) {

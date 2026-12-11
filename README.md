@@ -317,6 +317,17 @@ Details:
 - The older `top-100-french-films-top50.json` and `top-100-anime-films-top50.json` URLs are unchanged; they are now produced the same way.
 - Each list's smaller versions are linked in the **Smaller Versions** column of the [Full Lists Directory](lists_directory.md) (samples are labelled "Sample") and on that list's card on the site's search page.
 
+## Derived Data Products 🧮
+
+Besides the scraped lists, the daily workflow computes a few products from data already in this repository (no extra requests to Letterboxd):
+
+- **New Entries This Week** (`new-entries-this-week.json`) — every film that entered one of the actively scraped lists within the last 7 days and is still in it: a live "what is entering the lists right now" list, ready for Radarr.
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/new-entries-this-week.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/new-entries-this-week.json)
+- **Consensus Canon Top 250** (`consensus-canon-top-250.json`) — a Borda-style aggregate of the canon lists this repository already tracks (Sight & Sound 2022, TSPDT 1,000, AFI, IMDb Top 250, Empire 500, NYT 100, r/movies Top 250, Criterion, Roger Ebert's Great Movies, Edgar Wright's 1,000, 1001 Movies). Ranked lists contribute `(N − position) / (N − 1)` points per film, unranked ones a flat point per membership; a film must appear in at least two of them.
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/consensus-canon-top-250.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/consensus-canon-top-250.json)
+- **Per-List Change History** (`changes/<list>.json`) — every add/remove that the Discord notification reports is also stored as a rolling per-list history (newest first, capped at 300 events or 180 days), e.g. [`changes/top-250-horror-films.json`](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/changes/top-250-horror-films.json). The history starts when a list first changes after this feature landed.
+- **Film Index** (`film-index/`) — an inverted index from film slug to the lists containing it (with the current position), sharded by the slug's first letter so a lookup downloads one small file (e.g. [`film-index/t.json`](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/film-index/t.json) for *The Godfather*). Powers film search on the site; not a Radarr list. [`_index.json`](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/film-index/_index.json) is its manifest.
+
 ## Using with Radarr 🎬
 
 To use these lists in Radarr:

@@ -181,6 +181,10 @@ jobs:
           node discover_official_lists.mjs || echo "::warning::Discovering new official lists failed"
           # Smaller versions (halves/quarters, incl. the -top50 files) are cut from the lists scraped above
           node make_subsets.mjs
+          # Derived data products (a failure must never break the daily run)
+          node build_recent_additions.mjs || echo "::warning::new-entries-this-week build failed"
+          node build_consensus.mjs || echo "::warning::consensus canon build failed"
+          node build_film_index.mjs || echo "::warning::film index build failed"
           SKIPPED_LISTS="${FAILED_LISTS[*]}" node notify_discord.mjs
           node update_directory.mjs
           cp ../../src/index.html ../../index.html
