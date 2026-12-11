@@ -1,5 +1,10 @@
 # Letterboxd to Radarr Lists
 
+[![last sync](https://img.shields.io/endpoint?url=https%3A%2F%2Fsternpaul.github.io%2Fletterboxd-lists%2Fpublic%2Fbadges%2Flast-run.json&style=flat-square)](https://sternpaul.github.io/letterboxd-lists/public/status.json)
+[![lists](https://img.shields.io/endpoint?url=https%3A%2F%2Fsternpaul.github.io%2Fletterboxd-lists%2Fpublic%2Fbadges%2Flists.json&style=flat-square)](lists_directory.md)
+[![daily sync](https://img.shields.io/endpoint?url=https%3A%2F%2Fsternpaul.github.io%2Fletterboxd-lists%2Fpublic%2Fbadges%2Fdaily-sync.json&style=flat-square)](.github/workflows/update_lists.yml)
+[![films](https://img.shields.io/endpoint?url=https%3A%2F%2Fsternpaul.github.io%2Fletterboxd-lists%2Fpublic%2Fbadges%2Ffilms.json&style=flat-square)](public/film-index/_index.json)
+
 This repository automatically scrapes various Letterboxd lists and converts them into Radarr-compatible JSON format. 
 
 ## How It Works ⚙️
@@ -113,6 +118,12 @@ The following lists are currently tracked and updated automatically.
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-heroic-bloodshed-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-heroic-bloodshed-films.json)
 - **Top 250 Romantic Comedy Films** (`top-250-romantic-comedy-films.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-romantic-comedy-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-romantic-comedy-films.json)
+- **Top 250 Comedy Films** (`top-250-comedy-films.json`) *(highest-rated, community mirror)*
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-comedy-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-comedy-films.json)
+- **Top 250 Drama Films** (`top-250-drama-films.json`) *(highest-rated, community mirror)*
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-drama-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-drama-films.json)
+- **Top 250 Thriller Films** (`top-250-thriller-films.json`) *(most popular, community mirror)*
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-thriller-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-thriller-films.json)
 - **Top 100 Samurai Films** (`top-100-samurai-films.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-samurai-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-samurai-films.json)
 - **Top 100 Spy Films** (`top-100-spy-films.json`)
@@ -266,7 +277,37 @@ The following lists are currently tracked and updated automatically.
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/nyt-100-best-movies-of-the-21st-century.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/nyt-100-best-movies-of-the-21st-century.json)
 - **Empire's 500 Greatest Movies of All Time (2008)** (`empire-500-greatest-movies-of-all-time-2008.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/empire-500-greatest-movies-of-all-time-2008.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/empire-500-greatest-movies-of-all-time-2008.json)
+- **2025 Highest Rated Horror Films** (`2025-highest-rated-horror-films.json`) *(one-time; the next yearly edition is picked up automatically by list discovery)*
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/2025-highest-rated-horror-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/2025-highest-rated-horror-films.json)
 
+### Festival Award Winners & Seasonal Lists 🎬
+
+These lists refresh automatically in their season only (a `seasonal_scrape_list` line in the workflow with its active months), so a new festival winner lands in the list by itself when it is announced:
+
+- **TIFF People's Choice Award Winners** (`tiff-peoples-choice-award-winners.json`) — scraped Sept–Oct
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/tiff-peoples-choice-award-winners.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/tiff-peoples-choice-award-winners.json)
+- **Sundance Film Festival: U.S. Dramatic Competition Winners** (`sundance-us-dramatic-competition-winners.json`) — scraped Jan–Feb
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/sundance-us-dramatic-competition-winners.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/sundance-us-dramatic-competition-winners.json)
+- **Berlin International Film Festival Golden Bear Winners** (`berlin-golden-bear-winners.json`) — scraped Feb–Mar
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/berlin-golden-bear-winners.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/berlin-golden-bear-winners.json)
+- **Venice Film Festival Golden Lion Winners** (`venice-golden-lion-winners.json`) — scraped Sept–Oct
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/venice-golden-lion-winners.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/venice-golden-lion-winners.json)
+- **101 Best Christmas Movies, Ranked** (`christmas-films-ranked.json`) — scraped Nov–Dec
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/christmas-films-ranked.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/christmas-films-ranked.json)
+
+Out of season the JSON files simply keep their last state, and the [Full Lists Directory](lists_directory.md) shows them as **Seasonal 📦** (and as **Seasonal Sync 🟢** during their active months).
+
+
+## The Website 🌐
+
+The GitHub Pages site at [sternpaul.github.io/letterboxd-lists](https://sternpaul.github.io/letterboxd-lists/) is a static, no-build-step vanilla JS app with four views (deep-linkable by query string, so nothing 404s):
+
+- **Directory** (`/`) — every tracked list with search, category/status filters and one-click copy of the raw JSON URL for Radarr.
+- **List detail** (`?list=<list>.json`) — the films of a list with Letterboxd/TMDb/IMDb links, unresolved-id markers, movement badges (▲/▼/new from the rank history), and copy buttons for the raw, Pages and jsDelivr endpoints of the list and its smaller versions.
+- **Find a film** (`?film=`) — search all ~15k tracked films by title and see which lists contain a film, at which position. The first search lazy-loads the film index shards (about 5 MB).
+- **Movers** (`?movers`) — the newest monthly movers digest: biggest climbers/droppers, entries and exits per list.
+
+It also has a dark mode (follows your system preference, toggle persists) and a `noscript` fallback that links the raw endpoints. The site source lives in `src/site/` (`index.html` + `assets/style.css` + `assets/app.js`); the workflow copies it to the repository root on every run, so **edit `src/site/`, never the root copy**. Serve the repository root locally (`python -m http.server`) to develop — the page fetches its data over HTTP and will not work from `file://`.
 
 ## Smaller Versions of Every List ✂️
 
@@ -292,6 +333,19 @@ Details:
 - The older `top-100-french-films-top50.json` and `top-100-anime-films-top50.json` URLs are unchanged; they are now produced the same way.
 - Each list's smaller versions are linked in the **Smaller Versions** column of the [Full Lists Directory](lists_directory.md) (samples are labelled "Sample") and on that list's card on the site's search page.
 
+## Derived Data Products 🧮
+
+Besides the scraped lists, the daily workflow computes a few products from data already in this repository (no extra requests to Letterboxd):
+
+- **New Entries This Week** (`new-entries-this-week.json`) — every film that entered one of the actively scraped lists within the last 7 days and is still in it: a live "what is entering the lists right now" list, ready for Radarr.
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/new-entries-this-week.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/new-entries-this-week.json)
+- **Consensus Canon Top 250** (`consensus-canon-top-250.json`) — a Borda-style aggregate of the canon lists this repository already tracks (Sight & Sound 2022, TSPDT 1,000, AFI, IMDb Top 250, Empire 500, NYT 100, r/movies Top 250, Criterion, Roger Ebert's Great Movies, Edgar Wright's 1,000, 1001 Movies). Ranked lists contribute `(N − position) / (N − 1)` points per film, unranked ones a flat point per membership; a film must appear in at least two of them.
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/consensus-canon-top-250.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/consensus-canon-top-250.json)
+- **Per-List Change History** (`changes/<list>.json`) — every add/remove that the Discord notification reports is also stored as a rolling per-list history (newest first, capped at 300 events or 180 days), e.g. [`changes/top-250-horror-films.json`](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/changes/top-250-horror-films.json). The history starts when a list first changes after this feature landed.
+- **Film Index** (`film-index/`) — an inverted index from film slug to the lists containing it (with the current position), sharded by the slug's first letter so a lookup downloads one small file (e.g. [`film-index/t.json`](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/film-index/t.json) for *The Godfather*). Powers film search on the site; not a Radarr list. [`_index.json`](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/film-index/_index.json) is its manifest.
+- **Rank History** (`rank-history/<list>.json`) — a film's position in each monthly archive snapshot, e.g. [`rank-history/letterboxds-top-500-films.json`](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/rank-history/letterboxds-top-500-films.json): `{ list, ranked, months, films: { "<slug>": [ 14, 14, null, 16 ] } }` aligned to the global archive timeline. Film metadata is deliberately not stored (it lives in the list JSONs and the film index) because these files rewrite every month. Refreshed by the monthly archive workflow; only lists with at least two snapshots get one.
+- **Monthly Movers Digest** (`rank-history/movers/<YYYY-MM>.json`) — per list, the biggest climbers/droppers (rank change of at least 5), entries and exits of the newest archive month vs. the previous one, e.g. [`movers/2026-11.json`](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/rank-history/movers/2026-11.json). The last 12 months are kept, and a movers summary is posted to Discord when `DISCORD_WEBHOOK_URL` is set.
+
 ## Using with Radarr 🎬
 
 To use these lists in Radarr:
@@ -309,7 +363,38 @@ https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/p
 https://Sternpaul.github.io/letterboxd-lists/public/top-100-best-picture-nominees-with-the-most.json
 ```
 
+**Option C: jsDelivr CDN**
+```text
+https://cdn.jsdelivr.net/gh/Sternpaul/letterboxd-lists@master/public/top-100-best-picture-nominees-with-the-most.json
+```
+jsDelivr serves these files from a global CDN, which is a good choice if GitHub throttles you or you need CORS. Note that jsDelivr caches branch files for up to 12 hours, so lists served from it can trail the raw file (Option A, ~5 minutes behind) by up to half a day.
+
 **(Just swap out the filename at the end of the URL for the specific list you want to use from the 'Available Lists' section above)*.
+
+## Using with Trakt 📺
+
+Every list is also exported as a Trakt-importable CSV under [`public/trakt/`](public/trakt/) (e.g. [`public/trakt/top-250-horror-films.csv`](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/trakt/top-250-horror-films.csv)), refreshed with every daily and manual scrape:
+
+1. Download the CSV of a list (any URL format from the Radarr section works, with `.csv` instead of `.json`).
+2. On trakt.tv, go to **Settings → Import → "CSV File"** and upload it.
+3. Every row carries an explicit `watchlist` action, so the import adds the films to your **watchlist** — nothing is ever marked watched.
+
+Notes: the two miniseries lists are exported as `show` rows with IMDb ids (their stored TMDb ids are movie ids, which would be wrong for shows); rows whose ids Trakt does not recognize fall back to title+year matching; the current importer cannot create named personal lists from a CSV — import to the watchlist and use Trakt's list tooling from there.
+
+## Using with Sonarr 📺
+
+The two miniseries lists are also published in Sonarr's **Custom Lists** format under [`public/sonarr/`](public/sonarr/), refreshed daily:
+
+1. In Sonarr, go to **Settings → Import Lists** and add a **Custom List**.
+2. Point the list URL at one of:
+   ```text
+   https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/sonarr/top-250-miniseries.json
+   https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/sonarr/top-100-documentary-miniseries.json
+   ```
+   (the GitHub Pages and jsDelivr URL formats work too, with `public/sonarr/` in the path.)
+3. Sonarr v4 resolves entries by `tvdbId`; Sonarr v5 additionally accepts `tmdbId`/`imdbId`, which are always included.
+
+Every entry is emitted in list order. TVDB ids are resolved through the TMDb API (`TMDB_API_KEY` repository secret) and cached, so a temporarily unresolvable entry self-heals on a later run; entries that stay unresolved keep `tvdbId: 0` — Sonarr v4 silently skips those, v5 can still match them by TMDb/IMDb id.
 
 ## Discord Notifications 🔔
 
@@ -318,12 +403,23 @@ This repository includes native, rich Discord Webhook notifications. It will pus
 - If **movies were added or removed**, you will get a green/red breakdown showing the exact differences and exact movie titles that were changed.
 - If **nothing changed**, you will get a green success embed printing out the total synced movie counts to prove the execution ran smoothly.
 - If the **Action fails completely** (e.g. Letterboxd servers are down), you will get a red error alert with a direct URL linking to the GitHub Action logs.
+- If **actively scraped lists go stale** (no successful scrape within 2 days — 4 days for the locally scraped `popular-this-week`, because that job only runs when the local machine is on), you will get a yellow warning embed listing them. This catches multi-day outages and a silently stopped local job. Thresholds: `STALE_DAYS` / `STALE_DAYS_LOCAL` env vars; `DRY_RUN=1` prints the payload instead of posting (for testing without a webhook).
 
 **To enable this:**
 1. Navigate to **Settings > Secrets and variables > Actions** in your GitHub repository.
 2. Click **New repository secret**.
 3. Name the secret exactly `DISCORD_WEBHOOK_URL`.
 4. Paste your Discord channel Webhook URL into the secret body.
+
+## Status Heartbeat & Badges 📡
+
+Every scraping run writes [`public/status.json`](https://sternpaul.github.io/letterboxd-lists/public/status.json) — a machine-readable heartbeat with:
+
+- `lastRun`: date, `success`/`partial` status, workflow link, failed lists, scraped count and today's add/remove totals (from the change logs),
+- `counts`: registry entries, hosted lists, actively scraped lists, unique films, total entries, unresolved TMDb ids,
+- `lists`: one metadata row per list (status `daily`/`seasonal`/`archived`, category, total, last scraped/updated, unresolved id count, error) — metadata only, no film-level personal data.
+
+The four badges at the top of this README are [shields.io endpoint badges](https://shields.io/endpoint) fed by static JSON files from [`public/badges/`](public/badges/), regenerated with every run. The `last sync` badge turns yellow when the freshest actively scraped list is 3–7 days old and red beyond that.
 
 ## List Tracking & Scrape Manifest 📊
 
@@ -379,6 +475,8 @@ To schedule a list for automatic daily updates:
 2. Add a new `scrape_list ...` line (same arguments as `node fetch_list.mjs`; it retries failed scrapes) under the **Fetch and filter lists** step.
 3. Run `node update_directory.mjs` to promote the list from `Not actively scraped 📦` to `Daily Sync 🟢`.
 
+Anyone (including you) can also just open a **📋 List Request** issue: a bot validates the Letterboxd URL, scrapes the list once and opens a pull request — merging it is the approval. See [Requesting a New List](#requesting-a-new-list-).
+
 ### 6. Scrape Non-Daily Lists Locally
 You can run the batch dispatcher to scrape and update lists that are not in the daily schedule:
 ```bash
@@ -418,6 +516,17 @@ Upon completion:
 - `lists_directory.md` is automatically regenerated.
 - GitHub Pages is redeployed.
 - A summary embed is dispatched to your configured Discord Webhook.
+
+## Requesting a New List 📬
+
+Anyone can request that a Letterboxd list be tracked — no code required:
+
+1. Open an issue and pick the **📋 List Request** form.
+2. Paste the Letterboxd list URL (boxd.it short links work too) and choose an update frequency.
+3. The [list request bot](.github/workflows/list_request.yml) validates the URL (public list pages only), scrapes the list once, and opens a pull request with the registry entry, the workflow line, the scraped JSON and regenerated derived outputs.
+4. **A maintainer approves the request by merging the pull request** — the list is then picked up by the next daily run (or by manual scrapes, for the "not actively scraped" choice).
+
+The bot guards itself: film-browser URLs (`films/...`) are rejected (Cloudflare blocks CI for them), private or empty lists fail validation, duplicates are refused, lists over 5,000 films are too big for an automated PR, and runs are serialized globally so a burst of requests cannot hammer Letterboxd. Progress and the result are commented on the issue; the request is labelled `list-request-invalid` or `list-request-validated` accordingly.
 
 ## Scraper Network Architecture & Caching Engine 🛡️
 

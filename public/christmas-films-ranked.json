@@ -1,0 +1,810 @@
+[
+  {
+    "title": "It's a Wonderful Life",
+    "release_year": "1946",
+    "clean_title": "/film/its-a-wonderful-life/",
+    "adult": false,
+    "id": 1585,
+    "imdb_id": "tt0038650"
+  },
+  {
+    "title": "Home Alone",
+    "release_year": "1990",
+    "clean_title": "/film/home-alone/",
+    "adult": false,
+    "id": 771,
+    "imdb_id": "tt0099785"
+  },
+  {
+    "title": "National Lampoon's Christmas Vacation",
+    "release_year": "1989",
+    "clean_title": "/film/national-lampoons-christmas-vacation/",
+    "adult": false,
+    "id": 5825,
+    "imdb_id": "tt0097958"
+  },
+  {
+    "title": "The Muppet Christmas Carol",
+    "release_year": "1992",
+    "clean_title": "/film/the-muppet-christmas-carol/",
+    "adult": false,
+    "id": 10437,
+    "imdb_id": "tt0104940"
+  },
+  {
+    "title": "A Charlie Brown Christmas",
+    "release_year": "1965",
+    "clean_title": "/film/a-charlie-brown-christmas/",
+    "adult": false,
+    "id": 13187,
+    "imdb_id": "tt0059026"
+  },
+  {
+    "title": "How the Grinch Stole Christmas!",
+    "release_year": "1966",
+    "clean_title": "/film/how-the-grinch-stole-christmas/",
+    "adult": false,
+    "id": 13377,
+    "imdb_id": "tt0060345"
+  },
+  {
+    "title": "Elf",
+    "release_year": "2003",
+    "clean_title": "/film/elf/",
+    "adult": false,
+    "id": 10719,
+    "imdb_id": "tt0319343"
+  },
+  {
+    "title": "The Santa Clause",
+    "release_year": "1994",
+    "clean_title": "/film/the-santa-clause/",
+    "adult": false,
+    "id": 11395,
+    "imdb_id": "tt0111070"
+  },
+  {
+    "title": "A Christmas Story",
+    "release_year": "1983",
+    "clean_title": "/film/a-christmas-story-1983/",
+    "adult": false,
+    "id": 850,
+    "imdb_id": "tt0085334"
+  },
+  {
+    "title": "Miracle on 34th Street",
+    "release_year": "1947",
+    "clean_title": "/film/miracle-on-34th-street/",
+    "adult": false,
+    "id": 11881,
+    "imdb_id": "tt0039628"
+  },
+  {
+    "title": "Mickey's Christmas Carol",
+    "release_year": "1983",
+    "clean_title": "/film/mickeys-christmas-carol/",
+    "adult": false,
+    "id": 14813,
+    "imdb_id": "tt0085936"
+  },
+  {
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "release_year": "1964",
+    "clean_title": "/film/rudolph-the-red-nosed-reindeer/",
+    "adult": false,
+    "id": 13382,
+    "imdb_id": "tt0058536"
+  },
+  {
+    "title": "Merry Christmas, Mr. Bean",
+    "release_year": "1992",
+    "clean_title": "/film/merry-christmas-mr-bean/",
+    "adult": false,
+    "id": 931452,
+    "imdb_id": "tt0365495"
+  },
+  {
+    "title": "The Ref",
+    "release_year": "1994",
+    "clean_title": "/film/the-ref/",
+    "adult": false,
+    "id": 10872,
+    "imdb_id": "tt0110955"
+  },
+  {
+    "title": "The Family Man",
+    "release_year": "2000",
+    "clean_title": "/film/the-family-man/",
+    "adult": false,
+    "id": 5994,
+    "imdb_id": "tt0218967"
+  },
+  {
+    "title": "Joyeux Noel",
+    "release_year": "2005",
+    "clean_title": "/film/joyeux-noel/",
+    "adult": false,
+    "id": 11661,
+    "imdb_id": "tt0424205"
+  },
+  {
+    "title": "Trapped in Paradise",
+    "release_year": "1994",
+    "clean_title": "/film/trapped-in-paradise/",
+    "adult": false,
+    "id": 23719,
+    "imdb_id": "tt0111477"
+  },
+  {
+    "title": "Die Hard",
+    "release_year": "1988",
+    "clean_title": "/film/die-hard/",
+    "adult": false,
+    "id": 562,
+    "imdb_id": "tt0095016"
+  },
+  {
+    "title": "Gremlins",
+    "release_year": "1984",
+    "clean_title": "/film/gremlins/",
+    "adult": false,
+    "id": 927,
+    "imdb_id": "tt0087363"
+  },
+  {
+    "title": "Better Watch Out",
+    "release_year": "2016",
+    "clean_title": "/film/better-watch-out/",
+    "adult": false,
+    "id": 406994,
+    "imdb_id": "tt4443658"
+  },
+  {
+    "title": "Krampus",
+    "release_year": "2015",
+    "clean_title": "/film/krampus/",
+    "adult": false,
+    "id": 287903,
+    "imdb_id": "tt3850590"
+  },
+  {
+    "title": "The Apartment",
+    "release_year": "1960",
+    "clean_title": "/film/the-apartment/",
+    "adult": false,
+    "id": 284,
+    "imdb_id": "tt0053604"
+  },
+  {
+    "title": "Santa Claus: The Movie",
+    "release_year": "1985",
+    "clean_title": "/film/santa-claus-the-movie/",
+    "adult": false,
+    "id": 13764,
+    "imdb_id": "tt0089961"
+  },
+  {
+    "title": "The Santa Clause 2",
+    "release_year": "2002",
+    "clean_title": "/film/the-santa-clause-2/",
+    "adult": false,
+    "id": 9021,
+    "imdb_id": "tt0304669"
+  },
+  {
+    "title": "Home Alone 2: Lost in New York",
+    "release_year": "1992",
+    "clean_title": "/film/home-alone-2-lost-in-new-york/",
+    "adult": false,
+    "id": 772,
+    "imdb_id": "tt0104431"
+  },
+  {
+    "title": "How the Grinch Stole Christmas",
+    "release_year": "2000",
+    "clean_title": "/film/how-the-grinch-stole-christmas-2000/",
+    "adult": false,
+    "id": 8871,
+    "imdb_id": "tt0170016"
+  },
+  {
+    "title": "Klaus",
+    "release_year": "2019",
+    "clean_title": "/film/klaus/",
+    "adult": false,
+    "id": 508965,
+    "imdb_id": "tt4729430"
+  },
+  {
+    "title": "The Holiday",
+    "release_year": "2006",
+    "clean_title": "/film/the-holiday/",
+    "adult": false,
+    "id": 1581,
+    "imdb_id": "tt0457939"
+  },
+  {
+    "title": "The Family Stone",
+    "release_year": "2005",
+    "clean_title": "/film/the-family-stone/",
+    "adult": false,
+    "id": 9043,
+    "imdb_id": "tt0356680"
+  },
+  {
+    "title": "Black Christmas",
+    "release_year": "2019",
+    "clean_title": "/film/black-christmas-2019/",
+    "adult": false,
+    "id": 551808,
+    "imdb_id": "tt10481868"
+  },
+  {
+    "title": "Scrooged",
+    "release_year": "1988",
+    "clean_title": "/film/scrooged/",
+    "adult": false,
+    "id": 9647,
+    "imdb_id": "tt0096061"
+  },
+  {
+    "title": "Anna and the Apocalypse",
+    "release_year": "2017",
+    "clean_title": "/film/anna-and-the-apocalypse/",
+    "adult": false,
+    "id": 461928,
+    "imdb_id": "tt6433880"
+  },
+  {
+    "title": "Dial Code Santa Claus",
+    "release_year": "1989",
+    "clean_title": "/film/dial-code-santa-claus/",
+    "adult": false,
+    "id": 46959,
+    "imdb_id": "tt0096741"
+  },
+  {
+    "title": "Arthur Christmas",
+    "release_year": "2011",
+    "clean_title": "/film/arthur-christmas/",
+    "adult": false,
+    "id": 51052,
+    "imdb_id": "tt1430607"
+  },
+  {
+    "title": "The Grinch",
+    "release_year": "2018",
+    "clean_title": "/film/the-grinch/",
+    "adult": false,
+    "id": 360920,
+    "imdb_id": "tt2709692"
+  },
+  {
+    "title": "Christmas in a Day",
+    "release_year": "2013",
+    "clean_title": "/film/christmas-in-a-day/",
+    "adult": false,
+    "id": 242711,
+    "imdb_id": "tt2821426"
+  },
+  {
+    "title": "Dear Santa",
+    "release_year": "2020",
+    "clean_title": "/film/dear-santa-2020/",
+    "adult": false,
+    "id": 744080,
+    "imdb_id": "tt12590534"
+  },
+  {
+    "title": "Tree Man",
+    "release_year": "2016",
+    "clean_title": "/film/tree-man/",
+    "adult": false,
+    "id": 426578,
+    "imdb_id": "tt3246684"
+  },
+  {
+    "title": "Holiday Inn",
+    "release_year": "1942",
+    "clean_title": "/film/holiday-inn/",
+    "adult": false,
+    "id": 13485,
+    "imdb_id": "tt0034862"
+  },
+  {
+    "title": "White Christmas",
+    "release_year": "1954",
+    "clean_title": "/film/white-christmas/",
+    "adult": false,
+    "id": 13368,
+    "imdb_id": "tt0047673"
+  },
+  {
+    "title": "The Best Christmas Pageant Ever",
+    "release_year": "2024",
+    "clean_title": "/film/the-best-christmas-pageant-ever-2024/",
+    "adult": false,
+    "id": 1206617,
+    "imdb_id": "tt2347285"
+  },
+  {
+    "title": "Happy Christmas",
+    "release_year": "2014",
+    "clean_title": "/film/happy-christmas/",
+    "adult": false,
+    "id": 244534,
+    "imdb_id": "tt2955096"
+  },
+  {
+    "title": "Happiest Season",
+    "release_year": "2020",
+    "clean_title": "/film/happiest-season/",
+    "adult": false,
+    "id": 520172,
+    "imdb_id": "tt8522006"
+  },
+  {
+    "title": "A Christmas Carol",
+    "release_year": "1984",
+    "clean_title": "/film/a-christmas-carol-1984/",
+    "adult": false,
+    "id": 13189,
+    "imdb_id": "tt0087056"
+  },
+  {
+    "title": "The Nativity Story",
+    "release_year": "2006",
+    "clean_title": "/film/the-nativity-story/",
+    "adult": false,
+    "id": 2447,
+    "imdb_id": "tt0762121"
+  },
+  {
+    "title": "The Man Who Invented Christmas",
+    "release_year": "2017",
+    "clean_title": "/film/the-man-who-invented-christmas/",
+    "adult": false,
+    "id": 450322,
+    "imdb_id": "tt6225520"
+  },
+  {
+    "title": "The Shop Around the Corner",
+    "release_year": "1940",
+    "clean_title": "/film/the-shop-around-the-corner/",
+    "adult": false,
+    "id": 20334,
+    "imdb_id": "tt0033045"
+  },
+  {
+    "title": "The Thin Man",
+    "release_year": "1934",
+    "clean_title": "/film/the-thin-man/",
+    "adult": false,
+    "id": 3529,
+    "imdb_id": "tt0025878"
+  },
+  {
+    "title": "The Snowman",
+    "release_year": "1982",
+    "clean_title": "/film/the-snowman/",
+    "adult": false,
+    "id": 13396,
+    "imdb_id": "tt0084701"
+  },
+  {
+    "title": "The Snow Queen",
+    "release_year": "1957",
+    "clean_title": "/film/the-snow-queen-1957/",
+    "adult": false,
+    "id": 72214,
+    "imdb_id": "tt0050987"
+  },
+  {
+    "title": "We're No Angels",
+    "release_year": "1955",
+    "clean_title": "/film/were-no-angels/",
+    "adult": false,
+    "id": 5996,
+    "imdb_id": "tt0048801"
+  },
+  {
+    "title": "Christmas in Connecticut",
+    "release_year": "1945",
+    "clean_title": "/film/christmas-in-connecticut/",
+    "adult": false,
+    "id": 13669,
+    "imdb_id": "tt0037595"
+  },
+  {
+    "title": "The Night Before",
+    "release_year": "2015",
+    "clean_title": "/film/the-night-before-2015/",
+    "adult": false,
+    "id": 296100,
+    "imdb_id": "tt3530002"
+  },
+  {
+    "title": "The Holdovers",
+    "release_year": "2023",
+    "clean_title": "/film/the-holdovers/",
+    "adult": false,
+    "id": 840430,
+    "imdb_id": "tt14849194"
+  },
+  {
+    "title": "Fanny and Alexander",
+    "release_year": "1982",
+    "clean_title": "/film/fanny-and-alexander/",
+    "adult": false,
+    "id": 5961,
+    "imdb_id": "tt0083922"
+  },
+  {
+    "title": "The Snow Queen",
+    "release_year": "1967",
+    "clean_title": "/film/the-snow-queen-1967/",
+    "adult": false,
+    "id": 14493,
+    "imdb_id": "tt0254782"
+  },
+  {
+    "title": "Frosty the Snowman",
+    "release_year": "1969",
+    "clean_title": "/film/frosty-the-snowman/",
+    "adult": false,
+    "id": 13675,
+    "imdb_id": "tt0064349"
+  },
+  {
+    "title": "A Chipmunk Christmas",
+    "release_year": "1981",
+    "clean_title": "/film/a-chipmunk-christmas/",
+    "adult": false,
+    "id": 21767,
+    "imdb_id": "tt1146433"
+  },
+  {
+    "title": "The Wolf of Snow Hollow",
+    "release_year": "2020",
+    "clean_title": "/film/the-wolf-of-snow-hollow/",
+    "adult": false,
+    "id": 652004,
+    "imdb_id": "tt11140488"
+  },
+  {
+    "title": "Die Hard 2",
+    "release_year": "1990",
+    "clean_title": "/film/die-hard-2/",
+    "adult": false,
+    "id": 1573,
+    "imdb_id": "tt0099423"
+  },
+  {
+    "title": "Carry-On",
+    "release_year": "2024",
+    "clean_title": "/film/carry-on-2024/",
+    "adult": false,
+    "id": 1005331,
+    "imdb_id": "tt21382296"
+  },
+  {
+    "title": "P2",
+    "release_year": "2007",
+    "clean_title": "/film/p2/",
+    "adult": false,
+    "id": 13474,
+    "imdb_id": "tt0804516"
+  },
+  {
+    "title": "ATM",
+    "release_year": "2012",
+    "clean_title": "/film/atm/",
+    "adult": false,
+    "id": 89691,
+    "imdb_id": "tt1603257"
+  },
+  {
+    "title": "Frozen",
+    "release_year": "2010",
+    "clean_title": "/film/frozen-2010/",
+    "adult": false,
+    "id": 44363,
+    "imdb_id": "tt1323045"
+  },
+  {
+    "title": "Rare Exports: A Christmas Tale",
+    "release_year": "2010",
+    "clean_title": "/film/rare-exports-a-christmas-tale/",
+    "adult": false,
+    "id": 48395,
+    "imdb_id": "tt1401143"
+  },
+  {
+    "title": "Rise of the Guardians",
+    "release_year": "2012",
+    "clean_title": "/film/rise-of-the-guardians/",
+    "adult": false,
+    "id": 81188,
+    "imdb_id": "tt1446192"
+  },
+  {
+    "title": "The Big Bad Fox and Other Tales",
+    "release_year": "2017",
+    "clean_title": "/film/the-big-bad-fox-and-other-tales/",
+    "adult": false,
+    "id": 453191,
+    "imdb_id": "tt5851904"
+  },
+  {
+    "title": "Tokyo Godfathers",
+    "release_year": "2003",
+    "clean_title": "/film/tokyo-godfathers/",
+    "adult": false,
+    "id": 13398,
+    "imdb_id": "tt0388473"
+  },
+  {
+    "title": "2046",
+    "release_year": "2004",
+    "clean_title": "/film/2046/",
+    "adult": false,
+    "id": 844,
+    "imdb_id": "tt0212712"
+  },
+  {
+    "title": "In Bruges",
+    "release_year": "2008",
+    "clean_title": "/film/in-bruges/",
+    "adult": false,
+    "id": 8321,
+    "imdb_id": "tt0780536"
+  },
+  {
+    "title": "Kiss Kiss Bang Bang",
+    "release_year": "2005",
+    "clean_title": "/film/kiss-kiss-bang-bang-2005/",
+    "adult": false,
+    "id": 5236,
+    "imdb_id": "tt0373469"
+  },
+  {
+    "title": "Batman Returns",
+    "release_year": "1992",
+    "clean_title": "/film/batman-returns/",
+    "adult": false,
+    "id": 364,
+    "imdb_id": "tt0103776"
+  },
+  {
+    "title": "Edward Scissorhands",
+    "release_year": "1990",
+    "clean_title": "/film/edward-scissorhands/",
+    "adult": false,
+    "id": 162,
+    "imdb_id": "tt0099487"
+  },
+  {
+    "title": "Carol",
+    "release_year": "2015",
+    "clean_title": "/film/carol-2015/",
+    "adult": false,
+    "id": 258480,
+    "imdb_id": "tt2402927"
+  },
+  {
+    "title": "The Long Day Closes",
+    "release_year": "1992",
+    "clean_title": "/film/the-long-day-closes/",
+    "adult": false,
+    "id": 49956,
+    "imdb_id": "tt0104753"
+  },
+  {
+    "title": "Morvern Callar",
+    "release_year": "2002",
+    "clean_title": "/film/morvern-callar/",
+    "adult": false,
+    "id": 18602,
+    "imdb_id": "tt0300214"
+  },
+  {
+    "title": "Black Christmas",
+    "release_year": "1974",
+    "clean_title": "/film/black-christmas/",
+    "adult": false,
+    "id": 16938,
+    "imdb_id": "tt0071222"
+  },
+  {
+    "title": "Christmas Blood",
+    "release_year": "2017",
+    "clean_title": "/film/christmas-blood/",
+    "adult": false,
+    "id": 475249,
+    "imdb_id": "tt6228890"
+  },
+  {
+    "title": "The Children",
+    "release_year": "2008",
+    "clean_title": "/film/the-children-2008/",
+    "adult": false,
+    "id": 16342,
+    "imdb_id": "tt1172571"
+  },
+  {
+    "title": "Love Actually",
+    "release_year": "2003",
+    "clean_title": "/film/love-actually/",
+    "adult": false,
+    "id": 508,
+    "imdb_id": "tt0314331"
+  },
+  {
+    "title": "Prancer",
+    "release_year": "1989",
+    "clean_title": "/film/prancer/",
+    "adult": false,
+    "id": 24951,
+    "imdb_id": "tt0098115"
+  },
+  {
+    "title": "'Twas the Fight Before Christmas",
+    "release_year": "2021",
+    "clean_title": "/film/twas-the-fight-before-christmas/",
+    "adult": false,
+    "id": 888652,
+    "imdb_id": "tt15353214"
+  },
+  {
+    "title": "Alvin and the Chipmunks: Alvin's Christmas Carol",
+    "release_year": "1993",
+    "clean_title": "/film/alvin-and-the-chipmunks-alvins-christmas-carol/",
+    "adult": false,
+    "id": 655921,
+    "imdb_id": "tt5183154"
+  },
+  {
+    "title": "Ernest Saves Christmas",
+    "release_year": "1988",
+    "clean_title": "/film/ernest-saves-christmas/",
+    "adult": false,
+    "id": 26386,
+    "imdb_id": "tt0095107"
+  },
+  {
+    "title": "Dear Santa",
+    "release_year": "2024",
+    "clean_title": "/film/dear-santa-2024/",
+    "adult": false,
+    "id": 1097870,
+    "imdb_id": "tt2396431"
+  },
+  {
+    "title": "Violent Night",
+    "release_year": "2022",
+    "clean_title": "/film/violent-night/",
+    "adult": false,
+    "id": 899112,
+    "imdb_id": "tt12003946"
+  },
+  {
+    "title": "Fatman",
+    "release_year": "2020",
+    "clean_title": "/film/fatman/",
+    "adult": false,
+    "id": 602211,
+    "imdb_id": "tt10310140"
+  },
+  {
+    "title": "Office Christmas Party",
+    "release_year": "2016",
+    "clean_title": "/film/office-christmas-party/",
+    "adult": false,
+    "id": 384682,
+    "imdb_id": "tt1711525"
+  },
+  {
+    "title": "Mixed Nuts",
+    "release_year": "1994",
+    "clean_title": "/film/mixed-nuts/",
+    "adult": false,
+    "id": 24070,
+    "imdb_id": "tt0110538"
+  },
+  {
+    "title": "All Is Bright",
+    "release_year": "2013",
+    "clean_title": "/film/all-is-bright/",
+    "adult": false,
+    "id": 174311,
+    "imdb_id": "tt1462901"
+  },
+  {
+    "title": "A Christmas Tale",
+    "release_year": "2008",
+    "clean_title": "/film/a-christmas-tale/",
+    "adult": false,
+    "id": 8892,
+    "imdb_id": "tt0993789"
+  },
+  {
+    "title": "Blast of Silence",
+    "release_year": "1961",
+    "clean_title": "/film/blast-of-silence/",
+    "adult": false,
+    "id": 32008,
+    "imdb_id": "tt0054687"
+  },
+  {
+    "title": "The Lodge",
+    "release_year": "2019",
+    "clean_title": "/film/the-lodge-2019/",
+    "adult": false,
+    "id": 474764,
+    "imdb_id": "tt7347846"
+  },
+  {
+    "title": "Christmas Evil",
+    "release_year": "1980",
+    "clean_title": "/film/christmas-evil/",
+    "adult": false,
+    "id": 27230,
+    "imdb_id": "tt0081793"
+  },
+  {
+    "title": "Elves",
+    "release_year": "1989",
+    "clean_title": "/film/elves/",
+    "adult": false,
+    "id": 30452,
+    "imdb_id": "tt0099496"
+  },
+  {
+    "title": "A Christmas Horror Story",
+    "release_year": "2015",
+    "clean_title": "/film/a-christmas-horror-story/",
+    "adult": false,
+    "id": 311539,
+    "imdb_id": "tt3688406"
+  },
+  {
+    "title": "Stalled",
+    "release_year": "2013",
+    "clean_title": "/film/stalled/",
+    "adult": false,
+    "id": 169644,
+    "imdb_id": "tt2140429"
+  },
+  {
+    "title": "Red Christmas",
+    "release_year": "2016",
+    "clean_title": "/film/red-christmas/",
+    "adult": false,
+    "id": 399372,
+    "imdb_id": "tt5120400"
+  },
+  {
+    "title": "Silent Night, Deadly Night",
+    "release_year": "1984",
+    "clean_title": "/film/silent-night-deadly-night/",
+    "adult": false,
+    "id": 27414,
+    "imdb_id": "tt0088117"
+  },
+  {
+    "title": "Jingle All the Way",
+    "release_year": "1996",
+    "clean_title": "/film/jingle-all-the-way/",
+    "adult": false,
+    "id": 9279,
+    "imdb_id": "tt0116705"
+  },
+  {
+    "title": "Bad Santa",
+    "release_year": "2003",
+    "clean_title": "/film/bad-santa/",
+    "adult": false,
+    "id": 10147,
+    "imdb_id": "tt0307987"
+  }
+]

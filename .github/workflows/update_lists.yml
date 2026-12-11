@@ -40,6 +40,18 @@ jobs:
             FAILED_LISTS+=("$1")
             return 0
           }
+          # Seasonal lists: scraped daily only in the given UTC months (zero-padded, space-separated),
+          # e.g. seasonal_scrape_list "11 12" <slug> <json> for a Christmas list (Nov + Dec).
+          # Out of season the line is skipped and the list keeps its last JSON
+          # (update_directory.mjs shows it as "Seasonal 📦" then).
+          seasonal_scrape_list() {
+            local months=" $1 "; shift
+            if [[ "$months" == *" $(date -u +%m) "* ]]; then
+              scrape_list "$@"
+            else
+              echo "Skipping seasonal list $1 (active months:$months)"
+            fi
+          }
           scrape_list official/list/top-100-french-films/ ../../public/top-100-french-films.json
           scrape_list official/list/top-100-anime-films/ ../../public/top-100-anime-films.json
           scrape_list gubarenko/list/the-bfi-100-british-films/ ../../public/the-bfi-100-british-films.json
@@ -84,6 +96,9 @@ jobs:
           scrape_list official/list/top-100-western-films/ ../../public/top-100-western-films.json
           scrape_list official/list/top-50-heroic-bloodshed-films/ ../../public/top-50-heroic-bloodshed-films.json
           scrape_list official/list/top-250-romantic-comedy-films/ ../../public/top-250-romantic-comedy-films.json
+          scrape_list bigbadraj/list/top-250-highest-rated-comedy-narrative-feature/ ../../public/top-250-comedy-films.json
+          scrape_list bigbadraj/list/top-250-highest-rated-drama-narrative-feature/ ../../public/top-250-drama-films.json
+          scrape_list bigbadraj/list/top-250-most-popular-thriller-narrative-feature/ ../../public/top-250-thriller-films.json
           scrape_list official/list/top-100-samurai-films/ ../../public/top-100-samurai-films.json
           scrape_list official/list/top-100-spy-films/ ../../public/top-100-spy-films.json
           scrape_list official/list/top-100-wuxia-films/ ../../public/top-100-wuxia-films.json
@@ -150,6 +165,12 @@ jobs:
           scrape_list official/list/top-100-palme-dor-in-competition-nominees/ ../../public/top-100-palme-dor-in-competition-nominees.json
           scrape_list official/list/top-100-films-on-the-most-watchlists/ ../../public/top-100-films-on-the-most-watchlists.json
           scrape_list official/list/top-100-fastest-films-to-one-million-watched/ ../../public/top-100-fastest-films-to-one-million-watched.json
+          # Seasonal lists (winner lists refresh around their festival; the Christmas list in season):
+          seasonal_scrape_list "01 02" gubarenko/list/sundance-film-festival-us-dramatic-competition/ ../../public/sundance-us-dramatic-competition-winners.json
+          seasonal_scrape_list "02 03" peterstanley/list/berlin-international-film-festival-golden/ ../../public/berlin-golden-bear-winners.json
+          seasonal_scrape_list "09 10" tiff_net/list/peoples-choice-award-winners/ ../../public/tiff-peoples-choice-award-winners.json
+          seasonal_scrape_list "09 10" 000_leo/list/venice-film-festival-golden-lion/ ../../public/venice-golden-lion-winners.json
+          seasonal_scrape_list "11 12" ligairi/list/101-best-christmas-movies-ranked/ ../../public/christmas-films-ranked.json
           if [ ${#FAILED_LISTS[@]} -gt 0 ]; then
             echo "::warning::${#FAILED_LISTS[@]} list(s) failed and kept their previous data: ${FAILED_LISTS[*]}"
             # Letterboxd is probably down/blocking us if many lists fail: fail the job then.
@@ -160,11 +181,21 @@ jobs:
           node discover_official_lists.mjs || echo "::warning::Discovering new official lists failed"
           # Smaller versions (halves/quarters, incl. the -top50 files) are cut from the lists scraped above
           node make_subsets.mjs
+          # Derived data products (a failure must never break the daily run)
+          node build_recent_additions.mjs || echo "::warning::new-entries-this-week build failed"
+          node build_consensus.mjs || echo "::warning::consensus canon build failed"
+          node build_film_index.mjs || echo "::warning::film index build failed"
+          node make_trakt_csv.mjs || echo "::warning::Trakt CSV export failed"
+          # Sonarr import lists for the miniseries (resolves TVDB ids via TMDB_API_KEY)
+          node make_sonarr.mjs || echo "::warning::Sonarr list generation failed"
+          # Status heartbeat + badges (before notify_discord, which deletes summary.json)
+          FAILED_LISTS="${FAILED_LISTS[*]}" node generate_status.mjs || echo "::warning::status generation failed"
           SKIPPED_LISTS="${FAILED_LISTS[*]}" node notify_discord.mjs
           node update_directory.mjs
-          cp ../../src/index.html ../../index.html
+          cp -r ../../src/site/. ../../
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
 
       - name: Notify Discord on failure
         if: failure()
@@ -179,9 +210,11 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add -f public/
           git add -f index.html
+          git add -f assets/
           git add src/scraper/last_scraped.json
           git add src/scraper/official_lists.json
           git add src/scraper/movie_cache.json
+          git add src/scraper/sonarr_tvdb_cache.json
           git add lists_directory.md
           git add lists_directory.json
           git commit -m "Update movie lists" || exit 0

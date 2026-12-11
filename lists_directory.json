@@ -1254,6 +1254,87 @@
   ]
  },
  {
+  "name": "Top 250 Comedy Films",
+  "category": "By Genre & Style",
+  "status": "daily",
+  "json": "top-250-comedy-films.json",
+  "letterboxd": "https://boxd.it/AUoBC",
+  "total": 250,
+  "lastScraped": "2026-12-11",
+  "lastUpdated": "2026-12-11",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-comedy-films-top125.json",
+    "kind": "top"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-comedy-films-top60.json",
+    "kind": "top"
+   },
+   {
+    "size": 30,
+    "json": "top-30/top-250-comedy-films-top30.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 250 Drama Films",
+  "category": "By Genre & Style",
+  "status": "daily",
+  "json": "top-250-drama-films.json",
+  "letterboxd": "https://boxd.it/AUoIy",
+  "total": 250,
+  "lastScraped": "2026-12-11",
+  "lastUpdated": "2026-12-11",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-drama-films-top125.json",
+    "kind": "top"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-drama-films-top60.json",
+    "kind": "top"
+   },
+   {
+    "size": 30,
+    "json": "top-30/top-250-drama-films-top30.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "Top 250 Thriller Films",
+  "category": "By Genre & Style",
+  "status": "daily",
+  "json": "top-250-thriller-films.json",
+  "letterboxd": "https://boxd.it/EOb9u",
+  "total": 250,
+  "lastScraped": "2026-12-11",
+  "lastUpdated": "2026-12-11",
+  "smaller": [
+   {
+    "size": 125,
+    "json": "top-125/top-250-thriller-films-top125.json",
+    "kind": "top"
+   },
+   {
+    "size": 60,
+    "json": "top-60/top-250-thriller-films-top60.json",
+    "kind": "top"
+   },
+   {
+    "size": 30,
+    "json": "top-30/top-250-thriller-films-top30.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
   "name": "Top 100 Danish Films",
   "category": "By Country & Region",
   "status": "daily",
@@ -3193,6 +3274,16 @@
     "kind": "top"
    }
   ]
+ },
+ {
+  "name": "2025 Highest Rated Horror Films",
+  "category": "Year in Review",
+  "status": "archived",
+  "json": "2025-highest-rated-horror-films.json",
+  "letterboxd": "https://boxd.it/QKiua",
+  "total": 10,
+  "lastScraped": "2026-12-11",
+  "lastUpdated": "2026-12-11"
  },
  {
   "name": "2025 Midway",
@@ -5843,6 +5934,82 @@
     "size": 60,
     "json": "top-60/empire-500-greatest-movies-of-all-time-2008-top60.json",
     "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "101 Best Christmas Movies, Ranked",
+  "category": "Famous Community Lists",
+  "status": "seasonal",
+  "json": "christmas-films-ranked.json",
+  "letterboxd": "https://boxd.it/arXxe",
+  "total": 101,
+  "lastScraped": "2026-12-11",
+  "lastUpdated": "2026-12-11",
+  "smaller": [
+   {
+    "size": 50,
+    "json": "top-50/christmas-films-ranked-top50.json",
+    "kind": "top"
+   },
+   {
+    "size": 25,
+    "json": "top-25/christmas-films-ranked-top25.json",
+    "kind": "top"
+   }
+  ]
+ },
+ {
+  "name": "TIFF People's Choice Award Winners",
+  "category": "Festival Award Winners",
+  "status": "seasonal",
+  "json": "tiff-peoples-choice-award-winners.json",
+  "letterboxd": "https://boxd.it/doFho",
+  "total": 47,
+  "lastScraped": "2026-12-11",
+  "lastUpdated": "2026-12-11"
+ },
+ {
+  "name": "Sundance Film Festival: U.S. Dramatic Competition Winners",
+  "category": "Festival Award Winners",
+  "status": "seasonal",
+  "json": "sundance-us-dramatic-competition-winners.json",
+  "letterboxd": "https://boxd.it/3rXm",
+  "total": 47,
+  "lastScraped": "2026-12-11",
+  "lastUpdated": "2026-12-11"
+ },
+ {
+  "name": "Berlin International Film Festival Golden Bear Winners",
+  "category": "Festival Award Winners",
+  "status": "seasonal",
+  "json": "berlin-golden-bear-winners.json",
+  "letterboxd": "https://boxd.it/4cJG",
+  "total": 89,
+  "lastScraped": "2026-12-11",
+  "lastUpdated": "2026-12-11",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "sample-25/berlin-golden-bear-winners-sample25.json",
+    "kind": "sample"
+   }
+  ]
+ },
+ {
+  "name": "Venice Film Festival Golden Lion Winners",
+  "category": "Festival Award Winners",
+  "status": "seasonal",
+  "json": "venice-golden-lion-winners.json",
+  "letterboxd": "https://boxd.it/XCGhm",
+  "total": 91,
+  "lastScraped": "2026-12-11",
+  "lastUpdated": "2026-12-11",
+  "smaller": [
+   {
+    "size": 25,
+    "json": "sample-25/venice-golden-lion-winners-sample25.json",
+    "kind": "sample"
    }
   ]
  }

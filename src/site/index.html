@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="dark light">
+    <title>Letterboxd Radarr Lists</title>
+    <script>
+        // Apply the saved (or system) theme before the stylesheet paints — no flash of wrong theme.
+        (function () {
+            try {
+                var t = localStorage.getItem('lbr-theme');
+                if (t !== 'dark' && t !== 'light') {
+                    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { /* localStorage unavailable */ }
+        })();
+    </script>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="container">
+        <header>
+            <h1><a href="./">🎬 Letterboxd Radarr Lists</a></h1>
+            <div class="topbar">
+                <nav aria-label="Views">
+                    <a href="./" data-nav="directory">Directory</a>
+                    <a href="?film=" data-nav="film">Find a film</a>
+                    <a href="?movers" data-nav="movers">Movers</a>
+                </nav>
+                <button id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌓</button>
+            </div>
+            <p id="intro">This repository automatically scrapes various Letterboxd lists and converts them into Radarr-compatible JSON format. Below are the hosted endpoints for each tracked list.</p>
+        </header>
+
+        <main id="main">
+            <noscript>
+                <p class="empty">
+                    This site needs JavaScript to browse the lists, but the data itself is plain JSON:
+                    the <a href="lists_directory.md">Full Lists Directory</a> lists every endpoint, and each
+                    <code>https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/master/public/&lt;list&gt;.json</code>
+                    is directly usable in Radarr. A machine-readable heartbeat lives at
+                    <a href="public/status.json">public/status.json</a>.
+                </p>
+            </noscript>
+
+            <!-- Directory view -->
+            <section id="view-directory" aria-label="All lists">
+                <div class="controls">
+                    <input id="search" type="search" placeholder="Search lists…" aria-label="Search lists" autocomplete="off">
+                    <select id="category" aria-label="Filter by category"><option value="">All categories</option></select>
+                    <select id="status" aria-label="Filter by status">
+                        <option value="">All lists</option>
+                        <option value="daily">Daily sync 🟢</option>
+                        <option value="seasonal">Seasonal sync 🎬</option>
+                        <option value="archived">Not actively scraped 📦</option>
+                    </select>
+                </div>
+                <div id="count" aria-live="polite"></div>
+                <div id="lists"><p class="empty">Loading lists…</p></div>
+            </section>
+
+            <!-- Per-list detail view (?list=) -->
+            <section id="view-list" hidden aria-label="List detail"></section>
+
+            <!-- Film search view (?film=) -->
+            <section id="view-film" hidden aria-label="Find a film"></section>
+
+            <!-- Movers view (?movers) -->
+            <section id="view-movers" hidden aria-label="Movers"></section>
+        </main>
+
+        <footer>
+            <div class="info">
+                <strong>📚 Full Lists Directory</strong> ·
+                <a href="https://github.com/Sternpaul/letterboxd-lists/blob/master/lists_directory.md" target="_blank" rel="noopener">Markdown version</a>
+                <br>
+                <strong>🏛️ Monthly Lists Archive</strong> ·
+                <a href="https://github.com/Sternpaul/letterboxd-lists/tree/master/archives" target="_blank" rel="noopener">Point-in-time snapshots (May 2026 to present)</a>
+                <br>
+                <strong>📡 Pipeline heartbeat</strong> ·
+                <a href="public/status.json" target="_blank" rel="noopener">status.json</a>
+            </div>
+            <hr>
+            <p style="text-align: center; font-size: 0.9em;">
+                <a href="https://github.com/Sternpaul/letterboxd-lists">View Source on GitHub</a>
+            </p>
+        </footer>
+    </div>
+    <script src="assets/app.js" defer></script>
+</body>
+</html>

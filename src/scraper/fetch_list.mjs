@@ -4,6 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import { execFile } from 'child_process';
 import { fileURLToPath } from 'url';
+import { appendChangeLog } from './change_log.mjs';
 import {
     getMovieDetail,
     fetchWithRetry,
@@ -227,6 +228,9 @@ async function main(listSlug, outputFile, limitArg) {
                         adult: false,
                         id: tmdbId,
                         imdb_id: detail.imdb || null,
+                        // miniseries link to themoviedb.org/tv/<id>; kept next to the movie id
+                        // (which stays 0 for them) so Sonarr can resolve them later
+                        tmdb_tv_id: detail.tv ? (parseInt(detail.tv, 10) || 0) : 0,
                         cached_at: new Date().toISOString()
                     };
                     movieCache[norm] = record;
@@ -267,6 +271,9 @@ async function main(listSlug, outputFile, limitArg) {
             };
             if (movie.imdb_id) {
                 payload.imdb_id = movie.imdb_id;
+            }
+            if (movie.tmdb_tv_id) {
+                payload.tmdb_tv_id = parseInt(movie.tmdb_tv_id, 10) || 0;
             }
             radarrData.push(payload);
         } else if (norm && norm.length > 0) {
@@ -312,6 +319,21 @@ async function main(listSlug, outputFile, limitArg) {
     
     fs.writeFileSync(outputFile, JSON.stringify(radarrData, null, 2));
     console.log(`Successfully wrote ${radarrData.length} entries to ${outputFile}`);
+
+    // --- PERSISTENT CHANGE LOG (public/changes/) ---
+    // Stores the same diff the Discord notification uses, so changes survive the day
+    // (summary.json is deleted after posting). A failure here must never fail the scrape.
+    try {
+        appendChangeLog(outputFile, {
+            date: new Date().toISOString().split('T')[0],
+            added,
+            removed,
+            total: radarrData.length,
+            isFirst: !existingData.length
+        });
+    } catch (e) {
+        console.warn('Could not update the change log:', e.message);
+    }
 
     // --- UPDATE LAST SCRAPED & UPDATED MANIFEST ---
     try {

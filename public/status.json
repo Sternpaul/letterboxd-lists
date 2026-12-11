@@ -1,0 +1,2687 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T14:15:25.588Z",
+  "lastRun": {
+    "date": "2026-12-11",
+    "status": "success",
+    "workflowUrl": null,
+    "failedLists": [],
+    "scrapedCount": 114,
+    "addedCount": 0,
+    "removedCount": 0
+  },
+  "counts": {
+    "registryEntries": 312,
+    "hostedLists": 296,
+    "dailySync": 114,
+    "uniqueFilms": 15386,
+    "totalEntries": 52646,
+    "unresolvedIds": 527
+  },
+  "lists": {
+    "top-250-documentary-films.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-with-the-most-fans.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-documentary-miniseries.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-01",
+      "unresolvedIds": 94,
+      "error": null
+    },
+    "top-250-animated-films.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-concert-films.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-29",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "letterboxds-top-500-films.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 500,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-by-heart-rate.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-12",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-short-films.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-01",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-miniseries.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-01",
+      "unresolvedIds": 244,
+      "error": null
+    },
+    "top-100-comedy-specials.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-07",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-adult-films.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-07",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-pro-shot-theatre-films.json": {
+      "status": "daily",
+      "category": "Core Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-17",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-by-women-directors.json": {
+      "status": "archived",
+      "category": "Diverse Voices",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-by-trans-directors.json": {
+      "status": "archived",
+      "category": "Diverse Voices",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-by-asian-women-directors.json": {
+      "status": "archived",
+      "category": "Diverse Voices",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-by-black-directors.json": {
+      "status": "archived",
+      "category": "Diverse Voices",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-by-queer-directors.json": {
+      "status": "archived",
+      "category": "Diverse Voices",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-popular-films-by-women-directors.json": {
+      "status": "archived",
+      "category": "Diverse Voices",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-animated-films-by-women-directors.json": {
+      "status": "archived",
+      "category": "Diverse Voices",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-horror-films-by-women-directors.json": {
+      "status": "archived",
+      "category": "Diverse Voices",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-of-the-1970s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-of-the-2010s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-of-the-1980s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-of-the-2020s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-11-24",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-of-the-1990s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-of-the-2000s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-of-the-1950s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-of-the-1960s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-of-the-1940s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-29",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-of-the-1930s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-11-16",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-films-of-the-1910s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-mystery-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-horror-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-action-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-live-action-fantasy-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-16",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-of-the-1920s.json": {
+      "status": "daily",
+      "category": "By Decade",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-film-noir-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-musical-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-01",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-biographical-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-crime-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-romantic-comedy-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-11-18",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-heroic-bloodshed-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-samurai-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-13",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-anime-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-war-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-03",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-sports-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-science-fiction-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-07",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-wuxia-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-western-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-spy-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-danish-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-british-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-17",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-austrian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 1,
+      "error": null
+    },
+    "top-50-chilean-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-canadian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-11-12",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-argentinian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-czech-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-brazilian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-australian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-21",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-chilean-documentary-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-14",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-german-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-11-16",
+      "unresolvedIds": 1,
+      "error": null
+    },
+    "top-100-hungarian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-global-south-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-filipino-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-georgian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-egyptian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-finnish-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-dutch-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-10",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-french-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-estonian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-japanese-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-lithuanian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-latin-american-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-mexican-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-14",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-latvian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-indonesian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-iranian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-indian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-italian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-12",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-icelandic-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-14",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-peruvian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-south-korean-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-swedish-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-spanish-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-sub-saharan-african-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-romanian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-moroccan-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-serbian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-polish-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-new-zealand-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-ukrainian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-14",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-with-the-most-fans-by-he-pronoun.json": {
+      "status": "daily",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-with-the-most-fans-by-she-pronoun.json": {
+      "status": "daily",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-with-the-most-fans-by-ratio.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-09-14",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-taiwanese-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-thai-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-with-the-most-fans-by-ze-or.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-vietnamese-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-uruguayan-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-yugoslavian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-pre-1970s-films-with-the-most-fans.json": {
+      "status": "daily",
+      "category": "Most Fans Lists",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-documentary-films-with-the-most-fans.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-with-the-most-fans-by-members.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-of-the-2020s-with-the-most.json": {
+      "status": "daily",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-22",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-non-english-language-films-with-the.json": {
+      "status": "daily",
+      "category": "Most Fans Lists",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-09-12",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-below-average-films-with-the-most.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-with-the-most-fans-by-patron.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-with-the-most-fans-by-pro-members.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-with-the-most-fans-by-free.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-horror-films-with-the-most-fans.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-best-cinematography-oscar-nominees.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-best-picture-nominees-with-the-most.json": {
+      "status": "daily",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-06-05",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-best-international-feature-oscar.json": {
+      "status": "daily",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-palme-dor-in-competition-nominees.json": {
+      "status": "daily",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-underseen-animated-films.json": {
+      "status": "archived",
+      "category": "Underseen Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-underseen-films-by-women-directors.json": {
+      "status": "archived",
+      "category": "Underseen Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-underseen-films.json": {
+      "status": "archived",
+      "category": "Underseen Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-underseen-documentaries.json": {
+      "status": "archived",
+      "category": "Underseen Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-best-animated-feature-oscar-nominees.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-best-visual-effects-oscar-nominees.json": {
+      "status": "archived",
+      "category": "Most Fans Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-fastest-films-to-one-million-watched.json": {
+      "status": "daily",
+      "category": "Miscellaneous",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-underseen-films-by-black-directors.json": {
+      "status": "archived",
+      "category": "Underseen Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-underseen-science-fiction-films.json": {
+      "status": "archived",
+      "category": "Underseen Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-films-on-letterboxd-video-store.json": {
+      "status": "archived",
+      "category": "Miscellaneous",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-films-on-the-most-watchlists.json": {
+      "status": "daily",
+      "category": "Miscellaneous",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-best-best-picture-lineups-in-academy.json": {
+      "status": "archived",
+      "category": "Miscellaneous",
+      "total": 97,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-above-150-minutes-in-runtime.json": {
+      "status": "archived",
+      "category": "Miscellaneous",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-films-below-100-minutes-in-runtime.json": {
+      "status": "archived",
+      "category": "Miscellaneous",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-films-on-the-most-watchlists-watchlist.json": {
+      "status": "archived",
+      "category": "Miscellaneous",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-underseen-horror-films.json": {
+      "status": "archived",
+      "category": "Underseen Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2023-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "halfway-2024-the-top-25-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-25-highest-rated-for-first-half-of-2023.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "halfway-2025-the-top-25-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2025-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2022-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2024-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-10-highest-rated-for-first-half-of-2020.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2020-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-25-highest-rated-for-first-half-of-2022.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-25-highest-rated-for-first-half-of-2021.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2019-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-10-highest-rated-for-first-half-of-2019.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2021-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2017-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2016-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-10-highest-rated-for-first-half-of-2018.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-10-highest-rated-for-first-half-of-2017.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2018-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-10-highest-rated-for-first-half-of-2016.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2014-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2015-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2013-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "midway-2020s-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2012-highest-rated-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 40,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-25-underseen-films-of-2026.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "january-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "august-report-2026-top-25-films-of-the-year.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "july-report-2026-top-25-films-of-the-year.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "march-report-2026-top-25-films-of-the-year.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-2010s-top-250-narrative-features.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "june-report-2026-top-25-films-of-the-year.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "may-report-2026-top-25-films-of-the-year.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "april-report-2026-top-25-films-of-the-year.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "august-leaderboard-most-anticipated-movies-1.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "may-leaderboard-most-anticipated-movies-of.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "july-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "september-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "april-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "july-leaderboard-most-anticipated-movies-1.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "february-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "june-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "august-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "march-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "november-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2022.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2020.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-june-2023.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2025.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "october-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2024.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-april-2022.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2021.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2023.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2017.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-1000-horror-films-on-halloween-2024.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 1000,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-1000-horror-films-on-halloween-2023.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 1000,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 1,
+      "error": null
+    },
+    "top-1000-horror-films-on-halloween-2022.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 1000,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-1000-horror-films-on-halloween-2025.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 1000,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2018.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-first-letterboxd-top-250-as-of-2013.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2019.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2016.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-letterboxd-top-250-as-of-2015.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-she-1.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-she.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-as-of-2019.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-he-as-1.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-she-3.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-as-of-2018.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-she-2.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-1000-horror-films-on-halloween-2021.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 1000,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-1000-horror-films-on-halloween-2020.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 999,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-as-of-2022.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-ze-or.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-ze-or-3.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-ze-or-2.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-per-viewer-on-letterboxd-as-of-3.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-09-14",
+      "unresolvedIds": 1,
+      "error": null
+    },
+    "most-fans-per-viewer-on-letterboxd-as-of-2.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-per-viewer-on-letterboxd-as-of-1.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-09-14",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-ze-or-1.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-he-as-4.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-he-as-2.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-on-letterboxd-with-pronoun-he-as-3.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "low-rated-most-loved-top-50-by-highest-total.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "letterboxd-in-lockdown-what-you-watched-during.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 200,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "high-risers-the-50-biggest-ratings-rises.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-obsessively-rewatched-underseen-horror.json": {
+      "status": "archived",
+      "category": "Miscellaneous",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "low-rated-most-loved-top-50-by-ratio-of-hearts.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-sony-pictures-films-as-of-2024.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-obsessively-rewatched-love-stories-as.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-fans-per-viewer-on-letterboxd-as-of-4.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 1,
+      "error": null
+    },
+    "most-obsessively-rewatched-horror-films-as.json": {
+      "status": "archived",
+      "category": "Miscellaneous",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-obsessively-rewatched-films-at-christmas.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "25-highest-rated-horrors-of-all-time-2018.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-disney-live-action-features.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-walt-disney-animation-studios-features.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "25-most-popular-horrors-of-all-time-2018.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "halloween-2019-most-rewatched.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "highest-rated-obsessively-rewatched-club-1.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "highest-rated-obsessively-rewatched-club.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-ten-most-rewatched-films-in-the-highest.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "halloween-2019-first-time-watches.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "25-highest-rated-christmas-films-of-all-time.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-divisive-all-time-min-10000-ratings.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "most-divisive-all-time-min-500-ratings.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-bfi-100-british-films.json": {
+      "status": "daily",
+      "category": "Other Hardcoded Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-05-26",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "sternpaul-watchlist.json": {
+      "status": "archived",
+      "category": "Other Hardcoded Lists",
+      "total": 746,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 8,
+      "error": null
+    },
+    "popular-this-week.json": {
+      "status": "daily",
+      "category": "Other Hardcoded Lists",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 1,
+      "error": null
+    },
+    "1001-movies-you-must-see-before-you-die.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 1265,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 2,
+      "error": null
+    },
+    "imdb-top-250.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "sight-and-sounds-greatest-films-of-all-time.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 264,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 2,
+      "error": null
+    },
+    "they-shoot-pictures-dont-they-1000-greatest-1.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 1000,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-10-08",
+      "unresolvedIds": 4,
+      "error": null
+    },
+    "edgar-wrights-1000-favorite-movies.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 1000,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-30",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "reddit-r-movies-top-250-2019-edition.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 250,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "afi-100-years-100-movies.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-02",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "criterion.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 2218,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 15,
+      "error": null
+    },
+    "letterboxds-1000-most-watched-films.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 1000,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 9,
+      "error": null
+    },
+    "movies-everyone-should-watch-at-least-once.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 800,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "for-when-you-want-to-feel-something.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 187,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-23",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "youre-not-the-same-person-once-the-film-has.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 362,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 3,
+      "error": null
+    },
+    "classic-movies-for-beginners.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 137,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "psychosexual-dramas-nihilistic-fever-dreams.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 2393,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 62,
+      "error": null
+    },
+    "comfort-movies.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 183,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-23",
+      "unresolvedIds": 1,
+      "error": null
+    },
+    "what-is-reality.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 1647,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 73,
+      "error": null
+    },
+    "anxiety-inducing-cinema.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 439,
+      "lastScraped": "2026-09-14",
+      "lastUpdated": "2026-08-23",
+      "unresolvedIds": 3,
+      "error": null
+    },
+    "definitely-there-was-love-oh-but-the-circumstances.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 29,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-23",
+      "unresolvedIds": 1,
+      "error": null
+    },
+    "the-life-of-the-mind.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 451,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-23",
+      "unresolvedIds": 6,
+      "error": null
+    },
+    "sigma-movies.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 43,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-08-23",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "the-numbers-all-time-worldwide-box-office.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "oscar-winning-films-best-picture.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 98,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "every-oscar-winning-movie-in-all-categories.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 722,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "cannes-palme-dor-winners.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 104,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "roger-eberts-great-movies-list.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 378,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 1,
+      "error": null
+    },
+    "nyt-100-best-movies-of-the-21st-century.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 100,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "empire-500-greatest-movies-of-all-time-2008.json": {
+      "status": "archived",
+      "category": "Famous Community Lists",
+      "total": 500,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-catalan-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "december-report-2026-top-25-films-of-the.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "december-leaderboard-most-anticipated-movies.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-belgian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "september-leaderboard-most-anticipated-movies-1.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "october-leaderboard-most-anticipated-movies-1.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "november-leaderboard-most-anticipated-movies-1.json": {
+      "status": "archived",
+      "category": "Most Anticipated Leaderboard",
+      "total": 10,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "september-report-2026-top-25-films-of-the.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "october-report-2026-top-25-films-of-the-year.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "november-report-2026-top-25-films-of-the.json": {
+      "status": "archived",
+      "category": "Top Films Report",
+      "total": 25,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-hong-kong-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-courtroom-drama-films.json": {
+      "status": "archived",
+      "category": "By Genre & Style",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-slasher-films.json": {
+      "status": "archived",
+      "category": "By Genre & Style",
+      "total": 50,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-armenian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-azerbaijani-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-colombian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-greek-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-50-kazakh-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 50,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-norwegian-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-100-turkish-films.json": {
+      "status": "daily",
+      "category": "By Country & Region",
+      "total": 100,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-1000-horror-films-on-halloween-2026.json": {
+      "status": "archived",
+      "category": "Archived Lists",
+      "total": 1000,
+      "lastScraped": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "tiff-peoples-choice-award-winners.json": {
+      "status": "seasonal",
+      "category": "Festival Award Winners",
+      "total": 47,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "sundance-us-dramatic-competition-winners.json": {
+      "status": "seasonal",
+      "category": "Festival Award Winners",
+      "total": 47,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "berlin-golden-bear-winners.json": {
+      "status": "seasonal",
+      "category": "Festival Award Winners",
+      "total": 89,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "venice-golden-lion-winners.json": {
+      "status": "seasonal",
+      "category": "Festival Award Winners",
+      "total": 91,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-comedy-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-drama-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "top-250-thriller-films.json": {
+      "status": "daily",
+      "category": "By Genre & Style",
+      "total": 250,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "christmas-films-ranked.json": {
+      "status": "seasonal",
+      "category": "Famous Community Lists",
+      "total": 101,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 0,
+      "error": null
+    },
+    "2025-highest-rated-horror-films.json": {
+      "status": "archived",
+      "category": "Year in Review",
+      "total": 10,
+      "lastScraped": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "unresolvedIds": 0,
+      "error": null
+    }
+  }
+}

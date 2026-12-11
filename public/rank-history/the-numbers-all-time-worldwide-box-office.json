@@ -1,0 +1,924 @@
+{
+  "list": "the-numbers-all-time-worldwide-box-office.json",
+  "ranked": true,
+  "months": [
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "films": {
+    "avatar-2009": [
+      null,
+      null,
+      null,
+      1,
+      1,
+      2,
+      2
+    ],
+    "avengers-endgame": [
+      null,
+      null,
+      null,
+      2,
+      2,
+      1,
+      1
+    ],
+    "avatar-the-way-of-water": [
+      null,
+      null,
+      null,
+      3,
+      4,
+      4,
+      4
+    ],
+    "spider-man-brand-new-day": [
+      null,
+      null,
+      null,
+      4,
+      3,
+      3,
+      3
+    ],
+    "titanic-1997": [
+      null,
+      null,
+      null,
+      5,
+      5,
+      5,
+      5
+    ],
+    "star-wars-the-force-awakens": [
+      null,
+      null,
+      null,
+      6,
+      6,
+      6,
+      6
+    ],
+    "avengers-infinity-war": [
+      null,
+      null,
+      null,
+      7,
+      7,
+      7,
+      7
+    ],
+    "ne-zha-2": [
+      null,
+      null,
+      null,
+      8,
+      8,
+      8,
+      8
+    ],
+    "spider-man-no-way-home": [
+      null,
+      null,
+      null,
+      9,
+      9,
+      9,
+      9
+    ],
+    "zootopia-2": [
+      null,
+      null,
+      null,
+      10,
+      10,
+      10,
+      10
+    ],
+    "inside-out-2-2024": [
+      null,
+      null,
+      null,
+      11,
+      11,
+      12,
+      12
+    ],
+    "jurassic-world": [
+      null,
+      null,
+      null,
+      12,
+      13,
+      13,
+      13
+    ],
+    "the-lion-king-2019": [
+      null,
+      null,
+      null,
+      13,
+      14,
+      14,
+      14
+    ],
+    "the-avengers-2012": [
+      null,
+      null,
+      null,
+      14,
+      15,
+      15,
+      15
+    ],
+    "furious-7": [
+      null,
+      null,
+      null,
+      15,
+      16,
+      16,
+      16
+    ],
+    "avatar-fire-and-ash": [
+      null,
+      null,
+      null,
+      16,
+      17,
+      17,
+      17
+    ],
+    "the-odyssey-2026": [
+      null,
+      null,
+      null,
+      17,
+      12,
+      11,
+      11
+    ],
+    "top-gun-maverick-2022": [
+      null,
+      null,
+      null,
+      18,
+      18,
+      18,
+      18
+    ],
+    "frozen-2": [
+      null,
+      null,
+      null,
+      19,
+      19,
+      19,
+      19
+    ],
+    "barbie": [
+      null,
+      null,
+      null,
+      20,
+      20,
+      20,
+      20
+    ],
+    "avengers-age-of-ultron": [
+      null,
+      null,
+      null,
+      21,
+      21,
+      21,
+      21
+    ],
+    "the-super-mario-bros-movie": [
+      null,
+      null,
+      null,
+      22,
+      22,
+      22,
+      22
+    ],
+    "deadpool-wolverine": [
+      null,
+      null,
+      null,
+      23,
+      23,
+      23,
+      23
+    ],
+    "black-panther-2018": [
+      null,
+      null,
+      null,
+      24,
+      24,
+      24,
+      24
+    ],
+    "star-wars-the-last-jedi": [
+      null,
+      null,
+      null,
+      25,
+      25,
+      25,
+      25
+    ],
+    "harry-potter-and-the-deathly-hallows-part-2": [
+      null,
+      null,
+      null,
+      26,
+      26,
+      26,
+      26
+    ],
+    "jurassic-world-fallen-kingdom": [
+      null,
+      null,
+      null,
+      27,
+      27,
+      27,
+      27
+    ],
+    "frozen-2013": [
+      null,
+      null,
+      null,
+      28,
+      28,
+      28,
+      28
+    ],
+    "beauty-and-the-beast-2017": [
+      null,
+      null,
+      null,
+      29,
+      29,
+      29,
+      29
+    ],
+    "incredibles-2": [
+      null,
+      null,
+      null,
+      30,
+      30,
+      30,
+      30
+    ],
+    "iron-man-3": [
+      null,
+      null,
+      null,
+      31,
+      31,
+      31,
+      31
+    ],
+    "the-fate-of-the-furious": [
+      null,
+      null,
+      null,
+      32,
+      32,
+      32,
+      32
+    ],
+    "minions": [
+      null,
+      null,
+      null,
+      33,
+      33,
+      33,
+      33
+    ],
+    "captain-america-civil-war": [
+      null,
+      null,
+      null,
+      34,
+      34,
+      34,
+      34
+    ],
+    "aquaman-2018": [
+      null,
+      null,
+      null,
+      35,
+      35,
+      35,
+      35
+    ],
+    "spider-man-far-from-home": [
+      null,
+      null,
+      null,
+      36,
+      37,
+      37,
+      37
+    ],
+    "captain-marvel-2019": [
+      null,
+      null,
+      null,
+      37,
+      38,
+      38,
+      38
+    ],
+    "toy-story-5": [
+      null,
+      null,
+      null,
+      38,
+      36,
+      36,
+      36
+    ],
+    "the-lord-of-the-rings-the-return-of-the-king": [
+      null,
+      null,
+      null,
+      39,
+      39,
+      39,
+      39
+    ],
+    "transformers-dark-of-the-moon": [
+      null,
+      null,
+      null,
+      40,
+      40,
+      40,
+      40
+    ],
+    "skyfall": [
+      null,
+      null,
+      null,
+      41,
+      41,
+      41,
+      41
+    ],
+    "transformers-age-of-extinction": [
+      null,
+      null,
+      null,
+      42,
+      42,
+      42,
+      42
+    ],
+    "the-dark-knight-rises": [
+      null,
+      null,
+      null,
+      43,
+      43,
+      43,
+      43
+    ],
+    "joker-2019": [
+      null,
+      null,
+      null,
+      44,
+      44,
+      44,
+      44
+    ],
+    "toy-story-4": [
+      null,
+      null,
+      null,
+      45,
+      45,
+      45,
+      45
+    ],
+    "star-wars-the-rise-of-skywalker": [
+      null,
+      null,
+      null,
+      46,
+      46,
+      46,
+      46
+    ],
+    "toy-story-3": [
+      null,
+      null,
+      null,
+      47,
+      47,
+      47,
+      47
+    ],
+    "pirates-of-the-caribbean-dead-mans-chest": [
+      null,
+      null,
+      null,
+      48,
+      48,
+      48,
+      48
+    ],
+    "moana-2": [
+      null,
+      null,
+      null,
+      49,
+      49,
+      49,
+      49
+    ],
+    "jurassic-park": [
+      null,
+      null,
+      null,
+      50,
+      50,
+      50,
+      50
+    ],
+    "rogue-one-a-star-wars-story": [
+      null,
+      null,
+      null,
+      51,
+      51,
+      51,
+      51
+    ],
+    "star-wars-episode-i-the-phantom-menace": [
+      null,
+      null,
+      null,
+      52,
+      52,
+      52,
+      52
+    ],
+    "pirates-of-the-caribbean-on-stranger-tides": [
+      null,
+      null,
+      null,
+      53,
+      53,
+      53,
+      53
+    ],
+    "aladdin-2019": [
+      null,
+      null,
+      null,
+      54,
+      54,
+      54,
+      54
+    ],
+    "lilo-stitch-2025": [
+      null,
+      null,
+      null,
+      55,
+      55,
+      55,
+      55
+    ],
+    "despicable-me-3": [
+      null,
+      null,
+      null,
+      56,
+      56,
+      56,
+      56
+    ],
+    "alice-in-wonderland-2010": [
+      null,
+      null,
+      null,
+      57,
+      57,
+      57,
+      57
+    ],
+    "finding-dory": [
+      null,
+      null,
+      null,
+      58,
+      58,
+      58,
+      58
+    ],
+    "michael-2026": [
+      null,
+      null,
+      null,
+      59,
+      59,
+      59,
+      59
+    ],
+    "zootopia": [
+      null,
+      null,
+      null,
+      60,
+      60,
+      60,
+      60
+    ],
+    "the-hobbit-an-unexpected-journey": [
+      null,
+      null,
+      null,
+      61,
+      61,
+      61,
+      61
+    ],
+    "the-super-mario-galaxy-movie": [
+      null,
+      null,
+      null,
+      62,
+      62,
+      62,
+      62
+    ],
+    "the-dark-knight": [
+      null,
+      null,
+      null,
+      63,
+      63,
+      63,
+      63
+    ],
+    "jurassic-world-dominion": [
+      null,
+      null,
+      null,
+      64,
+      64,
+      64,
+      64
+    ],
+    "the-lion-king-1994": [
+      null,
+      null,
+      null,
+      65,
+      65,
+      65,
+      65
+    ],
+    "despicable-me-4": [
+      null,
+      null,
+      null,
+      66,
+      66,
+      66,
+      66
+    ],
+    "oppenheimer-2023": [
+      null,
+      null,
+      null,
+      67,
+      67,
+      67,
+      67
+    ],
+    "despicable-me-2": [
+      null,
+      null,
+      null,
+      68,
+      68,
+      68,
+      68
+    ],
+    "harry-potter-and-the-sorcerers-stone": [
+      null,
+      null,
+      null,
+      69,
+      69,
+      69,
+      69
+    ],
+    "jumanji-welcome-to-the-jungle": [
+      null,
+      null,
+      null,
+      70,
+      70,
+      70,
+      70
+    ],
+    "a-minecraft-movie": [
+      null,
+      null,
+      null,
+      71,
+      71,
+      71,
+      71
+    ],
+    "pirates-of-the-caribbean-at-worlds-end": [
+      null,
+      null,
+      null,
+      72,
+      72,
+      72,
+      72
+    ],
+    "the-hobbit-the-desolation-of-smaug": [
+      null,
+      null,
+      null,
+      73,
+      73,
+      73,
+      73
+    ],
+    "doctor-strange-in-the-multiverse-of-madness": [
+      null,
+      null,
+      null,
+      74,
+      74,
+      74,
+      74
+    ],
+    "the-jungle-book-2016": [
+      null,
+      null,
+      null,
+      75,
+      75,
+      75,
+      75
+    ],
+    "harry-potter-and-the-deathly-hallows-part-i": [
+      null,
+      null,
+      null,
+      76,
+      76,
+      76,
+      76
+    ],
+    "the-hobbit-the-battle-of-the-five-armies": [
+      null,
+      null,
+      null,
+      77,
+      77,
+      78,
+      78
+    ],
+    "minions-the-rise-of-gru": [
+      null,
+      null,
+      null,
+      78,
+      78,
+      77,
+      77
+    ],
+    "harry-potter-and-the-order-of-the-phoenix": [
+      null,
+      null,
+      null,
+      79,
+      79,
+      79,
+      79
+    ],
+    "finding-nemo": [
+      null,
+      null,
+      null,
+      80,
+      80,
+      80,
+      80
+    ],
+    "shrek-2": [
+      null,
+      null,
+      null,
+      81,
+      81,
+      81,
+      81
+    ],
+    "the-lord-of-the-rings-the-two-towers": [
+      null,
+      null,
+      null,
+      82,
+      82,
+      82,
+      82
+    ],
+    "harry-potter-and-the-half-blood-prince": [
+      null,
+      null,
+      null,
+      83,
+      83,
+      83,
+      83
+    ],
+    "star-wars-episode-iii-revenge-of-the-sith": [
+      null,
+      null,
+      null,
+      84,
+      84,
+      84,
+      84
+    ],
+    "the-lord-of-the-rings-the-fellowship-of-the-ring": [
+      null,
+      null,
+      null,
+      85,
+      85,
+      85,
+      85
+    ],
+    "spider-man-3": [
+      null,
+      null,
+      null,
+      86,
+      86,
+      86,
+      86
+    ],
+    "harry-potter-and-the-goblet-of-fire": [
+      null,
+      null,
+      null,
+      87,
+      87,
+      87,
+      87
+    ],
+    "ice-age-dawn-of-the-dinosaurs": [
+      null,
+      null,
+      null,
+      88,
+      88,
+      88,
+      88
+    ],
+    "the-secret-life-of-pets": [
+      null,
+      null,
+      null,
+      89,
+      89,
+      89,
+      89
+    ],
+    "ice-age-continental-drift": [
+      null,
+      null,
+      null,
+      90,
+      90,
+      91,
+      91
+    ],
+    "bohemian-rhapsody": [
+      null,
+      null,
+      null,
+      91,
+      91,
+      92,
+      92
+    ],
+    "spectre": [
+      null,
+      null,
+      null,
+      92,
+      92,
+      93,
+      93
+    ],
+    "spider-man-homecoming": [
+      null,
+      null,
+      null,
+      93,
+      93,
+      90,
+      90
+    ],
+    "harry-potter-and-the-chamber-of-secrets": [
+      null,
+      null,
+      null,
+      94,
+      94,
+      94,
+      94
+    ],
+    "batman-v-superman-dawn-of-justice": [
+      null,
+      null,
+      null,
+      95,
+      95,
+      95,
+      95
+    ],
+    "jurassic-world-rebirth": [
+      null,
+      null,
+      null,
+      96,
+      96,
+      96,
+      96
+    ],
+    "guardians-of-the-galaxy-vol-2": [
+      null,
+      null,
+      null,
+      97,
+      97,
+      97,
+      97
+    ],
+    "the-hunger-games-catching-fire": [
+      null,
+      null,
+      null,
+      98,
+      98,
+      98,
+      98
+    ],
+    "black-panther-wakanda-forever-2022": [
+      null,
+      null,
+      null,
+      99,
+      99,
+      99,
+      99
+    ],
+    "venom-2018": [
+      null,
+      null,
+      null,
+      100,
+      100,
+      null,
+      null
+    ],
+    "inside-out-2015": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      100
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-12-11",
+  "films": 15386,
+  "sources": 305,
+  "excluded": [
+    "sternpaul-watchlist.json",
+    "ratings.json"
+  ],
+  "shards": {
+    "_other": {
+      "file": "_other.json",
+      "films": 154
+    },
+    "a": {
+      "file": "a.json",
+      "films": 991
+    },
+    "b": {
+      "file": "b.json",
+      "films": 900
+    },
+    "c": {
+      "file": "c.json",
+      "films": 692
+    },
+    "d": {
+      "file": "d.json",
+      "films": 704
+    },
+    "e": {
+      "file": "e.json",
+      "films": 348
+    },
+    "f": {
+      "file": "f.json",
+      "films": 517
+    },
+    "g": {
+      "file": "g.json",
+      "films": 383
+    },
+    "h": {
+      "file": "h.json",
+      "films": 545
+    },
+    "i": {
+      "file": "i.json",
+      "films": 447
+    },
+    "j": {
+      "file": "j.json",
+      "films": 254
+    },
+    "k": {
+      "file": "k.json",
+      "films": 242
+    },
+    "l": {
+      "file": "l.json",
+      "films": 649
+    },
+    "m": {
+      "file": "m.json",
+      "films": 915
+    },
+    "n": {
+      "file": "n.json",
+      "films": 370
+    },
+    "o": {
+      "file": "o.json",
+      "films": 331
+    },
+    "p": {
+      "file": "p.json",
+      "films": 537
+    },
+    "q": {
+      "file": "q.json",
+      "films": 43
+    },
+    "r": {
+      "file": "r.json",
+      "films": 445
+    },
+    "s": {
+      "file": "s.json",
+      "films": 1173
+    },
+    "t": {
+      "file": "t.json",
+      "films": 3789
+    },
+    "u": {
+      "file": "u.json",
+      "films": 109
+    },
+    "v": {
+      "file": "v.json",
+      "films": 161
+    },
+    "w": {
+      "file": "w.json",
+      "films": 498
+    },
+    "x": {
+      "file": "x.json",
+      "films": 17
+    },
+    "y": {
+      "file": "y.json",
+      "films": 99
+    },
+    "z": {
+      "file": "z.json",
+      "films": 73
+    }
+  },
+  "schema": "slug -> { title, release_year, id, imdb_id?, lists: [{ list, position }] }"
+}

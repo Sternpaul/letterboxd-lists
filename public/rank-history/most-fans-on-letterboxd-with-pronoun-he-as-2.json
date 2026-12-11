@@ -1,0 +1,915 @@
+{
+  "list": "most-fans-on-letterboxd-with-pronoun-he-as-2.json",
+  "ranked": true,
+  "months": [
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "films": {
+    "interstellar": [
+      null,
+      null,
+      null,
+      1,
+      1,
+      1,
+      1
+    ],
+    "the-dark-knight": [
+      null,
+      null,
+      null,
+      2,
+      2,
+      2,
+      2
+    ],
+    "whiplash-2014": [
+      null,
+      null,
+      null,
+      3,
+      3,
+      3,
+      3
+    ],
+    "fight-club": [
+      null,
+      null,
+      null,
+      4,
+      4,
+      4,
+      4
+    ],
+    "spider-man-into-the-spider-verse": [
+      null,
+      null,
+      null,
+      5,
+      5,
+      5,
+      5
+    ],
+    "parasite-2019": [
+      null,
+      null,
+      null,
+      6,
+      6,
+      6,
+      6
+    ],
+    "pulp-fiction": [
+      null,
+      null,
+      null,
+      7,
+      7,
+      7,
+      7
+    ],
+    "everything-everywhere-all-at-once": [
+      null,
+      null,
+      null,
+      8,
+      8,
+      8,
+      8
+    ],
+    "the-empire-strikes-back": [
+      null,
+      null,
+      null,
+      9,
+      9,
+      9,
+      9
+    ],
+    "la-la-land": [
+      null,
+      null,
+      null,
+      10,
+      10,
+      10,
+      10
+    ],
+    "the-godfather": [
+      null,
+      null,
+      null,
+      11,
+      11,
+      11,
+      11
+    ],
+    "the-shawshank-redemption": [
+      null,
+      null,
+      null,
+      12,
+      12,
+      12,
+      12
+    ],
+    "goodfellas": [
+      null,
+      null,
+      null,
+      13,
+      13,
+      13,
+      13
+    ],
+    "blade-runner-2049": [
+      null,
+      null,
+      null,
+      14,
+      14,
+      14,
+      14
+    ],
+    "2001-a-space-odyssey": [
+      null,
+      null,
+      null,
+      15,
+      15,
+      15,
+      15
+    ],
+    "inception": [
+      null,
+      null,
+      null,
+      16,
+      16,
+      16,
+      16
+    ],
+    "back-to-the-future": [
+      null,
+      null,
+      null,
+      17,
+      17,
+      17,
+      17
+    ],
+    "eternal-sunshine-of-the-spotless-mind": [
+      null,
+      null,
+      null,
+      18,
+      18,
+      18,
+      18
+    ],
+    "blade-runner": [
+      null,
+      null,
+      null,
+      19,
+      19,
+      19,
+      19
+    ],
+    "the-batman": [
+      null,
+      null,
+      null,
+      20,
+      20,
+      20,
+      20
+    ],
+    "taxi-driver": [
+      null,
+      null,
+      null,
+      21,
+      21,
+      21,
+      21
+    ],
+    "scott-pilgrim-vs-the-world": [
+      null,
+      null,
+      null,
+      22,
+      22,
+      22,
+      22
+    ],
+    "the-lord-of-the-rings-the-return-of-the-king": [
+      null,
+      null,
+      null,
+      23,
+      23,
+      23,
+      23
+    ],
+    "inglourious-basterds": [
+      null,
+      null,
+      null,
+      24,
+      24,
+      24,
+      24
+    ],
+    "the-thing": [
+      null,
+      null,
+      null,
+      25,
+      25,
+      25,
+      25
+    ],
+    "the-grand-budapest-hotel": [
+      null,
+      null,
+      null,
+      26,
+      26,
+      26,
+      26
+    ],
+    "spirited-away": [
+      null,
+      null,
+      null,
+      27,
+      27,
+      27,
+      27
+    ],
+    "there-will-be-blood": [
+      null,
+      null,
+      null,
+      28,
+      28,
+      28,
+      28
+    ],
+    "the-shining": [
+      null,
+      null,
+      null,
+      29,
+      29,
+      29,
+      29
+    ],
+    "the-lord-of-the-rings-the-fellowship-of-the-ring": [
+      null,
+      null,
+      null,
+      30,
+      30,
+      30,
+      30
+    ],
+    "jurassic-park": [
+      null,
+      null,
+      null,
+      31,
+      31,
+      31,
+      31
+    ],
+    "the-social-network": [
+      null,
+      null,
+      null,
+      32,
+      32,
+      32,
+      32
+    ],
+    "her": [
+      null,
+      null,
+      null,
+      33,
+      33,
+      33,
+      33
+    ],
+    "mulholland-drive": [
+      null,
+      null,
+      null,
+      34,
+      34,
+      34,
+      34
+    ],
+    "drive-2011": [
+      null,
+      null,
+      null,
+      35,
+      35,
+      35,
+      35
+    ],
+    "alien": [
+      null,
+      null,
+      null,
+      36,
+      36,
+      36,
+      36
+    ],
+    "django-unchained": [
+      null,
+      null,
+      null,
+      37,
+      37,
+      37,
+      37
+    ],
+    "arrival-2016": [
+      null,
+      null,
+      null,
+      38,
+      38,
+      38,
+      38
+    ],
+    "se7en": [
+      null,
+      null,
+      null,
+      39,
+      39,
+      39,
+      39
+    ],
+    "the-big-lebowski": [
+      null,
+      null,
+      null,
+      40,
+      40,
+      40,
+      40
+    ],
+    "american-psycho": [
+      null,
+      null,
+      null,
+      41,
+      41,
+      41,
+      41
+    ],
+    "the-lighthouse-2019": [
+      null,
+      null,
+      null,
+      42,
+      42,
+      42,
+      42
+    ],
+    "forrest-gump": [
+      null,
+      null,
+      null,
+      43,
+      43,
+      43,
+      43
+    ],
+    "the-matrix": [
+      null,
+      null,
+      null,
+      44,
+      44,
+      44,
+      44
+    ],
+    "no-country-for-old-men": [
+      null,
+      null,
+      null,
+      45,
+      45,
+      45,
+      45
+    ],
+    "the-truman-show": [
+      null,
+      null,
+      null,
+      46,
+      46,
+      46,
+      46
+    ],
+    "apocalypse-now": [
+      null,
+      null,
+      null,
+      47,
+      47,
+      47,
+      47
+    ],
+    "star-wars": [
+      null,
+      null,
+      null,
+      48,
+      48,
+      48,
+      48
+    ],
+    "fantastic-mr-fox": [
+      null,
+      null,
+      null,
+      49,
+      49,
+      49,
+      49
+    ],
+    "mad-max-fury-road": [
+      null,
+      null,
+      null,
+      50,
+      50,
+      50,
+      50
+    ],
+    "donnie-darko": [
+      null,
+      null,
+      null,
+      51,
+      51,
+      51,
+      51
+    ],
+    "baby-driver": [
+      null,
+      null,
+      null,
+      52,
+      52,
+      52,
+      52
+    ],
+    "la-haine": [
+      null,
+      null,
+      null,
+      53,
+      53,
+      53,
+      53
+    ],
+    "good-will-hunting": [
+      null,
+      null,
+      null,
+      54,
+      54,
+      54,
+      54
+    ],
+    "scream": [
+      null,
+      null,
+      null,
+      55,
+      55,
+      55,
+      55
+    ],
+    "12-angry-men": [
+      null,
+      null,
+      null,
+      56,
+      56,
+      56,
+      56
+    ],
+    "oldboy": [
+      null,
+      null,
+      null,
+      57,
+      57,
+      57,
+      57
+    ],
+    "a-clockwork-orange": [
+      null,
+      null,
+      null,
+      58,
+      58,
+      58,
+      58
+    ],
+    "neon-genesis-evangelion-the-end-of-evangelion": [
+      null,
+      null,
+      null,
+      59,
+      59,
+      59,
+      59
+    ],
+    "call-me-by-your-name": [
+      null,
+      null,
+      null,
+      60,
+      60,
+      60,
+      60
+    ],
+    "star-wars-episode-iii-revenge-of-the-sith": [
+      null,
+      null,
+      null,
+      61,
+      61,
+      61,
+      61
+    ],
+    "kill-bill-vol-1": [
+      null,
+      null,
+      null,
+      62,
+      62,
+      62,
+      62
+    ],
+    "hereditary": [
+      null,
+      null,
+      null,
+      63,
+      63,
+      63,
+      63
+    ],
+    "prisoners": [
+      null,
+      null,
+      null,
+      64,
+      64,
+      64,
+      64
+    ],
+    "princess-mononoke": [
+      null,
+      null,
+      null,
+      65,
+      65,
+      65,
+      65
+    ],
+    "the-wolf-of-wall-street": [
+      null,
+      null,
+      null,
+      66,
+      66,
+      66,
+      66
+    ],
+    "the-godfather-part-ii": [
+      null,
+      null,
+      null,
+      67,
+      67,
+      67,
+      67
+    ],
+    "trainspotting": [
+      null,
+      null,
+      null,
+      68,
+      68,
+      68,
+      68
+    ],
+    "in-the-mood-for-love": [
+      null,
+      null,
+      null,
+      69,
+      69,
+      69,
+      69
+    ],
+    "lost-in-translation": [
+      null,
+      null,
+      null,
+      70,
+      70,
+      70,
+      70
+    ],
+    "the-perks-of-being-a-wallflower": [
+      null,
+      null,
+      null,
+      71,
+      71,
+      71,
+      71
+    ],
+    "the-good-the-bad-and-the-ugly": [
+      null,
+      null,
+      null,
+      72,
+      72,
+      72,
+      72
+    ],
+    "city-of-god": [
+      null,
+      null,
+      null,
+      73,
+      73,
+      73,
+      73
+    ],
+    "moonlight-2016": [
+      null,
+      null,
+      null,
+      74,
+      74,
+      74,
+      74
+    ],
+    "spider-man-2": [
+      null,
+      null,
+      null,
+      75,
+      75,
+      75,
+      75
+    ],
+    "chungking-express": [
+      null,
+      null,
+      null,
+      76,
+      76,
+      76,
+      76
+    ],
+    "spider-man-no-way-home": [
+      null,
+      null,
+      null,
+      77,
+      77,
+      77,
+      77
+    ],
+    "hot-fuzz": [
+      null,
+      null,
+      null,
+      78,
+      78,
+      78,
+      78
+    ],
+    "jaws": [
+      null,
+      null,
+      null,
+      79,
+      79,
+      79,
+      79
+    ],
+    "avengers-endgame": [
+      null,
+      null,
+      null,
+      80,
+      80,
+      80,
+      80
+    ],
+    "portrait-of-a-lady-on-fire": [
+      null,
+      null,
+      null,
+      81,
+      81,
+      81,
+      81
+    ],
+    "before-sunrise": [
+      null,
+      null,
+      null,
+      82,
+      82,
+      82,
+      82
+    ],
+    "joker-2019": [
+      null,
+      null,
+      null,
+      83,
+      83,
+      83,
+      83
+    ],
+    "the-prestige": [
+      null,
+      null,
+      null,
+      84,
+      84,
+      84,
+      84
+    ],
+    "the-silence-of-the-lambs": [
+      null,
+      null,
+      null,
+      85,
+      85,
+      85,
+      85
+    ],
+    "halloween-1978": [
+      null,
+      null,
+      null,
+      86,
+      86,
+      86,
+      86
+    ],
+    "raiders-of-the-lost-ark": [
+      null,
+      null,
+      null,
+      87,
+      87,
+      87,
+      87
+    ],
+    "stalker": [
+      null,
+      null,
+      null,
+      88,
+      88,
+      88,
+      88
+    ],
+    "your-name": [
+      null,
+      null,
+      null,
+      89,
+      89,
+      89,
+      89
+    ],
+    "dune-2021": [
+      null,
+      null,
+      null,
+      90,
+      90,
+      90,
+      90
+    ],
+    "children-of-men": [
+      null,
+      null,
+      null,
+      91,
+      91,
+      91,
+      91
+    ],
+    "knives-out-2019": [
+      null,
+      null,
+      null,
+      92,
+      92,
+      92,
+      92
+    ],
+    "akira": [
+      null,
+      null,
+      null,
+      93,
+      93,
+      93,
+      93
+    ],
+    "avengers-infinity-war": [
+      null,
+      null,
+      null,
+      94,
+      94,
+      94,
+      94
+    ],
+    "dead-poets-society": [
+      null,
+      null,
+      null,
+      95,
+      95,
+      95,
+      95
+    ],
+    "the-departed": [
+      null,
+      null,
+      null,
+      96,
+      96,
+      96,
+      96
+    ],
+    "once-upon-a-time-in-hollywood": [
+      null,
+      null,
+      null,
+      97,
+      97,
+      97,
+      97
+    ],
+    "paris-texas": [
+      null,
+      null,
+      null,
+      98,
+      98,
+      98,
+      98
+    ],
+    "midsommar": [
+      null,
+      null,
+      null,
+      99,
+      99,
+      99,
+      99
+    ],
+    "perfect-blue": [
+      null,
+      null,
+      null,
+      100,
+      100,
+      100,
+      100
+    ]
+  }
+}

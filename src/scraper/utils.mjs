@@ -13,6 +13,7 @@ const movieCachePath = path.join(__dirname, 'movie_cache.json');
 const LETTERBOXD_ORIGIN = 'https://letterboxd.com/';
 const IMDB_REGEX = /imdb\.com\/title\/(.*?)(\/|$)/i;
 const TMDB_REGEX = /themoviedb\.org\/movie\/(.*?)(\/|$)/;
+const TMDB_TV_REGEX = /themoviedb\.org\/tv\/(.*?)(\/|$)/;
 const NEXT_PAGE_REGEX = /\/page\/(\d+)/;
 
 // Enforce IPv4 (family: 4) to eliminate Node 20 Happy Eyeballs dual-stack
@@ -147,8 +148,10 @@ export function normalizeSlug(slug) {
 export function isCacheStale(movie) {
     if (!movie || !movie.title) return true;
     
-    // 1. If TMDb ID is missing (0), retry to see if Letterboxd linked TMDb
-    if (!movie.id || movie.id === 0) return true;
+    // 1. If neither a TMDb movie id nor a TMDb tv id is present, retry: miniseries link to
+    //    themoviedb.org/tv/<id> (Letterboxd stores them as tv), films to /movie/<id>.
+    const hasAnyTmdb = (movie.id && movie.id !== 0) || (movie.tmdb_tv_id && movie.tmdb_tv_id !== 0);
+    if (!hasAnyTmdb) return true;
 
     // 2. If title contains tentative keywords like "Untitled", "Project", "TBA"
     const lowerTitle = movie.title.toLowerCase();
@@ -219,9 +222,10 @@ export async function getMovieDetail(slug) {
             name: $('.headline-1').text().trim(),
             published: $("a[href^='/films/year']").text().trim(),
             imdb: null,
-            tmdb: null
+            tmdb: null,
+            tv: null
         };
-        
+
         const imdbHref = $('[data-track-action="imdb" i]').attr('href') || $('[data-track-action="IMDB" i]').attr('href');
         if (imdbHref) {
             const match = imdbHref.match(IMDB_REGEX);
@@ -232,6 +236,8 @@ export async function getMovieDetail(slug) {
         if (tmdbHref) {
             const match = tmdbHref.match(TMDB_REGEX);
             if (match && match[1]) details.tmdb = match[1];
+            const tvMatch = tmdbHref.match(TMDB_TV_REGEX);
+            if (tvMatch && tvMatch[1]) details.tv = tvMatch[1];
         }
 
         return details;

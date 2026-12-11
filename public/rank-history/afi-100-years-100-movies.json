@@ -1,0 +1,915 @@
+{
+  "list": "afi-100-years-100-movies.json",
+  "ranked": true,
+  "months": [
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "films": {
+    "citizen-kane": [
+      null,
+      null,
+      null,
+      1,
+      1,
+      1,
+      1
+    ],
+    "the-godfather": [
+      null,
+      null,
+      null,
+      2,
+      2,
+      2,
+      2
+    ],
+    "casablanca": [
+      null,
+      null,
+      null,
+      3,
+      3,
+      3,
+      3
+    ],
+    "raging-bull": [
+      null,
+      null,
+      null,
+      4,
+      4,
+      4,
+      4
+    ],
+    "singin-in-the-rain": [
+      null,
+      null,
+      null,
+      5,
+      5,
+      5,
+      5
+    ],
+    "gone-with-the-wind": [
+      null,
+      null,
+      null,
+      6,
+      6,
+      6,
+      6
+    ],
+    "lawrence-of-arabia": [
+      null,
+      null,
+      null,
+      7,
+      7,
+      7,
+      7
+    ],
+    "schindlers-list": [
+      null,
+      null,
+      null,
+      8,
+      8,
+      8,
+      8
+    ],
+    "vertigo": [
+      null,
+      null,
+      null,
+      9,
+      9,
+      9,
+      9
+    ],
+    "the-wizard-of-oz-1939": [
+      null,
+      null,
+      null,
+      10,
+      10,
+      10,
+      10
+    ],
+    "city-lights": [
+      null,
+      null,
+      null,
+      11,
+      11,
+      11,
+      11
+    ],
+    "the-searchers": [
+      null,
+      null,
+      null,
+      12,
+      12,
+      12,
+      12
+    ],
+    "star-wars": [
+      null,
+      null,
+      null,
+      13,
+      13,
+      13,
+      13
+    ],
+    "psycho": [
+      null,
+      null,
+      null,
+      14,
+      14,
+      14,
+      14
+    ],
+    "2001-a-space-odyssey": [
+      null,
+      null,
+      null,
+      15,
+      15,
+      15,
+      15
+    ],
+    "sunset-boulevard": [
+      null,
+      null,
+      null,
+      16,
+      16,
+      16,
+      16
+    ],
+    "the-graduate": [
+      null,
+      null,
+      null,
+      17,
+      17,
+      17,
+      17
+    ],
+    "the-general": [
+      null,
+      null,
+      null,
+      18,
+      18,
+      18,
+      18
+    ],
+    "on-the-waterfront": [
+      null,
+      null,
+      null,
+      19,
+      19,
+      19,
+      19
+    ],
+    "its-a-wonderful-life": [
+      null,
+      null,
+      null,
+      20,
+      20,
+      20,
+      20
+    ],
+    "chinatown": [
+      null,
+      null,
+      null,
+      21,
+      21,
+      21,
+      21
+    ],
+    "some-like-it-hot": [
+      null,
+      null,
+      null,
+      22,
+      22,
+      22,
+      22
+    ],
+    "the-grapes-of-wrath": [
+      null,
+      null,
+      null,
+      23,
+      23,
+      23,
+      23
+    ],
+    "et-the-extra-terrestrial": [
+      null,
+      null,
+      null,
+      24,
+      24,
+      24,
+      24
+    ],
+    "to-kill-a-mockingbird": [
+      null,
+      null,
+      null,
+      25,
+      25,
+      25,
+      25
+    ],
+    "mr-smith-goes-to-washington": [
+      null,
+      null,
+      null,
+      26,
+      26,
+      26,
+      26
+    ],
+    "high-noon": [
+      null,
+      null,
+      null,
+      27,
+      27,
+      27,
+      27
+    ],
+    "all-about-eve": [
+      null,
+      null,
+      null,
+      28,
+      28,
+      28,
+      28
+    ],
+    "double-indemnity": [
+      null,
+      null,
+      null,
+      29,
+      29,
+      29,
+      29
+    ],
+    "apocalypse-now": [
+      null,
+      null,
+      null,
+      30,
+      30,
+      30,
+      30
+    ],
+    "the-maltese-falcon-1941": [
+      null,
+      null,
+      null,
+      31,
+      31,
+      31,
+      31
+    ],
+    "the-godfather-part-ii": [
+      null,
+      null,
+      null,
+      32,
+      32,
+      32,
+      32
+    ],
+    "one-flew-over-the-cuckoos-nest": [
+      null,
+      null,
+      null,
+      33,
+      33,
+      33,
+      33
+    ],
+    "snow-white-and-the-seven-dwarfs": [
+      null,
+      null,
+      null,
+      34,
+      34,
+      34,
+      34
+    ],
+    "annie-hall": [
+      null,
+      null,
+      null,
+      35,
+      35,
+      35,
+      35
+    ],
+    "the-bridge-on-the-river-kwai": [
+      null,
+      null,
+      null,
+      36,
+      36,
+      36,
+      36
+    ],
+    "the-best-years-of-our-lives": [
+      null,
+      null,
+      null,
+      37,
+      37,
+      37,
+      37
+    ],
+    "the-treasure-of-the-sierra-madre": [
+      null,
+      null,
+      null,
+      38,
+      38,
+      38,
+      38
+    ],
+    "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb": [
+      null,
+      null,
+      null,
+      39,
+      39,
+      39,
+      39
+    ],
+    "the-sound-of-music": [
+      null,
+      null,
+      null,
+      40,
+      40,
+      40,
+      40
+    ],
+    "king-kong": [
+      null,
+      null,
+      null,
+      41,
+      41,
+      41,
+      41
+    ],
+    "bonnie-and-clyde": [
+      null,
+      null,
+      null,
+      42,
+      42,
+      42,
+      42
+    ],
+    "midnight-cowboy": [
+      null,
+      null,
+      null,
+      43,
+      43,
+      43,
+      43
+    ],
+    "the-philadelphia-story": [
+      null,
+      null,
+      null,
+      44,
+      44,
+      44,
+      44
+    ],
+    "shane": [
+      null,
+      null,
+      null,
+      45,
+      45,
+      45,
+      45
+    ],
+    "it-happened-one-night": [
+      null,
+      null,
+      null,
+      46,
+      46,
+      46,
+      46
+    ],
+    "a-streetcar-named-desire": [
+      null,
+      null,
+      null,
+      47,
+      47,
+      47,
+      47
+    ],
+    "rear-window": [
+      null,
+      null,
+      null,
+      48,
+      48,
+      48,
+      48
+    ],
+    "intolerance-loves-struggle-throughout-the-ages": [
+      null,
+      null,
+      null,
+      49,
+      49,
+      49,
+      49
+    ],
+    "the-lord-of-the-rings-the-fellowship-of-the-ring": [
+      null,
+      null,
+      null,
+      50,
+      50,
+      50,
+      50
+    ],
+    "west-side-story": [
+      null,
+      null,
+      null,
+      51,
+      51,
+      51,
+      51
+    ],
+    "taxi-driver": [
+      null,
+      null,
+      null,
+      52,
+      52,
+      52,
+      52
+    ],
+    "the-deer-hunter": [
+      null,
+      null,
+      null,
+      53,
+      53,
+      53,
+      53
+    ],
+    "mash": [
+      null,
+      null,
+      null,
+      54,
+      54,
+      54,
+      54
+    ],
+    "north-by-northwest": [
+      null,
+      null,
+      null,
+      55,
+      55,
+      55,
+      55
+    ],
+    "jaws": [
+      null,
+      null,
+      null,
+      56,
+      56,
+      56,
+      56
+    ],
+    "rocky": [
+      null,
+      null,
+      null,
+      57,
+      57,
+      57,
+      57
+    ],
+    "the-gold-rush": [
+      null,
+      null,
+      null,
+      58,
+      58,
+      58,
+      58
+    ],
+    "nashville": [
+      null,
+      null,
+      null,
+      59,
+      59,
+      59,
+      59
+    ],
+    "duck-soup-1933": [
+      null,
+      null,
+      null,
+      60,
+      60,
+      60,
+      60
+    ],
+    "sullivans-travels": [
+      null,
+      null,
+      null,
+      61,
+      61,
+      61,
+      61
+    ],
+    "american-graffiti": [
+      null,
+      null,
+      null,
+      62,
+      62,
+      62,
+      62
+    ],
+    "cabaret": [
+      null,
+      null,
+      null,
+      63,
+      63,
+      63,
+      63
+    ],
+    "network": [
+      null,
+      null,
+      null,
+      64,
+      64,
+      64,
+      64
+    ],
+    "the-african-queen": [
+      null,
+      null,
+      null,
+      65,
+      65,
+      65,
+      65
+    ],
+    "raiders-of-the-lost-ark": [
+      null,
+      null,
+      null,
+      66,
+      66,
+      66,
+      66
+    ],
+    "whos-afraid-of-virginia-woolf": [
+      null,
+      null,
+      null,
+      67,
+      67,
+      67,
+      67
+    ],
+    "unforgiven": [
+      null,
+      null,
+      null,
+      68,
+      68,
+      68,
+      68
+    ],
+    "tootsie": [
+      null,
+      null,
+      null,
+      69,
+      69,
+      69,
+      69
+    ],
+    "a-clockwork-orange": [
+      null,
+      null,
+      null,
+      70,
+      70,
+      70,
+      70
+    ],
+    "saving-private-ryan": [
+      null,
+      null,
+      null,
+      71,
+      71,
+      71,
+      71
+    ],
+    "the-shawshank-redemption": [
+      null,
+      null,
+      null,
+      72,
+      72,
+      72,
+      72
+    ],
+    "butch-cassidy-and-the-sundance-kid": [
+      null,
+      null,
+      null,
+      73,
+      73,
+      73,
+      73
+    ],
+    "the-silence-of-the-lambs": [
+      null,
+      null,
+      null,
+      74,
+      74,
+      74,
+      74
+    ],
+    "in-the-heat-of-the-night": [
+      null,
+      null,
+      null,
+      75,
+      75,
+      75,
+      75
+    ],
+    "forrest-gump": [
+      null,
+      null,
+      null,
+      76,
+      76,
+      76,
+      76
+    ],
+    "all-the-presidents-men": [
+      null,
+      null,
+      null,
+      77,
+      77,
+      77,
+      77
+    ],
+    "modern-times": [
+      null,
+      null,
+      null,
+      78,
+      78,
+      78,
+      78
+    ],
+    "the-wild-bunch": [
+      null,
+      null,
+      null,
+      79,
+      79,
+      79,
+      79
+    ],
+    "the-apartment": [
+      null,
+      null,
+      null,
+      80,
+      80,
+      80,
+      80
+    ],
+    "spartacus": [
+      null,
+      null,
+      null,
+      81,
+      81,
+      81,
+      81
+    ],
+    "sunrise-a-song-of-two-humans": [
+      null,
+      null,
+      null,
+      82,
+      82,
+      82,
+      82
+    ],
+    "titanic-1997": [
+      null,
+      null,
+      null,
+      83,
+      83,
+      83,
+      83
+    ],
+    "easy-rider": [
+      null,
+      null,
+      null,
+      84,
+      84,
+      84,
+      84
+    ],
+    "a-night-at-the-opera": [
+      null,
+      null,
+      null,
+      85,
+      85,
+      85,
+      85
+    ],
+    "platoon": [
+      null,
+      null,
+      null,
+      86,
+      86,
+      86,
+      86
+    ],
+    "12-angry-men": [
+      null,
+      null,
+      null,
+      87,
+      87,
+      87,
+      87
+    ],
+    "bringing-up-baby": [
+      null,
+      null,
+      null,
+      88,
+      88,
+      88,
+      88
+    ],
+    "the-sixth-sense": [
+      null,
+      null,
+      null,
+      89,
+      89,
+      89,
+      89
+    ],
+    "swing-time": [
+      null,
+      null,
+      null,
+      90,
+      90,
+      90,
+      90
+    ],
+    "sophies-choice": [
+      null,
+      null,
+      null,
+      91,
+      91,
+      91,
+      91
+    ],
+    "goodfellas": [
+      null,
+      null,
+      null,
+      92,
+      92,
+      92,
+      92
+    ],
+    "the-french-connection": [
+      null,
+      null,
+      null,
+      93,
+      93,
+      93,
+      93
+    ],
+    "pulp-fiction": [
+      null,
+      null,
+      null,
+      94,
+      94,
+      94,
+      94
+    ],
+    "the-last-picture-show": [
+      null,
+      null,
+      null,
+      95,
+      95,
+      95,
+      95
+    ],
+    "do-the-right-thing": [
+      null,
+      null,
+      null,
+      96,
+      96,
+      96,
+      96
+    ],
+    "blade-runner": [
+      null,
+      null,
+      null,
+      97,
+      97,
+      97,
+      97
+    ],
+    "yankee-doodle-dandy": [
+      null,
+      null,
+      null,
+      98,
+      98,
+      98,
+      98
+    ],
+    "toy-story": [
+      null,
+      null,
+      null,
+      99,
+      99,
+      99,
+      99
+    ],
+    "ben-hur-1959": [
+      null,
+      null,
+      null,
+      100,
+      100,
+      100,
+      100
+    ]
+  }
+}

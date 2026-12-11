@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { parseDailyJsonFiles, getSubsetSources, planSubsets, buildLegacyOutputs } from './make_subsets.mjs';
+import { parseDailyJsonFiles, parseSeasonalJsonFiles, getSubsetSources, planSubsets, buildLegacyOutputs } from './make_subsets.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const scraperDir = __dirname;
@@ -62,6 +62,8 @@ if (fs.existsSync(ymlFile)) {
 }
 
 const dailyJsonFiles = parseDailyJsonFiles(ymlContent);
+const seasonalJsonFiles = parseSeasonalJsonFiles(ymlContent);
+const currentMonth = String(new Date().getUTCMonth() + 1).padStart(2, '0');
 
 // Smaller versions (halves/quarters) derived from every list by make_subsets.mjs
 const subsetPlan = planSubsets({ publicDir, sourceFiles: getSubsetSources(ymlContent, officialLists), legacyOutputs: buildLegacyOutputs(officialLists) });
@@ -149,7 +151,9 @@ for (const list of officialLists) {
                 status = "Failed 🚨";
             }
 
-            if (dailyJsonFiles.has(jsonName) || derivedJsonFiles.has(jsonName)) {
+            if (seasonalJsonFiles.has(jsonName)) {
+                status = seasonalJsonFiles.get(jsonName).includes(currentMonth) ? 'Seasonal Sync 🟢' : 'Seasonal 📦';
+            } else if (dailyJsonFiles.has(jsonName) || derivedJsonFiles.has(jsonName)) {
                 status = "Daily Sync 🟢";
             } else if (status !== "Failed 🚨") {
                 status = `Not actively scraped 📦`;
@@ -159,7 +163,7 @@ for (const list of officialLists) {
     }
 
     // Add extra indicators for failure
-    if (status.includes("Daily Sync") && !isSuccess) {
+    if ((status.includes("Daily Sync") || status.includes("Seasonal Sync")) && !isSuccess) {
         status = "Failed 🚨";
     }
 
@@ -168,7 +172,7 @@ for (const list of officialLists) {
         siteEntries.push({
             name: list.name,
             category: list.category,
-            status: status.includes('Daily') ? 'daily' : 'archived',
+            status: status.includes('Seasonal') ? 'seasonal' : (status.includes('Daily') ? 'daily' : 'archived'),
             json: jsonName,
             letterboxd: list.shortUrl,
             total: Number(totalItems),

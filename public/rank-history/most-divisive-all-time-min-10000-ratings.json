@@ -1,0 +1,915 @@
+{
+  "list": "most-divisive-all-time-min-10000-ratings.json",
+  "ranked": true,
+  "months": [
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "films": {
+    "the-room": [
+      null,
+      null,
+      null,
+      1,
+      1,
+      1,
+      1
+    ],
+    "white-chicks": [
+      null,
+      null,
+      null,
+      2,
+      2,
+      2,
+      2
+    ],
+    "the-twilight-saga-breaking-dawn-part-2": [
+      null,
+      null,
+      null,
+      3,
+      3,
+      3,
+      3
+    ],
+    "high-school-musical-2": [
+      null,
+      null,
+      null,
+      4,
+      4,
+      4,
+      4
+    ],
+    "the-twilight-saga-breaking-dawn-part-1": [
+      null,
+      null,
+      null,
+      5,
+      5,
+      5,
+      5
+    ],
+    "high-school-musical": [
+      null,
+      null,
+      null,
+      6,
+      6,
+      6,
+      6
+    ],
+    "the-cat-in-the-hat-2003": [
+      null,
+      null,
+      null,
+      7,
+      7,
+      7,
+      7
+    ],
+    "spring-breakers": [
+      null,
+      null,
+      null,
+      8,
+      8,
+      8,
+      8
+    ],
+    "fifty-shades-darker": [
+      null,
+      null,
+      null,
+      9,
+      9,
+      9,
+      9
+    ],
+    "mamma-mia": [
+      null,
+      null,
+      null,
+      10,
+      10,
+      10,
+      10
+    ],
+    "crash-2004": [
+      null,
+      null,
+      null,
+      11,
+      11,
+      11,
+      11
+    ],
+    "sucker-punch": [
+      null,
+      null,
+      null,
+      12,
+      12,
+      12,
+      12
+    ],
+    "speed-racer": [
+      null,
+      null,
+      null,
+      13,
+      13,
+      13,
+      13
+    ],
+    "grown-ups-2": [
+      null,
+      null,
+      null,
+      14,
+      14,
+      14,
+      14
+    ],
+    "twilight-2008": [
+      null,
+      null,
+      null,
+      15,
+      15,
+      15,
+      15
+    ],
+    "the-tree-of-life-2011": [
+      null,
+      null,
+      null,
+      16,
+      16,
+      16,
+      16
+    ],
+    "mother-2017": [
+      null,
+      null,
+      null,
+      17,
+      17,
+      17,
+      17
+    ],
+    "resident-evil-retribution": [
+      null,
+      null,
+      null,
+      18,
+      18,
+      18,
+      18
+    ],
+    "sharknado": [
+      null,
+      null,
+      null,
+      19,
+      19,
+      19,
+      19
+    ],
+    "the-twilight-saga-eclipse": [
+      null,
+      null,
+      null,
+      20,
+      20,
+      20,
+      20
+    ],
+    "the-twilight-saga-new-moon": [
+      null,
+      null,
+      null,
+      21,
+      21,
+      21,
+      21
+    ],
+    "pearl-harbor": [
+      null,
+      null,
+      null,
+      22,
+      22,
+      22,
+      22
+    ],
+    "the-boondock-saints": [
+      null,
+      null,
+      null,
+      23,
+      23,
+      23,
+      23
+    ],
+    "transformers-the-last-knight": [
+      null,
+      null,
+      null,
+      24,
+      24,
+      24,
+      24
+    ],
+    "extremely-loud-incredibly-close": [
+      null,
+      null,
+      null,
+      25,
+      25,
+      25,
+      25
+    ],
+    "grown-ups": [
+      null,
+      null,
+      null,
+      26,
+      26,
+      26,
+      26
+    ],
+    "song-to-song": [
+      null,
+      null,
+      null,
+      27,
+      27,
+      27,
+      27
+    ],
+    "the-passion-of-the-christ": [
+      null,
+      null,
+      null,
+      28,
+      28,
+      28,
+      28
+    ],
+    "knight-of-cups": [
+      null,
+      null,
+      null,
+      29,
+      29,
+      29,
+      29
+    ],
+    "jennifers-body": [
+      null,
+      null,
+      null,
+      30,
+      30,
+      30,
+      30
+    ],
+    "project-x-2012": [
+      null,
+      null,
+      null,
+      31,
+      31,
+      31,
+      31
+    ],
+    "the-human-centipede-first-sequence": [
+      null,
+      null,
+      null,
+      32,
+      32,
+      32,
+      32
+    ],
+    "the-hobbit-the-battle-of-the-five-armies": [
+      null,
+      null,
+      null,
+      33,
+      33,
+      33,
+      33
+    ],
+    "transformers-revenge-of-the-fallen": [
+      null,
+      null,
+      null,
+      34,
+      34,
+      34,
+      34
+    ],
+    "dirty-grandpa": [
+      null,
+      null,
+      null,
+      35,
+      35,
+      35,
+      35
+    ],
+    "antichrist": [
+      null,
+      null,
+      null,
+      36,
+      36,
+      36,
+      36
+    ],
+    "transformers-age-of-extinction": [
+      null,
+      null,
+      null,
+      37,
+      37,
+      37,
+      37
+    ],
+    "suicide-squad-2016": [
+      null,
+      null,
+      null,
+      38,
+      38,
+      38,
+      38
+    ],
+    "star-wars-episode-ii-attack-of-the-clones": [
+      null,
+      null,
+      null,
+      39,
+      39,
+      39,
+      39
+    ],
+    "batman-v-superman-dawn-of-justice": [
+      null,
+      null,
+      null,
+      40,
+      40,
+      40,
+      40
+    ],
+    "ghostbusters-2016": [
+      null,
+      null,
+      null,
+      41,
+      41,
+      41,
+      41
+    ],
+    "just-go-with-it": [
+      null,
+      null,
+      null,
+      42,
+      42,
+      42,
+      42
+    ],
+    "you-dont-mess-with-the-zohan": [
+      null,
+      null,
+      null,
+      43,
+      43,
+      43,
+      43
+    ],
+    "scooby-doo": [
+      null,
+      null,
+      null,
+      44,
+      44,
+      44,
+      44
+    ],
+    "only-god-forgives": [
+      null,
+      null,
+      null,
+      45,
+      45,
+      45,
+      45
+    ],
+    "tusk-2014": [
+      null,
+      null,
+      null,
+      46,
+      46,
+      46,
+      46
+    ],
+    "fifty-shades-of-grey": [
+      null,
+      null,
+      null,
+      47,
+      47,
+      47,
+      47
+    ],
+    "the-neon-demon": [
+      null,
+      null,
+      null,
+      48,
+      48,
+      48,
+      48
+    ],
+    "sausage-party": [
+      null,
+      null,
+      null,
+      49,
+      49,
+      49,
+      49
+    ],
+    "movie-43": [
+      null,
+      null,
+      null,
+      50,
+      50,
+      50,
+      50
+    ],
+    "moulin-rouge-2001": [
+      null,
+      null,
+      null,
+      51,
+      51,
+      51,
+      51
+    ],
+    "transformers-dark-of-the-moon": [
+      null,
+      null,
+      null,
+      52,
+      52,
+      52,
+      52
+    ],
+    "how-the-grinch-stole-christmas-2000": [
+      null,
+      null,
+      null,
+      53,
+      53,
+      53,
+      53
+    ],
+    "bee-movie": [
+      null,
+      null,
+      null,
+      54,
+      54,
+      54,
+      54
+    ],
+    "nacho-libre": [
+      null,
+      null,
+      null,
+      55,
+      55,
+      55,
+      55
+    ],
+    "avatar": [
+      null,
+      null,
+      null,
+      56,
+      56,
+      56,
+      56
+    ],
+    "x-men-origins-wolverine": [
+      null,
+      null,
+      null,
+      57,
+      57,
+      57,
+      57
+    ],
+    "shes-the-man": [
+      null,
+      null,
+      null,
+      58,
+      58,
+      58,
+      58
+    ],
+    "the-happening": [
+      null,
+      null,
+      null,
+      59,
+      59,
+      59,
+      59
+    ],
+    "alvin-and-the-chipmunks": [
+      null,
+      null,
+      null,
+      60,
+      60,
+      60,
+      60
+    ],
+    "magic-mike-xxl": [
+      null,
+      null,
+      null,
+      61,
+      61,
+      61,
+      61
+    ],
+    "minions": [
+      null,
+      null,
+      null,
+      62,
+      62,
+      62,
+      62
+    ],
+    "me-before-you": [
+      null,
+      null,
+      null,
+      63,
+      63,
+      63,
+      63
+    ],
+    "star-wars-episode-i-the-phantom-menace": [
+      null,
+      null,
+      null,
+      64,
+      64,
+      64,
+      64
+    ],
+    "divergent": [
+      null,
+      null,
+      null,
+      65,
+      65,
+      65,
+      65
+    ],
+    "the-notebook": [
+      null,
+      null,
+      null,
+      66,
+      66,
+      66,
+      66
+    ],
+    "the-counselor": [
+      null,
+      null,
+      null,
+      67,
+      67,
+      67,
+      67
+    ],
+    "inland-empire": [
+      null,
+      null,
+      null,
+      68,
+      68,
+      68,
+      68
+    ],
+    "alice-in-wonderland-2010": [
+      null,
+      null,
+      null,
+      69,
+      69,
+      69,
+      69
+    ],
+    "alice-through-the-looking-glass-2016": [
+      null,
+      null,
+      null,
+      70,
+      70,
+      70,
+      70
+    ],
+    "resident-evil-afterlife": [
+      null,
+      null,
+      null,
+      71,
+      71,
+      71,
+      71
+    ],
+    "bruno": [
+      null,
+      null,
+      null,
+      72,
+      72,
+      72,
+      72
+    ],
+    "the-greatest-showman": [
+      null,
+      null,
+      null,
+      73,
+      73,
+      73,
+      73
+    ],
+    "the-5th-wave": [
+      null,
+      null,
+      null,
+      74,
+      74,
+      74,
+      74
+    ],
+    "the-blair-witch-project": [
+      null,
+      null,
+      null,
+      75,
+      75,
+      75,
+      75
+    ],
+    "pixels-2015": [
+      null,
+      null,
+      null,
+      76,
+      76,
+      76,
+      76
+    ],
+    "paranormal-activity": [
+      null,
+      null,
+      null,
+      77,
+      77,
+      77,
+      77
+    ],
+    "unfriended": [
+      null,
+      null,
+      null,
+      78,
+      78,
+      78,
+      78
+    ],
+    "across-the-universe": [
+      null,
+      null,
+      null,
+      79,
+      79,
+      79,
+      79
+    ],
+    "halloween": [
+      null,
+      null,
+      null,
+      80,
+      80,
+      80,
+      80
+    ],
+    "jupiter-ascending": [
+      null,
+      null,
+      null,
+      81,
+      81,
+      81,
+      81
+    ],
+    "paul-blart-mall-cop": [
+      null,
+      null,
+      null,
+      82,
+      82,
+      82,
+      82
+    ],
+    "transformers": [
+      null,
+      null,
+      null,
+      83,
+      83,
+      83,
+      83
+    ],
+    "the-pacifier": [
+      null,
+      null,
+      null,
+      84,
+      84,
+      84,
+      84
+    ],
+    "the-lovely-bones": [
+      null,
+      null,
+      null,
+      85,
+      85,
+      85,
+      85
+    ],
+    "cloud-atlas": [
+      null,
+      null,
+      null,
+      86,
+      86,
+      86,
+      86
+    ],
+    "love-actually": [
+      null,
+      null,
+      null,
+      87,
+      87,
+      87,
+      87
+    ],
+    "battleship": [
+      null,
+      null,
+      null,
+      88,
+      88,
+      88,
+      88
+    ],
+    "romeo-juliet-1996": [
+      null,
+      null,
+      null,
+      89,
+      89,
+      89,
+      89
+    ],
+    "les-miserables-2012": [
+      null,
+      null,
+      null,
+      90,
+      90,
+      90,
+      90
+    ],
+    "seven-pounds": [
+      null,
+      null,
+      null,
+      91,
+      91,
+      91,
+      91
+    ],
+    "the-fountain": [
+      null,
+      null,
+      null,
+      92,
+      92,
+      92,
+      92
+    ],
+    "miami-vice": [
+      null,
+      null,
+      null,
+      93,
+      93,
+      93,
+      93
+    ],
+    "click": [
+      null,
+      null,
+      null,
+      94,
+      94,
+      94,
+      94
+    ],
+    "insurgent": [
+      null,
+      null,
+      null,
+      95,
+      95,
+      95,
+      95
+    ],
+    "martyrs": [
+      null,
+      null,
+      null,
+      96,
+      96,
+      96,
+      96
+    ],
+    "lucy-2014": [
+      null,
+      null,
+      null,
+      97,
+      97,
+      97,
+      97
+    ],
+    "blackhat": [
+      null,
+      null,
+      null,
+      98,
+      98,
+      98,
+      98
+    ],
+    "the-number-23": [
+      null,
+      null,
+      null,
+      99,
+      99,
+      99,
+      99
+    ],
+    "the-amazing-spider-man-2": [
+      null,
+      null,
+      null,
+      100,
+      100,
+      100,
+      100
+    ]
+  }
+}
