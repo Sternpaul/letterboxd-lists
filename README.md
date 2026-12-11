@@ -345,7 +345,23 @@ https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/p
 https://Sternpaul.github.io/letterboxd-lists/public/top-100-best-picture-nominees-with-the-most.json
 ```
 
+**Option C: jsDelivr CDN**
+```text
+https://cdn.jsdelivr.net/gh/Sternpaul/letterboxd-lists@master/public/top-100-best-picture-nominees-with-the-most.json
+```
+jsDelivr serves these files from a global CDN, which is a good choice if GitHub throttles you or you need CORS. Note that jsDelivr caches branch files for up to 12 hours, so lists served from it can trail the raw file (Option A, ~5 minutes behind) by up to half a day.
+
 **(Just swap out the filename at the end of the URL for the specific list you want to use from the 'Available Lists' section above)*.
+
+## Using with Trakt 📺
+
+Every list is also exported as a Trakt-importable CSV under [`public/trakt/`](public/trakt/) (e.g. [`public/trakt/top-250-horror-films.csv`](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/trakt/top-250-horror-films.csv)), refreshed with every daily and manual scrape:
+
+1. Download the CSV of a list (any URL format from the Radarr section works, with `.csv` instead of `.json`).
+2. On trakt.tv, go to **Settings → Import → "CSV File"** and upload it.
+3. Every row carries an explicit `watchlist` action, so the import adds the films to your **watchlist** — nothing is ever marked watched.
+
+Notes: the two miniseries lists are exported as `show` rows with IMDb ids (their stored TMDb ids are movie ids, which would be wrong for shows); rows whose ids Trakt does not recognize fall back to title+year matching; the current importer cannot create named personal lists from a CSV — import to the watchlist and use Trakt's list tooling from there.
 
 ## Discord Notifications 🔔
 

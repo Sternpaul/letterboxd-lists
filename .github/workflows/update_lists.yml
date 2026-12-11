@@ -185,6 +185,7 @@ jobs:
           node build_recent_additions.mjs || echo "::warning::new-entries-this-week build failed"
           node build_consensus.mjs || echo "::warning::consensus canon build failed"
           node build_film_index.mjs || echo "::warning::film index build failed"
+          node make_trakt_csv.mjs || echo "::warning::Trakt CSV export failed"
           SKIPPED_LISTS="${FAILED_LISTS[*]}" node notify_discord.mjs
           node update_directory.mjs
           cp ../../src/index.html ../../index.html

@@ -6,6 +6,7 @@ import { changeLogPath, slimFilms, mergeSameDate, pruneEvents, appendChangeLog }
 import { activeScrapeSet, selectRecentAdditions, WINDOW_DAYS } from './build_recent_additions.mjs';
 import { scoreConsensus, CANON_SOURCES, MIN_APPEARANCES } from './build_consensus.mjs';
 import { shardFor, isIndexSource, buildIndex } from './build_film_index.mjs';
+import { csvField, toCsv, isCsvSource } from './make_trakt_csv.mjs';
 import { daysAgo, utcToday } from './derived_products.mjs';
 
 console.log('\n🧪 Running Derived Products Test Suite...\n');
@@ -272,6 +273,45 @@ test('daysAgo and utcToday agree on the UTC calendar', () => {
     assert.strictEqual(daysAgo(7, '2026-12-12'), '2026-12-05');
     assert.strictEqual(daysAgo(1, '2026-03-01'), '2026-02-28', 'month and leap-year boundaries');
     assert.match(utcToday(), /^\d{4}-\d{2}-\d{2}$/);
+});
+
+// ---------------------------------------------------------------
+// make_trakt_csv.mjs
+// ---------------------------------------------------------------
+
+test('CSV fields are quoted only when needed, with doubled quotes inside', () => {
+    assert.strictEqual(csvField('Psycho'), 'Psycho');
+    assert.strictEqual(csvField('The Good, the Bad and the Ugly'), '"The Good, the Bad and the Ugly"');
+    assert.strictEqual(csvField('A "great" film'), '"A ""great"" film"');
+    assert.strictEqual(csvField('Line\nbreak'), '"Line\nbreak"');
+    assert.strictEqual(csvField(undefined), '');
+});
+
+test('Movie CSVs carry imdb+tmdb columns and an explicit watchlist action', () => {
+    const csv = toCsv([
+        { ...film('psycho', 'Psycho', '1960', 1639), imdb_id: 'tt0054211' },
+        film('obscure-thing', 'Obscure Thing', '2024', 0)
+    ]);
+    const [header, row1, row2] = csv.split('\n');
+    assert.strictEqual(header, 'imdb,tmdb,title,year,type,action');
+    assert.strictEqual(row1, 'tt0054211,1639,Psycho,1960,movie,watchlist');
+    assert.strictEqual(row2, ',,Obscure Thing,2024,movie,watchlist', 'missing ids stay empty (Trakt falls back to title+year)');
+});
+
+test('Miniseries CSVs are typed as shows without a tmdb column', () => {
+    const csv = toCsv([
+        { ...film('chernobyl', 'Chernobyl', '2019', 87108), imdb_id: 'tt7366338' }
+    ], { isShow: true });
+    const [header, row] = csv.split('\n');
+    assert.strictEqual(header, 'imdb,title,year,type,action');
+    assert.strictEqual(row, 'tt7366338,Chernobyl,2019,show,watchlist');
+});
+
+test('CSV sources are all root lists except the personal ones', () => {
+    assert.strictEqual(isCsvSource('top-250-horror-films.json'), true);
+    assert.strictEqual(isCsvSource('consensus-canon-top-250.json'), true, 'derived film lists are exportable too');
+    assert.strictEqual(isCsvSource('sternpaul-watchlist.json'), false, 'personal list');
+    assert.strictEqual(isCsvSource('ratings.json'), false, 'personal ratings');
 });
 
 console.log(`\n🎉 All ${passedTests} derived product tests passed!\n`);

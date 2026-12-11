@@ -26,8 +26,9 @@ node_run() {
 node_run sh -c '[ -d node_modules ] || npm ci --no-audit --no-fund'
 node_run node fetch_list.mjs films/popular/this/week/ ../../public/popular-this-week.json 100
 node_run node update_directory.mjs
+node_run node make_trakt_csv.mjs
 
-git add -f public/popular-this-week.json public/changes/popular-this-week.json src/scraper/last_scraped.json src/scraper/movie_cache.json \
+git add -f public/popular-this-week.json public/changes/popular-this-week.json public/trakt/popular-this-week.csv src/scraper/last_scraped.json src/scraper/movie_cache.json \
     lists_directory.md lists_directory.json
 if git diff --cached --quiet; then
     echo "No changes."

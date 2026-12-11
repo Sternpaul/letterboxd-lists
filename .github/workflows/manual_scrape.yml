@@ -73,6 +73,7 @@ jobs:
         run: |
           cd src/scraper
           node scrape_non_daily.mjs --category "${{ inputs.category }}" --filter "${{ inputs.filter }}"
+          node make_trakt_csv.mjs || echo "::warning::Trakt CSV export failed"
           cp ../index.html ../../index.html 2>/dev/null || true
           cp ../../src/index.html ../../index.html 2>/dev/null || true
 
