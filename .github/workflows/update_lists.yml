@@ -186,6 +186,8 @@ jobs:
           node build_consensus.mjs || echo "::warning::consensus canon build failed"
           node build_film_index.mjs || echo "::warning::film index build failed"
           node make_trakt_csv.mjs || echo "::warning::Trakt CSV export failed"
+          # Sonarr import lists for the miniseries (resolves TVDB ids via TMDB_API_KEY)
+          node make_sonarr.mjs || echo "::warning::Sonarr list generation failed"
           # Status heartbeat + badges (before notify_discord, which deletes summary.json)
           FAILED_LISTS="${FAILED_LISTS[*]}" node generate_status.mjs || echo "::warning::status generation failed"
           SKIPPED_LISTS="${FAILED_LISTS[*]}" node notify_discord.mjs
@@ -193,6 +195,7 @@ jobs:
           cp ../../src/index.html ../../index.html
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
 
       - name: Notify Discord on failure
         if: failure()
@@ -210,6 +213,7 @@ jobs:
           git add src/scraper/last_scraped.json
           git add src/scraper/official_lists.json
           git add src/scraper/movie_cache.json
+          git add src/scraper/sonarr_tvdb_cache.json
           git add lists_directory.md
           git add lists_directory.json
           git commit -m "Update movie lists" || exit 0

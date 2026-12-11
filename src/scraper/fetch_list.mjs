@@ -228,6 +228,9 @@ async function main(listSlug, outputFile, limitArg) {
                         adult: false,
                         id: tmdbId,
                         imdb_id: detail.imdb || null,
+                        // miniseries link to themoviedb.org/tv/<id>; kept next to the movie id
+                        // (which stays 0 for them) so Sonarr can resolve them later
+                        tmdb_tv_id: detail.tv ? (parseInt(detail.tv, 10) || 0) : 0,
                         cached_at: new Date().toISOString()
                     };
                     movieCache[norm] = record;
@@ -268,6 +271,9 @@ async function main(listSlug, outputFile, limitArg) {
             };
             if (movie.imdb_id) {
                 payload.imdb_id = movie.imdb_id;
+            }
+            if (movie.tmdb_tv_id) {
+                payload.tmdb_tv_id = parseInt(movie.tmdb_tv_id, 10) || 0;
             }
             radarrData.push(payload);
         } else if (norm && norm.length > 0) {

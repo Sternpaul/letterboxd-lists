@@ -2,11 +2,13 @@ import assert from 'assert';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
+import { isCacheStale } from './utils.mjs';
 import { changeLogPath, slimFilms, mergeSameDate, pruneEvents, appendChangeLog } from './change_log.mjs';
 import { activeScrapeSet, selectRecentAdditions, WINDOW_DAYS } from './build_recent_additions.mjs';
 import { scoreConsensus, CANON_SOURCES, MIN_APPEARANCES } from './build_consensus.mjs';
 import { shardFor, isIndexSource, buildIndex } from './build_film_index.mjs';
 import { csvField, toCsv, isCsvSource } from './make_trakt_csv.mjs';
+import { toSonarrEntries } from './make_sonarr.mjs';
 import { daysBetween, staleColor, makeBadge } from './generate_status.mjs';
 import { collectArchiveMonths, historyForList, moversForList, makeTitleResolver } from './build_rank_history.mjs';
 import { daysAgo, utcToday } from './derived_products.mjs';
@@ -342,6 +344,42 @@ test('Badges use the shields.io endpoint schema', () => {
         makeBadge({ label: 'last sync', message: '2026-12-12', color: 'green' }),
         { schemaVersion: 1, label: 'last sync', message: '2026-12-12', color: 'green', cacheSeconds: 3600 }
     );
+});
+
+// ---------------------------------------------------------------
+// make_sonarr.mjs (Sonarr custom lists)
+// ---------------------------------------------------------------
+
+test('A miniseries entry with a TMDb tv id is not cache-stale even without a movie id', () => {
+    const miniseries = {
+        title: 'Chernobyl',
+        release_year: '2019',
+        clean_title: '/film/chernobyl/',
+        adult: false,
+        id: 0,
+        tmdb_tv_id: 87108,
+        imdb_id: 'tt7366338',
+        cached_at: '2024-01-01T00:00:00.000Z'
+    };
+    assert.strictEqual(isCacheStale(miniseries), false, 'the tv id resolves it');
+    const withoutTv = { ...miniseries, tmdb_tv_id: 0 };
+    assert.strictEqual(isCacheStale(withoutTv), true, 'neither id: retry');
+});
+
+test('Sonarr entries carry tvdbId from the resolver, tmdbId from the tv id, and never drop a row', () => {
+    const films = [
+        { ...film('chernobyl', 'Chernobyl', '2019', 0), tmdb_tv_id: 87108, imdb_id: 'tt7366338' },
+        { ...film('jojo-part-1', 'JoJo Part 1', '2013', 1377463) }, // a TMDb movie, no tv id
+        film('mystery-show', 'Mystery Show', '2026', 0) // nothing at all
+    ];
+    const tvdbOf = (tvId) => (tvId === 87108 ? 129833 : 0);
+    const entries = toSonarrEntries(films, tvdbOf);
+    assert.strictEqual(entries.length, 3, 'zero-drop: every entry is emitted');
+    assert.deepStrictEqual(entries[0], { title: 'Chernobyl', tvdbId: 129833, tmdbId: 87108, imdbId: 'tt7366338' });
+    assert.deepStrictEqual(entries[1], { title: 'JoJo Part 1', tvdbId: 0, tmdbId: 0, imdbId: '' });
+    assert.deepStrictEqual(entries[2], { title: 'Mystery Show', tvdbId: 0, tmdbId: 0, imdbId: '' });
+    // without any resolver the same list still comes out, just unresolved
+    assert.strictEqual(toSonarrEntries(films)[0].tvdbId, 0);
 });
 
 // ---------------------------------------------------------------

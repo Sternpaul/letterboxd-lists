@@ -370,6 +370,21 @@ Every list is also exported as a Trakt-importable CSV under [`public/trakt/`](pu
 
 Notes: the two miniseries lists are exported as `show` rows with IMDb ids (their stored TMDb ids are movie ids, which would be wrong for shows); rows whose ids Trakt does not recognize fall back to title+year matching; the current importer cannot create named personal lists from a CSV — import to the watchlist and use Trakt's list tooling from there.
 
+## Using with Sonarr 📺
+
+The two miniseries lists are also published in Sonarr's **Custom Lists** format under [`public/sonarr/`](public/sonarr/), refreshed daily:
+
+1. In Sonarr, go to **Settings → Import Lists** and add a **Custom List**.
+2. Point the list URL at one of:
+   ```text
+   https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/sonarr/top-250-miniseries.json
+   https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/sonarr/top-100-documentary-miniseries.json
+   ```
+   (the GitHub Pages and jsDelivr URL formats work too, with `public/sonarr/` in the path.)
+3. Sonarr v4 resolves entries by `tvdbId`; Sonarr v5 additionally accepts `tmdbId`/`imdbId`, which are always included.
+
+Every entry is emitted in list order. TVDB ids are resolved through the TMDb API (`TMDB_API_KEY` repository secret) and cached, so a temporarily unresolvable entry self-heals on a later run; entries that stay unresolved keep `tvdbId: 0` — Sonarr v4 silently skips those, v5 can still match them by TMDb/IMDb id.
+
 ## Discord Notifications 🔔
 
 This repository includes native, rich Discord Webhook notifications. It will push a beautiful summary panel to your server every night.
