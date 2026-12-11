@@ -93,6 +93,9 @@ export function classifyList(title) {
     if (report) return { category: 'Top Films Report', name: `${report[2]} ${report[1]}` };
     const halloween = title.match(/^Top 1,?000 Horror Films on Halloween (\d{4})/);
     if (halloween) return { category: 'Archived Lists', name: `Top Horror Films on Halloween ${halloween[1]}` };
+    // "2025 Highest Rated Films" / "2025 Highest Rated Horror Films": the yearly year-in-review roundups
+    const yearEnd = title.match(/^(\d{4}) Highest Rated /);
+    if (yearEnd) return { category: 'Year in Review', name: title };
     if (/\bFilms of the (1[89]|20)\d0s\b/.test(title)) return { category: 'By Decade', name: title };
     // "Top 250 Swedish Films": a single nationality word (-ish, -ese, -ian, -an, -ch, -ic, -i) is a country list
     const country = title.match(/^Top \d+ ([A-Z][a-z]+) Films$/);
@@ -146,6 +149,16 @@ async function entryFromSlug(slug, title) {
         trueSlug: slug,
         jsonName: `${slug.split('/').filter(Boolean).pop()}.json`
     };
+}
+
+/**
+ * Turns a --slug argument into a scrape slug. Accepts an official list name ("top-100-hong-kong-films"),
+ * a full slug ("official/list/top-100-hong-kong-films/") and community lists ("gubarenko/list/the-bfi-100-british-films/"
+ * or a whole letterboxd.com URL) alike.
+ */
+export function normalizeWantedSlug(w) {
+    const cleaned = String(w).replace(/^https?:\/\/([a-z0-9-]+\.)*letterboxd\.com\//i, '').replace(/^\/+|\/+$/g, '');
+    return cleaned.includes('/list/') ? `${cleaned}/` : `official/list/${cleaned}/`;
 }
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
@@ -211,10 +224,10 @@ if (isMain) {
         console.log(`Could not read the official feed (${e.message}); nothing discovered this time.`);
     }
 
-    // 1b. lists named on the command line
+    // 1b. lists named on the command line (official list names and community slugs alike)
     const wanted = process.argv.flatMap((arg, i) => (arg === '--slug' && process.argv[i + 1] ? [process.argv[i + 1]] : []));
     for (const w of wanted) {
-        const slug = `official/list/${w.replace(/^.*\/official\/list\//, '').replace(/^official\/list\//, '').replace(/\/$/, '')}/`;
+        const slug = normalizeWantedSlug(w);
         if ([...lists, ...found].some(l => l.trueSlug === slug)) { console.log(`  already known: ${slug}`); continue; }
         try {
             const entry = await entryFromSlug(slug);

@@ -36,6 +36,10 @@ const UNRANKED_SOURCES = new Set([
     'oscar-winning-films-best-picture.json',
     'every-oscar-winning-movie-in-all-categories.json',
     'cannes-palme-dor-winners.json',
+    'tiff-peoples-choice-award-winners.json',
+    'sundance-us-dramatic-competition-winners.json',
+    'berlin-golden-bear-winners.json',
+    'venice-golden-lion-winners.json',
     // alphabetical / spine order
     'roger-eberts-great-movies-list.json',
     'criterion.json',
@@ -69,11 +73,30 @@ const MIN_SUBSET_SIZE = 10;
 /**
  * JSON files scraped daily by the workflow (a scrape_list / node fetch_list.mjs line each).
  * Shared by the directory generator and the manual scraper so they agree on what is "daily".
+ * Seasonal lines (seasonal_scrape_list) are NOT daily: they are only scraped in their active months.
  */
 export function parseDailyJsonFiles(ymlContent) {
     const files = new Set();
-    for (const match of ymlContent.matchAll(/(?:node fetch_list\.mjs|scrape_list).*? \.\.\/\.\.\/public\/(.*?\.json)/g)) {
-        files.add(match[1]);
+    // Line by line so seasonal lines can be skipped: the regex alone would also match the
+    // "scrape_list" inside "seasonal_scrape_list".
+    for (const line of ymlContent.split(/\r?\n/)) {
+        if (line.includes('seasonal_scrape_list')) continue;
+        for (const match of line.matchAll(/(?:node fetch_list\.mjs|scrape_list).*? \.\.\/\.\.\/public\/(.*?\.json)/g)) {
+            files.add(match[1]);
+        }
+    }
+    return files;
+}
+
+/**
+ * Seasonal lines of the workflow: jsonName -> active UTC months (zero-padded), e.g.
+ * { 'christmas-films-ranked.json': ['11', '12'] }. Scraped daily only in those months;
+ * the rest of the year the list keeps its last JSON (shown as "Seasonal 📦" in the directory).
+ */
+export function parseSeasonalJsonFiles(ymlContent) {
+    const files = new Map();
+    for (const match of ymlContent.matchAll(/seasonal_scrape_list "?([\d ]+)"? .*? \.\.\/\.\.\/public\/(.*?\.json)/g)) {
+        files.set(match[2], match[1].trim().split(/\s+/));
     }
     return files;
 }

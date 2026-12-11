@@ -113,6 +113,12 @@ The following lists are currently tracked and updated automatically.
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-50-heroic-bloodshed-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-50-heroic-bloodshed-films.json)
 - **Top 250 Romantic Comedy Films** (`top-250-romantic-comedy-films.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-romantic-comedy-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-romantic-comedy-films.json)
+- **Top 250 Comedy Films** (`top-250-comedy-films.json`) *(highest-rated, community mirror)*
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-comedy-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-comedy-films.json)
+- **Top 250 Drama Films** (`top-250-drama-films.json`) *(highest-rated, community mirror)*
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-drama-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-drama-films.json)
+- **Top 250 Thriller Films** (`top-250-thriller-films.json`) *(most popular, community mirror)*
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-250-thriller-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-250-thriller-films.json)
 - **Top 100 Samurai Films** (`top-100-samurai-films.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/top-100-samurai-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/top-100-samurai-films.json)
 - **Top 100 Spy Films** (`top-100-spy-films.json`)
@@ -266,6 +272,25 @@ The following lists are currently tracked and updated automatically.
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/nyt-100-best-movies-of-the-21st-century.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/nyt-100-best-movies-of-the-21st-century.json)
 - **Empire's 500 Greatest Movies of All Time (2008)** (`empire-500-greatest-movies-of-all-time-2008.json`)
   - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/empire-500-greatest-movies-of-all-time-2008.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/empire-500-greatest-movies-of-all-time-2008.json)
+- **2025 Highest Rated Horror Films** (`2025-highest-rated-horror-films.json`) *(one-time; the next yearly edition is picked up automatically by list discovery)*
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/2025-highest-rated-horror-films.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/2025-highest-rated-horror-films.json)
+
+### Festival Award Winners & Seasonal Lists 🎬
+
+These lists refresh automatically in their season only (a `seasonal_scrape_list` line in the workflow with its active months), so a new festival winner lands in the list by itself when it is announced:
+
+- **TIFF People's Choice Award Winners** (`tiff-peoples-choice-award-winners.json`) — scraped Sept–Oct
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/tiff-peoples-choice-award-winners.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/tiff-peoples-choice-award-winners.json)
+- **Sundance Film Festival: U.S. Dramatic Competition Winners** (`sundance-us-dramatic-competition-winners.json`) — scraped Jan–Feb
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/sundance-us-dramatic-competition-winners.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/sundance-us-dramatic-competition-winners.json)
+- **Berlin International Film Festival Golden Bear Winners** (`berlin-golden-bear-winners.json`) — scraped Feb–Mar
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/berlin-golden-bear-winners.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/berlin-golden-bear-winners.json)
+- **Venice Film Festival Golden Lion Winners** (`venice-golden-lion-winners.json`) — scraped Sept–Oct
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/venice-golden-lion-winners.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/venice-golden-lion-winners.json)
+- **101 Best Christmas Movies, Ranked** (`christmas-films-ranked.json`) — scraped Nov–Dec
+  - [Raw JSON](https://raw.githubusercontent.com/Sternpaul/letterboxd-lists/refs/heads/master/public/christmas-films-ranked.json) | [Pages JSON](https://Sternpaul.github.io/letterboxd-lists/public/christmas-films-ranked.json)
+
+Out of season the JSON files simply keep their last state, and the [Full Lists Directory](lists_directory.md) shows them as **Seasonal 📦** (and as **Seasonal Sync 🟢** during their active months).
 
 
 ## Smaller Versions of Every List ✂️

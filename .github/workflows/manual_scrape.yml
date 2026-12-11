@@ -22,6 +22,7 @@ on:
           - 'Year in Review'
           - 'Top Films Report'
           - 'Most Anticipated Leaderboard'
+          - 'Festival Award Winners'
           - 'Archived Lists'
       filter:
         description: 'Optional filter by list title, JSON filename, or slug (leave blank for all)'

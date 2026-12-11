@@ -110,6 +110,7 @@
             margin-left: 0.4rem;
         }
         .badge.daily { background-color: #00b020; }
+        .badge.seasonal { background-color: #b45309; }
         .badge.archived { background-color: #6c757d; }
         .empty { color: #666; padding: 1rem 0; }
         .info {
@@ -132,6 +133,7 @@
             <select id="status" aria-label="Filter by status">
                 <option value="">All lists</option>
                 <option value="daily">Daily sync 🟢</option>
+                <option value="seasonal">Seasonal sync 🎬</option>
                 <option value="archived">Not actively scraped 📦</option>
             </select>
         </div>
@@ -208,7 +210,7 @@
                 }
                 const badge = el('span', {
                     className: 'badge ' + l.status,
-                    textContent: l.status === 'daily' ? 'DAILY' : 'ARCHIVED'
+                    textContent: l.status === 'daily' ? 'DAILY' : l.status === 'seasonal' ? 'SEASONAL' : 'ARCHIVED'
                 });
                 const meta = [];
                 if (l.total != null) meta.push(`${l.total} films`);

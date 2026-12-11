@@ -1,8 +1,8 @@
 import assert from 'assert';
 import { normalizeSlug, isCacheStale } from './utils.mjs';
 import { extractPostersFromHtml, isFilmBrowserSlug, csiUrlFor } from './fetch_list.mjs';
-import { parseOfficialRss, classifyList, findNewItems, planLookups, mergeEntries } from './discover_official_lists.mjs';
-import { buildLegacyOutputs, subsetSizes, nominalSize, subsetOutputPath, subsetKind, selectSample, parseDailyJsonFiles, getSubsetSources } from './make_subsets.mjs';
+import { parseOfficialRss, classifyList, findNewItems, planLookups, mergeEntries, normalizeWantedSlug } from './discover_official_lists.mjs';
+import { buildLegacyOutputs, subsetSizes, nominalSize, subsetOutputPath, subsetKind, selectSample, parseDailyJsonFiles, parseSeasonalJsonFiles, getSubsetSources } from './make_subsets.mjs';
 
 console.log('\n🧪 Running Cache Safety & Zero-Omission Test Suite...\n');
 
@@ -422,6 +422,37 @@ test('Daily list detection understands both scrape_list and node fetch_list.mjs 
         '          node notify_discord.mjs'
     ].join('\n');
     assert.deepStrictEqual([...parseDailyJsonFiles(yml)], ['a.json', 'b.json']);
+});
+
+test('Seasonal lines are excluded from daily detection and parsed separately', () => {
+    const yml = [
+        '          scrape_list official/list/a/ ../../public/a.json',
+        '          seasonal_scrape_list "11 12" ligairi/list/101-best-christmas-movies-ranked/ ../../public/christmas-films-ranked.json',
+        '          seasonal_scrape_list "09 10" tiff_net/list/peoples-choice-award-winners/ ../../public/tiff-peoples-choice-award-winners.json',
+        '          node notify_discord.mjs'
+    ].join('\n');
+    assert.deepStrictEqual([...parseDailyJsonFiles(yml)], ['a.json'], 'seasonal lines are not daily');
+    const seasonal = parseSeasonalJsonFiles(yml);
+    assert.deepStrictEqual(seasonal.get('christmas-films-ranked.json'), ['11', '12']);
+    assert.deepStrictEqual(seasonal.get('tiff-peoples-choice-award-winners.json'), ['09', '10']);
+    assert.strictEqual(seasonal.has('a.json'), false);
+});
+
+test('classifyList sorts yearly roundups into Year in Review', () => {
+    assert.deepStrictEqual(classifyList('2026 Highest Rated Films'), { category: 'Year in Review', name: '2026 Highest Rated Films' });
+    assert.deepStrictEqual(classifyList('2025 Highest Rated Horror Films'), { category: 'Year in Review', name: '2025 Highest Rated Horror Films' });
+    assert.notStrictEqual(classifyList('Top 250 Comedy Films').category, 'Year in Review', 'a genre list is not a year-in-review list');
+    assert.notStrictEqual(classifyList('Top 250 Films of the 2020s').category, 'Year in Review', 'a decade list stays By Decade');
+});
+
+test('normalizeWantedSlug accepts official names, official slugs and community slugs', () => {
+    assert.strictEqual(normalizeWantedSlug('top-100-hong-kong-films'), 'official/list/top-100-hong-kong-films/');
+    assert.strictEqual(normalizeWantedSlug('official/list/top-100-hong-kong-films/'), 'official/list/top-100-hong-kong-films/');
+    assert.strictEqual(normalizeWantedSlug('gubarenko/list/the-bfi-100-british-films/'), 'gubarenko/list/the-bfi-100-british-films/');
+    assert.strictEqual(
+        normalizeWantedSlug('https://letterboxd.com/tiff_net/list/peoples-choice-award-winners/'),
+        'tiff_net/list/peoples-choice-award-winners/'
+    );
 });
 
 console.log(`\n🎉 All ${passedTests} tests passed successfully!\n`);
