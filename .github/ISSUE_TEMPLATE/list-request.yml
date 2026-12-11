@@ -1,0 +1,35 @@
+name: 📋 List Request
+description: Request that a Letterboxd list be tracked and hosted as a Radarr JSON
+title: "[List Request] "
+labels: ["list-request"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Letterboxd list URL
+      description: A public list page, e.g. https://letterboxd.com/official/list/top-100-swiss-films/ (boxd.it short links work too).
+      placeholder: https://letterboxd.com/…
+    validations:
+      required: true
+  - type: dropdown
+    id: schedule
+    attributes:
+      label: Update frequency
+      options:
+        - Daily sync (lists that change often)
+        - Not actively scraped (manual refresh)
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should this list be tracked?
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        - A bot validates the URL and scrapes the list once, then opens a pull request. **A maintainer approves the request by merging that pull request.**
+        - Private lists, other users' watchlists and film-browser URLs (e.g. `films/popular/this-week/`) cannot be added.
+        - Lists with more than 5,000 films are rejected — ask a maintainer to add those by hand.

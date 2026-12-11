@@ -1,0 +1,130 @@
+name: List Request Bot
+
+# Turns a "List Request" issue into a validated, once-scraped pull request.
+# The bot only ever pushes to list-request/issue-<n> branches: merging the PR is the owner's approval.
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: 'Issue number to process'
+        required: true
+
+# One at a time globally: a burst of requests must not hammer Letterboxd.
+concurrency:
+  group: list-request
+  cancel-in-progress: false
+
+permissions:
+  issues: write
+  pull-requests: write
+  contents: write
+
+jobs:
+  handle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # Only issues opened/edited via the form (which applies the label) are processed;
+    # the owner can also dispatch the workflow for a specific issue number.
+    if: contains(github.event.issue.labels.*.name, 'list-request') || github.event_name == 'workflow_dispatch'
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number || inputs.issue_number }}
+    steps:
+      - name: Skip if already processed
+        run: |
+          if gh api "repos/${{ github.repository }}/pulls?head=${{ github.repository }}:list-request/issue-$ISSUE" --jq 'length' | grep -qv '^0$'; then
+            echo "A pull request for issue #$ISSUE already exists."
+            gh issue comment "$ISSUE" --body "A pull request for this request already exists — see the open pull requests." || true
+            exit 1
+          fi
+
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26'
+
+      - name: Comment "received"
+        run: gh issue comment "$ISSUE" --body "🔎 Received. Validating the list URL and scraping the list once — this may take a few minutes. A pull request will follow if the list is suitable."
+
+      - name: Extract URL from issue body
+        id: url
+        run: |
+          BODY=$(gh issue view "$ISSUE" --json body --jq .body)
+          URL=$(printf '%s' "$BODY" | grep -oE 'https?://([a-z0-9-]+\.)*letterboxd\.com/(official/)?([a-z0-9_.-]+/)?list/[a-z0-9-]+/?|https?://boxd\.it/[A-Za-z0-9]+' | head -1)
+          if [ -z "$URL" ]; then
+            gh issue comment "$ISSUE" --body "❌ No valid Letterboxd list URL found. Please edit the issue and provide one (e.g. \`https://letterboxd.com/official/list/top-100-swiss-films/\`)."
+            gh issue edit "$ISSUE" --add-label "list-request-invalid"
+            exit 1
+          fi
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+
+      - name: Install dependencies
+        run: cd src/scraper && npm install
+
+      - name: Validate and register list
+        run: |
+          cd src/scraper
+          BODY=$(gh issue view "$ISSUE" --json body --jq .body)
+          SCHEDULE=daily
+          printf '%s' "$BODY" | grep -qi 'not actively scraped' && SCHEDULE=manual
+          set +e
+          node add_list_from_url.mjs "${{ steps.url.outputs.url }}" --schedule "$SCHEDULE" --json request.json
+          CODE=$?
+          set -e
+          if [ "$CODE" -ne 0 ]; then
+            MSG=$(node -e "const m={3:'film-browser URLs cannot be scraped by CI',4:'list not found, empty or private',5:'this list is already tracked',7:'list too large (over 5,000 films)'}[process.argv[1]]||'validation failed'" "$CODE")
+            gh issue comment "$ISSUE" --body "❌ $MSG. See the [run logs](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."
+            gh issue edit "$ISSUE" --add-label "list-request-invalid"
+            exit 1
+          fi
+
+      - name: Scrape once (with retries)
+        run: |
+          cd src/scraper
+          SLUG=$(node -e "console.log(require('./request.json').slug)")
+          JSON=$(node -e "console.log(require('./request.json').jsonName)")
+          for attempt in 1 2 3; do
+            if node fetch_list.mjs "$SLUG" "../../public/$JSON"; then exit 0; fi
+            echo "Scrape attempt $attempt/3 failed"
+            sleep $((attempt * 30))
+          done
+          gh issue comment "$ISSUE" --body "❌ The list could not be scraped after 3 attempts (Letterboxd may be blocking CI or rate-limiting). A maintainer can retry later by re-running this workflow."
+          exit 1
+
+      - name: Regenerate derived outputs
+        run: |
+          cd src/scraper
+          node make_subsets.mjs
+          node make_trakt_csv.mjs || echo "::warning::Trakt CSV export failed"
+          node generate_status.mjs || echo "::warning::status generation failed"
+          node update_directory.mjs
+
+      - name: Create pull request
+        run: |
+          NAME=$(cd src/scraper && node -e "console.log(require('./request.json').name)")
+          JSON=$(cd src/scraper && node -e "console.log(require('./request.json').jsonName)")
+          COUNT=$(node -e "const d=require('./public/$JSON'); console.log(Array.isArray(d)?d.length:'?')")
+          SCHEDULE=$(cd src/scraper && node -e "console.log(require('./request.json').schedule)")
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -b "list-request/issue-$ISSUE"
+          git add -f public/ index.html assets/
+          git add src/scraper/official_lists.json src/scraper/last_scraped.json src/scraper/movie_cache.json
+          git add .github/workflows/update_lists.yml lists_directory.md lists_directory.json
+          git commit -m "Add list: $NAME (closes #$ISSUE)"
+          git push origin "list-request/issue-$ISSUE"
+          gh pr create --base master --head "list-request/issue-$ISSUE" \
+            --title "Add list: $NAME" \
+            --body "Requested in #$ISSUE. Scraped $COUNT films. Merging approves the request; the list is picked up by the next daily run (or by manual scrapes when \`schedule=manual\`). Current schedule: **$SCHEDULE**."
+          PR_URL=$(gh pr view "list-request/issue-$ISSUE" --json url --jq .url)
+          gh issue comment "$ISSUE" --body "✅ Validation passed: **$COUNT films** scraped. Pull request ready for maintainer review: $PR_URL"
+          gh issue edit "$ISSUE" --add-label "list-request-validated"
+
+# Note: pull requests created with GITHUB_TOKEN do not trigger the test workflow
+# (GitHub's recursion prevention). The scraper core is covered by the tests on every push.

@@ -9,6 +9,7 @@ import { scoreConsensus, CANON_SOURCES, MIN_APPEARANCES } from './build_consensu
 import { shardFor, isIndexSource, buildIndex } from './build_film_index.mjs';
 import { csvField, toCsv, isCsvSource } from './make_trakt_csv.mjs';
 import { toSonarrEntries } from './make_sonarr.mjs';
+import { insertScrapeLine, estimateFilmCount, MAX_LIST_FILMS } from './add_list_from_url.mjs';
 import { daysBetween, staleColor, makeBadge } from './generate_status.mjs';
 import { collectArchiveMonths, historyForList, moversForList, makeTitleResolver } from './build_rank_history.mjs';
 import { daysAgo, utcToday } from './derived_products.mjs';
@@ -469,6 +470,35 @@ test('Unranked lists get entries/exits only; archive months are collected sorted
     fs.mkdirSync(path.join(dir, '2026-08'));
     fs.writeFileSync(path.join(dir, 'README.md'), 'not a month');
     assert.deepStrictEqual(collectArchiveMonths(dir), ['2026-08', '2026-10']);
+});
+
+// ---------------------------------------------------------------
+// add_list_from_url.mjs (list request validation)
+// ---------------------------------------------------------------
+
+test('insertScrapeLine appends after the last scrape_list line and is idempotent', () => {
+    const yml = [
+        '          scrape_list official/list/a/ ../../public/a.json',
+        '          scrape_list official/list/b/ ../../public/b.json',
+        '          seasonal_scrape_list "11 12" x/list/c/ ../../public/c.json',
+        '          if [ ${#FAILED_LISTS[@]} -gt 0 ]; then'
+    ].join('\n');
+    const out = insertScrapeLine(yml, 'user/list/new-thing/', 'new-thing.json');
+    const lines = out.split('\n');
+    const idx = lines.findIndex(l => l.includes('new-thing'));
+    assert.strictEqual(lines[idx], '          scrape_list user/list/new-thing/ ../../public/new-thing.json');
+    assert.ok(lines[idx - 1].includes('scrape_list official/list/b/'), 'inserted after the last daily line');
+    assert.strictEqual(insertScrapeLine(out, 'user/list/new-thing/', 'new-thing.json'), out, 'idempotent');
+    // CRLF files keep their line endings
+    const crlf = insertScrapeLine(yml.replace(/\n/g, '\r\n'), 'user/list/new-thing/', 'new-thing.json');
+    assert.ok(crlf.split('\r\n').some(l => l === '          scrape_list user/list/new-thing/ ../../public/new-thing.json'));
+});
+
+test('estimateFilmCount uses the highest pagination page x 100', () => {
+    const html = '<ul class="paginate-pageattr"><li><a href="/x/page/2/">2</a></li><li><a href="/x/page/51/">51</a></li></ul>';
+    assert.strictEqual(estimateFilmCount(html), 5100);
+    assert.strictEqual(estimateFilmCount('<div>no pagination</div>'), 100);
+    assert.strictEqual(MAX_LIST_FILMS, 5000);
 });
 
 console.log(`\n🎉 All ${passedTests} derived product tests passed!\n`);

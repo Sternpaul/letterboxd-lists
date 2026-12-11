@@ -475,6 +475,8 @@ To schedule a list for automatic daily updates:
 2. Add a new `scrape_list ...` line (same arguments as `node fetch_list.mjs`; it retries failed scrapes) under the **Fetch and filter lists** step.
 3. Run `node update_directory.mjs` to promote the list from `Not actively scraped 📦` to `Daily Sync 🟢`.
 
+Anyone (including you) can also just open a **📋 List Request** issue: a bot validates the Letterboxd URL, scrapes the list once and opens a pull request — merging it is the approval. See [Requesting a New List](#requesting-a-new-list-).
+
 ### 6. Scrape Non-Daily Lists Locally
 You can run the batch dispatcher to scrape and update lists that are not in the daily schedule:
 ```bash
@@ -514,6 +516,17 @@ Upon completion:
 - `lists_directory.md` is automatically regenerated.
 - GitHub Pages is redeployed.
 - A summary embed is dispatched to your configured Discord Webhook.
+
+## Requesting a New List 📬
+
+Anyone can request that a Letterboxd list be tracked — no code required:
+
+1. Open an issue and pick the **📋 List Request** form.
+2. Paste the Letterboxd list URL (boxd.it short links work too) and choose an update frequency.
+3. The [list request bot](.github/workflows/list_request.yml) validates the URL (public list pages only), scrapes the list once, and opens a pull request with the registry entry, the workflow line, the scraped JSON and regenerated derived outputs.
+4. **A maintainer approves the request by merging the pull request** — the list is then picked up by the next daily run (or by manual scrapes, for the "not actively scraped" choice).
+
+The bot guards itself: film-browser URLs (`films/...`) are rejected (Cloudflare blocks CI for them), private or empty lists fail validation, duplicates are refused, lists over 5,000 films are too big for an automated PR, and runs are serialized globally so a burst of requests cannot hammer Letterboxd. Progress and the result are commented on the issue; the request is labelled `list-request-invalid` or `list-request-validated` accordingly.
 
 ## Scraper Network Architecture & Caching Engine 🛡️
 
