@@ -7,6 +7,7 @@ import { activeScrapeSet, selectRecentAdditions, WINDOW_DAYS } from './build_rec
 import { scoreConsensus, CANON_SOURCES, MIN_APPEARANCES } from './build_consensus.mjs';
 import { shardFor, isIndexSource, buildIndex } from './build_film_index.mjs';
 import { csvField, toCsv, isCsvSource } from './make_trakt_csv.mjs';
+import { daysBetween, staleColor, makeBadge } from './generate_status.mjs';
 import { daysAgo, utcToday } from './derived_products.mjs';
 
 console.log('\n🧪 Running Derived Products Test Suite...\n');
@@ -312,6 +313,34 @@ test('CSV sources are all root lists except the personal ones', () => {
     assert.strictEqual(isCsvSource('consensus-canon-top-250.json'), true, 'derived film lists are exportable too');
     assert.strictEqual(isCsvSource('sternpaul-watchlist.json'), false, 'personal list');
     assert.strictEqual(isCsvSource('ratings.json'), false, 'personal ratings');
+});
+
+// ---------------------------------------------------------------
+// generate_status.mjs (heartbeat + badges)
+// ---------------------------------------------------------------
+
+test('daysBetween counts whole UTC days and treats missing dates as never', () => {
+    assert.strictEqual(daysBetween('2026-12-12', '2026-12-12'), 0);
+    assert.strictEqual(daysBetween('2026-12-10', '2026-12-12'), 2);
+    assert.strictEqual(daysBetween('2026-02-28', '2026-03-01'), 1, 'month boundary');
+    assert.strictEqual(daysBetween(null, '2026-12-12'), Infinity);
+    assert.strictEqual(daysBetween('garbage', '2026-12-12'), Infinity);
+});
+
+test('The freshness badge color flips at 2 and 7 days', () => {
+    assert.strictEqual(staleColor(0), 'green');
+    assert.strictEqual(staleColor(2), 'green');
+    assert.strictEqual(staleColor(3), 'yellow');
+    assert.strictEqual(staleColor(7), 'yellow');
+    assert.strictEqual(staleColor(8), 'red');
+    assert.strictEqual(staleColor(Infinity), 'red', 'a never-scraped list is red');
+});
+
+test('Badges use the shields.io endpoint schema', () => {
+    assert.deepStrictEqual(
+        makeBadge({ label: 'last sync', message: '2026-12-12', color: 'green' }),
+        { schemaVersion: 1, label: 'last sync', message: '2026-12-12', color: 'green', cacheSeconds: 3600 }
+    );
 });
 
 console.log(`\n🎉 All ${passedTests} derived product tests passed!\n`);

@@ -74,6 +74,7 @@ jobs:
           cd src/scraper
           node scrape_non_daily.mjs --category "${{ inputs.category }}" --filter "${{ inputs.filter }}"
           node make_trakt_csv.mjs || echo "::warning::Trakt CSV export failed"
+          node generate_status.mjs || echo "::warning::status generation failed"
           cp ../index.html ../../index.html 2>/dev/null || true
           cp ../../src/index.html ../../index.html 2>/dev/null || true
 

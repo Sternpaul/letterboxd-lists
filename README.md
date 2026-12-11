@@ -1,5 +1,10 @@
 # Letterboxd to Radarr Lists
 
+[![last sync](https://img.shields.io/endpoint?url=https%3A%2F%2Fsternpaul.github.io%2Fletterboxd-lists%2Fpublic%2Fbadges%2Flast-run.json&style=flat-square)](https://sternpaul.github.io/letterboxd-lists/public/status.json)
+[![lists](https://img.shields.io/endpoint?url=https%3A%2F%2Fsternpaul.github.io%2Fletterboxd-lists%2Fpublic%2Fbadges%2Flists.json&style=flat-square)](lists_directory.md)
+[![daily sync](https://img.shields.io/endpoint?url=https%3A%2F%2Fsternpaul.github.io%2Fletterboxd-lists%2Fpublic%2Fbadges%2Fdaily-sync.json&style=flat-square)](.github/workflows/update_lists.yml)
+[![films](https://img.shields.io/endpoint?url=https%3A%2F%2Fsternpaul.github.io%2Fletterboxd-lists%2Fpublic%2Fbadges%2Ffilms.json&style=flat-square)](public/film-index/_index.json)
+
 This repository automatically scrapes various Letterboxd lists and converts them into Radarr-compatible JSON format. 
 
 ## How It Works ⚙️
@@ -370,12 +375,23 @@ This repository includes native, rich Discord Webhook notifications. It will pus
 - If **movies were added or removed**, you will get a green/red breakdown showing the exact differences and exact movie titles that were changed.
 - If **nothing changed**, you will get a green success embed printing out the total synced movie counts to prove the execution ran smoothly.
 - If the **Action fails completely** (e.g. Letterboxd servers are down), you will get a red error alert with a direct URL linking to the GitHub Action logs.
+- If **actively scraped lists go stale** (no successful scrape within 2 days — 4 days for the locally scraped `popular-this-week`, because that job only runs when the local machine is on), you will get a yellow warning embed listing them. This catches multi-day outages and a silently stopped local job. Thresholds: `STALE_DAYS` / `STALE_DAYS_LOCAL` env vars; `DRY_RUN=1` prints the payload instead of posting (for testing without a webhook).
 
 **To enable this:**
 1. Navigate to **Settings > Secrets and variables > Actions** in your GitHub repository.
 2. Click **New repository secret**.
 3. Name the secret exactly `DISCORD_WEBHOOK_URL`.
 4. Paste your Discord channel Webhook URL into the secret body.
+
+## Status Heartbeat & Badges 📡
+
+Every scraping run writes [`public/status.json`](https://sternpaul.github.io/letterboxd-lists/public/status.json) — a machine-readable heartbeat with:
+
+- `lastRun`: date, `success`/`partial` status, workflow link, failed lists, scraped count and today's add/remove totals (from the change logs),
+- `counts`: registry entries, hosted lists, actively scraped lists, unique films, total entries, unresolved TMDb ids,
+- `lists`: one metadata row per list (status `daily`/`seasonal`/`archived`, category, total, last scraped/updated, unresolved id count, error) — metadata only, no film-level personal data.
+
+The four badges at the top of this README are [shields.io endpoint badges](https://shields.io/endpoint) fed by static JSON files from [`public/badges/`](public/badges/), regenerated with every run. The `last sync` badge turns yellow when the freshest actively scraped list is 3–7 days old and red beyond that.
 
 ## List Tracking & Scrape Manifest 📊
 
