@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-11",
-  "films": 15466,
-  "sources": 305,
+  "films": 15386,
+  "sources": 304,
   "excluded": [
     "sternpaul-watchlist.json",
     "ratings.json"
@@ -9,15 +9,15 @@
   "shards": {
     "_other": {
       "file": "_other.json",
-      "films": 155
+      "films": 154
     },
     "a": {
       "file": "a.json",
-      "films": 999
+      "films": 991
     },
     "b": {
       "file": "b.json",
-      "films": 903
+      "films": 900
     },
     "c": {
       "file": "c.json",
@@ -25,23 +25,23 @@
     },
     "d": {
       "file": "d.json",
-      "films": 707
+      "films": 704
     },
     "e": {
       "file": "e.json",
-      "films": 350
+      "films": 348
     },
     "f": {
       "file": "f.json",
-      "films": 520
+      "films": 517
     },
     "g": {
       "file": "g.json",
-      "films": 385
+      "films": 383
     },
     "h": {
       "file": "h.json",
-      "films": 552
+      "films": 545
     },
     "i": {
       "file": "i.json",
@@ -49,31 +49,31 @@
     },
     "j": {
       "file": "j.json",
-      "films": 260
+      "films": 254
     },
     "k": {
       "file": "k.json",
-      "films": 243
+      "films": 242
     },
     "l": {
       "file": "l.json",
-      "films": 653
+      "films": 649
     },
     "m": {
       "file": "m.json",
-      "films": 922
+      "films": 915
     },
     "n": {
       "file": "n.json",
-      "films": 374
+      "films": 370
     },
     "o": {
       "file": "o.json",
-      "films": 333
+      "films": 331
     },
     "p": {
       "file": "p.json",
-      "films": 539
+      "films": 537
     },
     "q": {
       "file": "q.json",
@@ -81,15 +81,15 @@
     },
     "r": {
       "file": "r.json",
-      "films": 446
+      "films": 445
     },
     "s": {
       "file": "s.json",
-      "films": 1177
+      "films": 1173
     },
     "t": {
       "file": "t.json",
-      "films": 3808
+      "films": 3789
     },
     "u": {
       "file": "u.json",
@@ -101,7 +101,7 @@
     },
     "w": {
       "file": "w.json",
-      "films": 499
+      "films": 498
     },
     "x": {
       "file": "x.json",
