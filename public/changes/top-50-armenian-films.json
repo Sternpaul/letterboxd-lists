@@ -1,0 +1,23 @@
+{
+  "list": "top-50-armenian-films.json",
+  "events": [
+    {
+      "date": "2026-12-12",
+      "added": [
+        {
+          "slug": "our-yard-4",
+          "title": "Our Yard 4",
+          "year": "2021"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "luka-2023",
+          "title": "Luka",
+          "year": "2023"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}

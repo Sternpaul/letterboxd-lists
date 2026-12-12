@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T14:42:58.812Z",
+  "generatedAt": "2026-12-12T12:40:10.064Z",
   "lastRun": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "status": "success",
-    "workflowUrl": "https://github.com/Sternpaul/letterboxd-lists/actions/runs/48804921091",
+    "workflowUrl": "https://github.com/Sternpaul/letterboxd-lists/actions/runs/48975132903",
     "failedLists": [],
     "scrapedCount": 114,
-    "addedCount": 0,
-    "removedCount": 0
+    "addedCount": 11,
+    "removedCount": 11
   },
   "counts": {
     "registryEntries": 312,
     "hostedLists": 296,
     "dailySync": 114,
-    "uniqueFilms": 15386,
+    "uniqueFilms": 15384,
     "totalEntries": 52646,
-    "unresolvedIds": 527
+    "unresolvedIds": 528
   },
   "lists": {
     "top-250-documentary-films.json": {
       "status": "daily",
       "category": "Core Lists",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-10",
       "unresolvedIds": 0,
       "error": null
@@ -32,7 +32,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-02",
       "unresolvedIds": 0,
       "error": null
@@ -41,7 +41,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-01",
       "unresolvedIds": 94,
       "error": null
@@ -50,7 +50,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-02",
       "unresolvedIds": 0,
       "error": null
@@ -59,7 +59,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-29",
       "unresolvedIds": 0,
       "error": null
@@ -68,7 +68,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 500,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-08",
       "unresolvedIds": 0,
       "error": null
@@ -77,7 +77,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-12",
       "unresolvedIds": 0,
       "error": null
@@ -86,7 +86,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-01",
       "unresolvedIds": 0,
       "error": null
@@ -95,7 +95,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-01",
       "unresolvedIds": 244,
       "error": null
@@ -104,7 +104,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-07",
       "unresolvedIds": 0,
       "error": null
@@ -113,7 +113,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-07",
       "unresolvedIds": 0,
       "error": null
@@ -122,7 +122,7 @@
       "status": "daily",
       "category": "Core Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-17",
       "unresolvedIds": 0,
       "error": null
@@ -203,7 +203,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -212,7 +212,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -221,7 +221,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -230,7 +230,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-11-24",
       "unresolvedIds": 0,
       "error": null
@@ -239,7 +239,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -248,7 +248,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -257,7 +257,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -266,7 +266,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-02",
       "unresolvedIds": 0,
       "error": null
@@ -275,7 +275,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-29",
       "unresolvedIds": 0,
       "error": null
@@ -284,7 +284,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-11-16",
       "unresolvedIds": 0,
       "error": null
@@ -293,7 +293,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -302,7 +302,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -311,7 +311,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-02",
       "unresolvedIds": 0,
       "error": null
@@ -320,7 +320,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-02",
       "unresolvedIds": 0,
       "error": null
@@ -329,7 +329,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-16",
       "unresolvedIds": 0,
       "error": null
@@ -338,7 +338,7 @@
       "status": "daily",
       "category": "By Decade",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -347,7 +347,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-30",
       "unresolvedIds": 0,
       "error": null
@@ -356,7 +356,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-01",
       "unresolvedIds": 0,
       "error": null
@@ -365,7 +365,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -374,7 +374,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-30",
       "unresolvedIds": 0,
       "error": null
@@ -383,7 +383,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-11-18",
       "unresolvedIds": 0,
       "error": null
@@ -392,7 +392,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -401,7 +401,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-13",
       "unresolvedIds": 0,
       "error": null
@@ -410,7 +410,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -419,7 +419,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-03",
       "unresolvedIds": 0,
       "error": null
@@ -428,7 +428,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -437,7 +437,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-07",
       "unresolvedIds": 0,
       "error": null
@@ -446,7 +446,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-09",
       "unresolvedIds": 0,
       "error": null
@@ -455,7 +455,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-30",
       "unresolvedIds": 0,
       "error": null
@@ -464,7 +464,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -473,7 +473,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -482,7 +482,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-17",
       "unresolvedIds": 0,
       "error": null
@@ -491,7 +491,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 1,
       "error": null
@@ -500,7 +500,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -509,7 +509,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-11-12",
       "unresolvedIds": 0,
       "error": null
@@ -518,7 +518,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -527,7 +527,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -536,7 +536,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -545,7 +545,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-21",
       "unresolvedIds": 0,
       "error": null
@@ -554,7 +554,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-14",
       "unresolvedIds": 0,
       "error": null
@@ -563,7 +563,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-11-16",
       "unresolvedIds": 1,
       "error": null
@@ -572,7 +572,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-30",
       "unresolvedIds": 0,
       "error": null
@@ -581,7 +581,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -590,7 +590,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -599,7 +599,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-08",
       "unresolvedIds": 0,
       "error": null
@@ -608,7 +608,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -617,7 +617,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -626,7 +626,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-10",
       "unresolvedIds": 0,
       "error": null
@@ -635,7 +635,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -644,7 +644,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-10",
       "unresolvedIds": 0,
       "error": null
@@ -653,7 +653,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -662,7 +662,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -671,7 +671,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -680,7 +680,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-14",
       "unresolvedIds": 0,
       "error": null
@@ -689,7 +689,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-10",
       "unresolvedIds": 0,
       "error": null
@@ -698,7 +698,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -707,7 +707,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-30",
       "unresolvedIds": 0,
       "error": null
@@ -716,7 +716,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -725,7 +725,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-12",
       "unresolvedIds": 0,
       "error": null
@@ -734,7 +734,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-14",
       "unresolvedIds": 0,
       "error": null
@@ -743,7 +743,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -752,7 +752,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-02",
       "unresolvedIds": 0,
       "error": null
@@ -761,7 +761,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -770,7 +770,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-08",
       "unresolvedIds": 0,
       "error": null
@@ -779,7 +779,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -788,7 +788,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -797,7 +797,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -806,7 +806,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -815,7 +815,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -824,7 +824,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-08",
       "unresolvedIds": 0,
       "error": null
@@ -833,7 +833,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-14",
       "unresolvedIds": 0,
       "error": null
@@ -842,7 +842,7 @@
       "status": "daily",
       "category": "Most Fans Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -851,7 +851,7 @@
       "status": "daily",
       "category": "Most Fans Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-30",
       "unresolvedIds": 0,
       "error": null
@@ -869,7 +869,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-10-08",
       "unresolvedIds": 0,
       "error": null
@@ -878,7 +878,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -896,7 +896,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -905,7 +905,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -914,7 +914,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -923,7 +923,7 @@
       "status": "daily",
       "category": "Most Fans Lists",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-02",
       "unresolvedIds": 0,
       "error": null
@@ -950,7 +950,7 @@
       "status": "daily",
       "category": "Most Fans Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-22",
       "unresolvedIds": 0,
       "error": null
@@ -959,7 +959,7 @@
       "status": "daily",
       "category": "Most Fans Lists",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-09-12",
       "unresolvedIds": 0,
       "error": null
@@ -1022,7 +1022,7 @@
       "status": "daily",
       "category": "Most Fans Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-06-05",
       "unresolvedIds": 0,
       "error": null
@@ -1031,7 +1031,7 @@
       "status": "daily",
       "category": "Most Fans Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-02",
       "unresolvedIds": 0,
       "error": null
@@ -1040,7 +1040,7 @@
       "status": "daily",
       "category": "Most Fans Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -1103,7 +1103,7 @@
       "status": "daily",
       "category": "Miscellaneous",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-08",
       "unresolvedIds": 0,
       "error": null
@@ -1139,7 +1139,7 @@
       "status": "daily",
       "category": "Miscellaneous",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-08-02",
       "unresolvedIds": 0,
       "error": null
@@ -2147,7 +2147,7 @@
       "status": "daily",
       "category": "Other Hardcoded Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-05-26",
       "unresolvedIds": 0,
       "error": null
@@ -2156,7 +2156,7 @@
       "status": "archived",
       "category": "Other Hardcoded Lists",
       "total": 746,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-11",
       "unresolvedIds": 8,
       "error": null
@@ -2165,9 +2165,9 @@
       "status": "daily",
       "category": "Other Hardcoded Lists",
       "total": 100,
-      "lastScraped": "2026-12-11",
-      "lastUpdated": "2026-12-11",
-      "unresolvedIds": 1,
+      "lastScraped": "2026-12-12",
+      "lastUpdated": "2026-12-12",
+      "unresolvedIds": 2,
       "error": null
     },
     "1001-movies-you-must-see-before-you-die.json": {
@@ -2417,7 +2417,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -2444,7 +2444,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -2507,7 +2507,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -2534,8 +2534,8 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
-      "lastUpdated": "2026-12-09",
+      "lastScraped": "2026-12-12",
+      "lastUpdated": "2026-12-12",
       "unresolvedIds": 0,
       "error": null
     },
@@ -2543,7 +2543,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -2552,7 +2552,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -2561,7 +2561,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -2570,7 +2570,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 50,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -2579,7 +2579,7 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-09",
       "unresolvedIds": 0,
       "error": null
@@ -2588,8 +2588,8 @@
       "status": "daily",
       "category": "By Country & Region",
       "total": 100,
-      "lastScraped": "2026-12-11",
-      "lastUpdated": "2026-12-09",
+      "lastScraped": "2026-12-12",
+      "lastUpdated": "2026-12-12",
       "unresolvedIds": 0,
       "error": null
     },
@@ -2642,7 +2642,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-11",
       "unresolvedIds": 0,
       "error": null
@@ -2651,7 +2651,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-11",
       "unresolvedIds": 0,
       "error": null
@@ -2660,7 +2660,7 @@
       "status": "daily",
       "category": "By Genre & Style",
       "total": 250,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-11",
       "unresolvedIds": 0,
       "error": null
@@ -2669,7 +2669,7 @@
       "status": "seasonal",
       "category": "Famous Community Lists",
       "total": 101,
-      "lastScraped": "2026-12-11",
+      "lastScraped": "2026-12-12",
       "lastUpdated": "2026-12-11",
       "unresolvedIds": 0,
       "error": null
