@@ -24,14 +24,6 @@
     "imdb_id": "tt0060107"
   },
   {
-    "title": "The Passion of Joan of Arc",
-    "release_year": "1928",
-    "clean_title": "/film/the-passion-of-joan-of-arc/",
-    "adult": false,
-    "id": 780,
-    "imdb_id": "tt0019254"
-  },
-  {
     "title": "Lawrence of Arabia",
     "release_year": "1962",
     "clean_title": "/film/lawrence-of-arabia/",
@@ -48,12 +40,12 @@
     "imdb_id": "tt0089603"
   },
   {
-    "title": "The Pianist",
-    "release_year": "2002",
-    "clean_title": "/film/the-pianist/",
+    "title": "The Passion of Joan of Arc",
+    "release_year": "1928",
+    "clean_title": "/film/the-passion-of-joan-of-arc/",
     "adult": false,
-    "id": 423,
-    "imdb_id": "tt0253474"
+    "id": 780,
+    "imdb_id": "tt0019254"
   },
   {
     "title": "The Voice of Hind Rajab",
@@ -62,6 +54,14 @@
     "adult": false,
     "id": 1480382,
     "imdb_id": "tt36943034"
+  },
+  {
+    "title": "The Pianist",
+    "release_year": "2002",
+    "clean_title": "/film/the-pianist/",
+    "adult": false,
+    "id": 423,
+    "imdb_id": "tt0253474"
   },
   {
     "title": "Amadeus",
@@ -120,6 +120,14 @@
     "imdb_id": "tt0071411"
   },
   {
+    "title": "The Devils",
+    "release_year": "1971",
+    "clean_title": "/film/the-devils/",
+    "adult": false,
+    "id": 31767,
+    "imdb_id": "tt0066993"
+  },
+  {
     "title": "Edvard Munch",
     "release_year": "1974",
     "clean_title": "/film/edvard-munch/",
@@ -152,12 +160,12 @@
     "imdb_id": "tt0018192"
   },
   {
-    "title": "The Devils",
-    "release_year": "1971",
-    "clean_title": "/film/the-devils/",
+    "title": "In the Name of the Father",
+    "release_year": "1993",
+    "clean_title": "/film/in-the-name-of-the-father-1993/",
     "adult": false,
-    "id": 31767,
-    "imdb_id": "tt0066993"
+    "id": 7984,
+    "imdb_id": "tt0107207"
   },
   {
     "title": "The Message",
@@ -166,14 +174,6 @@
     "adult": false,
     "id": 881210,
     "imdb_id": "tt0075143"
-  },
-  {
-    "title": "In the Name of the Father",
-    "release_year": "1993",
-    "clean_title": "/film/in-the-name-of-the-father-1993/",
-    "adult": false,
-    "id": 7984,
-    "imdb_id": "tt0107207"
   },
   {
     "title": "Raging Bull",
@@ -208,6 +208,14 @@
     "imdb_id": "tt0074119"
   },
   {
+    "title": "Carandiru",
+    "release_year": "2003",
+    "clean_title": "/film/carandiru/",
+    "adult": false,
+    "id": 8440,
+    "imdb_id": "tt0293007"
+  },
+  {
     "title": "12 Years a Slave",
     "release_year": "2013",
     "clean_title": "/film/12-years-a-slave/",
@@ -222,14 +230,6 @@
     "adult": false,
     "id": 642,
     "imdb_id": "tt0064115"
-  },
-  {
-    "title": "Carandiru",
-    "release_year": "2003",
-    "clean_title": "/film/carandiru/",
-    "adult": false,
-    "id": 8440,
-    "imdb_id": "tt0293007"
   },
   {
     "title": "Pride",

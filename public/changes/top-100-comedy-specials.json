@@ -1,0 +1,23 @@
+{
+  "list": "top-100-comedy-specials.json",
+  "events": [
+    {
+      "date": "2026-12-13",
+      "added": [
+        {
+          "slug": "cold-lasagne-hate-myself-1999",
+          "title": "Cold Lasagne Hate Myself 1999",
+          "year": "2020"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "james-acaster-cold-lasagne-hate-myself-1999",
+          "title": "James Acaster: Cold Lasagne Hate Myself 1999",
+          "year": "2020"
+        }
+      ],
+      "total": 100
+    }
+  ]
+}

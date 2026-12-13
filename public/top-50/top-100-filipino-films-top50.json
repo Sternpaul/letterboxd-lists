@@ -240,20 +240,20 @@
     "imdb_id": "tt28288396"
   },
   {
-    "title": "Batch '81",
-    "release_year": "1982",
-    "clean_title": "/film/batch-81/",
-    "adult": false,
-    "id": 56126,
-    "imdb_id": "tt0138317"
-  },
-  {
     "title": "Gold, Silver, Death",
     "release_year": "1982",
     "clean_title": "/film/gold-silver-death/",
     "adult": false,
     "id": 208370,
     "imdb_id": "tt0086056"
+  },
+  {
+    "title": "Batch '81",
+    "release_year": "1982",
+    "clean_title": "/film/batch-81/",
+    "adult": false,
+    "id": 56126,
+    "imdb_id": "tt0138317"
   },
   {
     "title": "When the Waves Are Gone",
@@ -272,20 +272,20 @@
     "imdb_id": "tt0246425"
   },
   {
-    "title": "Liway",
-    "release_year": "2018",
-    "clean_title": "/film/liway/",
-    "adult": false,
-    "id": 539854,
-    "imdb_id": "tt8661074"
-  },
-  {
     "title": "Hyphen",
     "release_year": "2023",
     "clean_title": "/film/hyphen-2023-1/",
     "adult": false,
     "id": 1148137,
     "imdb_id": "tt28590697"
+  },
+  {
+    "title": "Liway",
+    "release_year": "2018",
+    "clean_title": "/film/liway/",
+    "adult": false,
+    "id": 539854,
+    "imdb_id": "tt8661074"
   },
   {
     "title": "Manila by Night",
@@ -320,14 +320,6 @@
     "imdb_id": "tt0097583"
   },
   {
-    "title": "Heneral Luna",
-    "release_year": "2015",
-    "clean_title": "/film/heneral-luna/",
-    "adult": false,
-    "id": 359105,
-    "imdb_id": "tt4944352"
-  },
-  {
     "title": "Cain and Abel",
     "release_year": "1982",
     "clean_title": "/film/cain-and-abel-1982/",
@@ -336,12 +328,12 @@
     "imdb_id": "tt0317210"
   },
   {
-    "title": "GomBurZa",
-    "release_year": "2023",
-    "clean_title": "/film/gomburza/",
+    "title": "Heneral Luna",
+    "release_year": "2015",
+    "clean_title": "/film/heneral-luna/",
     "adult": false,
-    "id": 1187743,
-    "imdb_id": "tt27203116"
+    "id": 359105,
+    "imdb_id": "tt4944352"
   },
   {
     "title": "Lingua Franca",
@@ -352,28 +344,12 @@
     "imdb_id": "tt8943224"
   },
   {
-    "title": "Balangiga: Howling Wilderness",
-    "release_year": "2017",
-    "clean_title": "/film/balangiga-howling-wilderness/",
+    "title": "GomBurZa",
+    "release_year": "2023",
+    "clean_title": "/film/gomburza/",
     "adult": false,
-    "id": 482061,
-    "imdb_id": "tt7670864"
-  },
-  {
-    "title": "The Bit Player",
-    "release_year": "2013",
-    "clean_title": "/film/the-bit-player/",
-    "adult": false,
-    "id": 209968,
-    "imdb_id": "tt3031022"
-  },
-  {
-    "title": "History of Ha",
-    "release_year": "2021",
-    "clean_title": "/film/history-of-ha/",
-    "adult": false,
-    "id": 872417,
-    "imdb_id": "tt14682578"
+    "id": 1187743,
+    "imdb_id": "tt27203116"
   },
   {
     "title": "Harvest Home",
@@ -384,12 +360,28 @@
     "imdb_id": "tt0113415"
   },
   {
-    "title": "Shadow Behind the Moon",
-    "release_year": "2015",
-    "clean_title": "/film/shadow-behind-the-moon/",
+    "title": "Balangiga: Howling Wilderness",
+    "release_year": "2017",
+    "clean_title": "/film/balangiga-howling-wilderness/",
     "adult": false,
-    "id": 362967,
-    "imdb_id": "tt4957650"
+    "id": 482061,
+    "imdb_id": "tt7670864"
+  },
+  {
+    "title": "History of Ha",
+    "release_year": "2021",
+    "clean_title": "/film/history-of-ha/",
+    "adult": false,
+    "id": 872417,
+    "imdb_id": "tt14682578"
+  },
+  {
+    "title": "The Bit Player",
+    "release_year": "2013",
+    "clean_title": "/film/the-bit-player/",
+    "adult": false,
+    "id": 209968,
+    "imdb_id": "tt3031022"
   },
   {
     "title": "Season of the Devil",
@@ -398,5 +390,13 @@
     "adult": false,
     "id": 497626,
     "imdb_id": "tt7200370"
+  },
+  {
+    "title": "Midnight Girls",
+    "release_year": "2026",
+    "clean_title": "/film/midnight-girls-2026/",
+    "adult": false,
+    "id": 1473592,
+    "imdb_id": "tt40553620"
   }
 ]

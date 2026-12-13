@@ -1,0 +1,43 @@
+{
+  "list": "top-250-biographical-films.json",
+  "events": [
+    {
+      "date": "2026-12-13",
+      "added": [
+        {
+          "slug": "de-gaulle-liberte",
+          "title": "De Gaulle: Liberté",
+          "year": "2026"
+        },
+        {
+          "slug": "the-wrong-man",
+          "title": "The Wrong Man",
+          "year": "1956"
+        },
+        {
+          "slug": "de-gaulle-resistance",
+          "title": "De Gaulle: Résistance",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-mauritanian",
+          "title": "The Mauritanian",
+          "year": "2021"
+        },
+        {
+          "slug": "the-death-of-louis-xiv",
+          "title": "The Death of Louis XIV",
+          "year": "2016"
+        },
+        {
+          "slug": "il-divo",
+          "title": "Il Divo",
+          "year": "2008"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

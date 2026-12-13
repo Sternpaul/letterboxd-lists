@@ -24,14 +24,6 @@
     "imdb_id": "tt0060107"
   },
   {
-    "title": "The Passion of Joan of Arc",
-    "release_year": "1928",
-    "clean_title": "/film/the-passion-of-joan-of-arc/",
-    "adult": false,
-    "id": 780,
-    "imdb_id": "tt0019254"
-  },
-  {
     "title": "Lawrence of Arabia",
     "release_year": "1962",
     "clean_title": "/film/lawrence-of-arabia/",
@@ -48,12 +40,12 @@
     "imdb_id": "tt0089603"
   },
   {
-    "title": "The Pianist",
-    "release_year": "2002",
-    "clean_title": "/film/the-pianist/",
+    "title": "The Passion of Joan of Arc",
+    "release_year": "1928",
+    "clean_title": "/film/the-passion-of-joan-of-arc/",
     "adult": false,
-    "id": 423,
-    "imdb_id": "tt0253474"
+    "id": 780,
+    "imdb_id": "tt0019254"
   },
   {
     "title": "The Voice of Hind Rajab",
@@ -62,6 +54,14 @@
     "adult": false,
     "id": 1480382,
     "imdb_id": "tt36943034"
+  },
+  {
+    "title": "The Pianist",
+    "release_year": "2002",
+    "clean_title": "/film/the-pianist/",
+    "adult": false,
+    "id": 423,
+    "imdb_id": "tt0253474"
   },
   {
     "title": "Amadeus",
@@ -120,6 +120,14 @@
     "imdb_id": "tt0071411"
   },
   {
+    "title": "The Devils",
+    "release_year": "1971",
+    "clean_title": "/film/the-devils/",
+    "adult": false,
+    "id": 31767,
+    "imdb_id": "tt0066993"
+  },
+  {
     "title": "Edvard Munch",
     "release_year": "1974",
     "clean_title": "/film/edvard-munch/",
@@ -152,12 +160,12 @@
     "imdb_id": "tt0018192"
   },
   {
-    "title": "The Devils",
-    "release_year": "1971",
-    "clean_title": "/film/the-devils/",
+    "title": "In the Name of the Father",
+    "release_year": "1993",
+    "clean_title": "/film/in-the-name-of-the-father-1993/",
     "adult": false,
-    "id": 31767,
-    "imdb_id": "tt0066993"
+    "id": 7984,
+    "imdb_id": "tt0107207"
   },
   {
     "title": "The Message",
@@ -166,14 +174,6 @@
     "adult": false,
     "id": 881210,
     "imdb_id": "tt0075143"
-  },
-  {
-    "title": "In the Name of the Father",
-    "release_year": "1993",
-    "clean_title": "/film/in-the-name-of-the-father-1993/",
-    "adult": false,
-    "id": 7984,
-    "imdb_id": "tt0107207"
   },
   {
     "title": "Raging Bull",
@@ -208,6 +208,14 @@
     "imdb_id": "tt0074119"
   },
   {
+    "title": "Carandiru",
+    "release_year": "2003",
+    "clean_title": "/film/carandiru/",
+    "adult": false,
+    "id": 8440,
+    "imdb_id": "tt0293007"
+  },
+  {
     "title": "12 Years a Slave",
     "release_year": "2013",
     "clean_title": "/film/12-years-a-slave/",
@@ -224,28 +232,12 @@
     "imdb_id": "tt0064115"
   },
   {
-    "title": "Carandiru",
-    "release_year": "2003",
-    "clean_title": "/film/carandiru/",
-    "adult": false,
-    "id": 8440,
-    "imdb_id": "tt0293007"
-  },
-  {
     "title": "Pride",
     "release_year": "2014",
     "clean_title": "/film/pride-2014/",
     "adult": false,
     "id": 234200,
     "imdb_id": "tt3169706"
-  },
-  {
-    "title": "Oppenheimer",
-    "release_year": "2023",
-    "clean_title": "/film/oppenheimer-2023/",
-    "adult": false,
-    "id": 872585,
-    "imdb_id": "tt15398776"
   },
   {
     "title": "Society of the Snow",
@@ -272,6 +264,14 @@
     "imdb_id": "tt23849204"
   },
   {
+    "title": "Oppenheimer",
+    "release_year": "2023",
+    "clean_title": "/film/oppenheimer-2023/",
+    "adult": false,
+    "id": 872585,
+    "imdb_id": "tt15398776"
+  },
+  {
     "title": "Spotlight",
     "release_year": "2015",
     "clean_title": "/film/spotlight/",
@@ -288,14 +288,6 @@
     "imdb_id": "tt0061809"
   },
   {
-    "title": "Downfall",
-    "release_year": "2004",
-    "clean_title": "/film/downfall/",
-    "adult": false,
-    "id": 613,
-    "imdb_id": "tt0363163"
-  },
-  {
     "title": "The Wind Rises",
     "release_year": "2013",
     "clean_title": "/film/the-wind-rises/",
@@ -304,12 +296,12 @@
     "imdb_id": "tt2013293"
   },
   {
-    "title": "The Iron Claw",
-    "release_year": "2023",
-    "clean_title": "/film/the-iron-claw-2023/",
+    "title": "Downfall",
+    "release_year": "2004",
+    "clean_title": "/film/downfall/",
     "adult": false,
-    "id": 850165,
-    "imdb_id": "tt21064584"
+    "id": 613,
+    "imdb_id": "tt0363163"
   },
   {
     "title": "Little Amélie or the Character of Rain",
@@ -318,6 +310,14 @@
     "adult": false,
     "id": 682012,
     "imdb_id": "tt29313285"
+  },
+  {
+    "title": "The Iron Claw",
+    "release_year": "2023",
+    "clean_title": "/film/the-iron-claw-2023/",
+    "adult": false,
+    "id": 850165,
+    "imdb_id": "tt21064584"
   },
   {
     "title": "The Diving Bell and the Butterfly",
@@ -336,14 +336,6 @@
     "imdb_id": "tt0063555"
   },
   {
-    "title": "Forever a Woman",
-    "release_year": "1955",
-    "clean_title": "/film/forever-a-woman/",
-    "adult": false,
-    "id": 256662,
-    "imdb_id": "tt0259248"
-  },
-  {
     "title": "My Darling Clementine",
     "release_year": "1946",
     "clean_title": "/film/my-darling-clementine/",
@@ -352,12 +344,12 @@
     "imdb_id": "tt0038762"
   },
   {
-    "title": "Aguirre, the Wrath of God",
-    "release_year": "1972",
-    "clean_title": "/film/aguirre-the-wrath-of-god/",
+    "title": "Forever a Woman",
+    "release_year": "1955",
+    "clean_title": "/film/forever-a-woman/",
     "adult": false,
-    "id": 2000,
-    "imdb_id": "tt0068182"
+    "id": 256662,
+    "imdb_id": "tt0259248"
   },
   {
     "title": "The Insider",
@@ -376,6 +368,14 @@
     "imdb_id": "tt10551100"
   },
   {
+    "title": "Aguirre, the Wrath of God",
+    "release_year": "1972",
+    "clean_title": "/film/aguirre-the-wrath-of-god/",
+    "adult": false,
+    "id": 2000,
+    "imdb_id": "tt0068182"
+  },
+  {
     "title": "Beautiful Boy",
     "release_year": "2018",
     "clean_title": "/film/beautiful-boy-2018/",
@@ -392,20 +392,28 @@
     "imdb_id": "tt0102138"
   },
   {
-    "title": "A Hidden Life",
-    "release_year": "2019",
-    "clean_title": "/film/a-hidden-life-2019/",
-    "adult": false,
-    "id": 403300,
-    "imdb_id": "tt5827916"
-  },
-  {
     "title": "Hacksaw Ridge",
     "release_year": "2016",
     "clean_title": "/film/hacksaw-ridge/",
     "adult": false,
     "id": 324786,
     "imdb_id": "tt2119532"
+  },
+  {
+    "title": "Latin Blood – The Ballad of Ney Matogrosso",
+    "release_year": "2025",
+    "clean_title": "/film/latin-blood-the-ballad-of-ney-matogrosso/",
+    "adult": false,
+    "id": 1212121,
+    "imdb_id": "tt35301431"
+  },
+  {
+    "title": "A Hidden Life",
+    "release_year": "2019",
+    "clean_title": "/film/a-hidden-life-2019/",
+    "adult": false,
+    "id": 403300,
+    "imdb_id": "tt5827916"
   },
   {
     "title": "Ford v Ferrari",
@@ -422,14 +430,6 @@
     "adult": false,
     "id": 640,
     "imdb_id": "tt0264464"
-  },
-  {
-    "title": "Latin Blood – The Ballad of Ney Matogrosso",
-    "release_year": "2025",
-    "clean_title": "/film/latin-blood-the-ballad-of-ney-matogrosso/",
-    "adult": false,
-    "id": 1212121,
-    "imdb_id": "tt35301431"
   },
   {
     "title": "The Lion in Winter",
@@ -464,19 +464,19 @@
     "imdb_id": "tt9784798"
   },
   {
-    "title": "Ed Wood",
-    "release_year": "1994",
-    "clean_title": "/film/ed-wood/",
-    "adult": false,
-    "id": 522,
-    "imdb_id": "tt0109707"
-  },
-  {
     "title": "Loving Vincent",
     "release_year": "2017",
     "clean_title": "/film/loving-vincent/",
     "adult": false,
     "id": 339877,
     "imdb_id": "tt3262342"
+  },
+  {
+    "title": "The Teacher Who Promised the Sea",
+    "release_year": "2023",
+    "clean_title": "/film/the-teacher-who-promised-the-sea/",
+    "adult": false,
+    "id": 1024541,
+    "imdb_id": "tt11887316"
   }
 ]
