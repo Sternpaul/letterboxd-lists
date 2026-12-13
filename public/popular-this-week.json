@@ -56,6 +56,14 @@
     "imdb_id": "tt22084616"
   },
   {
+    "title": "Clayface",
+    "release_year": "2026",
+    "clean_title": "/film/clayface/",
+    "adult": false,
+    "id": 1400940,
+    "imdb_id": "tt34890576"
+  },
+  {
     "title": "Behemoth!",
     "release_year": "2026",
     "clean_title": "/film/behemoth-2026/",
@@ -70,14 +78,6 @@
     "adult": false,
     "id": 1585239,
     "imdb_id": "tt38058097"
-  },
-  {
-    "title": "Clayface",
-    "release_year": "2026",
-    "clean_title": "/film/clayface/",
-    "adult": false,
-    "id": 1400940,
-    "imdb_id": "tt34890576"
   },
   {
     "title": "The Hunger Games: Mockingjay – Part 1",
@@ -136,44 +136,12 @@
     "imdb_id": "tt0099785"
   },
   {
-    "title": "Focker In-Law",
-    "release_year": "2026",
-    "clean_title": "/film/focker-in-law/",
-    "adult": false,
-    "id": 1400336,
-    "imdb_id": "tt34966140"
-  },
-  {
     "title": "The Holiday",
     "release_year": "2006",
     "clean_title": "/film/the-holiday/",
     "adult": false,
     "id": 1581,
     "imdb_id": "tt0457939"
-  },
-  {
-    "title": "Love Actually",
-    "release_year": "2003",
-    "clean_title": "/film/love-actually/",
-    "adult": false,
-    "id": 508,
-    "imdb_id": "tt0314331"
-  },
-  {
-    "title": "Clashing Through the Snow",
-    "release_year": "2026",
-    "clean_title": "/film/clashing-through-the-snow/",
-    "adult": false,
-    "id": 1611767,
-    "imdb_id": "tt39316936"
-  },
-  {
-    "title": "Obsession",
-    "release_year": "2025",
-    "clean_title": "/film/obsession-2025/",
-    "adult": false,
-    "id": 1339713,
-    "imdb_id": "tt37287335"
   },
   {
     "title": "Wildwood",
@@ -184,20 +152,28 @@
     "imdb_id": "tt2056785"
   },
   {
+    "title": "Focker In-Law",
+    "release_year": "2026",
+    "clean_title": "/film/focker-in-law/",
+    "adult": false,
+    "id": 1400336,
+    "imdb_id": "tt34966140"
+  },
+  {
+    "title": "Love Actually",
+    "release_year": "2003",
+    "clean_title": "/film/love-actually/",
+    "adult": false,
+    "id": 508,
+    "imdb_id": "tt0314331"
+  },
+  {
     "title": "Thunderbolts*",
     "release_year": "2025",
     "clean_title": "/film/thunderbolts/",
     "adult": false,
     "id": 986056,
     "imdb_id": "tt20969586"
-  },
-  {
-    "title": "The Odyssey",
-    "release_year": "2026",
-    "clean_title": "/film/the-odyssey-2026/",
-    "adult": false,
-    "id": 1368337,
-    "imdb_id": "tt33764258"
   },
   {
     "title": "X-Men",
@@ -208,28 +184,36 @@
     "imdb_id": "tt0120903"
   },
   {
+    "title": "Obsession",
+    "release_year": "2025",
+    "clean_title": "/film/obsession-2025/",
+    "adult": false,
+    "id": 1339713,
+    "imdb_id": "tt37287335"
+  },
+  {
+    "title": "Clashing Through the Snow",
+    "release_year": "2026",
+    "clean_title": "/film/clashing-through-the-snow/",
+    "adult": false,
+    "id": 1611767,
+    "imdb_id": "tt39316936"
+  },
+  {
+    "title": "The Odyssey",
+    "release_year": "2026",
+    "clean_title": "/film/the-odyssey-2026/",
+    "adult": false,
+    "id": 1368337,
+    "imdb_id": "tt33764258"
+  },
+  {
     "title": "The Invite",
     "release_year": "2026",
     "clean_title": "/film/the-invite-2026/",
     "adult": false,
     "id": 950028,
     "imdb_id": "tt14173636"
-  },
-  {
-    "title": "Primetime",
-    "release_year": "2026",
-    "clean_title": "/film/primetime-2026/",
-    "adult": false,
-    "id": 1375441,
-    "imdb_id": "tt34206385"
-  },
-  {
-    "title": "The Man with the Bag",
-    "release_year": "2026",
-    "clean_title": "/film/the-man-with-the-bag/",
-    "adult": false,
-    "id": 1137888,
-    "imdb_id": "tt16995302"
   },
   {
     "title": "The Fantastic 4: First Steps",
@@ -240,14 +224,6 @@
     "imdb_id": "tt10676052"
   },
   {
-    "title": "The Muppet Christmas Carol",
-    "release_year": "1992",
-    "clean_title": "/film/the-muppet-christmas-carol/",
-    "adult": false,
-    "id": 10437,
-    "imdb_id": "tt0104940"
-  },
-  {
     "title": "Project Hail Mary",
     "release_year": "2026",
     "clean_title": "/film/project-hail-mary/",
@@ -256,12 +232,12 @@
     "imdb_id": "tt12042730"
   },
   {
-    "title": "Wild Horse Nine",
+    "title": "Primetime",
     "release_year": "2026",
-    "clean_title": "/film/wild-horse-nine/",
+    "clean_title": "/film/primetime-2026/",
     "adult": false,
-    "id": 891621,
-    "imdb_id": "tt15799564"
+    "id": 1375441,
+    "imdb_id": "tt34206385"
   },
   {
     "title": "Avengers: Endgame",
@@ -272,14 +248,6 @@
     "imdb_id": "tt4154796"
   },
   {
-    "title": "Resident Evil",
-    "release_year": "2026",
-    "clean_title": "/film/resident-evil-2026/",
-    "adult": false,
-    "id": 1423191,
-    "imdb_id": "tt35538033"
-  },
-  {
     "title": "X2",
     "release_year": "2003",
     "clean_title": "/film/x2/",
@@ -288,12 +256,12 @@
     "imdb_id": "tt0290334"
   },
   {
-    "title": "Violent Night 2",
+    "title": "The Man with the Bag",
     "release_year": "2026",
-    "clean_title": "/film/violent-night-2/",
+    "clean_title": "/film/the-man-with-the-bag/",
     "adult": false,
-    "id": 1078446,
-    "imdb_id": "tt32432428"
+    "id": 1137888,
+    "imdb_id": "tt16995302"
   },
   {
     "title": "Avengers: Infinity War",
@@ -304,76 +272,12 @@
     "imdb_id": "tt4154756"
   },
   {
-    "title": "Whalefall",
-    "release_year": "2026",
-    "clean_title": "/film/whalefall/",
-    "adult": false,
-    "id": 1255833,
-    "imdb_id": "tt28535715"
-  },
-  {
     "title": "Shang-Chi and the Legend of the Ten Rings",
     "release_year": "2021",
     "clean_title": "/film/shang-chi-and-the-legend-of-the-ten-rings/",
     "adult": false,
     "id": 566525,
     "imdb_id": "tt9376612"
-  },
-  {
-    "title": "Elf",
-    "release_year": "2003",
-    "clean_title": "/film/elf/",
-    "adult": false,
-    "id": 10719,
-    "imdb_id": "tt0319343"
-  },
-  {
-    "title": "The Holdovers",
-    "release_year": "2023",
-    "clean_title": "/film/the-holdovers/",
-    "adult": false,
-    "id": 840430,
-    "imdb_id": "tt14849194"
-  },
-  {
-    "title": "The Drama",
-    "release_year": "2026",
-    "clean_title": "/film/the-drama/",
-    "adult": false,
-    "id": 1325734,
-    "imdb_id": "tt33071426"
-  },
-  {
-    "title": "Steps",
-    "release_year": "2026",
-    "clean_title": "/film/steps-2026/",
-    "adult": false,
-    "id": 1595124,
-    "imdb_id": "tt14413964"
-  },
-  {
-    "title": "How the Grinch Stole Christmas",
-    "release_year": "2000",
-    "clean_title": "/film/how-the-grinch-stole-christmas-2000/",
-    "adult": false,
-    "id": 8871,
-    "imdb_id": "tt0170016"
-  },
-  {
-    "title": "Tony",
-    "release_year": "2026",
-    "clean_title": "/film/tony-2026/",
-    "adult": false,
-    "id": 1329016,
-    "imdb_id": "tt33095251"
-  },
-  {
-    "title": "Deadpool & Wolverine",
-    "release_year": "2024",
-    "clean_title": "/film/deadpool-wolverine/",
-    "adult": false,
-    "id": 533535,
-    "imdb_id": "tt6263850"
   },
   {
     "title": "NAZA",
@@ -384,12 +288,84 @@
     "imdb_id": "tt44766123"
   },
   {
+    "title": "Wild Horse Nine",
+    "release_year": "2026",
+    "clean_title": "/film/wild-horse-nine/",
+    "adult": false,
+    "id": 891621,
+    "imdb_id": "tt15799564"
+  },
+  {
+    "title": "The Muppet Christmas Carol",
+    "release_year": "1992",
+    "clean_title": "/film/the-muppet-christmas-carol/",
+    "adult": false,
+    "id": 10437,
+    "imdb_id": "tt0104940"
+  },
+  {
+    "title": "Resident Evil",
+    "release_year": "2026",
+    "clean_title": "/film/resident-evil-2026/",
+    "adult": false,
+    "id": 1423191,
+    "imdb_id": "tt35538033"
+  },
+  {
+    "title": "Deadpool & Wolverine",
+    "release_year": "2024",
+    "clean_title": "/film/deadpool-wolverine/",
+    "adult": false,
+    "id": 533535,
+    "imdb_id": "tt6263850"
+  },
+  {
+    "title": "The Holdovers",
+    "release_year": "2023",
+    "clean_title": "/film/the-holdovers/",
+    "adult": false,
+    "id": 840430,
+    "imdb_id": "tt14849194"
+  },
+  {
     "title": "Doctor Strange in the Multiverse of Madness",
     "release_year": "2022",
     "clean_title": "/film/doctor-strange-in-the-multiverse-of-madness/",
     "adult": false,
     "id": 453395,
     "imdb_id": "tt9419884"
+  },
+  {
+    "title": "Elf",
+    "release_year": "2003",
+    "clean_title": "/film/elf/",
+    "adult": false,
+    "id": 10719,
+    "imdb_id": "tt0319343"
+  },
+  {
+    "title": "How the Grinch Stole Christmas",
+    "release_year": "2000",
+    "clean_title": "/film/how-the-grinch-stole-christmas-2000/",
+    "adult": false,
+    "id": 8871,
+    "imdb_id": "tt0170016"
+  },
+  {
+    "title": "The Drama",
+    "release_year": "2026",
+    "clean_title": "/film/the-drama/",
+    "adult": false,
+    "id": 1325734,
+    "imdb_id": "tt33071426"
+  },
+  {
+    "title": "Violent Night 2",
+    "release_year": "2026",
+    "clean_title": "/film/violent-night-2/",
+    "adult": false,
+    "id": 1078446,
+    "imdb_id": "tt32432428"
   },
   {
     "title": "Home Alone 2: Lost in New York",
@@ -400,20 +376,28 @@
     "imdb_id": "tt0104431"
   },
   {
-    "title": "I Play Rocky",
+    "title": "Tony",
     "release_year": "2026",
-    "clean_title": "/film/i-play-rocky/",
+    "clean_title": "/film/tony-2026/",
     "adult": false,
-    "id": 1286656,
-    "imdb_id": "tt11995650"
+    "id": 1329016,
+    "imdb_id": "tt33095251"
   },
   {
-    "title": "Guarding Stars",
+    "title": "Whalefall",
     "release_year": "2026",
-    "clean_title": "/film/guarding-stars/",
+    "clean_title": "/film/whalefall/",
     "adult": false,
-    "id": 1551025,
-    "imdb_id": "tt6611324"
+    "id": 1255833,
+    "imdb_id": "tt28535715"
+  },
+  {
+    "title": "Captain America: Brave New World",
+    "release_year": "2025",
+    "clean_title": "/film/captain-america-brave-new-world/",
+    "adult": false,
+    "id": 822119,
+    "imdb_id": "tt14513804"
   },
   {
     "title": "The Avengers",
@@ -424,12 +408,60 @@
     "imdb_id": "tt0848228"
   },
   {
+    "title": "I Play Rocky",
+    "release_year": "2026",
+    "clean_title": "/film/i-play-rocky/",
+    "adult": false,
+    "id": 1286656,
+    "imdb_id": "tt11995650"
+  },
+  {
+    "title": "Steps",
+    "release_year": "2026",
+    "clean_title": "/film/steps-2026/",
+    "adult": false,
+    "id": 1595124,
+    "imdb_id": "tt14413964"
+  },
+  {
+    "title": "La La Land",
+    "release_year": "2016",
+    "clean_title": "/film/la-la-land/",
+    "adult": false,
+    "id": 313369,
+    "imdb_id": "tt3783958"
+  },
+  {
+    "title": "Black Panther: Wakanda Forever",
+    "release_year": "2022",
+    "clean_title": "/film/black-panther-wakanda-forever/",
+    "adult": false,
+    "id": 505642,
+    "imdb_id": "tt9114286"
+  },
+  {
+    "title": "Guarding Stars",
+    "release_year": "2026",
+    "clean_title": "/film/guarding-stars/",
+    "adult": false,
+    "id": 1551025,
+    "imdb_id": "tt6611324"
+  },
+  {
     "title": "The End of Oak Street",
     "release_year": "2026",
     "clean_title": "/film/the-end-of-oak-street/",
     "adult": false,
     "id": 1101383,
     "imdb_id": "tt27165187"
+  },
+  {
+    "title": "Backrooms",
+    "release_year": "2026",
+    "clean_title": "/film/backrooms-2026/",
+    "adult": false,
+    "id": 1083381,
+    "imdb_id": "tt26657236"
   },
   {
     "title": "Ebenezer",
@@ -448,76 +480,12 @@
     "imdb_id": "tt29611136"
   },
   {
-    "title": "Captain America: Brave New World",
-    "release_year": "2025",
-    "clean_title": "/film/captain-america-brave-new-world/",
-    "adult": false,
-    "id": 822119,
-    "imdb_id": "tt14513804"
-  },
-  {
-    "title": "Backrooms",
-    "release_year": "2026",
-    "clean_title": "/film/backrooms-2026/",
-    "adult": false,
-    "id": 1083381,
-    "imdb_id": "tt26657236"
-  },
-  {
-    "title": "Paper Tiger",
-    "release_year": "2026",
-    "clean_title": "/film/paper-tiger-2026/",
-    "adult": false,
-    "id": 1381273,
-    "imdb_id": "tt34385689"
-  },
-  {
-    "title": "The Dog Stars",
-    "release_year": "2026",
-    "clean_title": "/film/the-dog-stars/",
-    "adult": false,
-    "id": 1384216,
-    "imdb_id": "tt21285562"
-  },
-  {
-    "title": "Black Panther: Wakanda Forever",
-    "release_year": "2022",
-    "clean_title": "/film/black-panther-wakanda-forever/",
-    "adult": false,
-    "id": 505642,
-    "imdb_id": "tt9114286"
-  },
-  {
-    "title": "Scene",
-    "release_year": "2025",
-    "clean_title": "/film/scene-2026/",
-    "adult": false,
-    "id": 1402181,
-    "imdb_id": "tt38192494"
-  },
-  {
-    "title": "La La Land",
-    "release_year": "2016",
-    "clean_title": "/film/la-la-land/",
-    "adult": false,
-    "id": 313369,
-    "imdb_id": "tt3783958"
-  },
-  {
     "title": "Die Hard",
     "release_year": "1988",
     "clean_title": "/film/die-hard/",
     "adult": false,
     "id": 562,
     "imdb_id": "tt0095016"
-  },
-  {
-    "title": "Elsinore",
-    "release_year": "2026",
-    "clean_title": "/film/elsinore/",
-    "adult": false,
-    "id": 1599230,
-    "imdb_id": "tt37363222"
   },
   {
     "title": "Eyes Wide Shut",
@@ -528,12 +496,52 @@
     "imdb_id": "tt0120663"
   },
   {
+    "title": "Paper Tiger",
+    "release_year": "2026",
+    "clean_title": "/film/paper-tiger-2026/",
+    "adult": false,
+    "id": 1381273,
+    "imdb_id": "tt34385689"
+  },
+  {
     "title": "Harry Potter and the Philosopher's Stone",
     "release_year": "2001",
     "clean_title": "/film/harry-potter-and-the-philosophers-stone/",
     "adult": false,
     "id": 671,
     "imdb_id": "tt0241527"
+  },
+  {
+    "title": "Elsinore",
+    "release_year": "2026",
+    "clean_title": "/film/elsinore/",
+    "adult": false,
+    "id": 1599230,
+    "imdb_id": "tt37363222"
+  },
+  {
+    "title": "The Dog Stars",
+    "release_year": "2026",
+    "clean_title": "/film/the-dog-stars/",
+    "adult": false,
+    "id": 1384216,
+    "imdb_id": "tt21285562"
+  },
+  {
+    "title": "Avengers: Age of Ultron",
+    "release_year": "2015",
+    "clean_title": "/film/avengers-age-of-ultron/",
+    "adult": false,
+    "id": 99861,
+    "imdb_id": "tt2395427"
+  },
+  {
+    "title": "The Grinch",
+    "release_year": "2018",
+    "clean_title": "/film/the-grinch/",
+    "adult": false,
+    "id": 360920,
+    "imdb_id": "tt2709692"
   },
   {
     "title": "Pride and Prejudice",
@@ -545,60 +553,12 @@
     "tmdb_tv_id": 288672
   },
   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "release_year": "2026",
-    "clean_title": "/film/the-further-mis-adventures-of-cliff-booth/",
-    "adult": false,
-    "id": 1457866,
-    "imdb_id": "tt36408401"
-  },
-  {
-    "title": "The Grinch",
-    "release_year": "2018",
-    "clean_title": "/film/the-grinch/",
-    "adult": false,
-    "id": 360920,
-    "imdb_id": "tt2709692"
-  },
-  {
     "title": "The Polar Express",
     "release_year": "2004",
     "clean_title": "/film/the-polar-express/",
     "adult": false,
     "id": 5255,
     "imdb_id": "tt0338348"
-  },
-  {
-    "title": "Avengers: Age of Ultron",
-    "release_year": "2015",
-    "clean_title": "/film/avengers-age-of-ultron/",
-    "adult": false,
-    "id": 99861,
-    "imdb_id": "tt2395427"
-  },
-  {
-    "title": "Hexed",
-    "release_year": "2026",
-    "clean_title": "/film/hexed-2026/",
-    "adult": false,
-    "id": 1538497,
-    "imdb_id": "tt38077943"
-  },
-  {
-    "title": "Josephine",
-    "release_year": "2026",
-    "clean_title": "/film/josephine-2026/",
-    "adult": false,
-    "id": 1299329,
-    "imdb_id": "tt32321285"
-  },
-  {
-    "title": "How to Lose a Guy in 10 Days",
-    "release_year": "2003",
-    "clean_title": "/film/how-to-lose-a-guy-in-10-days/",
-    "adult": false,
-    "id": 9919,
-    "imdb_id": "tt0251127"
   },
   {
     "title": "Fjord",
@@ -609,6 +569,22 @@
     "imdb_id": "tt35410859"
   },
   {
+    "title": "How to Lose a Guy in 10 Days",
+    "release_year": "2003",
+    "clean_title": "/film/how-to-lose-a-guy-in-10-days/",
+    "adult": false,
+    "id": 9919,
+    "imdb_id": "tt0251127"
+  },
+  {
+    "title": "Captain America: Civil War",
+    "release_year": "2016",
+    "clean_title": "/film/captain-america-civil-war/",
+    "adult": false,
+    "id": 271110,
+    "imdb_id": "tt3498820"
+  },
+  {
     "title": "Fight Club",
     "release_year": "1999",
     "clean_title": "/film/fight-club/",
@@ -617,20 +593,12 @@
     "imdb_id": "tt0137523"
   },
   {
-    "title": "Between 2 Families",
-    "release_year": "2026",
-    "clean_title": "/film/between-2-families/",
+    "title": "Se7en",
+    "release_year": "1995",
+    "clean_title": "/film/se7en/",
     "adult": false,
-    "id": 1301248,
-    "imdb_id": "tt43350807"
-  },
-  {
-    "title": "The Lord of the Rings: The Fellowship of the Ring",
-    "release_year": "2001",
-    "clean_title": "/film/the-lord-of-the-rings-the-fellowship-of-the-ring/",
-    "adult": false,
-    "id": 120,
-    "imdb_id": "tt0120737"
+    "id": 807,
+    "imdb_id": "tt0114369"
   },
   {
     "title": "Klaus",
@@ -649,84 +617,12 @@
     "imdb_id": "tt10872600"
   },
   {
-    "title": "I Want Your Sex",
-    "release_year": "2026",
-    "clean_title": "/film/i-want-your-sex/",
-    "adult": false,
-    "id": 1288059,
-    "imdb_id": "tt32332915"
-  },
-  {
-    "title": "Captain America: Civil War",
-    "release_year": "2016",
-    "clean_title": "/film/captain-america-civil-war/",
-    "adult": false,
-    "id": 271110,
-    "imdb_id": "tt3498820"
-  },
-  {
-    "title": "Harry Potter and the Prisoner of Azkaban",
-    "release_year": "2004",
-    "clean_title": "/film/harry-potter-and-the-prisoner-of-azkaban/",
-    "adult": false,
-    "id": 673,
-    "imdb_id": "tt0304141"
-  },
-  {
-    "title": "Se7en",
-    "release_year": "1995",
-    "clean_title": "/film/se7en/",
-    "adult": false,
-    "id": 807,
-    "imdb_id": "tt0114369"
-  },
-  {
-    "title": "Buddy",
-    "release_year": "2026",
-    "clean_title": "/film/buddy-2026/",
-    "adult": false,
-    "id": 1514026,
-    "imdb_id": "tt37281055"
-  },
-  {
     "title": "Captain America: The First Avenger",
     "release_year": "2011",
     "clean_title": "/film/captain-america-the-first-avenger/",
     "adult": false,
     "id": 1771,
     "imdb_id": "tt0458339"
-  },
-  {
-    "title": "Whiplash",
-    "release_year": "2014",
-    "clean_title": "/film/whiplash-2014/",
-    "adult": false,
-    "id": 244786,
-    "imdb_id": "tt2582802"
-  },
-  {
-    "title": "Pride & Prejudice",
-    "release_year": "2005",
-    "clean_title": "/film/pride-prejudice/",
-    "adult": false,
-    "id": 4348,
-    "imdb_id": "tt0414387"
-  },
-  {
-    "title": "National Lampoon's Christmas Vacation",
-    "release_year": "1989",
-    "clean_title": "/film/national-lampoons-christmas-vacation/",
-    "adult": false,
-    "id": 5825,
-    "imdb_id": "tt0097958"
-  },
-  {
-    "title": "Interstellar",
-    "release_year": "2014",
-    "clean_title": "/film/interstellar/",
-    "adult": false,
-    "id": 157336,
-    "imdb_id": "tt0816692"
   },
   {
     "title": "Loki",
@@ -738,20 +634,52 @@
     "tmdb_tv_id": 84958
   },
   {
-    "title": "10 Things I Hate About You",
-    "release_year": "1999",
-    "clean_title": "/film/10-things-i-hate-about-you/",
+    "title": "Josephine",
+    "release_year": "2026",
+    "clean_title": "/film/josephine-2026/",
     "adult": false,
-    "id": 4951,
-    "imdb_id": "tt0147800"
+    "id": 1299329,
+    "imdb_id": "tt32321285"
   },
   {
-    "title": "Once Upon a Time... in Hollywood",
-    "release_year": "2019",
-    "clean_title": "/film/once-upon-a-time-in-hollywood/",
+    "title": "Whiplash",
+    "release_year": "2014",
+    "clean_title": "/film/whiplash-2014/",
     "adult": false,
-    "id": 466272,
-    "imdb_id": "tt7131622"
+    "id": 244786,
+    "imdb_id": "tt2582802"
+  },
+  {
+    "title": "Hexed",
+    "release_year": "2026",
+    "clean_title": "/film/hexed-2026/",
+    "adult": false,
+    "id": 1538497,
+    "imdb_id": "tt38077943"
+  },
+  {
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "release_year": "2004",
+    "clean_title": "/film/harry-potter-and-the-prisoner-of-azkaban/",
+    "adult": false,
+    "id": 673,
+    "imdb_id": "tt0304141"
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "release_year": "2026",
+    "clean_title": "/film/the-further-mis-adventures-of-cliff-booth/",
+    "adult": false,
+    "id": 1457866,
+    "imdb_id": "tt36408401"
+  },
+  {
+    "title": "Scene",
+    "release_year": "2025",
+    "clean_title": "/film/scene-2026/",
+    "adult": false,
+    "id": 1402181,
+    "imdb_id": "tt38192494"
   },
   {
     "title": "Guardians of the Galaxy Vol. 3",
@@ -762,12 +690,44 @@
     "imdb_id": "tt6791350"
   },
   {
-    "title": "Possible Love",
-    "release_year": "2026",
-    "clean_title": "/film/possible-love/",
+    "title": "Pride & Prejudice",
+    "release_year": "2005",
+    "clean_title": "/film/pride-prejudice/",
     "adult": false,
-    "id": 1483525,
-    "imdb_id": "tt37803364"
+    "id": 4348,
+    "imdb_id": "tt0414387"
+  },
+  {
+    "title": "Between 2 Families",
+    "release_year": "2026",
+    "clean_title": "/film/between-2-families/",
+    "adult": false,
+    "id": 1301248,
+    "imdb_id": "tt43350807"
+  },
+  {
+    "title": "National Lampoon's Christmas Vacation",
+    "release_year": "1989",
+    "clean_title": "/film/national-lampoons-christmas-vacation/",
+    "adult": false,
+    "id": 5825,
+    "imdb_id": "tt0097958"
+  },
+  {
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "release_year": "2001",
+    "clean_title": "/film/the-lord-of-the-rings-the-fellowship-of-the-ring/",
+    "adult": false,
+    "id": 120,
+    "imdb_id": "tt0120737"
+  },
+  {
+    "title": "10 Things I Hate About You",
+    "release_year": "1999",
+    "clean_title": "/film/10-things-i-hate-about-you/",
+    "adult": false,
+    "id": 4951,
+    "imdb_id": "tt0147800"
   },
   {
     "title": "Iron Man",
@@ -778,20 +738,12 @@
     "imdb_id": "tt0371746"
   },
   {
-    "title": "Harry Potter and the Chamber of Secrets",
-    "release_year": "2002",
-    "clean_title": "/film/harry-potter-and-the-chamber-of-secrets/",
+    "title": "Interstellar",
+    "release_year": "2014",
+    "clean_title": "/film/interstellar/",
     "adult": false,
-    "id": 672,
-    "imdb_id": "tt0295297"
-  },
-  {
-    "title": "Dead Poets Society",
-    "release_year": "1989",
-    "clean_title": "/film/dead-poets-society/",
-    "adult": false,
-    "id": 207,
-    "imdb_id": "tt0097165"
+    "id": 157336,
+    "imdb_id": "tt0816692"
   },
   {
     "title": "Spider-Man: Into the Spider-Verse",
@@ -800,5 +752,53 @@
     "adult": false,
     "id": 324857,
     "imdb_id": "tt4633694"
+  },
+  {
+    "title": "Buddy",
+    "release_year": "2026",
+    "clean_title": "/film/buddy-2026/",
+    "adult": false,
+    "id": 1514026,
+    "imdb_id": "tt37281055"
+  },
+  {
+    "title": "Possible Love",
+    "release_year": "2026",
+    "clean_title": "/film/possible-love/",
+    "adult": false,
+    "id": 1483525,
+    "imdb_id": "tt37803364"
+  },
+  {
+    "title": "Harry Potter and the Chamber of Secrets",
+    "release_year": "2002",
+    "clean_title": "/film/harry-potter-and-the-chamber-of-secrets/",
+    "adult": false,
+    "id": 672,
+    "imdb_id": "tt0295297"
+  },
+  {
+    "title": "Once Upon a Time... in Hollywood",
+    "release_year": "2019",
+    "clean_title": "/film/once-upon-a-time-in-hollywood/",
+    "adult": false,
+    "id": 466272,
+    "imdb_id": "tt7131622"
+  },
+  {
+    "title": "It's a Wonderful Life",
+    "release_year": "1946",
+    "clean_title": "/film/its-a-wonderful-life/",
+    "adult": false,
+    "id": 1585,
+    "imdb_id": "tt0038650"
+  },
+  {
+    "title": "Dead Poets Society",
+    "release_year": "1989",
+    "clean_title": "/film/dead-poets-society/",
+    "adult": false,
+    "id": 207,
+    "imdb_id": "tt0097165"
   }
 ]

@@ -1,0 +1,61 @@
+{
+  "list": "popular-this-week.json",
+  "events": [
+    {
+      "date": "2026-12-13",
+      "added": [
+        {
+          "slug": "its-a-wonderful-life",
+          "title": "It's a Wonderful Life",
+          "year": "1946"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "i-want-your-sex",
+          "title": "I Want Your Sex",
+          "year": "2026"
+        }
+      ],
+      "total": 100
+    },
+    {
+      "date": "2026-12-12",
+      "added": [
+        {
+          "slug": "loki-2021",
+          "title": "Loki",
+          "year": "2021"
+        },
+        {
+          "slug": "iron-man-2008",
+          "title": "Iron Man",
+          "year": "2008"
+        },
+        {
+          "slug": "spider-man-into-the-spider-verse",
+          "title": "Spider-Man: Into the Spider-Verse",
+          "year": "2018"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "meet-the-parents",
+          "title": "Meet the Parents",
+          "year": "2000"
+        },
+        {
+          "slug": "breeder-2026-1",
+          "title": "Breeder",
+          "year": "2026"
+        },
+        {
+          "slug": "sense-and-sensibility-2026",
+          "title": "Sense and Sensibility",
+          "year": "2026"
+        }
+      ],
+      "total": 100
+    }
+  ]
+}
