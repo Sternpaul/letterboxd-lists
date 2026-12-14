@@ -2,6 +2,84 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-14",
+      "added": [
+        {
+          "slug": "the-debut-2026",
+          "title": "The Debut",
+          "year": "2026"
+        },
+        {
+          "slug": "how-to-rob-a-bank-2026",
+          "title": "How to Rob a Bank",
+          "year": "2026"
+        },
+        {
+          "slug": "bad-day-2026-1",
+          "title": "Bad Day",
+          "year": "2026"
+        },
+        {
+          "slug": "x-men-days-of-future-past",
+          "title": "X-Men: Days of Future Past",
+          "year": "2014"
+        },
+        {
+          "slug": "x-men-the-last-stand",
+          "title": "X-Men: The Last Stand",
+          "year": "2006"
+        },
+        {
+          "slug": "spider-man-across-the-spider-verse",
+          "title": "Spider-Man: Across the Spider-Verse",
+          "year": "2023"
+        },
+        {
+          "slug": "prisoners",
+          "title": "Prisoners",
+          "year": "2013"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "hexed-2026",
+          "title": "Hexed",
+          "year": "2026"
+        },
+        {
+          "slug": "the-further-mis-adventures-of-cliff-booth",
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "year": "2026"
+        },
+        {
+          "slug": "scene-2026",
+          "title": "Scene",
+          "year": "2025"
+        },
+        {
+          "slug": "buddy-2026",
+          "title": "Buddy",
+          "year": "2026"
+        },
+        {
+          "slug": "harry-potter-and-the-chamber-of-secrets",
+          "title": "Harry Potter and the Chamber of Secrets",
+          "year": "2002"
+        },
+        {
+          "slug": "once-upon-a-time-in-hollywood",
+          "title": "Once Upon a Time... in Hollywood",
+          "year": "2019"
+        },
+        {
+          "slug": "dead-poets-society",
+          "title": "Dead Poets Society",
+          "year": "1989"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-13",
       "added": [
         {

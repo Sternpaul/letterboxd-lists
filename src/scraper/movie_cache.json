@@ -17328,7 +17328,7 @@
     "id": 687163,
     "imdb_id": "tt12042730",
     "tmdb_tv_id": 0,
-    "cached_at": "2026-12-13T10:29:49.839Z"
+    "cached_at": "2026-12-14T05:00:07.024Z"
   },
   "a-place-for-her": {
     "title": "A Place for Her",
@@ -117959,7 +117959,8 @@
     "adult": false,
     "id": 1483525,
     "imdb_id": "tt37803364",
-    "cached_at": "2026-12-10T11:46:09.009Z"
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-14T05:00:07.626Z"
   },
   "doraemon-nobitas-three-visionary-swordsmen": {
     "title": "Doraemon: Nobita's Three Visionary Swordsmen",
@@ -124714,7 +124715,8 @@
     "adult": false,
     "id": 1437511,
     "imdb_id": "tt35866986",
-    "cached_at": "2026-12-09T16:45:03.008Z"
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-14T05:00:07.173Z"
   },
   "dc": {
     "title": "DC",
@@ -129224,7 +129226,8 @@
     "adult": false,
     "id": 1301248,
     "imdb_id": "tt43350807",
-    "cached_at": "2026-12-11T05:00:05.251Z"
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-14T05:00:07.689Z"
   },
   "best-boy": {
     "title": "Best Boy",
@@ -130803,5 +130806,15 @@
     "imdb_id": "tt28553375",
     "tmdb_tv_id": 0,
     "cached_at": "2026-12-13T10:28:44.229Z"
+  },
+  "bad-day-2026-1": {
+    "title": "Bad Day",
+    "release_year": "2026",
+    "clean_title": "/film/bad-day-2026-1/",
+    "adult": false,
+    "id": 1515392,
+    "imdb_id": "tt37593192",
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-14T05:00:07.091Z"
   }
 }
