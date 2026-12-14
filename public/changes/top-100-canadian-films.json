@@ -1,0 +1,23 @@
+{
+  "list": "top-100-canadian-films.json",
+  "events": [
+    {
+      "date": "2026-12-14",
+      "added": [
+        {
+          "slug": "castration-movie-chapter-iiiii-junior-ghosts",
+          "title": "Castration Movie Chapter iii.ii: Junior Ghosts—Premorphic Drift; a fragmentary passage",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "castration-movie-chapter-iii-junior-ghosts",
+          "title": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
+          "year": "2026"
+        }
+      ],
+      "total": 100
+    }
+  ]
+}

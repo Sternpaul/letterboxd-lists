@@ -80,20 +80,20 @@
     "imdb_id": "tt0069687"
   },
   {
-    "title": "Fitzcarraldo",
-    "release_year": "1982",
-    "clean_title": "/film/fitzcarraldo/",
-    "adult": false,
-    "id": 9343,
-    "imdb_id": "tt0083946"
-  },
-  {
     "title": "Faust",
     "release_year": "1926",
     "clean_title": "/film/faust-1926/",
     "adult": false,
     "id": 10728,
     "imdb_id": "tt0016847"
+  },
+  {
+    "title": "Fitzcarraldo",
+    "release_year": "1982",
+    "clean_title": "/film/fitzcarraldo/",
+    "adult": false,
+    "id": 9343,
+    "imdb_id": "tt0083946"
   },
   {
     "title": "Downfall",
@@ -112,20 +112,20 @@
     "imdb_id": "tt0070904"
   },
   {
-    "title": "The Bitter Tears of Petra von Kant",
-    "release_year": "1972",
-    "clean_title": "/film/the-bitter-tears-of-petra-von-kant/",
-    "adult": false,
-    "id": 10310,
-    "imdb_id": "tt0068278"
-  },
-  {
     "title": "Die Nibelungen: Kriemhild's Revenge",
     "release_year": "1924",
     "clean_title": "/film/die-nibelungen-kriemhilds-revenge/",
     "adult": false,
     "id": 42512,
     "imdb_id": "tt0015174"
+  },
+  {
+    "title": "The Bitter Tears of Petra von Kant",
+    "release_year": "1972",
+    "clean_title": "/film/the-bitter-tears-of-petra-von-kant/",
+    "adult": false,
+    "id": 10310,
+    "imdb_id": "tt0068278"
   },
   {
     "title": "All Quiet on the Western Front",
@@ -144,20 +144,20 @@
     "imdb_id": "tt0068182"
   },
   {
-    "title": "Stroszek",
-    "release_year": "1977",
-    "clean_title": "/film/stroszek/",
-    "adult": false,
-    "id": 11698,
-    "imdb_id": "tt0075276"
-  },
-  {
     "title": "Utopia",
     "release_year": "1983",
     "clean_title": "/film/utopia-1983/",
     "adult": false,
     "id": 253233,
     "imdb_id": "tt0135032"
+  },
+  {
+    "title": "Stroszek",
+    "release_year": "1977",
+    "clean_title": "/film/stroszek/",
+    "adult": false,
+    "id": 11698,
+    "imdb_id": "tt0075276"
   },
   {
     "title": "Head-On",
@@ -184,14 +184,6 @@
     "imdb_id": "tt0079095"
   },
   {
-    "title": "The Last Laugh",
-    "release_year": "1924",
-    "clean_title": "/film/the-last-laugh/",
-    "adult": false,
-    "id": 5991,
-    "imdb_id": "tt0015064"
-  },
-  {
     "title": "The Bridge",
     "release_year": "1959",
     "clean_title": "/film/the-bridge-1959/",
@@ -206,6 +198,14 @@
     "adult": false,
     "id": 12206,
     "imdb_id": "tt0023563"
+  },
+  {
+    "title": "The Last Laugh",
+    "release_year": "1924",
+    "clean_title": "/film/the-last-laugh/",
+    "adult": false,
+    "id": 5991,
+    "imdb_id": "tt0015064"
   },
   {
     "title": "Fox and His Friends",
@@ -256,14 +256,6 @@
     "imdb_id": "tt0015532"
   },
   {
-    "title": "Kings of the Road",
-    "release_year": "1976",
-    "clean_title": "/film/kings-of-the-road/",
-    "adult": false,
-    "id": 10834,
-    "imdb_id": "tt0073152"
-  },
-  {
     "title": "Before the Fall",
     "release_year": "2004",
     "clean_title": "/film/before-the-fall/",
@@ -280,12 +272,12 @@
     "imdb_id": "tt0448150"
   },
   {
-    "title": "Dr. Mabuse, the Gambler",
-    "release_year": "1922",
-    "clean_title": "/film/dr-mabuse-the-gambler/",
+    "title": "Kings of the Road",
+    "release_year": "1976",
+    "clean_title": "/film/kings-of-the-road/",
     "adult": false,
-    "id": 5998,
-    "imdb_id": "tt0013086"
+    "id": 10834,
+    "imdb_id": "tt0073152"
   },
   {
     "title": "Hitler: A Film from Germany",
@@ -296,12 +288,28 @@
     "imdb_id": "tt0076147"
   },
   {
+    "title": "Knockin' on Heaven's Door",
+    "release_year": "1997",
+    "clean_title": "/film/knockin-on-heavens-door/",
+    "adult": false,
+    "id": 158,
+    "imdb_id": "tt0119472"
+  },
+  {
     "title": "System Crasher",
     "release_year": "2019",
     "clean_title": "/film/system-crasher/",
     "adult": false,
     "id": 567410,
     "imdb_id": "tt8535968"
+  },
+  {
+    "title": "Dr. Mabuse, the Gambler",
+    "release_year": "1922",
+    "clean_title": "/film/dr-mabuse-the-gambler/",
+    "adult": false,
+    "id": 5998,
+    "imdb_id": "tt0013086"
   },
   {
     "title": "The Edge of Heaven",
@@ -320,12 +328,12 @@
     "imdb_id": "tt4048272"
   },
   {
-    "title": "Knockin' on Heaven's Door",
-    "release_year": "1997",
-    "clean_title": "/film/knockin-on-heavens-door/",
+    "title": "A Regular Woman",
+    "release_year": "2019",
+    "clean_title": "/film/a-regular-woman/",
     "adult": false,
-    "id": 158,
-    "imdb_id": "tt0119472"
+    "id": 581585,
+    "imdb_id": "tt9248340"
   },
   {
     "title": "Martha",
@@ -352,14 +360,6 @@
     "imdb_id": "tt0101458"
   },
   {
-    "title": "A Regular Woman",
-    "release_year": "2019",
-    "clean_title": "/film/a-regular-woman/",
-    "adult": false,
-    "id": 581585,
-    "imdb_id": "tt9248340"
-  },
-  {
     "title": "Lola Montès",
     "release_year": "1955",
     "clean_title": "/film/lola-montes/",
@@ -376,27 +376,27 @@
     "imdb_id": "tt4226388"
   },
   {
+    "title": "I Was Nineteen",
+    "release_year": "1968",
+    "clean_title": "/film/i-was-nineteen/",
+    "adult": false,
+    "id": 38768,
+    "imdb_id": "tt0061802"
+  },
+  {
+    "title": "City of Lost Souls",
+    "release_year": "1983",
+    "clean_title": "/film/city-of-lost-souls/",
+    "adult": false,
+    "id": 130891,
+    "imdb_id": "tt0084724"
+  },
+  {
     "title": "The Enigma of Kaspar Hauser",
     "release_year": "1974",
     "clean_title": "/film/the-enigma-of-kaspar-hauser/",
     "adult": false,
     "id": 11710,
     "imdb_id": "tt0071691"
-  },
-  {
-    "title": "Veronika Voss",
-    "release_year": "1982",
-    "clean_title": "/film/veronika-voss/",
-    "adult": false,
-    "id": 2262,
-    "imdb_id": "tt0084654"
-  },
-  {
-    "title": "Moses and Aaron",
-    "release_year": "1975",
-    "clean_title": "/film/moses-and-aaron/",
-    "adult": false,
-    "id": 208198,
-    "imdb_id": "tt0071857"
   }
 ]

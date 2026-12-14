@@ -1,0 +1,103 @@
+{
+  "list": "top-50-austrian-films.json",
+  "events": [
+    {
+      "date": "2026-12-14",
+      "added": [
+        {
+          "slug": "museum-hours",
+          "title": "Museum Hours",
+          "year": "2012"
+        },
+        {
+          "slug": "four-minus-three",
+          "title": "Four Minus Three",
+          "year": "2026"
+        },
+        {
+          "slug": "lourdes",
+          "title": "Lourdes",
+          "year": "2009"
+        },
+        {
+          "slug": "the-loneliest-man-in-town-2026",
+          "title": "The Loneliest Man in Town",
+          "year": "2026"
+        },
+        {
+          "slug": "whispering-moon",
+          "title": "Whispering Moon",
+          "year": "2006"
+        },
+        {
+          "slug": "kastner-and-little-tuesday",
+          "title": "Kästner and Little Tuesday",
+          "year": "2016"
+        },
+        {
+          "slug": "the-rebellion",
+          "title": "The Rebellion",
+          "year": "1993"
+        },
+        {
+          "slug": "perla-2025",
+          "title": "Perla",
+          "year": "2025"
+        },
+        {
+          "slug": "london-2026",
+          "title": "London",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "murer-anatomy-of-a-trial",
+          "title": "Murer: Anatomy of a Trial",
+          "year": "2018"
+        },
+        {
+          "slug": "paradise-hope",
+          "title": "Paradise: Hope",
+          "year": "2013"
+        },
+        {
+          "slug": "models",
+          "title": "Models",
+          "year": "1999"
+        },
+        {
+          "slug": "stefan-zweig-farewell-to-europe",
+          "title": "Stefan Zweig: Farewell to Europe",
+          "year": "2016"
+        },
+        {
+          "slug": "the-robber",
+          "title": "The Robber",
+          "year": "2010"
+        },
+        {
+          "slug": "the-devils-bath",
+          "title": "The Devil's Bath",
+          "year": "2024"
+        },
+        {
+          "slug": "corsage",
+          "title": "Corsage",
+          "year": "2022"
+        },
+        {
+          "slug": "mothers-day-1993",
+          "title": "Mother's Day",
+          "year": "1993"
+        },
+        {
+          "slug": "vera-2022",
+          "title": "Vera",
+          "year": "2022"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}

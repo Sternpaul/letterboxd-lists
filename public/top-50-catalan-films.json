@@ -80,14 +80,6 @@
     "imdb_id": "tt7605702"
   },
   {
-    "title": "Rainy Summer Days",
-    "release_year": "2025",
-    "clean_title": "/film/rainy-summer-days/",
-    "adult": false,
-    "id": 1449392,
-    "imdb_id": "tt35943895"
-  },
-  {
     "title": "Romería",
     "release_year": "2025",
     "clean_title": "/film/romeria/",
@@ -110,6 +102,14 @@
     "adult": false,
     "id": 256920,
     "imdb_id": "tt0062121"
+  },
+  {
+    "title": "Rainy Summer Days",
+    "release_year": "2025",
+    "clean_title": "/film/rainy-summer-days/",
+    "adult": false,
+    "id": 1449392,
+    "imdb_id": "tt35943895"
   },
   {
     "title": "Salve Maria",
@@ -136,20 +136,20 @@
     "imdb_id": "tt0445691"
   },
   {
-    "title": "Mamífera",
-    "release_year": "2024",
-    "clean_title": "/film/mamifera/",
-    "adult": false,
-    "id": 1229955,
-    "imdb_id": "tt26699663"
-  },
-  {
     "title": "Story of My Death",
     "release_year": "2013",
     "clean_title": "/film/story-of-my-death/",
     "adult": false,
     "id": 214251,
     "imdb_id": "tt3102458"
+  },
+  {
+    "title": "Mamífera",
+    "release_year": "2024",
+    "clean_title": "/film/mamifera/",
+    "adult": false,
+    "id": 1229955,
+    "imdb_id": "tt26699663"
   },
   {
     "title": "Heroes",
@@ -192,20 +192,20 @@
     "imdb_id": "tt28279003"
   },
   {
-    "title": "The Sea",
-    "release_year": "2000",
-    "clean_title": "/film/the-sea-2000/",
-    "adult": false,
-    "id": 41425,
-    "imdb_id": "tt0220631"
-  },
-  {
     "title": "Creatura",
     "release_year": "2023",
     "clean_title": "/film/creatura-2023/",
     "adult": false,
     "id": 1071846,
     "imdb_id": "tt21869176"
+  },
+  {
+    "title": "The Sea",
+    "release_year": "2000",
+    "clean_title": "/film/the-sea-2000/",
+    "adult": false,
+    "id": 41425,
+    "imdb_id": "tt0220631"
   },
   {
     "title": "Away",
@@ -248,6 +248,30 @@
     "imdb_id": "tt1264909"
   },
   {
+    "title": "The One-Eyed King",
+    "release_year": "2016",
+    "clean_title": "/film/the-one-eyed-king/",
+    "adult": false,
+    "id": 390547,
+    "imdb_id": "tt4555674"
+  },
+  {
+    "title": "The Innocence",
+    "release_year": "2019",
+    "clean_title": "/film/the-innocence-2019/",
+    "adult": false,
+    "id": 623634,
+    "imdb_id": "tt8872580"
+  },
+  {
+    "title": "Life without Sara Amat",
+    "release_year": "2019",
+    "clean_title": "/film/life-without-sara-amat/",
+    "adult": false,
+    "id": 598553,
+    "imdb_id": "tt9914942"
+  },
+  {
     "title": "Balandrau: Where the Fierce Wind Blew",
     "release_year": "2026",
     "clean_title": "/film/balandrau-where-the-fierce-wind-blew/",
@@ -256,12 +280,12 @@
     "imdb_id": "tt35933404"
   },
   {
-    "title": "Finisterrae",
-    "release_year": "2010",
-    "clean_title": "/film/finisterrae/",
+    "title": "Fènix 11-23",
+    "release_year": "2012",
+    "clean_title": "/film/fenix-11-23/",
     "adult": false,
-    "id": 60120,
-    "imdb_id": "tt1794790"
+    "id": 141016,
+    "imdb_id": "tt2125514"
   },
   {
     "title": "Runner",
@@ -270,6 +294,14 @@
     "adult": false,
     "id": 1477049,
     "imdb_id": "tt36665220"
+  },
+  {
+    "title": "Finisterrae",
+    "release_year": "2010",
+    "clean_title": "/film/finisterrae/",
+    "adult": false,
+    "id": 60120,
+    "imdb_id": "tt1794790"
   },
   {
     "title": "The Enchanted",
@@ -366,37 +398,5 @@
     "adult": false,
     "id": 450336,
     "imdb_id": "tt6597612"
-  },
-  {
-    "title": "Uncertain Glory",
-    "release_year": "2017",
-    "clean_title": "/film/uncertain-glory-2017/",
-    "adult": false,
-    "id": 436828,
-    "imdb_id": "tt5304874"
-  },
-  {
-    "title": "Join Me for Breakfast",
-    "release_year": "2025",
-    "clean_title": "/film/join-me-for-breakfast/",
-    "adult": false,
-    "id": 1437662,
-    "imdb_id": "tt31123059"
-  },
-  {
-    "title": "Forastera",
-    "release_year": "2025",
-    "clean_title": "/film/forastera/",
-    "adult": false,
-    "id": 1274757,
-    "imdb_id": "tt32126595"
-  },
-  {
-    "title": "The Permanent Picture",
-    "release_year": "2023",
-    "clean_title": "/film/the-permanent-picture/",
-    "adult": false,
-    "id": 1079042,
-    "imdb_id": "tt9141694"
   }
 ]

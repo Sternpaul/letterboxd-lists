@@ -1,0 +1,53 @@
+{
+  "list": "top-50-catalan-films.json",
+  "events": [
+    {
+      "date": "2026-12-14",
+      "added": [
+        {
+          "slug": "the-one-eyed-king",
+          "title": "The One-Eyed King",
+          "year": "2016"
+        },
+        {
+          "slug": "the-innocence-2019",
+          "title": "The Innocence",
+          "year": "2019"
+        },
+        {
+          "slug": "life-without-sara-amat",
+          "title": "Life without Sara Amat",
+          "year": "2019"
+        },
+        {
+          "slug": "fenix-11-23",
+          "title": "Fènix 11-23",
+          "year": "2012"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "uncertain-glory-2017",
+          "title": "Uncertain Glory",
+          "year": "2017"
+        },
+        {
+          "slug": "join-me-for-breakfast",
+          "title": "Join Me for Breakfast",
+          "year": "2025"
+        },
+        {
+          "slug": "forastera",
+          "title": "Forastera",
+          "year": "2025"
+        },
+        {
+          "slug": "the-permanent-picture",
+          "title": "The Permanent Picture",
+          "year": "2023"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}
