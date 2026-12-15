@@ -17371,7 +17371,7 @@
     "id": 687163,
     "imdb_id": "tt12042730",
     "tmdb_tv_id": 0,
-    "cached_at": "2026-12-14T11:14:44.888Z"
+    "cached_at": "2026-12-15T05:00:06.026Z"
   },
   "a-place-for-her": {
     "title": "A Place for Her",
@@ -75493,7 +75493,8 @@
     "adult": false,
     "id": 1401459,
     "imdb_id": "tt35410859",
-    "cached_at": "2026-12-11T12:28:41.467Z"
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-15T05:00:06.689Z"
   },
   "california-dreamin": {
     "title": "California Dreamin'",
@@ -118713,7 +118714,8 @@
     "adult": false,
     "id": 1255833,
     "imdb_id": "tt28535715",
-    "cached_at": "2026-12-11T12:28:41.888Z"
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-15T05:00:06.563Z"
   },
   "timeline": {
     "title": "Timeline",
@@ -119289,7 +119291,8 @@
     "adult": false,
     "id": 891621,
     "imdb_id": "tt15799564",
-    "cached_at": "2026-12-11T12:28:41.495Z"
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-15T05:00:06.079Z"
   },
   "castration-movie-chapter-iii-junior-ghosts": {
     "title": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
@@ -119425,7 +119428,8 @@
     "adult": false,
     "id": 1391239,
     "imdb_id": "tt34718200",
-    "cached_at": "2026-12-11T12:29:38.536Z"
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-15T05:00:06.601Z"
   },
   "scene-2026": {
     "title": "Scene",
@@ -119461,7 +119465,8 @@
     "adult": false,
     "id": 1611767,
     "imdb_id": "tt39316936",
-    "cached_at": "2026-12-11T12:28:41.522Z"
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-15T05:00:06.106Z"
   },
   "living-with-a-visionary": {
     "title": "Living with a Visionary",
@@ -131202,5 +131207,25 @@
     "imdb_id": "tt2125514",
     "tmdb_tv_id": 0,
     "cached_at": "2026-12-14T11:14:14.960Z"
+  },
+  "proxies-2026": {
+    "title": "Proxies",
+    "release_year": "2026",
+    "clean_title": "/film/proxies-2026/",
+    "adult": false,
+    "id": 1623160,
+    "imdb_id": "tt38973703",
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-15T05:00:07.029Z"
+  },
+  "the-marvels": {
+    "title": "The Marvels",
+    "release_year": "2023",
+    "clean_title": "/film/the-marvels/",
+    "adult": false,
+    "id": 609681,
+    "imdb_id": "tt10676048",
+    "tmdb_tv_id": 0,
+    "cached_at": "2026-12-15T05:00:07.203Z"
   }
 }

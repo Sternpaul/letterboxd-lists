@@ -2,6 +2,64 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-15",
+      "added": [
+        {
+          "slug": "proxies-2026",
+          "title": "Proxies",
+          "year": "2026"
+        },
+        {
+          "slug": "the-marvels",
+          "title": "The Marvels",
+          "year": "2023"
+        },
+        {
+          "slug": "krampus",
+          "title": "Krampus",
+          "year": "2015"
+        },
+        {
+          "slug": "harry-potter-and-the-chamber-of-secrets",
+          "title": "Harry Potter and the Chamber of Secrets",
+          "year": "2002"
+        },
+        {
+          "slug": "while-you-were-sleeping",
+          "title": "While You Were Sleeping",
+          "year": "1995"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "pride-and-prejudice-2026",
+          "title": "Pride and Prejudice",
+          "year": "2026"
+        },
+        {
+          "slug": "josephine-2026",
+          "title": "Josephine",
+          "year": "2026"
+        },
+        {
+          "slug": "between-2-families",
+          "title": "Between 2 Families",
+          "year": "2026"
+        },
+        {
+          "slug": "spider-man-across-the-spider-verse",
+          "title": "Spider-Man: Across the Spider-Verse",
+          "year": "2023"
+        },
+        {
+          "slug": "pride-prejudice",
+          "title": "Pride & Prejudice",
+          "year": "2005"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-14",
       "added": [
         {
