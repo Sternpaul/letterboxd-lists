@@ -2,6 +2,24 @@
   "list": "top-250-biographical-films.json",
   "events": [
     {
+      "date": "2026-12-15",
+      "added": [
+        {
+          "slug": "tous-les-matins-du-monde",
+          "title": "Tous les matins du monde",
+          "year": "1991"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "all-the-mornings-of-the-world",
+          "title": "All the Mornings of the World",
+          "year": "1991"
+        }
+      ],
+      "total": 250
+    },
+    {
       "date": "2026-12-13",
       "added": [
         {

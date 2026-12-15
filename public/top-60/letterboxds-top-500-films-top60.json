@@ -152,20 +152,20 @@
     "imdb_id": "tt0089881"
   },
   {
-    "title": "La Haine",
-    "release_year": "1995",
-    "clean_title": "/film/la-haine/",
-    "adult": false,
-    "id": 406,
-    "imdb_id": "tt0113247"
-  },
-  {
     "title": "Le Trou",
     "release_year": "1960",
     "clean_title": "/film/le-trou/",
     "adult": false,
     "id": 29259,
     "imdb_id": "tt0054407"
+  },
+  {
+    "title": "La Haine",
+    "release_year": "1995",
+    "clean_title": "/film/la-haine/",
+    "adult": false,
+    "id": 406,
+    "imdb_id": "tt0113247"
   },
   {
     "title": "Autumn Sonata",
@@ -376,14 +376,6 @@
     "imdb_id": "tt0046438"
   },
   {
-    "title": "Club Kid",
-    "release_year": "2026",
-    "clean_title": "/film/club-kid/",
-    "adult": false,
-    "id": 1585239,
-    "imdb_id": "tt38058097"
-  },
-  {
     "title": "Lawrence of Arabia",
     "release_year": "1962",
     "clean_title": "/film/lawrence-of-arabia/",
@@ -432,6 +424,14 @@
     "imdb_id": "tt0051201"
   },
   {
+    "title": "Nobody Knows",
+    "release_year": "2004",
+    "clean_title": "/film/nobody-knows/",
+    "adult": false,
+    "id": 2517,
+    "imdb_id": "tt0408664"
+  },
+  {
     "title": "Mishima: A Life in Four Chapters",
     "release_year": "1985",
     "clean_title": "/film/mishima-a-life-in-four-chapters/",
@@ -440,20 +440,12 @@
     "imdb_id": "tt0089603"
   },
   {
-    "title": "The Passion of Joan of Arc",
-    "release_year": "1928",
-    "clean_title": "/film/the-passion-of-joan-of-arc/",
+    "title": "Farewell My Concubine",
+    "release_year": "1993",
+    "clean_title": "/film/farewell-my-concubine/",
     "adult": false,
-    "id": 780,
-    "imdb_id": "tt0019254"
-  },
-  {
-    "title": "Nobody Knows",
-    "release_year": "2004",
-    "clean_title": "/film/nobody-knows/",
-    "adult": false,
-    "id": 2517,
-    "imdb_id": "tt0408664"
+    "id": 10997,
+    "imdb_id": "tt0106332"
   },
   {
     "title": "Barry Lyndon",
@@ -464,12 +456,20 @@
     "imdb_id": "tt0072684"
   },
   {
-    "title": "Farewell My Concubine",
-    "release_year": "1993",
-    "clean_title": "/film/farewell-my-concubine/",
+    "title": "The Passion of Joan of Arc",
+    "release_year": "1928",
+    "clean_title": "/film/the-passion-of-joan-of-arc/",
     "adult": false,
-    "id": 10997,
-    "imdb_id": "tt0106332"
+    "id": 780,
+    "imdb_id": "tt0019254"
+  },
+  {
+    "title": "Club Kid",
+    "release_year": "2026",
+    "clean_title": "/film/club-kid/",
+    "adult": false,
+    "id": 1585239,
+    "imdb_id": "tt38058097"
   },
   {
     "title": "The Voice of Hind Rajab",

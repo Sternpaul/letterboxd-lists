@@ -152,20 +152,20 @@
     "imdb_id": "tt0089881"
   },
   {
-    "title": "La Haine",
-    "release_year": "1995",
-    "clean_title": "/film/la-haine/",
-    "adult": false,
-    "id": 406,
-    "imdb_id": "tt0113247"
-  },
-  {
     "title": "Le Trou",
     "release_year": "1960",
     "clean_title": "/film/le-trou/",
     "adult": false,
     "id": 29259,
     "imdb_id": "tt0054407"
+  },
+  {
+    "title": "La Haine",
+    "release_year": "1995",
+    "clean_title": "/film/la-haine/",
+    "adult": false,
+    "id": 406,
+    "imdb_id": "tt0113247"
   },
   {
     "title": "Autumn Sonata",
@@ -376,14 +376,6 @@
     "imdb_id": "tt0046438"
   },
   {
-    "title": "Club Kid",
-    "release_year": "2026",
-    "clean_title": "/film/club-kid/",
-    "adult": false,
-    "id": 1585239,
-    "imdb_id": "tt38058097"
-  },
-  {
     "title": "Lawrence of Arabia",
     "release_year": "1962",
     "clean_title": "/film/lawrence-of-arabia/",
@@ -432,6 +424,14 @@
     "imdb_id": "tt0051201"
   },
   {
+    "title": "Nobody Knows",
+    "release_year": "2004",
+    "clean_title": "/film/nobody-knows/",
+    "adult": false,
+    "id": 2517,
+    "imdb_id": "tt0408664"
+  },
+  {
     "title": "Mishima: A Life in Four Chapters",
     "release_year": "1985",
     "clean_title": "/film/mishima-a-life-in-four-chapters/",
@@ -440,20 +440,12 @@
     "imdb_id": "tt0089603"
   },
   {
-    "title": "The Passion of Joan of Arc",
-    "release_year": "1928",
-    "clean_title": "/film/the-passion-of-joan-of-arc/",
+    "title": "Farewell My Concubine",
+    "release_year": "1993",
+    "clean_title": "/film/farewell-my-concubine/",
     "adult": false,
-    "id": 780,
-    "imdb_id": "tt0019254"
-  },
-  {
-    "title": "Nobody Knows",
-    "release_year": "2004",
-    "clean_title": "/film/nobody-knows/",
-    "adult": false,
-    "id": 2517,
-    "imdb_id": "tt0408664"
+    "id": 10997,
+    "imdb_id": "tt0106332"
   },
   {
     "title": "Barry Lyndon",
@@ -464,12 +456,20 @@
     "imdb_id": "tt0072684"
   },
   {
-    "title": "Farewell My Concubine",
-    "release_year": "1993",
-    "clean_title": "/film/farewell-my-concubine/",
+    "title": "The Passion of Joan of Arc",
+    "release_year": "1928",
+    "clean_title": "/film/the-passion-of-joan-of-arc/",
     "adult": false,
-    "id": 10997,
-    "imdb_id": "tt0106332"
+    "id": 780,
+    "imdb_id": "tt0019254"
+  },
+  {
+    "title": "Club Kid",
+    "release_year": "2026",
+    "clean_title": "/film/club-kid/",
+    "adult": false,
+    "id": 1585239,
+    "imdb_id": "tt38058097"
   },
   {
     "title": "The Voice of Hind Rajab",
@@ -560,14 +560,6 @@
     "imdb_id": "tt0083922"
   },
   {
-    "title": "Do the Right Thing",
-    "release_year": "1989",
-    "clean_title": "/film/do-the-right-thing/",
-    "adult": false,
-    "id": 925,
-    "imdb_id": "tt0097216"
-  },
-  {
     "title": "Love Exposure",
     "release_year": "2008",
     "clean_title": "/film/love-exposure/",
@@ -582,6 +574,14 @@
     "adult": false,
     "id": 324857,
     "imdb_id": "tt4633694"
+  },
+  {
+    "title": "Do the Right Thing",
+    "release_year": "1989",
+    "clean_title": "/film/do-the-right-thing/",
+    "adult": false,
+    "id": 925,
+    "imdb_id": "tt0097216"
   },
   {
     "title": "Good Will Hunting",
@@ -600,22 +600,6 @@
     "imdb_id": "tt0120737"
   },
   {
-    "title": "Paper Moon",
-    "release_year": "1973",
-    "clean_title": "/film/paper-moon/",
-    "adult": false,
-    "id": 11293,
-    "imdb_id": "tt0070510"
-  },
-  {
-    "title": "The Handmaiden",
-    "release_year": "2016",
-    "clean_title": "/film/the-handmaiden/",
-    "adult": false,
-    "id": 290098,
-    "imdb_id": "tt4016934"
-  },
-  {
     "title": "An Elephant Sitting Still",
     "release_year": "2018",
     "clean_title": "/film/an-elephant-sitting-still/",
@@ -632,12 +616,28 @@
     "imdb_id": "tt0050783"
   },
   {
+    "title": "Paper Moon",
+    "release_year": "1973",
+    "clean_title": "/film/paper-moon/",
+    "adult": false,
+    "id": 11293,
+    "imdb_id": "tt0070510"
+  },
+  {
     "title": "Once Upon a Time in the West",
     "release_year": "1968",
     "clean_title": "/film/once-upon-a-time-in-the-west/",
     "adult": false,
     "id": 335,
     "imdb_id": "tt0064116"
+  },
+  {
+    "title": "The Handmaiden",
+    "release_year": "2016",
+    "clean_title": "/film/the-handmaiden/",
+    "adult": false,
+    "id": 290098,
+    "imdb_id": "tt4016934"
   },
   {
     "title": "Se7en",
@@ -744,20 +744,20 @@
     "imdb_id": "tt0060827"
   },
   {
-    "title": "The Wages of Fear",
-    "release_year": "1953",
-    "clean_title": "/film/the-wages-of-fear/",
-    "adult": false,
-    "id": 204,
-    "imdb_id": "tt0046268"
-  },
-  {
     "title": "Inglourious Basterds",
     "release_year": "2009",
     "clean_title": "/film/inglourious-basterds/",
     "adult": false,
     "id": 16869,
     "imdb_id": "tt0361748"
+  },
+  {
+    "title": "The Wages of Fear",
+    "release_year": "1953",
+    "clean_title": "/film/the-wages-of-fear/",
+    "adult": false,
+    "id": 204,
+    "imdb_id": "tt0046268"
   },
   {
     "title": "Howl's Moving Castle",
@@ -768,12 +768,12 @@
     "imdb_id": "tt0347149"
   },
   {
-    "title": "Wildwood",
-    "release_year": "2026",
-    "clean_title": "/film/wildwood-2026/",
+    "title": "Scenes from a Marriage",
+    "release_year": "1974",
+    "clean_title": "/film/scenes-from-a-marriage/",
     "adult": false,
-    "id": 791523,
-    "imdb_id": "tt2056785"
+    "id": 133919,
+    "imdb_id": "tt6725014"
   },
   {
     "title": "All About Eve",
@@ -784,20 +784,20 @@
     "imdb_id": "tt0042192"
   },
   {
-    "title": "Scenes from a Marriage",
-    "release_year": "1974",
-    "clean_title": "/film/scenes-from-a-marriage/",
-    "adult": false,
-    "id": 133919,
-    "imdb_id": "tt6725014"
-  },
-  {
     "title": "Where Is the Friend's House?",
     "release_year": "1987",
     "clean_title": "/film/where-is-the-friends-house/",
     "adult": false,
     "id": 49964,
     "imdb_id": "tt0093342"
+  },
+  {
+    "title": "Wildwood",
+    "release_year": "2026",
+    "clean_title": "/film/wildwood-2026/",
+    "adult": false,
+    "id": 791523,
+    "imdb_id": "tt2056785"
   },
   {
     "title": "Satantango",
@@ -824,14 +824,6 @@
     "imdb_id": "tt0097165"
   },
   {
-    "title": "Chainsaw Man – The Movie: Reze Arc",
-    "release_year": "2025",
-    "clean_title": "/film/chainsaw-man-the-movie-reze-arc/",
-    "adult": false,
-    "id": 1218925,
-    "imdb_id": "tt30472557"
-  },
-  {
     "title": "Twin Peaks: Fire Walk with Me",
     "release_year": "1992",
     "clean_title": "/film/twin-peaks-fire-walk-with-me/",
@@ -840,12 +832,12 @@
     "imdb_id": "tt0105665"
   },
   {
-    "title": "Oldboy",
-    "release_year": "2003",
-    "clean_title": "/film/oldboy/",
+    "title": "Chainsaw Man – The Movie: Reze Arc",
+    "release_year": "2025",
+    "clean_title": "/film/chainsaw-man-the-movie-reze-arc/",
     "adult": false,
-    "id": 670,
-    "imdb_id": "tt0364569"
+    "id": 1218925,
+    "imdb_id": "tt30472557"
   },
   {
     "title": "Central Station",
@@ -856,20 +848,12 @@
     "imdb_id": "tt0140888"
   },
   {
-    "title": "Paris, Texas",
-    "release_year": "1984",
-    "clean_title": "/film/paris-texas/",
+    "title": "Oldboy",
+    "release_year": "2003",
+    "clean_title": "/film/oldboy/",
     "adult": false,
-    "id": 655,
-    "imdb_id": "tt0087884"
-  },
-  {
-    "title": "It's Such a Beautiful Day",
-    "release_year": "2012",
-    "clean_title": "/film/its-such-a-beautiful-day/",
-    "adult": false,
-    "id": 489412,
-    "imdb_id": "tt2396224"
+    "id": 670,
+    "imdb_id": "tt0364569"
   },
   {
     "title": "Raise the Red Lantern",
@@ -880,12 +864,20 @@
     "imdb_id": "tt0101640"
   },
   {
-    "title": "Monster",
-    "release_year": "2023",
-    "clean_title": "/film/monster-2023/",
+    "title": "It's Such a Beautiful Day",
+    "release_year": "2012",
+    "clean_title": "/film/its-such-a-beautiful-day/",
     "adult": false,
-    "id": 1050035,
-    "imdb_id": "tt23736044"
+    "id": 489412,
+    "imdb_id": "tt2396224"
+  },
+  {
+    "title": "Paris, Texas",
+    "release_year": "1984",
+    "clean_title": "/film/paris-texas/",
+    "adult": false,
+    "id": 655,
+    "imdb_id": "tt0087884"
   },
   {
     "title": "The Departed",
@@ -894,6 +886,14 @@
     "adult": false,
     "id": 1422,
     "imdb_id": "tt0407887"
+  },
+  {
+    "title": "Monster",
+    "release_year": "2023",
+    "clean_title": "/film/monster-2023/",
+    "adult": false,
+    "id": 1050035,
+    "imdb_id": "tt23736044"
   },
   {
     "title": "Sherlock Jr.",
@@ -984,19 +984,19 @@
     "imdb_id": "tt1087578"
   },
   {
-    "title": "The Silence of the Lambs",
-    "release_year": "1991",
-    "clean_title": "/film/the-silence-of-the-lambs/",
-    "adult": false,
-    "id": 274,
-    "imdb_id": "tt0102926"
-  },
-  {
     "title": "A Special Day",
     "release_year": "1977",
     "clean_title": "/film/a-special-day/",
     "adult": false,
     "id": 42229,
     "imdb_id": "tt0076085"
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "release_year": "1991",
+    "clean_title": "/film/the-silence-of-the-lambs/",
+    "adult": false,
+    "id": 274,
+    "imdb_id": "tt0102926"
   }
 ]

@@ -1,0 +1,23 @@
+{
+  "list": "letterboxds-top-500-films.json",
+  "events": [
+    {
+      "date": "2026-12-15",
+      "added": [
+        {
+          "slug": "nayakan",
+          "title": "Nayakan",
+          "year": "1987"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "about-elly",
+          "title": "About Elly",
+          "year": "2009"
+        }
+      ],
+      "total": 500
+    }
+  ]
+}
