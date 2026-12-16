@@ -2,6 +2,54 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-16",
+      "added": [
+        {
+          "slug": "the-eternal-sunshine-diaries-the-making-of",
+          "title": "the eternal sunshine diaries: the making of the tour",
+          "year": "2026"
+        },
+        {
+          "slug": "little-women-2019",
+          "title": "Little Women",
+          "year": "2019"
+        },
+        {
+          "slug": "practical-magic-2",
+          "title": "Practical Magic 2",
+          "year": "2026"
+        },
+        {
+          "slug": "x-men-first-class",
+          "title": "X-Men: First Class",
+          "year": "2011"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "paper-tiger-2026",
+          "title": "Paper Tiger",
+          "year": "2026"
+        },
+        {
+          "slug": "the-dog-stars",
+          "title": "The Dog Stars",
+          "year": "2026"
+        },
+        {
+          "slug": "spider-man-into-the-spider-verse",
+          "title": "Spider-Man: Into the Spider-Verse",
+          "year": "2018"
+        },
+        {
+          "slug": "possible-love",
+          "title": "Possible Love",
+          "year": "2026"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-15",
       "added": [
         {
