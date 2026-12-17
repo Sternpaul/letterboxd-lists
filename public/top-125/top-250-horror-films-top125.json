@@ -448,20 +448,20 @@
     "imdb_id": "tt0070917"
   },
   {
-    "title": "Godzilla Minus Zero",
-    "release_year": "2026",
-    "clean_title": "/film/godzilla-minus-zero/",
-    "adult": false,
-    "id": 1381071,
-    "imdb_id": "tt34384661"
-  },
-  {
     "title": "Beauty and the Beast",
     "release_year": "1978",
     "clean_title": "/film/beauty-and-the-beast-1978/",
     "adult": false,
     "id": 70349,
     "imdb_id": "tt0078054"
+  },
+  {
+    "title": "Godzilla Minus Zero",
+    "release_year": "2026",
+    "clean_title": "/film/godzilla-minus-zero/",
+    "adult": false,
+    "id": 1381071,
+    "imdb_id": "tt34384661"
   },
   {
     "title": "The Hourglass Sanatorium",
@@ -472,20 +472,20 @@
     "imdb_id": "tt0070628"
   },
   {
-    "title": "Bride of Frankenstein",
-    "release_year": "1935",
-    "clean_title": "/film/bride-of-frankenstein/",
-    "adult": false,
-    "id": 229,
-    "imdb_id": "tt0026138"
-  },
-  {
     "title": "Thesis",
     "release_year": "1996",
     "clean_title": "/film/thesis/",
     "adult": false,
     "id": 9299,
     "imdb_id": "tt0117883"
+  },
+  {
+    "title": "Bride of Frankenstein",
+    "release_year": "1935",
+    "clean_title": "/film/bride-of-frankenstein/",
+    "adult": false,
+    "id": 229,
+    "imdb_id": "tt0026138"
   },
   {
     "title": "Dawn of the Dead",
@@ -576,6 +576,14 @@
     "imdb_id": "tt0076786"
   },
   {
+    "title": "Deep Red",
+    "release_year": "1975",
+    "clean_title": "/film/deep-red/",
+    "adult": false,
+    "id": 20126,
+    "imdb_id": "tt0073582"
+  },
+  {
     "title": "Hereditary",
     "release_year": "2018",
     "clean_title": "/film/hereditary/",
@@ -590,14 +598,6 @@
     "adult": false,
     "id": 118007,
     "imdb_id": "tt0052784"
-  },
-  {
-    "title": "Deep Red",
-    "release_year": "1975",
-    "clean_title": "/film/deep-red/",
-    "adult": false,
-    "id": 20126,
-    "imdb_id": "tt0073582"
   },
   {
     "title": "Little Shop of Horrors",
@@ -880,14 +880,6 @@
     "imdb_id": "tt0018528"
   },
   {
-    "title": "Black Christmas",
-    "release_year": "1974",
-    "clean_title": "/film/black-christmas/",
-    "adult": false,
-    "id": 16938,
-    "imdb_id": "tt0071222"
-  },
-  {
     "title": "The Devil's Backbone",
     "release_year": "2001",
     "clean_title": "/film/the-devils-backbone/",
@@ -902,6 +894,14 @@
     "adult": false,
     "id": 64568,
     "imdb_id": "tt0055505"
+  },
+  {
+    "title": "Black Christmas",
+    "release_year": "1974",
+    "clean_title": "/film/black-christmas/",
+    "adult": false,
+    "id": 16938,
+    "imdb_id": "tt0071222"
   },
   {
     "title": "A Chinese Ghost Story",

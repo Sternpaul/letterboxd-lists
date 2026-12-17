@@ -1,0 +1,23 @@
+{
+  "list": "top-250-horror-films.json",
+  "events": [
+    {
+      "date": "2026-12-17",
+      "added": [
+        {
+          "slug": "unicorn-wars",
+          "title": "Unicorn Wars",
+          "year": "2022"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-blob-1988",
+          "title": "The Blob",
+          "year": "1988"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

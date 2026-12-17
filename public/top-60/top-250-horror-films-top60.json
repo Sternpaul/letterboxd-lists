@@ -448,20 +448,20 @@
     "imdb_id": "tt0070917"
   },
   {
-    "title": "Godzilla Minus Zero",
-    "release_year": "2026",
-    "clean_title": "/film/godzilla-minus-zero/",
-    "adult": false,
-    "id": 1381071,
-    "imdb_id": "tt34384661"
-  },
-  {
     "title": "Beauty and the Beast",
     "release_year": "1978",
     "clean_title": "/film/beauty-and-the-beast-1978/",
     "adult": false,
     "id": 70349,
     "imdb_id": "tt0078054"
+  },
+  {
+    "title": "Godzilla Minus Zero",
+    "release_year": "2026",
+    "clean_title": "/film/godzilla-minus-zero/",
+    "adult": false,
+    "id": 1381071,
+    "imdb_id": "tt34384661"
   },
   {
     "title": "The Hourglass Sanatorium",
@@ -472,11 +472,11 @@
     "imdb_id": "tt0070628"
   },
   {
-    "title": "Bride of Frankenstein",
-    "release_year": "1935",
-    "clean_title": "/film/bride-of-frankenstein/",
+    "title": "Thesis",
+    "release_year": "1996",
+    "clean_title": "/film/thesis/",
     "adult": false,
-    "id": 229,
-    "imdb_id": "tt0026138"
+    "id": 9299,
+    "imdb_id": "tt0117883"
   }
 ]

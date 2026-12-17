@@ -448,20 +448,20 @@
     "imdb_id": "tt0070917"
   },
   {
-    "title": "Godzilla Minus Zero",
-    "release_year": "2026",
-    "clean_title": "/film/godzilla-minus-zero/",
-    "adult": false,
-    "id": 1381071,
-    "imdb_id": "tt34384661"
-  },
-  {
     "title": "Beauty and the Beast",
     "release_year": "1978",
     "clean_title": "/film/beauty-and-the-beast-1978/",
     "adult": false,
     "id": 70349,
     "imdb_id": "tt0078054"
+  },
+  {
+    "title": "Godzilla Minus Zero",
+    "release_year": "2026",
+    "clean_title": "/film/godzilla-minus-zero/",
+    "adult": false,
+    "id": 1381071,
+    "imdb_id": "tt34384661"
   },
   {
     "title": "The Hourglass Sanatorium",
@@ -472,20 +472,20 @@
     "imdb_id": "tt0070628"
   },
   {
-    "title": "Bride of Frankenstein",
-    "release_year": "1935",
-    "clean_title": "/film/bride-of-frankenstein/",
-    "adult": false,
-    "id": 229,
-    "imdb_id": "tt0026138"
-  },
-  {
     "title": "Thesis",
     "release_year": "1996",
     "clean_title": "/film/thesis/",
     "adult": false,
     "id": 9299,
     "imdb_id": "tt0117883"
+  },
+  {
+    "title": "Bride of Frankenstein",
+    "release_year": "1935",
+    "clean_title": "/film/bride-of-frankenstein/",
+    "adult": false,
+    "id": 229,
+    "imdb_id": "tt0026138"
   },
   {
     "title": "Dawn of the Dead",
@@ -576,6 +576,14 @@
     "imdb_id": "tt0076786"
   },
   {
+    "title": "Deep Red",
+    "release_year": "1975",
+    "clean_title": "/film/deep-red/",
+    "adult": false,
+    "id": 20126,
+    "imdb_id": "tt0073582"
+  },
+  {
     "title": "Hereditary",
     "release_year": "2018",
     "clean_title": "/film/hereditary/",
@@ -590,14 +598,6 @@
     "adult": false,
     "id": 118007,
     "imdb_id": "tt0052784"
-  },
-  {
-    "title": "Deep Red",
-    "release_year": "1975",
-    "clean_title": "/film/deep-red/",
-    "adult": false,
-    "id": 20126,
-    "imdb_id": "tt0073582"
   },
   {
     "title": "Little Shop of Horrors",
@@ -880,14 +880,6 @@
     "imdb_id": "tt0018528"
   },
   {
-    "title": "Black Christmas",
-    "release_year": "1974",
-    "clean_title": "/film/black-christmas/",
-    "adult": false,
-    "id": 16938,
-    "imdb_id": "tt0071222"
-  },
-  {
     "title": "The Devil's Backbone",
     "release_year": "2001",
     "clean_title": "/film/the-devils-backbone/",
@@ -902,6 +894,14 @@
     "adult": false,
     "id": 64568,
     "imdb_id": "tt0055505"
+  },
+  {
+    "title": "Black Christmas",
+    "release_year": "1974",
+    "clean_title": "/film/black-christmas/",
+    "adult": false,
+    "id": 16938,
+    "imdb_id": "tt0071222"
   },
   {
     "title": "A Chinese Ghost Story",
@@ -1096,20 +1096,20 @@
     "imdb_id": "tt0088993"
   },
   {
-    "title": "The Haunting",
-    "release_year": "1963",
-    "clean_title": "/film/the-haunting/",
-    "adult": false,
-    "id": 11772,
-    "imdb_id": "tt0057129"
-  },
-  {
     "title": "Bones and All",
     "release_year": "2022",
     "clean_title": "/film/bones-and-all/",
     "adult": false,
     "id": 791177,
     "imdb_id": "tt10168670"
+  },
+  {
+    "title": "The Haunting",
+    "release_year": "1963",
+    "clean_title": "/film/the-haunting/",
+    "adult": false,
+    "id": 11772,
+    "imdb_id": "tt0057129"
   },
   {
     "title": "The Hunchback of Notre Dame",
@@ -1360,20 +1360,20 @@
     "imdb_id": "tt0058567"
   },
   {
-    "title": "Resident Evil",
-    "release_year": "2026",
-    "clean_title": "/film/resident-evil-2026/",
-    "adult": false,
-    "id": 1423191,
-    "imdb_id": "tt35538033"
-  },
-  {
     "title": "Tales from the Hood",
     "release_year": "1995",
     "clean_title": "/film/tales-from-the-hood/",
     "adult": false,
     "id": 25066,
     "imdb_id": "tt0114609"
+  },
+  {
+    "title": "Resident Evil",
+    "release_year": "2026",
+    "clean_title": "/film/resident-evil-2026/",
+    "adult": false,
+    "id": 1423191,
+    "imdb_id": "tt35538033"
   },
   {
     "title": "Sick of Myself",
@@ -1392,20 +1392,20 @@
     "imdb_id": "tt0092273"
   },
   {
-    "title": "Gamera 2: Attack of Legion",
-    "release_year": "1996",
-    "clean_title": "/film/gamera-2-attack-of-legion/",
-    "adult": false,
-    "id": 59480,
-    "imdb_id": "tt0116390"
-  },
-  {
     "title": "The Substance",
     "release_year": "2024",
     "clean_title": "/film/the-substance/",
     "adult": false,
     "id": 933260,
     "imdb_id": "tt17526714"
+  },
+  {
+    "title": "Gamera 2: Attack of Legion",
+    "release_year": "1996",
+    "clean_title": "/film/gamera-2-attack-of-legion/",
+    "adult": false,
+    "id": 59480,
+    "imdb_id": "tt0116390"
   },
   {
     "title": "The Fall of the House of Usher",
@@ -1416,20 +1416,20 @@
     "imdb_id": "tt0018770"
   },
   {
-    "title": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack",
-    "release_year": "2001",
-    "clean_title": "/film/godzilla-mothra-and-king-ghidorah-giant-monsters-all-out-attack/",
-    "adult": false,
-    "id": 36243,
-    "imdb_id": "tt0279112"
-  },
-  {
     "title": "A Tale of Two Sisters",
     "release_year": "2003",
     "clean_title": "/film/a-tale-of-two-sisters/",
     "adult": false,
     "id": 4552,
     "imdb_id": "tt0365376"
+  },
+  {
+    "title": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack",
+    "release_year": "2001",
+    "clean_title": "/film/godzilla-mothra-and-king-ghidorah-giant-monsters-all-out-attack/",
+    "adult": false,
+    "id": 36243,
+    "imdb_id": "tt0279112"
   },
   {
     "title": "A Nightmare on Elm Street",
@@ -1464,20 +1464,20 @@
     "imdb_id": "tt0065143"
   },
   {
-    "title": "Army of Darkness",
-    "release_year": "1992",
-    "clean_title": "/film/army-of-darkness/",
-    "adult": false,
-    "id": 766,
-    "imdb_id": "tt0106308"
-  },
-  {
     "title": "Altered States",
     "release_year": "1980",
     "clean_title": "/film/altered-states/",
     "adult": false,
     "id": 11542,
     "imdb_id": "tt0080360"
+  },
+  {
+    "title": "Army of Darkness",
+    "release_year": "1992",
+    "clean_title": "/film/army-of-darkness/",
+    "adult": false,
+    "id": 766,
+    "imdb_id": "tt0106308"
   },
   {
     "title": "Pearl",
@@ -1488,14 +1488,6 @@
     "imdb_id": "tt18925334"
   },
   {
-    "title": "Clayface",
-    "release_year": "2026",
-    "clean_title": "/film/clayface/",
-    "adult": false,
-    "id": 1400940,
-    "imdb_id": "tt34890576"
-  },
-  {
     "title": "Tumbbad",
     "release_year": "2018",
     "clean_title": "/film/tumbbad/",
@@ -1504,20 +1496,20 @@
     "imdb_id": "tt8239946"
   },
   {
-    "title": "Angst",
-    "release_year": "1983",
-    "clean_title": "/film/angst/",
-    "adult": false,
-    "id": 18912,
-    "imdb_id": "tt0165623"
-  },
-  {
     "title": "The Bad Seed",
     "release_year": "1956",
     "clean_title": "/film/the-bad-seed/",
     "adult": false,
     "id": 42196,
     "imdb_id": "tt0048977"
+  },
+  {
+    "title": "Angst",
+    "release_year": "1983",
+    "clean_title": "/film/angst/",
+    "adult": false,
+    "id": 18912,
+    "imdb_id": "tt0165623"
   },
   {
     "title": "Ghost Story of Yotsuya",
@@ -1560,14 +1552,6 @@
     "imdb_id": "tt0286751"
   },
   {
-    "title": "Poison for the Fairies",
-    "release_year": "1986",
-    "clean_title": "/film/poison-for-the-fairies/",
-    "adult": false,
-    "id": 28968,
-    "imdb_id": "tt0135033"
-  },
-  {
     "title": "Blind Beast",
     "release_year": "1969",
     "clean_title": "/film/blind-beast/",
@@ -1576,12 +1560,20 @@
     "imdb_id": "tt0140384"
   },
   {
-    "title": "The Golem: How He Came Into the World",
-    "release_year": "1920",
-    "clean_title": "/film/the-golem-how-he-came-into-the-world/",
+    "title": "Clayface",
+    "release_year": "2026",
+    "clean_title": "/film/clayface/",
     "adult": false,
-    "id": 2972,
-    "imdb_id": "tt0011237"
+    "id": 1400940,
+    "imdb_id": "tt34890576"
+  },
+  {
+    "title": "Poison for the Fairies",
+    "release_year": "1986",
+    "clean_title": "/film/poison-for-the-fairies/",
+    "adult": false,
+    "id": 28968,
+    "imdb_id": "tt0135033"
   },
   {
     "title": "Encounters of the Spooky Kind",
@@ -1590,6 +1582,14 @@
     "adult": false,
     "id": 15724,
     "imdb_id": "tt0080827"
+  },
+  {
+    "title": "The Golem: How He Came Into the World",
+    "release_year": "1920",
+    "clean_title": "/film/the-golem-how-he-came-into-the-world/",
+    "adult": false,
+    "id": 2972,
+    "imdb_id": "tt0011237"
   },
   {
     "title": "Saw",
@@ -1632,6 +1632,14 @@
     "imdb_id": "tt0361668"
   },
   {
+    "title": "Gemini",
+    "release_year": "1999",
+    "clean_title": "/film/gemini/",
+    "adult": false,
+    "id": 27276,
+    "imdb_id": "tt0210302"
+  },
+  {
     "title": "I Walked with a Zombie",
     "release_year": "1943",
     "clean_title": "/film/i-walked-with-a-zombie/",
@@ -1646,14 +1654,6 @@
     "adult": false,
     "id": 1547,
     "imdb_id": "tt0093437"
-  },
-  {
-    "title": "Gemini",
-    "release_year": "1999",
-    "clean_title": "/film/gemini/",
-    "adult": false,
-    "id": 27276,
-    "imdb_id": "tt0210302"
   },
   {
     "title": "Angel Heart",
@@ -1672,6 +1672,14 @@
     "imdb_id": "tt32246771"
   },
   {
+    "title": "Black Sunday",
+    "release_year": "1960",
+    "clean_title": "/film/black-sunday-1960/",
+    "adult": false,
+    "id": 27632,
+    "imdb_id": "tt0054067"
+  },
+  {
     "title": "Don't Torture a Duckling",
     "release_year": "1972",
     "clean_title": "/film/dont-torture-a-duckling/",
@@ -1680,12 +1688,12 @@
     "imdb_id": "tt0069019"
   },
   {
-    "title": "Black Sunday",
-    "release_year": "1960",
-    "clean_title": "/film/black-sunday-1960/",
+    "title": "You Won't Be Alone",
+    "release_year": "2022",
+    "clean_title": "/film/you-wont-be-alone/",
     "adult": false,
-    "id": 27632,
-    "imdb_id": "tt0054067"
+    "id": 883083,
+    "imdb_id": "tt8296030"
   },
   {
     "title": "Leviticus",
@@ -1710,14 +1718,6 @@
     "adult": false,
     "id": 46838,
     "imdb_id": "tt1465522"
-  },
-  {
-    "title": "You Won't Be Alone",
-    "release_year": "2022",
-    "clean_title": "/film/you-wont-be-alone/",
-    "adult": false,
-    "id": 883083,
-    "imdb_id": "tt8296030"
   },
   {
     "title": "Cat People",
@@ -1776,6 +1776,14 @@
     "imdb_id": "tt0103919"
   },
   {
+    "title": "Arundhati",
+    "release_year": "2009",
+    "clean_title": "/film/arundhati/",
+    "adult": false,
+    "id": 31629,
+    "imdb_id": "tt1361809"
+  },
+  {
     "title": "Ginger Snaps",
     "release_year": "2000",
     "clean_title": "/film/ginger-snaps/",
@@ -1790,14 +1798,6 @@
     "adult": false,
     "id": 762504,
     "imdb_id": "tt10954984"
-  },
-  {
-    "title": "Arundhati",
-    "release_year": "2009",
-    "clean_title": "/film/arundhati/",
-    "adult": false,
-    "id": 31629,
-    "imdb_id": "tt1361809"
   },
   {
     "title": "Anguish",
@@ -1856,20 +1856,20 @@
     "imdb_id": "tt0094849"
   },
   {
-    "title": "Ganja & Hess",
-    "release_year": "1973",
-    "clean_title": "/film/ganja-hess/",
-    "adult": false,
-    "id": 83096,
-    "imdb_id": "tt0068619"
-  },
-  {
     "title": "The Ugly Stepsister",
     "release_year": "2025",
     "clean_title": "/film/the-ugly-stepsister/",
     "adult": false,
     "id": 1284120,
     "imdb_id": "tt29344903"
+  },
+  {
+    "title": "Ganja & Hess",
+    "release_year": "1973",
+    "clean_title": "/film/ganja-hess/",
+    "adult": false,
+    "id": 83096,
+    "imdb_id": "tt0068619"
   },
   {
     "title": "Opera",
@@ -1880,22 +1880,6 @@
     "imdb_id": "tt0093677"
   },
   {
-    "title": "The Orphanage",
-    "release_year": "2007",
-    "clean_title": "/film/the-orphanage/",
-    "adult": false,
-    "id": 6537,
-    "imdb_id": "tt0464141"
-  },
-  {
-    "title": "In a Glass Cage",
-    "release_year": "1986",
-    "clean_title": "/film/in-a-glass-cage/",
-    "adult": false,
-    "id": 46767,
-    "imdb_id": "tt0090197"
-  },
-  {
     "title": "Pizza",
     "release_year": "2012",
     "clean_title": "/film/pizza-2012/",
@@ -1904,12 +1888,36 @@
     "imdb_id": "tt2585562"
   },
   {
+    "title": "The Orphanage",
+    "release_year": "2007",
+    "clean_title": "/film/the-orphanage/",
+    "adult": false,
+    "id": 6537,
+    "imdb_id": "tt0464141"
+  },
+  {
     "title": "The Conjuring",
     "release_year": "2013",
     "clean_title": "/film/the-conjuring/",
     "adult": false,
     "id": 138843,
     "imdb_id": "tt1457767"
+  },
+  {
+    "title": "Chandramukhi",
+    "release_year": "2005",
+    "clean_title": "/film/chandramukhi/",
+    "adult": false,
+    "id": 53122,
+    "imdb_id": "tt0449869"
+  },
+  {
+    "title": "In a Glass Cage",
+    "release_year": "1986",
+    "clean_title": "/film/in-a-glass-cage/",
+    "adult": false,
+    "id": 46767,
+    "imdb_id": "tt0090197"
   },
   {
     "title": "Gremlins",
@@ -1926,14 +1934,6 @@
     "adult": false,
     "id": 28043,
     "imdb_id": "tt0057603"
-  },
-  {
-    "title": "Chandramukhi",
-    "release_year": "2005",
-    "clean_title": "/film/chandramukhi/",
-    "adult": false,
-    "id": 53122,
-    "imdb_id": "tt0449869"
   },
   {
     "title": "Marrowbone",
@@ -1976,14 +1976,6 @@
     "imdb_id": "tt0058333"
   },
   {
-    "title": "The Hidden",
-    "release_year": "1987",
-    "clean_title": "/film/the-hidden/",
-    "adult": false,
-    "id": 12476,
-    "imdb_id": "tt0093185"
-  },
-  {
     "title": "Pisaasu",
     "release_year": "2014",
     "clean_title": "/film/pisaasu/",
@@ -1992,11 +1984,19 @@
     "imdb_id": "tt4290746"
   },
   {
-    "title": "The Blob",
-    "release_year": "1988",
-    "clean_title": "/film/the-blob-1988/",
+    "title": "The Hidden",
+    "release_year": "1987",
+    "clean_title": "/film/the-hidden/",
     "adult": false,
-    "id": 9599,
-    "imdb_id": "tt0094761"
+    "id": 12476,
+    "imdb_id": "tt0093185"
+  },
+  {
+    "title": "Unicorn Wars",
+    "release_year": "2022",
+    "clean_title": "/film/unicorn-wars/",
+    "adult": false,
+    "id": 587092,
+    "imdb_id": "tt10483152"
   }
 ]
