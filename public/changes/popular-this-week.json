@@ -2,6 +2,44 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-17",
+      "added": [
+        {
+          "slug": "dune-part-three",
+          "title": "Dune: Part Three",
+          "year": "2026"
+        },
+        {
+          "slug": "avengers-doomsday",
+          "title": "Avengers: Doomsday",
+          "year": "2026"
+        },
+        {
+          "slug": "paper-tiger-2026",
+          "title": "Paper Tiger",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "fjord-2026",
+          "title": "Fjord",
+          "year": "2026"
+        },
+        {
+          "slug": "10-things-i-hate-about-you",
+          "title": "10 Things I Hate About You",
+          "year": "1999"
+        },
+        {
+          "slug": "prisoners",
+          "title": "Prisoners",
+          "year": "2013"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-16",
       "added": [
         {
