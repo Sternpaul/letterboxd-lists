@@ -1,5 +1,17 @@
 [
   {
+    "title": "The End of Oak Street",
+    "release_year": "2026",
+    "clean_title": "/film/the-end-of-oak-street/",
+    "adult": false,
+    "id": 1101383,
+    "imdb_id": "tt27165187",
+    "first_seen": "2026-12-18",
+    "lists": [
+      "top-100-fastest-films-to-one-million-watched.json"
+    ]
+  },
+  {
     "title": "All the Mornings of the World",
     "release_year": "1991",
     "clean_title": "/film/all-the-mornings-of-the-world/",
@@ -9,6 +21,42 @@
     "first_seen": "2026-12-17",
     "lists": [
       "top-250-biographical-films.json"
+    ]
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "release_year": "2026",
+    "clean_title": "/film/avengers-doomsday/",
+    "adult": false,
+    "id": 1003596,
+    "imdb_id": "tt21357150",
+    "first_seen": "2026-12-17",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Dune: Part Three",
+    "release_year": "2026",
+    "clean_title": "/film/dune-part-three/",
+    "adult": false,
+    "id": 1170608,
+    "imdb_id": "tt31378509",
+    "first_seen": "2026-12-17",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Paper Tiger",
+    "release_year": "2026",
+    "clean_title": "/film/paper-tiger-2026/",
+    "adult": false,
+    "id": 1381273,
+    "imdb_id": "tt34385689",
+    "first_seen": "2026-12-17",
+    "lists": [
+      "popular-this-week.json"
     ]
   },
   {
@@ -274,18 +322,6 @@
     "first_seen": "2026-12-14",
     "lists": [
       "top-50-austrian-films.json"
-    ]
-  },
-  {
-    "title": "Prisoners",
-    "release_year": "2013",
-    "clean_title": "/film/prisoners/",
-    "adult": false,
-    "id": 146233,
-    "imdb_id": "tt1392214",
-    "first_seen": "2026-12-14",
-    "lists": [
-      "popular-this-week.json"
     ]
   },
   {

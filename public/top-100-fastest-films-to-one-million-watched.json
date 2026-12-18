@@ -480,6 +480,14 @@
     "imdb_id": "tt10548174"
   },
   {
+    "title": "The End of Oak Street",
+    "release_year": "2026",
+    "clean_title": "/film/the-end-of-oak-street/",
+    "adult": false,
+    "id": 1101383,
+    "imdb_id": "tt27165187"
+  },
+  {
     "title": "Conclave",
     "release_year": "2024",
     "clean_title": "/film/conclave/",
@@ -790,13 +798,5 @@
     "adult": false,
     "id": 1100099,
     "imdb_id": "tt27131358"
-  },
-  {
-    "title": "Twisters",
-    "release_year": "2024",
-    "clean_title": "/film/twisters/",
-    "adult": false,
-    "id": 718821,
-    "imdb_id": "tt12584954"
   }
 ]
