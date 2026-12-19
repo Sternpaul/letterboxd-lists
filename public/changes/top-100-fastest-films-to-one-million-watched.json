@@ -2,6 +2,24 @@
   "list": "top-100-fastest-films-to-one-million-watched.json",
   "events": [
     {
+      "date": "2026-12-19",
+      "added": [
+        {
+          "slug": "voicemails-for-isabelle",
+          "title": "Voicemails for Isabelle",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "we-live-in-time",
+          "title": "We Live in Time",
+          "year": "2024"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-18",
       "added": [
         {

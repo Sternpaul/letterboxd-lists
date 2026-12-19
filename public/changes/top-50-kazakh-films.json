@@ -1,0 +1,23 @@
+{
+  "list": "top-50-kazakh-films.json",
+  "events": [
+    {
+      "date": "2026-12-19",
+      "added": [
+        {
+          "slug": "gashyqpyn-sagan",
+          "title": "Gashyqpyn sagan",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "film:1489592",
+          "title": "Ғашықпын саған",
+          "year": "2026"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}
