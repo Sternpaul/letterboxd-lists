@@ -2,6 +2,64 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-19",
+      "added": [
+        {
+          "slug": "uptown-girls",
+          "title": "Uptown Girls",
+          "year": "2003"
+        },
+        {
+          "slug": "visionquest",
+          "title": "VisionQuest",
+          "year": "2026"
+        },
+        {
+          "slug": "the-family-stone",
+          "title": "The Family Stone",
+          "year": "2005"
+        },
+        {
+          "slug": "prisoners",
+          "title": "Prisoners",
+          "year": "2013"
+        },
+        {
+          "slug": "the-notebook",
+          "title": "The Notebook",
+          "year": "2004"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-eternal-sunshine-diaries-the-making-of",
+          "title": "the eternal sunshine diaries: the making of the tour",
+          "year": "2026"
+        },
+        {
+          "slug": "how-to-rob-a-bank-2026",
+          "title": "How to Rob a Bank",
+          "year": "2026"
+        },
+        {
+          "slug": "violent-night-2",
+          "title": "Violent Night 2",
+          "year": "2026"
+        },
+        {
+          "slug": "naza",
+          "title": "NAZA",
+          "year": "2026"
+        },
+        {
+          "slug": "whalefall",
+          "title": "Whalefall",
+          "year": "2026"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-17",
       "added": [
         {
