@@ -2,6 +2,44 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-20",
+      "added": [
+        {
+          "slug": "ray-gunn",
+          "title": "Ray Gunn",
+          "year": "2026"
+        },
+        {
+          "slug": "the-only-living-pickpocket-in-new-york",
+          "title": "The Only Living Pickpocket in New York",
+          "year": "2026"
+        },
+        {
+          "slug": "10-things-i-hate-about-you",
+          "title": "10 Things I Hate About You",
+          "year": "1999"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "practical-magic-2",
+          "title": "Practical Magic 2",
+          "year": "2026"
+        },
+        {
+          "slug": "steps-2026",
+          "title": "Steps",
+          "year": "2026"
+        },
+        {
+          "slug": "elsinore",
+          "title": "Elsinore",
+          "year": "2026"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-19",
       "added": [
         {
