@@ -1,5 +1,13 @@
 [
   {
+    "title": "Avengers: Doomsday",
+    "release_year": "2026",
+    "clean_title": "/film/avengers-doomsday/",
+    "adult": false,
+    "id": 1003596,
+    "imdb_id": "tt21357150"
+  },
+  {
     "title": "Spider-Man: Brand New Day",
     "release_year": "2026",
     "clean_title": "/film/spider-man-brand-new-day/",
@@ -790,13 +798,5 @@
     "adult": false,
     "id": 929590,
     "imdb_id": "tt17279496"
-  },
-  {
-    "title": "No Other Choice",
-    "release_year": "2025",
-    "clean_title": "/film/no-other-choice-2025/",
-    "adult": false,
-    "id": 639988,
-    "imdb_id": "tt1527793"
   }
 ]

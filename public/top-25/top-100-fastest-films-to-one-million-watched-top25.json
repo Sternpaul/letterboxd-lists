@@ -1,5 +1,13 @@
 [
   {
+    "title": "Avengers: Doomsday",
+    "release_year": "2026",
+    "clean_title": "/film/avengers-doomsday/",
+    "adult": false,
+    "id": 1003596,
+    "imdb_id": "tt21357150"
+  },
+  {
     "title": "Spider-Man: Brand New Day",
     "release_year": "2026",
     "clean_title": "/film/spider-man-brand-new-day/",
@@ -190,13 +198,5 @@
     "adult": false,
     "id": 1062722,
     "imdb_id": "tt1312221"
-  },
-  {
-    "title": "Wuthering Heights",
-    "release_year": "2026",
-    "clean_title": "/film/wuthering-heights-2026/",
-    "adult": false,
-    "id": 1316092,
-    "imdb_id": "tt32897959"
   }
 ]

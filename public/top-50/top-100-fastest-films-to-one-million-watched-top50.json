@@ -1,5 +1,13 @@
 [
   {
+    "title": "Avengers: Doomsday",
+    "release_year": "2026",
+    "clean_title": "/film/avengers-doomsday/",
+    "adult": false,
+    "id": 1003596,
+    "imdb_id": "tt21357150"
+  },
+  {
     "title": "Spider-Man: Brand New Day",
     "release_year": "2026",
     "clean_title": "/film/spider-man-brand-new-day/",
@@ -390,13 +398,5 @@
     "adult": false,
     "id": 950387,
     "imdb_id": "tt3566834"
-  },
-  {
-    "title": "Poor Things",
-    "release_year": "2023",
-    "clean_title": "/film/poor-things-2023/",
-    "adult": false,
-    "id": 792307,
-    "imdb_id": "tt14230458"
   }
 ]

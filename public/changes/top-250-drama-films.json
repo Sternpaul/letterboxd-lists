@@ -1,0 +1,23 @@
+{
+  "list": "top-250-drama-films.json",
+  "events": [
+    {
+      "date": "2026-12-20",
+      "added": [
+        {
+          "slug": "roots-1987",
+          "title": "Roots",
+          "year": "1987"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "kagemusha",
+          "title": "Kagemusha",
+          "year": "1980"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

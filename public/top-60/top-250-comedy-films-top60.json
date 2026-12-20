@@ -24,14 +24,6 @@
     "imdb_id": "tt0053604"
   },
   {
-    "title": "Club Kid",
-    "release_year": "2026",
-    "clean_title": "/film/club-kid/",
-    "adult": false,
-    "id": 1585239,
-    "imdb_id": "tt38058097"
-  },
-  {
     "title": "Swing Girls",
     "release_year": "2004",
     "clean_title": "/film/swing-girls/",
@@ -46,6 +38,14 @@
     "adult": false,
     "id": 637,
     "imdb_id": "tt0118799"
+  },
+  {
+    "title": "Club Kid",
+    "release_year": "2026",
+    "clean_title": "/film/club-kid/",
+    "adult": false,
+    "id": 1585239,
+    "imdb_id": "tt38058097"
   },
   {
     "title": "Love Exposure",
@@ -192,20 +192,20 @@
     "imdb_id": "tt0978762"
   },
   {
-    "title": "Chungking Express",
-    "release_year": "1994",
-    "clean_title": "/film/chungking-express/",
-    "adult": false,
-    "id": 11104,
-    "imdb_id": "tt0109424"
-  },
-  {
     "title": "The Holdovers",
     "release_year": "2023",
     "clean_title": "/film/the-holdovers/",
     "adult": false,
     "id": 840430,
     "imdb_id": "tt14849194"
+  },
+  {
+    "title": "Chungking Express",
+    "release_year": "1994",
+    "clean_title": "/film/chungking-express/",
+    "adult": false,
+    "id": 11104,
+    "imdb_id": "tt0109424"
   },
   {
     "title": "Kamikaze Girls",
@@ -216,20 +216,20 @@
     "imdb_id": "tt0416220"
   },
   {
-    "title": "Tokyo Godfathers",
-    "release_year": "2003",
-    "clean_title": "/film/tokyo-godfathers/",
-    "adult": false,
-    "id": 13398,
-    "imdb_id": "tt0388473"
-  },
-  {
     "title": "Anbe Sivam",
     "release_year": "2003",
     "clean_title": "/film/anbe-sivam/",
     "adult": false,
     "id": 26910,
     "imdb_id": "tt0367495"
+  },
+  {
+    "title": "Tokyo Godfathers",
+    "release_year": "2003",
+    "clean_title": "/film/tokyo-godfathers/",
+    "adult": false,
+    "id": 13398,
+    "imdb_id": "tt0388473"
   },
   {
     "title": "La Dolce Vita",
@@ -264,20 +264,20 @@
     "imdb_id": "tt15339456"
   },
   {
-    "title": "The King of Comedy",
-    "release_year": "1982",
-    "clean_title": "/film/the-king-of-comedy/",
-    "adult": false,
-    "id": 262,
-    "imdb_id": "tt0085794"
-  },
-  {
     "title": "Modern Times",
     "release_year": "1936",
     "clean_title": "/film/modern-times/",
     "adult": false,
     "id": 3082,
     "imdb_id": "tt0027977"
+  },
+  {
+    "title": "The King of Comedy",
+    "release_year": "1982",
+    "clean_title": "/film/the-king-of-comedy/",
+    "adult": false,
+    "id": 262,
+    "imdb_id": "tt0085794"
   },
   {
     "title": "The Grand Budapest Hotel",
@@ -304,20 +304,20 @@
     "imdb_id": "tt0382932"
   },
   {
-    "title": "Pulp Fiction",
-    "release_year": "1994",
-    "clean_title": "/film/pulp-fiction/",
-    "adult": false,
-    "id": 680,
-    "imdb_id": "tt0110912"
-  },
-  {
     "title": "Memories of Matsuko",
     "release_year": "2006",
     "clean_title": "/film/memories-of-matsuko/",
     "adult": false,
     "id": 31512,
     "imdb_id": "tt0768120"
+  },
+  {
+    "title": "Pulp Fiction",
+    "release_year": "1994",
+    "clean_title": "/film/pulp-fiction/",
+    "adult": false,
+    "id": 680,
+    "imdb_id": "tt0110912"
   },
   {
     "title": "Little Miss Sunshine",
@@ -376,20 +376,20 @@
     "imdb_id": "tt8413338"
   },
   {
-    "title": "Linda Linda Linda",
-    "release_year": "2005",
-    "clean_title": "/film/linda-linda-linda/",
-    "adult": false,
-    "id": 27337,
-    "imdb_id": "tt0468795"
-  },
-  {
     "title": "Blue Mountains, or an Unbelievable Story",
     "release_year": "1983",
     "clean_title": "/film/blue-mountains-or-an-unbelievable-story/",
     "adult": false,
     "id": 142798,
     "imdb_id": "tt0087349"
+  },
+  {
+    "title": "Linda Linda Linda",
+    "release_year": "2005",
+    "clean_title": "/film/linda-linda-linda/",
+    "adult": false,
+    "id": 27337,
+    "imdb_id": "tt0468795"
   },
   {
     "title": "Roman Holiday",
@@ -416,12 +416,12 @@
     "imdb_id": "tt0118749"
   },
   {
-    "title": "Baththa",
-    "release_year": "2026",
-    "clean_title": "/film/baththa/",
+    "title": "Klaus",
+    "release_year": "2019",
+    "clean_title": "/film/klaus/",
     "adult": false,
-    "id": 1515692,
-    "imdb_id": "tt44090278"
+    "id": 508965,
+    "imdb_id": "tt4729430"
   },
   {
     "title": "Amélie",
@@ -440,20 +440,12 @@
     "imdb_id": "tt35522483"
   },
   {
-    "title": "Klaus",
-    "release_year": "2019",
-    "clean_title": "/film/klaus/",
+    "title": "Baththa",
+    "release_year": "2026",
+    "clean_title": "/film/baththa/",
     "adult": false,
-    "id": 508965,
-    "imdb_id": "tt4729430"
-  },
-  {
-    "title": "Good Morning",
-    "release_year": "1959",
-    "clean_title": "/film/good-morning/",
-    "adult": false,
-    "id": 28276,
-    "imdb_id": "tt0053134"
+    "id": 1515692,
+    "imdb_id": "tt44090278"
   },
   {
     "title": "All About My Mother",
@@ -462,6 +454,14 @@
     "adult": false,
     "id": 99,
     "imdb_id": "tt0185125"
+  },
+  {
+    "title": "Good Morning",
+    "release_year": "1959",
+    "clean_title": "/film/good-morning/",
+    "adult": false,
+    "id": 28276,
+    "imdb_id": "tt0053134"
   },
   {
     "title": "Gintama the Movie 2026: Yoshiwara in Flames",

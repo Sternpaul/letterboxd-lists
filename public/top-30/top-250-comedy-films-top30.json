@@ -24,14 +24,6 @@
     "imdb_id": "tt0053604"
   },
   {
-    "title": "Club Kid",
-    "release_year": "2026",
-    "clean_title": "/film/club-kid/",
-    "adult": false,
-    "id": 1585239,
-    "imdb_id": "tt38058097"
-  },
-  {
     "title": "Swing Girls",
     "release_year": "2004",
     "clean_title": "/film/swing-girls/",
@@ -46,6 +38,14 @@
     "adult": false,
     "id": 637,
     "imdb_id": "tt0118799"
+  },
+  {
+    "title": "Club Kid",
+    "release_year": "2026",
+    "clean_title": "/film/club-kid/",
+    "adult": false,
+    "id": 1585239,
+    "imdb_id": "tt38058097"
   },
   {
     "title": "Love Exposure",
@@ -192,20 +192,20 @@
     "imdb_id": "tt0978762"
   },
   {
-    "title": "Chungking Express",
-    "release_year": "1994",
-    "clean_title": "/film/chungking-express/",
-    "adult": false,
-    "id": 11104,
-    "imdb_id": "tt0109424"
-  },
-  {
     "title": "The Holdovers",
     "release_year": "2023",
     "clean_title": "/film/the-holdovers/",
     "adult": false,
     "id": 840430,
     "imdb_id": "tt14849194"
+  },
+  {
+    "title": "Chungking Express",
+    "release_year": "1994",
+    "clean_title": "/film/chungking-express/",
+    "adult": false,
+    "id": 11104,
+    "imdb_id": "tt0109424"
   },
   {
     "title": "Kamikaze Girls",
@@ -216,20 +216,20 @@
     "imdb_id": "tt0416220"
   },
   {
-    "title": "Tokyo Godfathers",
-    "release_year": "2003",
-    "clean_title": "/film/tokyo-godfathers/",
-    "adult": false,
-    "id": 13398,
-    "imdb_id": "tt0388473"
-  },
-  {
     "title": "Anbe Sivam",
     "release_year": "2003",
     "clean_title": "/film/anbe-sivam/",
     "adult": false,
     "id": 26910,
     "imdb_id": "tt0367495"
+  },
+  {
+    "title": "Tokyo Godfathers",
+    "release_year": "2003",
+    "clean_title": "/film/tokyo-godfathers/",
+    "adult": false,
+    "id": 13398,
+    "imdb_id": "tt0388473"
   },
   {
     "title": "La Dolce Vita",

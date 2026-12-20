@@ -1,0 +1,23 @@
+{
+  "list": "top-250-thriller-films.json",
+  "events": [
+    {
+      "date": "2026-12-20",
+      "added": [
+        {
+          "slug": "the-black-phone",
+          "title": "The Black Phone",
+          "year": "2021"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "mission-impossible-ii",
+          "title": "Mission: Impossible II",
+          "year": "2000"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

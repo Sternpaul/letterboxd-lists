@@ -2,6 +2,24 @@
   "list": "top-250-comedy-films.json",
   "events": [
     {
+      "date": "2026-12-20",
+      "added": [
+        {
+          "slug": "cid-moosa",
+          "title": "C.I.D. Moosa",
+          "year": "2003"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "mouse-2026",
+          "title": "Mouse",
+          "year": "2026"
+        }
+      ],
+      "total": 250
+    },
+    {
       "date": "2026-12-15",
       "added": [
         {

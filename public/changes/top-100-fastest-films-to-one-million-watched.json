@@ -2,6 +2,24 @@
   "list": "top-100-fastest-films-to-one-million-watched.json",
   "events": [
     {
+      "date": "2026-12-20",
+      "added": [
+        {
+          "slug": "avengers-doomsday",
+          "title": "Avengers: Doomsday",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "no-other-choice-2025",
+          "title": "No Other Choice",
+          "year": "2025"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-19",
       "added": [
         {

@@ -1,5 +1,41 @@
 [
   {
+    "title": "C.I.D. Moosa",
+    "release_year": "2003",
+    "clean_title": "/film/cid-moosa/",
+    "adult": false,
+    "id": 329991,
+    "imdb_id": "tt0377575",
+    "first_seen": "2026-12-20",
+    "lists": [
+      "top-250-comedy-films.json"
+    ]
+  },
+  {
+    "title": "Roots",
+    "release_year": "1987",
+    "clean_title": "/film/roots-1987/",
+    "adult": false,
+    "id": 614832,
+    "imdb_id": "tt0281063",
+    "first_seen": "2026-12-20",
+    "lists": [
+      "top-250-drama-films.json"
+    ]
+  },
+  {
+    "title": "The Black Phone",
+    "release_year": "2021",
+    "clean_title": "/film/the-black-phone/",
+    "adult": false,
+    "id": 756999,
+    "imdb_id": "tt7144666",
+    "first_seen": "2026-12-20",
+    "lists": [
+      "top-250-thriller-films.json"
+    ]
+  },
+  {
     "title": "Gashyqpyn sagan",
     "release_year": "2026",
     "clean_title": "/film/gashyqpyn-sagan/",
@@ -9,6 +45,54 @@
     "first_seen": "2026-12-19",
     "lists": [
       "top-50-kazakh-films.json"
+    ]
+  },
+  {
+    "title": "The Family Stone",
+    "release_year": "2005",
+    "clean_title": "/film/the-family-stone/",
+    "adult": false,
+    "id": 9043,
+    "imdb_id": "tt0356680",
+    "first_seen": "2026-12-19",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "The Notebook",
+    "release_year": "2004",
+    "clean_title": "/film/the-notebook/",
+    "adult": false,
+    "id": 11036,
+    "imdb_id": "tt0332280",
+    "first_seen": "2026-12-19",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Uptown Girls",
+    "release_year": "2003",
+    "clean_title": "/film/uptown-girls/",
+    "adult": false,
+    "id": 14926,
+    "imdb_id": "tt0263757",
+    "first_seen": "2026-12-19",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "VisionQuest",
+    "release_year": "2026",
+    "clean_title": "/film/visionquest/",
+    "adult": false,
+    "id": 0,
+    "imdb_id": "tt23112594",
+    "first_seen": "2026-12-19",
+    "lists": [
+      "popular-this-week.json"
     ]
   },
   {
@@ -56,7 +140,8 @@
     "imdb_id": "tt21357150",
     "first_seen": "2026-12-17",
     "lists": [
-      "popular-this-week.json"
+      "popular-this-week.json",
+      "top-100-fastest-films-to-one-million-watched.json"
     ]
   },
   {
@@ -114,18 +199,6 @@
     "adult": false,
     "id": 1302904,
     "imdb_id": "tt32588798",
-    "first_seen": "2026-12-16",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "the eternal sunshine diaries: the making of the tour",
-    "release_year": "2026",
-    "clean_title": "/film/the-eternal-sunshine-diaries-the-making-of/",
-    "adult": false,
-    "id": 1842604,
-    "imdb_id": "tt52316149",
     "first_seen": "2026-12-16",
     "lists": [
       "popular-this-week.json"
@@ -265,18 +338,6 @@
     ]
   },
   {
-    "title": "How to Rob a Bank",
-    "release_year": "2026",
-    "clean_title": "/film/how-to-rob-a-bank-2026/",
-    "adult": false,
-    "id": 1437511,
-    "imdb_id": "tt35866986",
-    "first_seen": "2026-12-14",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
     "title": "Kästner and Little Tuesday",
     "release_year": "2016",
     "clean_title": "/film/kastner-and-little-tuesday/",
@@ -346,6 +407,18 @@
     "first_seen": "2026-12-14",
     "lists": [
       "top-50-austrian-films.json"
+    ]
+  },
+  {
+    "title": "Prisoners",
+    "release_year": "2013",
+    "clean_title": "/film/prisoners/",
+    "adult": false,
+    "id": 146233,
+    "imdb_id": "tt1392214",
+    "first_seen": "2026-12-14",
+    "lists": [
+      "popular-this-week.json"
     ]
   },
   {
@@ -442,66 +515,6 @@
     "first_seen": "2026-12-14",
     "lists": [
       "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Cold Lasagne Hate Myself 1999",
-    "release_year": "2020",
-    "clean_title": "/film/cold-lasagne-hate-myself-1999/",
-    "adult": false,
-    "id": 763274,
-    "imdb_id": "tt13446472",
-    "first_seen": "2026-12-13",
-    "lists": [
-      "top-100-comedy-specials.json"
-    ]
-  },
-  {
-    "title": "De Gaulle: Liberté",
-    "release_year": "2026",
-    "clean_title": "/film/de-gaulle-liberte/",
-    "adult": false,
-    "id": 1165369,
-    "imdb_id": "tt35856133",
-    "first_seen": "2026-12-13",
-    "lists": [
-      "top-250-biographical-films.json"
-    ]
-  },
-  {
-    "title": "De Gaulle: Résistance",
-    "release_year": "2026",
-    "clean_title": "/film/de-gaulle-resistance/",
-    "adult": false,
-    "id": 1165366,
-    "imdb_id": "tt28553375",
-    "first_seen": "2026-12-13",
-    "lists": [
-      "top-250-biographical-films.json"
-    ]
-  },
-  {
-    "title": "It's a Wonderful Life",
-    "release_year": "1946",
-    "clean_title": "/film/its-a-wonderful-life/",
-    "adult": false,
-    "id": 1585,
-    "imdb_id": "tt0038650",
-    "first_seen": "2026-12-13",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "The Wrong Man",
-    "release_year": "1956",
-    "clean_title": "/film/the-wrong-man/",
-    "adult": false,
-    "id": 22527,
-    "imdb_id": "tt0051207",
-    "first_seen": "2026-12-13",
-    "lists": [
-      "top-250-biographical-films.json"
     ]
   }
 ]
