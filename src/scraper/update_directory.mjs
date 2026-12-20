@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { parseDailyJsonFiles, parseSeasonalJsonFiles, getSubsetSources, planSubsets, buildLegacyOutputs } from './make_subsets.mjs';
+import { parseDailyJsonFiles, parseSeasonalJsonFiles, getSubsetSources, planSubsets, buildLegacyOutputs, isRanked } from './make_subsets.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const scraperDir = __dirname;
@@ -13,6 +13,7 @@ const ymlFile = path.join(rootDir, '.github/workflows/update_lists.yml');
 const publicDir = path.join(rootDir, 'public');
 const readmePath = path.join(rootDir, 'lists_directory.md');
 const jsonIndexPath = path.join(rootDir, 'lists_directory.json');
+const listsJsonPath = path.join(rootDir, 'lists.json');
 
 let officialLists = [];
 if (fs.existsSync(officialListsPath)) {
@@ -209,4 +210,17 @@ for (const jsonName of dailyJsonFiles) {
 
 fs.writeFileSync(readmePath, md);
 fs.writeFileSync(jsonIndexPath, JSON.stringify(siteEntries, null, 1) + '\n');
-console.log(`Successfully generated lists_directory.md and lists_directory.json (${siteEntries.length} lists)`);
+
+// A small, stable index for programs: one line per list. Unlike lists_directory.md it is not reworded for people,
+// so other tools can rely on these fields.
+const SERIES_NAME = /\b(mini-?series|series|tv|television|shows?)\b/i;
+const listsIndex = siteEntries.map(e => ({
+    name: e.name,
+    section: e.category,
+    json: e.json,
+    size: e.total,
+    ranked: isRanked(e.json),
+    type: SERIES_NAME.test(e.name) ? 'series' : 'films',
+}));
+fs.writeFileSync(listsJsonPath, '[\n' + listsIndex.map(e => ' ' + JSON.stringify(e)).join(',\n') + '\n]\n');
+console.log(`Successfully generated lists_directory.md, lists_directory.json and lists.json (${siteEntries.length} lists)`);

@@ -217,6 +217,7 @@ jobs:
           git add src/scraper/sonarr_tvdb_cache.json
           git add lists_directory.md
           git add lists_directory.json
+          git add lists.json
           git commit -m "Update movie lists" || exit 0
           git pull --rebase --autostash
           git push

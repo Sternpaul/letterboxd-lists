@@ -164,6 +164,11 @@ export function subsetKind(source) {
     return UNRANKED_SOURCES.has(source) ? 'sample' : 'top';
 }
 
+/** Whether a list's order means "best first": false for the unranked lists and the excluded ones (e.g. a watchlist). */
+export function isRanked(source) {
+    return !UNRANKED_SOURCES.has(source) && !EXCLUDED_SOURCES.has(source);
+}
+
 /**
  * A stable pseudo-random sample: the N films with the smallest hash of their slug, returned in list order.
  * The same films are picked every day until the list itself changes (and a sample of 25 is always part of

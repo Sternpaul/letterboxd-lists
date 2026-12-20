@@ -431,7 +431,7 @@ All list metadata, scrape history, and content modification timestamps are track
 - **Automatic Updates**: When `fetch_list.mjs` runs:
   - It always updates `last_scraped` to today's date.
   - If changes to the movie list were detected (`added` or `removed`), it also updates `last_updated` to today's date.
-- **Directory Generator**: `update_directory.mjs` reads `last_scraped.json` to generate [lists_directory.md](lists_directory.md), providing full visibility into both sync frequency and content freshness for **Daily Sync 🟢** and **Not actively scraped 📦** lists.
+- **Directory Generator**: `update_directory.mjs` reads `last_scraped.json` to generate [lists_directory.md](lists_directory.md), providing full visibility into both sync frequency and content freshness for **Daily Sync 🟢** and **Not actively scraped 📦** lists. It also writes [lists.json](lists.json), a small index for programs with one entry per list: `name`, `section`, `json` (the file under `public/`), `size`, `ranked` (`false` for chronological, alphabetical or curated lists) and `type` (`films` or `series`). Read list names and sections from there rather than from the Markdown directory, whose wording may change.
 
 ## Local Development & Scraper Commands 💻
 

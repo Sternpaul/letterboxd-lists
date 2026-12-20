@@ -88,6 +88,7 @@ jobs:
           git add src/scraper/movie_cache.json
           git add lists_directory.md
           git add lists_directory.json
+          git add lists.json
           git commit -m "Manual scrape: update non-daily lists (${{ inputs.category }})" || echo "No changes to commit"
           git pull --rebase --autostash origin master
           git push origin master
