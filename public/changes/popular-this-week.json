@@ -2,6 +2,34 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-21",
+      "added": [
+        {
+          "slug": "batman-knightfall-part-2-knightquest",
+          "title": "Batman: Knightfall Part 2: Knightquest",
+          "year": "2026"
+        },
+        {
+          "slug": "captain-america-the-winter-soldier",
+          "title": "Captain America: The Winter Soldier",
+          "year": "2014"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "ebenezer-2026",
+          "title": "Ebenezer",
+          "year": "2026"
+        },
+        {
+          "slug": "while-you-were-sleeping",
+          "title": "While You Were Sleeping",
+          "year": "1995"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-20",
       "added": [
         {
