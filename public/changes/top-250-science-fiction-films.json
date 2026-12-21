@@ -1,0 +1,23 @@
+{
+  "list": "top-250-science-fiction-films.json",
+  "events": [
+    {
+      "date": "2026-12-21",
+      "added": [
+        {
+          "slug": "dune-part-three",
+          "title": "Dune: Part Three",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-substance",
+          "title": "The Substance",
+          "year": "2024"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

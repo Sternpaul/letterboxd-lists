@@ -1,0 +1,23 @@
+{
+  "list": "top-50-icelandic-films.json",
+  "events": [
+    {
+      "date": "2026-12-21",
+      "added": [
+        {
+          "slug": "wildside",
+          "title": "Wildside",
+          "year": "1998"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "new-life",
+          "title": "New Life",
+          "year": "1983"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}
