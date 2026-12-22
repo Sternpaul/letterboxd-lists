@@ -1,5 +1,53 @@
 [
   {
+    "title": "Falling in Love Like in Movies",
+    "release_year": "2023",
+    "clean_title": "/film/falling-in-love-like-in-movies/",
+    "adult": false,
+    "id": 1074313,
+    "imdb_id": "tt26903085",
+    "first_seen": "2026-12-22",
+    "lists": [
+      "letterboxds-top-500-films.json"
+    ]
+  },
+  {
+    "title": "Star Wars: Episode III – Revenge of the Sith",
+    "release_year": "2005",
+    "clean_title": "/film/star-wars-episode-iii-revenge-of-the-sith/",
+    "adult": false,
+    "id": 1895,
+    "imdb_id": "tt0121766",
+    "first_seen": "2026-12-22",
+    "lists": [
+      "letterboxds-top-500-films.json"
+    ]
+  },
+  {
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "release_year": "2026",
+    "clean_title": "/film/batman-knightfall-part-2-knightquest/",
+    "adult": false,
+    "id": 1389765,
+    "imdb_id": "tt38807532",
+    "first_seen": "2026-12-21",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Captain America: The Winter Soldier",
+    "release_year": "2014",
+    "clean_title": "/film/captain-america-the-winter-soldier/",
+    "adult": false,
+    "id": 100402,
+    "imdb_id": "tt1843866",
+    "first_seen": "2026-12-21",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
     "title": "Wildside",
     "release_year": "1998",
     "clean_title": "/film/wildside/",
@@ -213,6 +261,7 @@
     "imdb_id": "tt31378509",
     "first_seen": "2026-12-17",
     "lists": [
+      "letterboxds-top-500-films.json",
       "popular-this-week.json",
       "top-250-science-fiction-films.json"
     ]
@@ -261,91 +310,6 @@
     "id": 49538,
     "imdb_id": "tt1270798",
     "first_seen": "2026-12-16",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
-    "release_year": "2026",
-    "clean_title": "/film/castration-movie-chapter-iii-junior-ghosts/",
-    "adult": false,
-    "id": 1636410,
-    "imdb_id": "tt40123429",
-    "first_seen": "2026-12-15",
-    "lists": [
-      "top-100-canadian-films.json",
-      "top-250-comedy-films.json"
-    ]
-  },
-  {
-    "title": "Harry Potter and the Chamber of Secrets",
-    "release_year": "2002",
-    "clean_title": "/film/harry-potter-and-the-chamber-of-secrets/",
-    "adult": false,
-    "id": 672,
-    "imdb_id": "tt0295297",
-    "first_seen": "2026-12-15",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Krampus",
-    "release_year": "2015",
-    "clean_title": "/film/krampus/",
-    "adult": false,
-    "id": 287903,
-    "imdb_id": "tt3850590",
-    "first_seen": "2026-12-15",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Nayakan",
-    "release_year": "1987",
-    "clean_title": "/film/nayakan/",
-    "adult": false,
-    "id": 29971,
-    "imdb_id": "tt0093603",
-    "first_seen": "2026-12-15",
-    "lists": [
-      "letterboxds-top-500-films.json"
-    ]
-  },
-  {
-    "title": "Proxies",
-    "release_year": "2026",
-    "clean_title": "/film/proxies-2026/",
-    "adult": false,
-    "id": 1623160,
-    "imdb_id": "tt38973703",
-    "first_seen": "2026-12-15",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "The Marvels",
-    "release_year": "2023",
-    "clean_title": "/film/the-marvels/",
-    "adult": false,
-    "id": 609681,
-    "imdb_id": "tt10676048",
-    "first_seen": "2026-12-15",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "While You Were Sleeping",
-    "release_year": "1995",
-    "clean_title": "/film/while-you-were-sleeping/",
-    "adult": false,
-    "id": 2064,
-    "imdb_id": "tt0114924",
-    "first_seen": "2026-12-15",
     "lists": [
       "popular-this-week.json"
     ]

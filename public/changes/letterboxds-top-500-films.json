@@ -2,6 +2,44 @@
   "list": "letterboxds-top-500-films.json",
   "events": [
     {
+      "date": "2026-12-22",
+      "added": [
+        {
+          "slug": "dune-part-three",
+          "title": "Dune: Part Three",
+          "year": "2026"
+        },
+        {
+          "slug": "falling-in-love-like-in-movies",
+          "title": "Falling in Love Like in Movies",
+          "year": "2023"
+        },
+        {
+          "slug": "star-wars-episode-iii-revenge-of-the-sith",
+          "title": "Star Wars: Episode III – Revenge of the Sith",
+          "year": "2005"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-exterminating-angel",
+          "title": "The Exterminating Angel",
+          "year": "1962"
+        },
+        {
+          "slug": "us-and-them-2018",
+          "title": "Us and Them",
+          "year": "2018"
+        },
+        {
+          "slug": "hiroshima-mon-amour",
+          "title": "Hiroshima Mon Amour",
+          "year": "1959"
+        }
+      ],
+      "total": 500
+    },
+    {
       "date": "2026-12-15",
       "added": [
         {
