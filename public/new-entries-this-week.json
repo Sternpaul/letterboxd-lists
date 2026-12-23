@@ -1,5 +1,41 @@
 [
   {
+    "title": "Call Me by Your Name",
+    "release_year": "2017",
+    "clean_title": "/film/call-me-by-your-name/",
+    "adult": false,
+    "id": 398818,
+    "imdb_id": "tt5726616",
+    "first_seen": "2026-12-22",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Coyote vs. Acme",
+    "release_year": "2026",
+    "clean_title": "/film/coyote-vs-acme/",
+    "adult": false,
+    "id": 1204680,
+    "imdb_id": "tt1756855",
+    "first_seen": "2026-12-22",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Dead Poets Society",
+    "release_year": "1989",
+    "clean_title": "/film/dead-poets-society/",
+    "adult": false,
+    "id": 207,
+    "imdb_id": "tt0097165",
+    "first_seen": "2026-12-22",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
     "title": "Falling in Love Like in Movies",
     "release_year": "2023",
     "clean_title": "/film/falling-in-love-like-in-movies/",
@@ -12,6 +48,18 @@
     ]
   },
   {
+    "title": "Guardians of the Galaxy",
+    "release_year": "2014",
+    "clean_title": "/film/guardians-of-the-galaxy/",
+    "adult": false,
+    "id": 118340,
+    "imdb_id": "tt2015381",
+    "first_seen": "2026-12-22",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
     "title": "Star Wars: Episode III – Revenge of the Sith",
     "release_year": "2005",
     "clean_title": "/film/star-wars-episode-iii-revenge-of-the-sith/",
@@ -21,6 +69,30 @@
     "first_seen": "2026-12-22",
     "lists": [
       "letterboxds-top-500-films.json"
+    ]
+  },
+  {
+    "title": "The Santa Clause",
+    "release_year": "1994",
+    "clean_title": "/film/the-santa-clause/",
+    "adult": false,
+    "id": 11395,
+    "imdb_id": "tt0111070",
+    "first_seen": "2026-12-22",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "While You Were Sleeping",
+    "release_year": "1995",
+    "clean_title": "/film/while-you-were-sleeping/",
+    "adult": false,
+    "id": 2064,
+    "imdb_id": "tt0114924",
+    "first_seen": "2026-12-22",
+    "lists": [
+      "popular-this-week.json"
     ]
   },
   {
@@ -192,18 +264,6 @@
     ]
   },
   {
-    "title": "VisionQuest",
-    "release_year": "2026",
-    "clean_title": "/film/visionquest/",
-    "adult": false,
-    "id": 0,
-    "imdb_id": "tt23112594",
-    "first_seen": "2026-12-19",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
     "title": "Voicemails for Isabelle",
     "release_year": "2026",
     "clean_title": "/film/voicemails-for-isabelle/",
@@ -263,6 +323,7 @@
     "lists": [
       "letterboxds-top-500-films.json",
       "popular-this-week.json",
+      "top-100-fastest-films-to-one-million-watched.json",
       "top-250-science-fiction-films.json"
     ]
   },
@@ -288,30 +349,6 @@
     "first_seen": "2026-12-17",
     "lists": [
       "top-250-horror-films.json"
-    ]
-  },
-  {
-    "title": "Little Women",
-    "release_year": "2019",
-    "clean_title": "/film/little-women-2019/",
-    "adult": false,
-    "id": 331482,
-    "imdb_id": "tt3281548",
-    "first_seen": "2026-12-16",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "X-Men: First Class",
-    "release_year": "2011",
-    "clean_title": "/film/x-men-first-class/",
-    "adult": false,
-    "id": 49538,
-    "imdb_id": "tt1270798",
-    "first_seen": "2026-12-16",
-    "lists": [
-      "popular-this-week.json"
     ]
   }
 ]

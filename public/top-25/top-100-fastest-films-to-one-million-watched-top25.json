@@ -32,6 +32,14 @@
     "imdb_id": "tt32558705"
   },
   {
+    "title": "Dune: Part Three",
+    "release_year": "2026",
+    "clean_title": "/film/dune-part-three/",
+    "adult": false,
+    "id": 1170608,
+    "imdb_id": "tt31378509"
+  },
+  {
     "title": "Barbie",
     "release_year": "2023",
     "clean_title": "/film/barbie/",
@@ -190,13 +198,5 @@
     "adult": false,
     "id": 1317288,
     "imdb_id": "tt32916440"
-  },
-  {
-    "title": "Frankenstein",
-    "release_year": "2025",
-    "clean_title": "/film/frankenstein-2025/",
-    "adult": false,
-    "id": 1062722,
-    "imdb_id": "tt1312221"
   }
 ]
