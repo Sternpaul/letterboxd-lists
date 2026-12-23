@@ -2,6 +2,74 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-23",
+      "added": [
+        {
+          "slug": "give-me-some-sugah",
+          "title": "Give Me Some Sugah",
+          "year": "2026"
+        },
+        {
+          "slug": "iron-man-2",
+          "title": "Iron Man 2",
+          "year": "2010"
+        },
+        {
+          "slug": "marty-supreme",
+          "title": "Marty Supreme",
+          "year": "2025"
+        },
+        {
+          "slug": "a-charlie-brown-christmas",
+          "title": "A Charlie Brown Christmas",
+          "year": "1965"
+        },
+        {
+          "slug": "gremlins",
+          "title": "Gremlins",
+          "year": "1984"
+        },
+        {
+          "slug": "harry-potter-and-the-goblet-of-fire",
+          "title": "Harry Potter and the Goblet of Fire",
+          "year": "2005"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "behemoth-2026",
+          "title": "Behemoth!",
+          "year": "2026"
+        },
+        {
+          "slug": "x-men-days-of-future-past",
+          "title": "X-Men: Days of Future Past",
+          "year": "2014"
+        },
+        {
+          "slug": "guardians-of-the-galaxy-vol-3",
+          "title": "Guardians of the Galaxy Vol. 3",
+          "year": "2023"
+        },
+        {
+          "slug": "batman-knightfall-part-2-knightquest",
+          "title": "Batman: Knightfall Part 2: Knightquest",
+          "year": "2026"
+        },
+        {
+          "slug": "x-men-the-last-stand",
+          "title": "X-Men: The Last Stand",
+          "year": "2006"
+        },
+        {
+          "slug": "wicker",
+          "title": "Wicker",
+          "year": "2026"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-22",
       "added": [
         {
