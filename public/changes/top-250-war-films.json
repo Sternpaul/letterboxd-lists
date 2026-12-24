@@ -1,0 +1,83 @@
+{
+  "list": "top-250-war-films.json",
+  "events": [
+    {
+      "date": "2026-12-24",
+      "added": [
+        {
+          "slug": "once-upon-a-time-in-the-middle-east",
+          "title": "Once Upon a Time in the Middle East",
+          "year": "2026"
+        },
+        {
+          "slug": "lucy-lost",
+          "title": "Lucy Lost",
+          "year": "2026"
+        },
+        {
+          "slug": "de-gaulle-liberte",
+          "title": "De Gaulle: Liberté",
+          "year": "2026"
+        },
+        {
+          "slug": "heroic-times",
+          "title": "Heroic Times",
+          "year": "1983"
+        },
+        {
+          "slug": "the-heifer",
+          "title": "The Heifer",
+          "year": "1985"
+        },
+        {
+          "slug": "de-gaulle-resistance",
+          "title": "De Gaulle: Résistance",
+          "year": "2026"
+        },
+        {
+          "slug": "the-civil-war-on-drugs",
+          "title": "The Civil War on Drugs",
+          "year": "2011"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "fail-safe",
+          "title": "Fail Safe",
+          "year": "1964"
+        },
+        {
+          "slug": "rose-2026",
+          "title": "Rose",
+          "year": "2026"
+        },
+        {
+          "slug": "the-miracle-of-morgans-creek",
+          "title": "The Miracle of Morgan's Creek",
+          "year": "1943"
+        },
+        {
+          "slug": "the-beguiled",
+          "title": "The Beguiled",
+          "year": "1971"
+        },
+        {
+          "slug": "southern-comfort",
+          "title": "Southern Comfort",
+          "year": "1981"
+        },
+        {
+          "slug": "lore",
+          "title": "Lore",
+          "year": "2012"
+        },
+        {
+          "slug": "five-graves-to-cairo",
+          "title": "Five Graves to Cairo",
+          "year": "1943"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

@@ -1,5 +1,53 @@
 [
   {
+    "title": "J. Edgar",
+    "release_year": "2011",
+    "clean_title": "/film/j-edgar/",
+    "adult": false,
+    "id": 88794,
+    "imdb_id": "tt1616195"
+  },
+  {
+    "title": "Changeling",
+    "release_year": "2008",
+    "clean_title": "/film/changeling/",
+    "adult": false,
+    "id": 3580,
+    "imdb_id": "tt0824747"
+  },
+  {
+    "title": "American Sniper",
+    "release_year": "2014",
+    "clean_title": "/film/american-sniper/",
+    "adult": false,
+    "id": 190859,
+    "imdb_id": "tt2179136"
+  },
+  {
+    "title": "Mystic River",
+    "release_year": "2003",
+    "clean_title": "/film/mystic-river/",
+    "adult": false,
+    "id": 322,
+    "imdb_id": "tt0327056"
+  },
+  {
+    "title": "Play Misty for Me",
+    "release_year": "1971",
+    "clean_title": "/film/play-misty-for-me/",
+    "adult": false,
+    "id": 15393,
+    "imdb_id": "tt0067588"
+  },
+  {
+    "title": "Thunderbolt and Lightfoot",
+    "release_year": "1974",
+    "clean_title": "/film/thunderbolt-and-lightfoot/",
+    "adult": false,
+    "id": 8348,
+    "imdb_id": "tt0072288"
+  },
+  {
     "title": "Love Actually",
     "release_year": "2003",
     "clean_title": "/film/love-actually/",
@@ -1158,14 +1206,6 @@
     "adult": false,
     "id": 882569,
     "imdb_id": "tt4873118"
-  },
-  {
-    "title": "American Sniper",
-    "release_year": "2014",
-    "clean_title": "/film/american-sniper/",
-    "adult": false,
-    "id": 190859,
-    "imdb_id": "tt2179136"
   },
   {
     "title": "Black Hawk Down",

@@ -1,0 +1,23 @@
+{
+  "list": "top-100-dutch-films.json",
+  "events": [
+    {
+      "date": "2026-12-24",
+      "added": [
+        {
+          "slug": "house-of-anubis-the-path-of-the-7-sins",
+          "title": "House of Anubis: The Path of the 7 Sins",
+          "year": "2008"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "het-huis-anubis-the-path-of-7-sins",
+          "title": "Het Huis Anubis: The Path Of 7 Sins",
+          "year": "2008"
+        }
+      ],
+      "total": 100
+    }
+  ]
+}

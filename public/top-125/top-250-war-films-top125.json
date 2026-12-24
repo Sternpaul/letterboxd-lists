@@ -80,12 +80,12 @@
     "imdb_id": "tt0050825"
   },
   {
-    "title": "Apocalypse Now",
-    "release_year": "1979",
-    "clean_title": "/film/apocalypse-now/",
+    "title": "La Bola Negra",
+    "release_year": "2026",
+    "clean_title": "/film/la-bola-negra/",
     "adult": false,
-    "id": 28,
-    "imdb_id": "tt0078788"
+    "id": 1422041,
+    "imdb_id": "tt35511966"
   },
   {
     "title": "The Ascent",
@@ -96,6 +96,14 @@
     "imdb_id": "tt0075404"
   },
   {
+    "title": "Apocalypse Now",
+    "release_year": "1979",
+    "clean_title": "/film/apocalypse-now/",
+    "adult": false,
+    "id": 28,
+    "imdb_id": "tt0078788"
+  },
+  {
     "title": "Lawrence of Arabia",
     "release_year": "1962",
     "clean_title": "/film/lawrence-of-arabia/",
@@ -104,12 +112,12 @@
     "imdb_id": "tt0056172"
   },
   {
-    "title": "La Bola Negra",
-    "release_year": "2026",
-    "clean_title": "/film/la-bola-negra/",
+    "title": "War and Peace",
+    "release_year": "1968",
+    "clean_title": "/film/war-and-peace-1968/",
     "adult": false,
-    "id": 1422041,
-    "imdb_id": "tt35511966"
+    "id": 29266,
+    "imdb_id": "tt0063794"
   },
   {
     "title": "The Pianist",
@@ -118,14 +126,6 @@
     "adult": false,
     "id": 423,
     "imdb_id": "tt0253474"
-  },
-  {
-    "title": "War and Peace",
-    "release_year": "1968",
-    "clean_title": "/film/war-and-peace-1968/",
-    "adult": false,
-    "id": 29266,
-    "imdb_id": "tt0063794"
   },
   {
     "title": "Inglourious Basterds",
@@ -176,14 +176,6 @@
     "imdb_id": "tt0032553"
   },
   {
-    "title": "Fail Safe",
-    "release_year": "1964",
-    "clean_title": "/film/fail-safe/",
-    "adult": false,
-    "id": 502,
-    "imdb_id": "tt0058083"
-  },
-  {
     "title": "Underground",
     "release_year": "1995",
     "clean_title": "/film/underground-1995/",
@@ -216,14 +208,6 @@
     "imdb_id": "tt0120815"
   },
   {
-    "title": "The Bridge on the River Kwai",
-    "release_year": "1957",
-    "clean_title": "/film/the-bridge-on-the-river-kwai/",
-    "adult": false,
-    "id": 826,
-    "imdb_id": "tt0050212"
-  },
-  {
     "title": "The Best Years of Our Lives",
     "release_year": "1946",
     "clean_title": "/film/the-best-years-of-our-lives/",
@@ -240,6 +224,14 @@
     "imdb_id": "tt8633462"
   },
   {
+    "title": "The Bridge on the River Kwai",
+    "release_year": "1957",
+    "clean_title": "/film/the-bridge-on-the-river-kwai/",
+    "adult": false,
+    "id": 826,
+    "imdb_id": "tt0050212"
+  },
+  {
     "title": "Napoleon",
     "release_year": "1927",
     "clean_title": "/film/napoleon/",
@@ -248,20 +240,20 @@
     "imdb_id": "tt0018192"
   },
   {
-    "title": "The Life and Death of Colonel Blimp",
-    "release_year": "1943",
-    "clean_title": "/film/the-life-and-death-of-colonel-blimp/",
-    "adult": false,
-    "id": 25037,
-    "imdb_id": "tt0036112"
-  },
-  {
     "title": "To Live",
     "release_year": "1994",
     "clean_title": "/film/to-live/",
     "adult": false,
     "id": 31439,
     "imdb_id": "tt0110081"
+  },
+  {
+    "title": "The Life and Death of Colonel Blimp",
+    "release_year": "1943",
+    "clean_title": "/film/the-life-and-death-of-colonel-blimp/",
+    "adult": false,
+    "id": 25037,
+    "imdb_id": "tt0036112"
   },
   {
     "title": "Kagemusha",
@@ -304,20 +296,20 @@
     "imdb_id": "tt0092593"
   },
   {
-    "title": "Full Metal Jacket",
-    "release_year": "1987",
-    "clean_title": "/film/full-metal-jacket/",
-    "adult": false,
-    "id": 600,
-    "imdb_id": "tt0093058"
-  },
-  {
     "title": "Threads",
     "release_year": "1984",
     "clean_title": "/film/threads/",
     "adult": false,
     "id": 17835,
     "imdb_id": "tt0090163"
+  },
+  {
+    "title": "Full Metal Jacket",
+    "release_year": "1987",
+    "clean_title": "/film/full-metal-jacket/",
+    "adult": false,
+    "id": 600,
+    "imdb_id": "tt0093058"
   },
   {
     "title": "Grand Illusion",
@@ -360,14 +352,6 @@
     "imdb_id": "tt0116860"
   },
   {
-    "title": "The Great Escape",
-    "release_year": "1963",
-    "clean_title": "/film/the-great-escape/",
-    "adult": false,
-    "id": 5925,
-    "imdb_id": "tt0057115"
-  },
-  {
     "title": "Rome, Open City",
     "release_year": "1945",
     "clean_title": "/film/rome-open-city/",
@@ -376,12 +360,12 @@
     "imdb_id": "tt0038890"
   },
   {
-    "title": "Oppenheimer",
-    "release_year": "2023",
-    "clean_title": "/film/oppenheimer-2023/",
+    "title": "The Great Escape",
+    "release_year": "1963",
+    "clean_title": "/film/the-great-escape/",
     "adult": false,
-    "id": 872585,
-    "imdb_id": "tt15398776"
+    "id": 5925,
+    "imdb_id": "tt0057115"
   },
   {
     "title": "Ulysses' Gaze",
@@ -400,6 +384,14 @@
     "imdb_id": "tt0457430"
   },
   {
+    "title": "Oppenheimer",
+    "release_year": "2023",
+    "clean_title": "/film/oppenheimer-2023/",
+    "adult": false,
+    "id": 872585,
+    "imdb_id": "tt15398776"
+  },
+  {
     "title": "Leila and the Wolves",
     "release_year": "1984",
     "clean_title": "/film/leila-and-the-wolves/",
@@ -408,20 +400,20 @@
     "imdb_id": "tt0087608"
   },
   {
-    "title": "The Travelling Players",
-    "release_year": "1975",
-    "clean_title": "/film/the-travelling-players/",
-    "adult": false,
-    "id": 689,
-    "imdb_id": "tt0073800"
-  },
-  {
     "title": "Ballad of a Soldier",
     "release_year": "1959",
     "clean_title": "/film/ballad-of-a-soldier/",
     "adult": false,
     "id": 46592,
     "imdb_id": "tt0052600"
+  },
+  {
+    "title": "The Travelling Players",
+    "release_year": "1975",
+    "clean_title": "/film/the-travelling-players/",
+    "adult": false,
+    "id": 689,
+    "imdb_id": "tt0073800"
   },
   {
     "title": "The Burmese Harp",
@@ -520,20 +512,12 @@
     "imdb_id": "tt0120863"
   },
   {
-    "title": "Son of Saul",
-    "release_year": "2015",
-    "clean_title": "/film/son-of-saul/",
+    "title": "Hacksaw Ridge",
+    "release_year": "2016",
+    "clean_title": "/film/hacksaw-ridge/",
     "adult": false,
-    "id": 336050,
-    "imdb_id": "tt3808342"
-  },
-  {
-    "title": "Bullet in the Head",
-    "release_year": "1990",
-    "clean_title": "/film/bullet-in-the-head/",
-    "adult": false,
-    "id": 11909,
-    "imdb_id": "tt0099426"
+    "id": 324786,
+    "imdb_id": "tt2119532"
   },
   {
     "title": "The War Game",
@@ -544,20 +528,20 @@
     "imdb_id": "tt0059894"
   },
   {
-    "title": "Forbidden Games",
-    "release_year": "1952",
-    "clean_title": "/film/forbidden-games-1952/",
+    "title": "Bullet in the Head",
+    "release_year": "1990",
+    "clean_title": "/film/bullet-in-the-head/",
     "adult": false,
-    "id": 5000,
-    "imdb_id": "tt0043686"
+    "id": 11909,
+    "imdb_id": "tt0099426"
   },
   {
-    "title": "Hacksaw Ridge",
-    "release_year": "2016",
-    "clean_title": "/film/hacksaw-ridge/",
+    "title": "Son of Saul",
+    "release_year": "2015",
+    "clean_title": "/film/son-of-saul/",
     "adult": false,
-    "id": 324786,
-    "imdb_id": "tt2119532"
+    "id": 336050,
+    "imdb_id": "tt3808342"
   },
   {
     "title": "The Hill",
@@ -566,6 +550,14 @@
     "adult": false,
     "id": 24395,
     "imdb_id": "tt0059274"
+  },
+  {
+    "title": "Forbidden Games",
+    "release_year": "1952",
+    "clean_title": "/film/forbidden-games-1952/",
+    "adult": false,
+    "id": 5000,
+    "imdb_id": "tt0043686"
   },
   {
     "title": "A Hidden Life",
@@ -608,12 +600,12 @@
     "imdb_id": "tt7046974"
   },
   {
-    "title": "Ashes and Diamonds",
-    "release_year": "1958",
-    "clean_title": "/film/ashes-and-diamonds/",
+    "title": "Land of Mine",
+    "release_year": "2015",
+    "clean_title": "/film/land-of-mine/",
     "adult": false,
-    "id": 5055,
-    "imdb_id": "tt0052080"
+    "id": 335578,
+    "imdb_id": "tt3841424"
   },
   {
     "title": "Jojo Rabbit",
@@ -624,12 +616,20 @@
     "imdb_id": "tt2584384"
   },
   {
-    "title": "Land of Mine",
-    "release_year": "2015",
-    "clean_title": "/film/land-of-mine/",
+    "title": "Ashes and Diamonds",
+    "release_year": "1958",
+    "clean_title": "/film/ashes-and-diamonds/",
     "adult": false,
-    "id": 335578,
-    "imdb_id": "tt3841424"
+    "id": 5055,
+    "imdb_id": "tt0052080"
+  },
+  {
+    "title": "Once Upon a Time in the Middle East",
+    "release_year": "2026",
+    "clean_title": "/film/once-upon-a-time-in-the-middle-east/",
+    "adult": false,
+    "id": 1391021,
+    "imdb_id": "tt34386754"
   },
   {
     "title": "Barefoot Gen",
@@ -640,14 +640,6 @@
     "imdb_id": "tt0085218"
   },
   {
-    "title": "The Bridge",
-    "release_year": "1959",
-    "clean_title": "/film/the-bridge-1959/",
-    "adult": false,
-    "id": 1566,
-    "imdb_id": "tt0052654"
-  },
-  {
     "title": "When the Wind Blows",
     "release_year": "1986",
     "clean_title": "/film/when-the-wind-blows/",
@@ -656,20 +648,12 @@
     "imdb_id": "tt0090315"
   },
   {
-    "title": "Master and Commander: The Far Side of the World",
-    "release_year": "2003",
-    "clean_title": "/film/master-and-commander-the-far-side-of-the-world/",
+    "title": "The Bridge",
+    "release_year": "1959",
+    "clean_title": "/film/the-bridge-1959/",
     "adult": false,
-    "id": 8619,
-    "imdb_id": "tt0311113"
-  },
-  {
-    "title": "The Wind That Shakes the Barley",
-    "release_year": "2006",
-    "clean_title": "/film/the-wind-that-shakes-the-barley/",
-    "adult": false,
-    "id": 1116,
-    "imdb_id": "tt0460989"
+    "id": 1566,
+    "imdb_id": "tt0052654"
   },
   {
     "title": "The Great War",
@@ -680,12 +664,36 @@
     "imdb_id": "tt0052861"
   },
   {
+    "title": "The Wind That Shakes the Barley",
+    "release_year": "2006",
+    "clean_title": "/film/the-wind-that-shakes-the-barley/",
+    "adult": false,
+    "id": 1116,
+    "imdb_id": "tt0460989"
+  },
+  {
     "title": "Don't Look Now... We're Being Shot At!",
     "release_year": "1966",
     "clean_title": "/film/dont-look-now-were-being-shot-at/",
     "adult": false,
     "id": 8290,
     "imdb_id": "tt0060474"
+  },
+  {
+    "title": "Master and Commander: The Far Side of the World",
+    "release_year": "2003",
+    "clean_title": "/film/master-and-commander-the-far-side-of-the-world/",
+    "adult": false,
+    "id": 8619,
+    "imdb_id": "tt0311113"
+  },
+  {
+    "title": "Lucy Lost",
+    "release_year": "2026",
+    "clean_title": "/film/lucy-lost/",
+    "adult": false,
+    "id": 1217954,
+    "imdb_id": "tt10569744"
   },
   {
     "title": "Stalag 17",
@@ -704,12 +712,12 @@
     "imdb_id": "tt0059012"
   },
   {
-    "title": "Battleship Potemkin",
-    "release_year": "1925",
-    "clean_title": "/film/battleship-potemkin/",
+    "title": "Beasts of No Nation",
+    "release_year": "2015",
+    "clean_title": "/film/beasts-of-no-nation/",
     "adult": false,
-    "id": 643,
-    "imdb_id": "tt0015648"
+    "id": 283587,
+    "imdb_id": "tt1365050"
   },
   {
     "title": "Platoon",
@@ -720,12 +728,20 @@
     "imdb_id": "tt0091763"
   },
   {
-    "title": "Beasts of No Nation",
-    "release_year": "2015",
-    "clean_title": "/film/beasts-of-no-nation/",
+    "title": "Battleship Potemkin",
+    "release_year": "1925",
+    "clean_title": "/film/battleship-potemkin/",
     "adult": false,
-    "id": 283587,
-    "imdb_id": "tt1365050"
+    "id": 643,
+    "imdb_id": "tt0015648"
+  },
+  {
+    "title": "Legend of the Galactic Heroes: My Conquest Is the Sea of Stars",
+    "release_year": "1988",
+    "clean_title": "/film/legend-of-the-galactic-heroes-my-conquest-is-the-sea-of-stars/",
+    "adult": false,
+    "id": 154738,
+    "imdb_id": "tt0095512"
   },
   {
     "title": "Doctor Zhivago",
@@ -752,14 +768,6 @@
     "imdb_id": "tt0067277"
   },
   {
-    "title": "Legend of the Galactic Heroes: My Conquest Is the Sea of Stars",
-    "release_year": "1988",
-    "clean_title": "/film/legend-of-the-galactic-heroes-my-conquest-is-the-sea-of-stars/",
-    "adult": false,
-    "id": 154738,
-    "imdb_id": "tt0095512"
-  },
-  {
     "title": "Seven Beauties",
     "release_year": "1975",
     "clean_title": "/film/seven-beauties/",
@@ -776,6 +784,14 @@
     "imdb_id": "tt6887624"
   },
   {
+    "title": "Coward",
+    "release_year": "2026",
+    "clean_title": "/film/coward-2026/",
+    "adult": false,
+    "id": 1437981,
+    "imdb_id": "tt39328391"
+  },
+  {
     "title": "Breaker Morant",
     "release_year": "1980",
     "clean_title": "/film/breaker-morant/",
@@ -784,12 +800,28 @@
     "imdb_id": "tt0080310"
   },
   {
+    "title": "Ayla: The Daughter of War",
+    "release_year": "2017",
+    "clean_title": "/film/ayla-the-daughter-of-war/",
+    "adult": false,
+    "id": 472454,
+    "imdb_id": "tt6316138"
+  },
+  {
     "title": "The Last Command",
     "release_year": "1928",
     "clean_title": "/film/the-last-command/",
     "adult": false,
     "id": 52679,
     "imdb_id": "tt0019071"
+  },
+  {
+    "title": "Waterloo",
+    "release_year": "1970",
+    "clean_title": "/film/waterloo/",
+    "adult": false,
+    "id": 33157,
+    "imdb_id": "tt0066549"
   },
   {
     "title": "The Red and the White",
@@ -808,14 +840,6 @@
     "imdb_id": "tt0087553"
   },
   {
-    "title": "Ayla: The Daughter of War",
-    "release_year": "2017",
-    "clean_title": "/film/ayla-the-daughter-of-war/",
-    "adult": false,
-    "id": 472454,
-    "imdb_id": "tt6316138"
-  },
-  {
     "title": "The Round-Up",
     "release_year": "1966",
     "clean_title": "/film/the-round-up-1966/",
@@ -824,20 +848,20 @@
     "imdb_id": "tt0059776"
   },
   {
-    "title": "Waterloo",
-    "release_year": "1970",
-    "clean_title": "/film/waterloo/",
-    "adult": false,
-    "id": 33157,
-    "imdb_id": "tt0066549"
-  },
-  {
     "title": "Letters from Iwo Jima",
     "release_year": "2006",
     "clean_title": "/film/letters-from-iwo-jima/",
     "adult": false,
     "id": 1251,
     "imdb_id": "tt0498380"
+  },
+  {
+    "title": "Dead to Rights",
+    "release_year": "2025",
+    "clean_title": "/film/dead-to-rights-2025/",
+    "adult": false,
+    "id": 1500536,
+    "imdb_id": "tt36598036"
   },
   {
     "title": "Merry Christmas, Mr. Lawrence",
@@ -856,12 +880,12 @@
     "imdb_id": "tt1725969"
   },
   {
-    "title": "Dead to Rights",
-    "release_year": "2025",
-    "clean_title": "/film/dead-to-rights-2025/",
+    "title": "Lion of the Desert",
+    "release_year": "1980",
+    "clean_title": "/film/lion-of-the-desert/",
     "adult": false,
-    "id": 1500536,
-    "imdb_id": "tt36598036"
+    "id": 26843,
+    "imdb_id": "tt0081059"
   },
   {
     "title": "Braveheart",
@@ -870,14 +894,6 @@
     "adult": false,
     "id": 197,
     "imdb_id": "tt0112573"
-  },
-  {
-    "title": "Lion of the Desert",
-    "release_year": "1980",
-    "clean_title": "/film/lion-of-the-desert/",
-    "adult": false,
-    "id": 26843,
-    "imdb_id": "tt0081059"
   },
   {
     "title": "Palestine 36",
@@ -896,22 +912,6 @@
     "imdb_id": "tt0259072"
   },
   {
-    "title": "Closely Watched Trains",
-    "release_year": "1966",
-    "clean_title": "/film/closely-watched-trains/",
-    "adult": false,
-    "id": 789,
-    "imdb_id": "tt0060802"
-  },
-  {
-    "title": "Red Angel",
-    "release_year": "1966",
-    "clean_title": "/film/red-angel/",
-    "adult": false,
-    "id": 90560,
-    "imdb_id": "tt0139820"
-  },
-  {
     "title": "Innocent Voices",
     "release_year": "2004",
     "clean_title": "/film/innocent-voices/",
@@ -920,12 +920,28 @@
     "imdb_id": "tt0387914"
   },
   {
+    "title": "Closely Watched Trains",
+    "release_year": "1966",
+    "clean_title": "/film/closely-watched-trains/",
+    "adult": false,
+    "id": 789,
+    "imdb_id": "tt0060802"
+  },
+  {
     "title": "The Big Parade",
     "release_year": "1925",
     "clean_title": "/film/the-big-parade/",
     "adult": false,
     "id": 3060,
     "imdb_id": "tt0015624"
+  },
+  {
+    "title": "Red Angel",
+    "release_year": "1966",
+    "clean_title": "/film/red-angel/",
+    "adult": false,
+    "id": 90560,
+    "imdb_id": "tt0139820"
   },
   {
     "title": "Labyrinth of Cinema",
@@ -942,6 +958,22 @@
     "adult": false,
     "id": 3063,
     "imdb_id": "tt0023969"
+  },
+  {
+    "title": "De Gaulle: Liberté",
+    "release_year": "2026",
+    "clean_title": "/film/de-gaulle-liberte/",
+    "adult": false,
+    "id": 1165369,
+    "imdb_id": "tt35856133"
+  },
+  {
+    "title": "Two Women",
+    "release_year": "1960",
+    "clean_title": "/film/two-women/",
+    "adult": false,
+    "id": 24167,
+    "imdb_id": "tt0054749"
   },
   {
     "title": "Paisan",
@@ -966,37 +998,5 @@
     "adult": false,
     "id": 100589,
     "imdb_id": "tt0058001"
-  },
-  {
-    "title": "Two Women",
-    "release_year": "1960",
-    "clean_title": "/film/two-women/",
-    "adult": false,
-    "id": 24167,
-    "imdb_id": "tt0054749"
-  },
-  {
-    "title": "Patton",
-    "release_year": "1970",
-    "clean_title": "/film/patton/",
-    "adult": false,
-    "id": 11202,
-    "imdb_id": "tt0066206"
-  },
-  {
-    "title": "No Man's Land",
-    "release_year": "2001",
-    "clean_title": "/film/no-mans-land-2001/",
-    "adult": false,
-    "id": 8342,
-    "imdb_id": "tt0283509"
-  },
-  {
-    "title": "Macross: Do You Remember Love?",
-    "release_year": "1984",
-    "clean_title": "/film/macross-do-you-remember-love/",
-    "adult": false,
-    "id": 14132,
-    "imdb_id": "tt0087660"
   }
 ]
