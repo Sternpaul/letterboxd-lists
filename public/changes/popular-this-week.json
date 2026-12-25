@@ -2,6 +2,64 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "the-further-mis-adventures-of-cliff-booth",
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "year": "2026"
+        },
+        {
+          "slug": "verity-2026",
+          "title": "Verity",
+          "year": "2026"
+        },
+        {
+          "slug": "four-christmases",
+          "title": "Four Christmases",
+          "year": "2008"
+        },
+        {
+          "slug": "jingle-all-the-way",
+          "title": "Jingle All the Way",
+          "year": "1996"
+        },
+        {
+          "slug": "ebenezer-2026",
+          "title": "Ebenezer",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "loki-2021",
+          "title": "Loki",
+          "year": "2021"
+        },
+        {
+          "slug": "black-panther-wakanda-forever",
+          "title": "Black Panther: Wakanda Forever",
+          "year": "2022"
+        },
+        {
+          "slug": "spider-man-no-way-home",
+          "title": "Spider-Man: No Way Home",
+          "year": "2021"
+        },
+        {
+          "slug": "guarding-stars",
+          "title": "Guarding Stars",
+          "year": "2026"
+        },
+        {
+          "slug": "harry-potter-and-the-goblet-of-fire",
+          "title": "Harry Potter and the Goblet of Fire",
+          "year": "2005"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-24",
       "added": [
         {
