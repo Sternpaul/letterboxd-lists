@@ -1,0 +1,33 @@
+{
+  "list": "top-100-indian-films.json",
+  "events": [
+    {
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "moondram-pirai",
+          "title": "Moondram Pirai",
+          "year": "1982"
+        },
+        {
+          "slug": "mathilukal",
+          "title": "Mathilukal",
+          "year": "1990"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "main-vaapas-aaunga",
+          "title": "Main Vaapas Aaunga",
+          "year": "2026"
+        },
+        {
+          "slug": "three-of-us-2022",
+          "title": "Three of Us",
+          "year": "2022"
+        }
+      ],
+      "total": 100
+    }
+  ]
+}

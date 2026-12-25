@@ -168,22 +168,6 @@
     "imdb_id": "tt20158934"
   },
   {
-    "title": "Confessing to Laura",
-    "release_year": "1990",
-    "clean_title": "/film/confessing-to-laura/",
-    "adult": false,
-    "id": 156460,
-    "imdb_id": "tt0101610"
-  },
-  {
-    "title": "Candelaria",
-    "release_year": "2017",
-    "clean_title": "/film/candelaria-2017/",
-    "adult": false,
-    "id": 483787,
-    "imdb_id": "tt7264116"
-  },
-  {
     "title": "Killing Jesus",
     "release_year": "2017",
     "clean_title": "/film/killing-jesus-2017/",
@@ -198,5 +182,21 @@
     "adult": false,
     "id": 116225,
     "imdb_id": "tt0107001"
+  },
+  {
+    "title": "Confessing to Laura",
+    "release_year": "1990",
+    "clean_title": "/film/confessing-to-laura/",
+    "adult": false,
+    "id": 156460,
+    "imdb_id": "tt0101610"
+  },
+  {
+    "title": "Candelaria",
+    "release_year": "2017",
+    "clean_title": "/film/candelaria-2017/",
+    "adult": false,
+    "id": 483787,
+    "imdb_id": "tt7264116"
   }
 ]

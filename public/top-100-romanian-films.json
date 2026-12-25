@@ -40,6 +40,14 @@
     "imdb_id": "tt8506840"
   },
   {
+    "title": "Mama",
+    "release_year": "1977",
+    "clean_title": "/film/mama-1977/",
+    "adult": false,
+    "id": 38323,
+    "imdb_id": "tt0076340"
+  },
+  {
     "title": "The Crazy Stranger",
     "release_year": "1997",
     "clean_title": "/film/the-crazy-stranger/",
@@ -54,14 +62,6 @@
     "adult": false,
     "id": 41678,
     "imdb_id": "tt0103969"
-  },
-  {
-    "title": "Mama",
-    "release_year": "1977",
-    "clean_title": "/film/mama-1977/",
-    "adult": false,
-    "id": 38323,
-    "imdb_id": "tt0076340"
   },
   {
     "title": "Beyond the Hills",
@@ -80,14 +80,6 @@
     "imdb_id": "tt4466490"
   },
   {
-    "title": "California Dreamin'",
-    "release_year": "2007",
-    "clean_title": "/film/california-dreamin/",
-    "adult": false,
-    "id": 24220,
-    "imdb_id": "tt0449573"
-  },
-  {
     "title": "Everybody in Our Family",
     "release_year": "2012",
     "clean_title": "/film/everybody-in-our-family/",
@@ -104,6 +96,14 @@
     "imdb_id": "tt0069033"
   },
   {
+    "title": "California Dreamin'",
+    "release_year": "2007",
+    "clean_title": "/film/california-dreamin/",
+    "adult": false,
+    "id": 24220,
+    "imdb_id": "tt0449573"
+  },
+  {
     "title": "The High Schoolers",
     "release_year": "1986",
     "clean_title": "/film/the-high-schoolers/",
@@ -112,20 +112,20 @@
     "imdb_id": "tt0134786"
   },
   {
-    "title": "The New Year That Never Came",
-    "release_year": "2024",
-    "clean_title": "/film/the-new-year-that-never-came/",
-    "adult": false,
-    "id": 1320276,
-    "imdb_id": "tt33030375"
-  },
-  {
     "title": "Veronica",
     "release_year": "1972",
     "clean_title": "/film/veronica-1972/",
     "adult": false,
     "id": 179796,
     "imdb_id": "tt0069458"
+  },
+  {
+    "title": "The New Year That Never Came",
+    "release_year": "2024",
+    "clean_title": "/film/the-new-year-that-never-came/",
+    "adult": false,
+    "id": 1320276,
+    "imdb_id": "tt33030375"
   },
   {
     "title": "Reconstruction",
@@ -144,14 +144,6 @@
     "imdb_id": "tt18550182"
   },
   {
-    "title": "Aferim!",
-    "release_year": "2015",
-    "clean_title": "/film/aferim/",
-    "adult": false,
-    "id": 319993,
-    "imdb_id": "tt4374460"
-  },
-  {
     "title": "The Moromete Family",
     "release_year": "1987",
     "clean_title": "/film/the-moromete-family/",
@@ -160,20 +152,20 @@
     "imdb_id": "tt0095657"
   },
   {
+    "title": "Aferim!",
+    "release_year": "2015",
+    "clean_title": "/film/aferim/",
+    "adult": false,
+    "id": 319993,
+    "imdb_id": "tt4374460"
+  },
+  {
     "title": "Tales from the Golden Age",
     "release_year": "2009",
     "clean_title": "/film/tales-from-the-golden-age/",
     "adult": false,
     "id": 39376,
     "imdb_id": "tt1422122"
-  },
-  {
-    "title": "Fjord",
-    "release_year": "2026",
-    "clean_title": "/film/fjord-2026/",
-    "adult": false,
-    "id": 1401459,
-    "imdb_id": "tt35410859"
   },
   {
     "title": "12:08 East of Bucharest",
@@ -200,12 +192,12 @@
     "imdb_id": "tt0151479"
   },
   {
-    "title": "Silent Wedding",
-    "release_year": "2008",
-    "clean_title": "/film/silent-wedding/",
+    "title": "The Actor and the Savages",
+    "release_year": "1975",
+    "clean_title": "/film/the-actor-and-the-savages/",
     "adult": false,
-    "id": 26752,
-    "imdb_id": "tt1194620"
+    "id": 379118,
+    "imdb_id": "tt0071101"
   },
   {
     "title": "Scarred Hearts",
@@ -216,28 +208,20 @@
     "imdb_id": "tt5204020"
   },
   {
-    "title": "The Actor and the Savages",
-    "release_year": "1975",
-    "clean_title": "/film/the-actor-and-the-savages/",
+    "title": "Silent Wedding",
+    "release_year": "2008",
+    "clean_title": "/film/silent-wedding/",
     "adult": false,
-    "id": 379118,
-    "imdb_id": "tt0071101"
+    "id": 26752,
+    "imdb_id": "tt1194620"
   },
   {
-    "title": "The Diary of a Chambermaid",
+    "title": "Fjord",
     "release_year": "2026",
-    "clean_title": "/film/the-diary-of-a-chambermaid-2026/",
+    "clean_title": "/film/fjord-2026/",
     "adult": false,
-    "id": 1472813,
-    "imdb_id": "tt38785098"
-  },
-  {
-    "title": "Uncle Marin, the Billionaire",
-    "release_year": "1979",
-    "clean_title": "/film/uncle-marin-the-billionaire/",
-    "adult": false,
-    "id": 179519,
-    "imdb_id": "tt0079615"
+    "id": 1401459,
+    "imdb_id": "tt35410859"
   },
   {
     "title": "Sundays on Leave",
@@ -248,12 +232,28 @@
     "imdb_id": "tt0108677"
   },
   {
+    "title": "Uncle Marin, the Billionaire",
+    "release_year": "1979",
+    "clean_title": "/film/uncle-marin-the-billionaire/",
+    "adult": false,
+    "id": 179519,
+    "imdb_id": "tt0079615"
+  },
+  {
     "title": "Child's Pose",
     "release_year": "2013",
     "clean_title": "/film/childs-pose/",
     "adult": false,
     "id": 160118,
     "imdb_id": "tt2187115"
+  },
+  {
+    "title": "The Diary of a Chambermaid",
+    "release_year": "2026",
+    "clean_title": "/film/the-diary-of-a-chambermaid-2026/",
+    "adult": false,
+    "id": 1472813,
+    "imdb_id": "tt38785098"
   },
   {
     "title": "Marilena from P7",
@@ -264,28 +264,12 @@
     "imdb_id": "tt0805188"
   },
   {
-    "title": "Police, Adjective",
-    "release_year": "2009",
-    "clean_title": "/film/police-adjective/",
-    "adult": false,
-    "id": 32511,
-    "imdb_id": "tt1337051"
-  },
-  {
     "title": "Forest of the Hanged",
     "release_year": "1965",
     "clean_title": "/film/forest-of-the-hanged/",
     "adult": false,
     "id": 118487,
     "imdb_id": "tt0058439"
-  },
-  {
-    "title": "The Enchanted Grove",
-    "release_year": "1980",
-    "clean_title": "/film/the-enchanted-grove/",
-    "adult": false,
-    "id": 91951,
-    "imdb_id": "tt0080667"
   },
   {
     "title": "Brigade Miscellaneous in the Mountains and at the Sea",
@@ -296,12 +280,28 @@
     "imdb_id": "tt0123392"
   },
   {
+    "title": "Police, Adjective",
+    "release_year": "2009",
+    "clean_title": "/film/police-adjective/",
+    "adult": false,
+    "id": 32511,
+    "imdb_id": "tt1337051"
+  },
+  {
     "title": "One Step Behind the Seraphim",
     "release_year": "2017",
     "clean_title": "/film/one-step-behind-the-seraphim/",
     "adult": false,
     "id": 449752,
     "imdb_id": "tt5335314"
+  },
+  {
+    "title": "The Enchanted Grove",
+    "release_year": "1980",
+    "clean_title": "/film/the-enchanted-grove/",
+    "adult": false,
+    "id": 91951,
+    "imdb_id": "tt0080667"
   },
   {
     "title": "Maria, Mirabella",
@@ -312,14 +312,6 @@
     "imdb_id": "tt0155858"
   },
   {
-    "title": "The Nest of Wasps",
-    "release_year": "1987",
-    "clean_title": "/film/the-nest-of-wasps/",
-    "adult": false,
-    "id": 34416,
-    "imdb_id": "tt0264507"
-  },
-  {
     "title": "Veronica Comes Back",
     "release_year": "1973",
     "clean_title": "/film/veronica-comes-back/",
@@ -328,12 +320,12 @@
     "imdb_id": "tt0070874"
   },
   {
-    "title": "Katalin Varga",
-    "release_year": "2009",
-    "clean_title": "/film/katalin-varga/",
+    "title": "The Nest of Wasps",
+    "release_year": "1987",
+    "clean_title": "/film/the-nest-of-wasps/",
     "adult": false,
-    "id": 34208,
-    "imdb_id": "tt1360875"
+    "id": 34416,
+    "imdb_id": "tt0264507"
   },
   {
     "title": "Postcards with Wildflowers",
@@ -344,6 +336,22 @@
     "imdb_id": "tt0071651"
   },
   {
+    "title": "A Film for Friends",
+    "release_year": "2011",
+    "clean_title": "/film/a-film-for-friends/",
+    "adult": false,
+    "id": 323395,
+    "imdb_id": "tt2062527"
+  },
+  {
+    "title": "Katalin Varga",
+    "release_year": "2009",
+    "clean_title": "/film/katalin-varga/",
+    "adult": false,
+    "id": 34208,
+    "imdb_id": "tt1360875"
+  },
+  {
     "title": "Malmkrog",
     "release_year": "2020",
     "clean_title": "/film/malmkrog/",
@@ -352,12 +360,12 @@
     "imdb_id": "tt10213380"
   },
   {
-    "title": "A Film for Friends",
-    "release_year": "2011",
-    "clean_title": "/film/a-film-for-friends/",
+    "title": "You Don't Belong Here",
+    "release_year": "2026",
+    "clean_title": "/film/you-dont-belong-here-2026/",
     "adult": false,
-    "id": 323395,
-    "imdb_id": "tt2062527"
+    "id": 1728593,
+    "imdb_id": "tt39228759"
   },
   {
     "title": "Sequences...",
@@ -384,20 +392,20 @@
     "imdb_id": "tt0121126"
   },
   {
-    "title": "Then I Sentenced Them All to Death",
-    "release_year": "1972",
-    "clean_title": "/film/then-i-sentenced-them-all-to-death/",
-    "adult": false,
-    "id": 246882,
-    "imdb_id": "tt0126449"
-  },
-  {
     "title": "The Happiest Girl in the World",
     "release_year": "2009",
     "clean_title": "/film/the-happiest-girl-in-the-world/",
     "adult": false,
     "id": 80115,
     "imdb_id": "tt1157549"
+  },
+  {
+    "title": "Then I Sentenced Them All to Death",
+    "release_year": "1972",
+    "clean_title": "/film/then-i-sentenced-them-all-to-death/",
+    "adult": false,
+    "id": 246882,
+    "imdb_id": "tt0126449"
   },
   {
     "title": "The Yellow Tie",
@@ -440,6 +448,14 @@
     "imdb_id": "tt0120378"
   },
   {
+    "title": "Tonight We'll Celebrate in the Family",
+    "release_year": "1972",
+    "clean_title": "/film/tonight-well-celebrate-in-the-family/",
+    "adult": false,
+    "id": 159232,
+    "imdb_id": "tt0165629"
+  },
+  {
     "title": "Stuff and Dough",
     "release_year": "2001",
     "clean_title": "/film/stuff-and-dough/",
@@ -448,12 +464,12 @@
     "imdb_id": "tt0289320"
   },
   {
-    "title": "Tonight We'll Celebrate in the Family",
-    "release_year": "1972",
-    "clean_title": "/film/tonight-well-celebrate-in-the-family/",
+    "title": "The Punishment",
+    "release_year": "1976",
+    "clean_title": "/film/the-punishment/",
     "adult": false,
-    "id": 159232,
-    "imdb_id": "tt0165629"
+    "id": 341261,
+    "imdb_id": "tt0075024"
   },
   {
     "title": "Pororoca",
@@ -470,22 +486,6 @@
     "adult": false,
     "id": 435153,
     "imdb_id": "tt0237059"
-  },
-  {
-    "title": "You Don't Belong Here",
-    "release_year": "2026",
-    "clean_title": "/film/you-dont-belong-here-2026/",
-    "adult": false,
-    "id": 1728593,
-    "imdb_id": "tt39228759"
-  },
-  {
-    "title": "The Punishment",
-    "release_year": "1976",
-    "clean_title": "/film/the-punishment/",
-    "adult": false,
-    "id": 341261,
-    "imdb_id": "tt0075024"
   },
   {
     "title": "Michael the Brave",
@@ -520,12 +520,20 @@
     "imdb_id": "tt0150187"
   },
   {
-    "title": "Meanders",
-    "release_year": "1966",
-    "clean_title": "/film/meanders/",
+    "title": "Why Are the Bells Ringing, Mitica?",
+    "release_year": "1981",
+    "clean_title": "/film/why-are-the-bells-ringing-mitica/",
     "adult": false,
-    "id": 179370,
-    "imdb_id": "tt0136393"
+    "id": 123712,
+    "imdb_id": "tt0082241"
+  },
+  {
+    "title": "Exam",
+    "release_year": "2003",
+    "clean_title": "/film/exam-2003/",
+    "adult": false,
+    "id": 141466,
+    "imdb_id": "tt0217084"
   },
   {
     "title": "Operation 'The Monster'",
@@ -544,12 +552,12 @@
     "imdb_id": "tt0106534"
   },
   {
-    "title": "Why Are the Bells Ringing, Mitica?",
-    "release_year": "1981",
-    "clean_title": "/film/why-are-the-bells-ringing-mitica/",
+    "title": "Meanders",
+    "release_year": "1966",
+    "clean_title": "/film/meanders/",
     "adult": false,
-    "id": 123712,
-    "imdb_id": "tt0082241"
+    "id": 179370,
+    "imdb_id": "tt0136393"
   },
   {
     "title": "Niki and Flo",
@@ -558,6 +566,22 @@
     "adult": false,
     "id": 105558,
     "imdb_id": "tt0368078"
+  },
+  {
+    "title": "Medal of Honor",
+    "release_year": "2009",
+    "clean_title": "/film/medal-of-honor/",
+    "adult": false,
+    "id": 112063,
+    "imdb_id": "tt1504960"
+  },
+  {
+    "title": "Arest",
+    "release_year": "2019",
+    "clean_title": "/film/arest/",
+    "adult": false,
+    "id": 607298,
+    "imdb_id": "tt9653828"
   },
   {
     "title": "Kontinental '25",
@@ -576,14 +600,6 @@
     "imdb_id": "tt25504794"
   },
   {
-    "title": "Medal of Honor",
-    "release_year": "2009",
-    "clean_title": "/film/medal-of-honor/",
-    "adult": false,
-    "id": 112063,
-    "imdb_id": "tt1504960"
-  },
-  {
     "title": "Aurora",
     "release_year": "2010",
     "clean_title": "/film/aurora-2010/",
@@ -592,12 +608,12 @@
     "imdb_id": "tt1403047"
   },
   {
-    "title": "Memories of My Childhood",
-    "release_year": "1964",
-    "clean_title": "/film/memories-of-my-childhood/",
+    "title": "The Rest Is Silence",
+    "release_year": "2007",
+    "clean_title": "/film/the-rest-is-silence/",
     "adult": false,
-    "id": 315860,
-    "imdb_id": "tt0057841"
+    "id": 29358,
+    "imdb_id": "tt0839967"
   },
   {
     "title": "Occident",
@@ -608,20 +624,12 @@
     "imdb_id": "tt0320194"
   },
   {
-    "title": "Arest",
-    "release_year": "2019",
-    "clean_title": "/film/arest/",
+    "title": "Memories of My Childhood",
+    "release_year": "1964",
+    "clean_title": "/film/memories-of-my-childhood/",
     "adult": false,
-    "id": 607298,
-    "imdb_id": "tt9653828"
-  },
-  {
-    "title": "The Rest Is Silence",
-    "release_year": "2007",
-    "clean_title": "/film/the-rest-is-silence/",
-    "adult": false,
-    "id": 29358,
-    "imdb_id": "tt0839967"
+    "id": 315860,
+    "imdb_id": "tt0057841"
   },
   {
     "title": "An Unforgettable Summer",
@@ -640,22 +648,6 @@
     "imdb_id": "tt0290423"
   },
   {
-    "title": "Angela Goes On",
-    "release_year": "1982",
-    "clean_title": "/film/angela-goes-on/",
-    "adult": false,
-    "id": 586404,
-    "imdb_id": "tt0166482"
-  },
-  {
-    "title": "A Bomb Was Stolen",
-    "release_year": "1962",
-    "clean_title": "/film/a-bomb-was-stolen/",
-    "adult": false,
-    "id": 155820,
-    "imdb_id": "tt0131571"
-  },
-  {
     "title": "Bucharest Non-Stop",
     "release_year": "2015",
     "clean_title": "/film/bucharest-non-stop/",
@@ -672,12 +664,28 @@
     "imdb_id": "tt2332881"
   },
   {
-    "title": "Red Apples",
-    "release_year": "1976",
-    "clean_title": "/film/red-apples-1976/",
+    "title": "Angela Goes On",
+    "release_year": "1982",
+    "clean_title": "/film/angela-goes-on/",
     "adult": false,
-    "id": 316192,
-    "imdb_id": "tt0130116"
+    "id": 586404,
+    "imdb_id": "tt0166482"
+  },
+  {
+    "title": "A Bomb Was Stolen",
+    "release_year": "1962",
+    "clean_title": "/film/a-bomb-was-stolen/",
+    "adult": false,
+    "id": 155820,
+    "imdb_id": "tt0131571"
+  },
+  {
+    "title": "Ciuleandra",
+    "release_year": "1985",
+    "clean_title": "/film/ciuleandra/",
+    "adult": false,
+    "id": 316491,
+    "imdb_id": "tt0088926"
   },
   {
     "title": "Uppercase Print",
@@ -688,12 +696,12 @@
     "imdb_id": "tt10452766"
   },
   {
-    "title": "Contest",
-    "release_year": "1982",
-    "clean_title": "/film/contest-1982/",
+    "title": "District Story",
+    "release_year": "2008",
+    "clean_title": "/film/district-story/",
     "adult": false,
-    "id": 323402,
-    "imdb_id": "tt0083756"
+    "id": 141236,
+    "imdb_id": "tt1233224"
   },
   {
     "title": "The Goat and Her Three Kids",
@@ -704,44 +712,20 @@
     "imdb_id": "tt12981538"
   },
   {
-    "title": "I Matter",
-    "release_year": "2026",
-    "clean_title": "/film/i-matter-2026/",
+    "title": "Contest",
+    "release_year": "1982",
+    "clean_title": "/film/contest-1982/",
     "adult": false,
-    "id": 1736496,
-    "imdb_id": "tt29256288"
+    "id": 323402,
+    "imdb_id": "tt0083756"
   },
   {
-    "title": "Bad Luck Banging or Loony Porn",
-    "release_year": "2021",
-    "clean_title": "/film/bad-luck-banging-or-loony-porn/",
+    "title": "Red Apples",
+    "release_year": "1976",
+    "clean_title": "/film/red-apples-1976/",
     "adult": false,
-    "id": 790496,
-    "imdb_id": "tt14033502"
-  },
-  {
-    "title": "Three Kilometres to the End of the World",
-    "release_year": "2024",
-    "clean_title": "/film/three-kilometres-to-the-end-of-the-world/",
-    "adult": false,
-    "id": 1278338,
-    "imdb_id": "tt32186523"
-  },
-  {
-    "title": "District Story",
-    "release_year": "2008",
-    "clean_title": "/film/district-story/",
-    "adult": false,
-    "id": 141236,
-    "imdb_id": "tt1233224"
-  },
-  {
-    "title": "The Treasure",
-    "release_year": "2015",
-    "clean_title": "/film/the-treasure-2015/",
-    "adult": false,
-    "id": 334924,
-    "imdb_id": "tt4515684"
+    "id": 316192,
+    "imdb_id": "tt0130116"
   },
   {
     "title": "A Police Inspector Calls",
@@ -752,12 +736,28 @@
     "imdb_id": "tt0069909"
   },
   {
-    "title": "Ciuleandra",
-    "release_year": "1985",
-    "clean_title": "/film/ciuleandra/",
+    "title": "Three Kilometres to the End of the World",
+    "release_year": "2024",
+    "clean_title": "/film/three-kilometres-to-the-end-of-the-world/",
     "adult": false,
-    "id": 316491,
-    "imdb_id": "tt0088926"
+    "id": 1278338,
+    "imdb_id": "tt32186523"
+  },
+  {
+    "title": "Bad Luck Banging or Loony Porn",
+    "release_year": "2021",
+    "clean_title": "/film/bad-luck-banging-or-loony-porn/",
+    "adult": false,
+    "id": 790496,
+    "imdb_id": "tt14033502"
+  },
+  {
+    "title": "The Treasure",
+    "release_year": "2015",
+    "clean_title": "/film/the-treasure-2015/",
+    "adult": false,
+    "id": 334924,
+    "imdb_id": "tt4515684"
   },
   {
     "title": "With Clean Hands",
@@ -776,14 +776,6 @@
     "imdb_id": "tt0059090"
   },
   {
-    "title": "Catane",
-    "release_year": "2025",
-    "clean_title": "/film/catane/",
-    "adult": false,
-    "id": 1504924,
-    "imdb_id": "tt38359047"
-  },
-  {
     "title": "Why Me?",
     "release_year": "2015",
     "clean_title": "/film/why-me-2015/",
@@ -792,11 +784,19 @@
     "imdb_id": "tt4016994"
   },
   {
-    "title": "The Way I Spent the End of the World",
-    "release_year": "2006",
-    "clean_title": "/film/the-way-i-spent-the-end-of-the-world/",
+    "title": "Catane",
+    "release_year": "2025",
+    "clean_title": "/film/catane/",
     "adult": false,
-    "id": 96010,
-    "imdb_id": "tt0799991"
+    "id": 1504924,
+    "imdb_id": "tt38359047"
+  },
+  {
+    "title": "I Matter",
+    "release_year": "2026",
+    "clean_title": "/film/i-matter-2026/",
+    "adult": false,
+    "id": 1736496,
+    "imdb_id": "tt29256288"
   }
 ]

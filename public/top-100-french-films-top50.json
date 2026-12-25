@@ -1,19 +1,19 @@
 [
   {
-    "title": "La Haine",
-    "release_year": "1995",
-    "clean_title": "/film/la-haine/",
-    "adult": false,
-    "id": 406,
-    "imdb_id": "tt0113247"
-  },
-  {
     "title": "Le Trou",
     "release_year": "1960",
     "clean_title": "/film/le-trou/",
     "adult": false,
     "id": 29259,
     "imdb_id": "tt0054407"
+  },
+  {
+    "title": "La Haine",
+    "release_year": "1995",
+    "clean_title": "/film/la-haine/",
+    "adult": false,
+    "id": 406,
+    "imdb_id": "tt0113247"
   },
   {
     "title": "Portrait of a Lady on Fire",
@@ -112,20 +112,20 @@
     "imdb_id": "tt0048021"
   },
   {
-    "title": "Amour",
-    "release_year": "2012",
-    "clean_title": "/film/amour/",
-    "adult": false,
-    "id": 86837,
-    "imdb_id": "tt1602620"
-  },
-  {
     "title": "Napoleon",
     "release_year": "1927",
     "clean_title": "/film/napoleon/",
     "adult": false,
     "id": 42536,
     "imdb_id": "tt0018192"
+  },
+  {
+    "title": "Amour",
+    "release_year": "2012",
+    "clean_title": "/film/amour/",
+    "adult": false,
+    "id": 86837,
+    "imdb_id": "tt1602620"
   },
   {
     "title": "Persepolis",
@@ -216,20 +216,20 @@
     "imdb_id": "tt2321405"
   },
   {
-    "title": "PlayTime",
-    "release_year": "1967",
-    "clean_title": "/film/playtime/",
-    "adult": false,
-    "id": 10227,
-    "imdb_id": "tt0062136"
-  },
-  {
     "title": "Ernest & Celestine",
     "release_year": "2012",
     "clean_title": "/film/ernest-celestine/",
     "adult": false,
     "id": 126319,
     "imdb_id": "tt1816518"
+  },
+  {
+    "title": "PlayTime",
+    "release_year": "1967",
+    "clean_title": "/film/playtime/",
+    "adult": false,
+    "id": 10227,
+    "imdb_id": "tt0062136"
   },
   {
     "title": "A Prophet",
@@ -288,20 +288,20 @@
     "imdb_id": "tt0057058"
   },
   {
-    "title": "Jacquot de Nantes",
-    "release_year": "1991",
-    "clean_title": "/film/jacquot-de-nantes/",
-    "adult": false,
-    "id": 41789,
-    "imdb_id": "tt0102141"
-  },
-  {
     "title": "Iron Boy",
     "release_year": "2026",
     "clean_title": "/film/iron-boy/",
     "adult": false,
     "id": 947493,
     "imdb_id": "tt36639956"
+  },
+  {
+    "title": "Jacquot de Nantes",
+    "release_year": "1991",
+    "clean_title": "/film/jacquot-de-nantes/",
+    "adult": false,
+    "id": 41789,
+    "imdb_id": "tt0102141"
   },
   {
     "title": "The Intouchables",
@@ -328,6 +328,14 @@
     "imdb_id": "tt0058985"
   },
   {
+    "title": "Princes and Princesses",
+    "release_year": "2000",
+    "clean_title": "/film/princes-and-princesses/",
+    "adult": false,
+    "id": 65592,
+    "imdb_id": "tt0229664"
+  },
+  {
     "title": "My Night at Maud's",
     "release_year": "1969",
     "clean_title": "/film/my-night-at-mauds/",
@@ -342,14 +350,6 @@
     "adult": false,
     "id": 5967,
     "imdb_id": "tt0058450"
-  },
-  {
-    "title": "Princes and Princesses",
-    "release_year": "2000",
-    "clean_title": "/film/princes-and-princesses/",
-    "adult": false,
-    "id": 65592,
-    "imdb_id": "tt0229664"
   },
   {
     "title": "Hiroshima Mon Amour",
@@ -368,20 +368,20 @@
     "imdb_id": "tt0076855"
   },
   {
-    "title": "Three Colours: Blue",
-    "release_year": "1993",
-    "clean_title": "/film/three-colours-blue/",
-    "adult": false,
-    "id": 108,
-    "imdb_id": "tt0108394"
-  },
-  {
     "title": "Little Amélie or the Character of Rain",
     "release_year": "2025",
     "clean_title": "/film/little-amelie-or-the-character-of-rain/",
     "adult": false,
     "id": 682012,
     "imdb_id": "tt29313285"
+  },
+  {
+    "title": "Three Colours: Blue",
+    "release_year": "1993",
+    "clean_title": "/film/three-colours-blue/",
+    "adult": false,
+    "id": 108,
+    "imdb_id": "tt0108394"
   },
   {
     "title": "Souleymane's Story",

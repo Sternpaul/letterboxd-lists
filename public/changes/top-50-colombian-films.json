@@ -1,0 +1,23 @@
+{
+  "list": "top-50-colombian-films.json",
+  "events": [
+    {
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "our-home-was-buried-in-a-land-we-could-never",
+          "title": "Our Home Was Buried in a Land We Could Never Find",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-pack-2022",
+          "title": "The Pack",
+          "year": "2022"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "list": "top-50-peruvian-films.json",
+  "events": [
+    {
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "no-stars-in-the-jungle",
+          "title": "No Stars in the Jungle",
+          "year": "1967"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "family-album-2024",
+          "title": "Family Album",
+          "year": "2024"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "list": "top-50-uruguayan-films.json",
+  "events": [
+    {
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "meat-2026-1",
+          "title": "MEAT",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-candidate-2016",
+          "title": "The Candidate",
+          "year": "2016"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}

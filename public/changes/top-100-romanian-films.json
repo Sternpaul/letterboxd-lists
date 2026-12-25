@@ -1,0 +1,23 @@
+{
+  "list": "top-100-romanian-films.json",
+  "events": [
+    {
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "exam-2003",
+          "title": "Exam",
+          "year": "2003"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-way-i-spent-the-end-of-the-world",
+          "title": "The Way I Spent the End of the World",
+          "year": "2006"
+        }
+      ],
+      "total": 100
+    }
+  ]
+}

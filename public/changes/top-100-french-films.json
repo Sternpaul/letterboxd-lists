@@ -1,0 +1,33 @@
+{
+  "list": "top-100-french-films.json",
+  "events": [
+    {
+      "date": "2026-12-25",
+      "added": [
+        {
+          "slug": "west-indies-the-fugitive-slaves-of-liberty",
+          "title": "West Indies: The Fugitive Slaves of Liberty",
+          "year": "1979"
+        },
+        {
+          "slug": "dont-look-now-were-being-shot-at",
+          "title": "Don't Look Now... We're Being Shot At!",
+          "year": "1966"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "pierrot-le-fou",
+          "title": "Pierrot le Fou",
+          "year": "1965"
+        },
+        {
+          "slug": "mr-klein",
+          "title": "Mr. Klein",
+          "year": "1976"
+        }
+      ],
+      "total": 100
+    }
+  ]
+}
