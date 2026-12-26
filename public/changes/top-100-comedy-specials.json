@@ -2,6 +2,24 @@
   "list": "top-100-comedy-specials.json",
   "events": [
     {
+      "date": "2026-12-26",
+      "added": [
+        {
+          "slug": "ricky-jay-his-52-assistants",
+          "title": "Ricky Jay & His 52 Assistants",
+          "year": "1996"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "ricky-jay-and-his-52-assistants",
+          "title": "Ricky Jay and His 52 Assistants",
+          "year": "1996"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-13",
       "added": [
         {

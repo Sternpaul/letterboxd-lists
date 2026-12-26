@@ -1,0 +1,23 @@
+{
+  "list": "top-250-romantic-comedy-films.json",
+  "events": [
+    {
+      "date": "2026-12-26",
+      "added": [
+        {
+          "slug": "cherry-magic-thirty-years-of-virginity-can-2022",
+          "title": "Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!: The Movie",
+          "year": "2022"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "cherry-magic-the-movie",
+          "title": "Cherry Magic! THE MOVIE",
+          "year": "2022"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

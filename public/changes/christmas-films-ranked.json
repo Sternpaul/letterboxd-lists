@@ -1,0 +1,28 @@
+{
+  "list": "christmas-films-ranked.json",
+  "events": [
+    {
+      "date": "2026-12-26",
+      "added": [
+        {
+          "slug": "werewolves-within",
+          "title": "Werewolves Within",
+          "year": "2021"
+        },
+        {
+          "slug": "youve-got-mail",
+          "title": "You've Got Mail",
+          "year": "1998"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "bad-santa",
+          "title": "Bad Santa",
+          "year": "2003"
+        }
+      ],
+      "total": 102
+    }
+  ]
+}

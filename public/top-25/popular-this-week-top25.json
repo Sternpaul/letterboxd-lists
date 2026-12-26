@@ -48,20 +48,20 @@
     "imdb_id": "tt32558705"
   },
   {
+    "title": "Home Alone",
+    "release_year": "1990",
+    "clean_title": "/film/home-alone/",
+    "adult": false,
+    "id": 771,
+    "imdb_id": "tt0099785"
+  },
+  {
     "title": "Thunderbolts*",
     "release_year": "2025",
     "clean_title": "/film/thunderbolts/",
     "adult": false,
     "id": 986056,
     "imdb_id": "tt20969586"
-  },
-  {
-    "title": "The Fantastic 4: First Steps",
-    "release_year": "2025",
-    "clean_title": "/film/the-fantastic-4-first-steps/",
-    "adult": false,
-    "id": 617126,
-    "imdb_id": "tt10676052"
   },
   {
     "title": "Spider-Man: Brand New Day",
@@ -72,28 +72,20 @@
     "imdb_id": "tt22084616"
   },
   {
-    "title": "Home Alone",
-    "release_year": "1990",
-    "clean_title": "/film/home-alone/",
-    "adult": false,
-    "id": 771,
-    "imdb_id": "tt0099785"
-  },
-  {
-    "title": "You Can See Everything",
-    "release_year": "2026",
-    "clean_title": "/film/you-can-see-everything/",
-    "adult": false,
-    "id": 1765072,
-    "imdb_id": "tt45368240"
-  },
-  {
     "title": "The Holiday",
     "release_year": "2006",
     "clean_title": "/film/the-holiday/",
     "adult": false,
     "id": 1581,
     "imdb_id": "tt0457939"
+  },
+  {
+    "title": "The Fantastic 4: First Steps",
+    "release_year": "2025",
+    "clean_title": "/film/the-fantastic-4-first-steps/",
+    "adult": false,
+    "id": 617126,
+    "imdb_id": "tt10676052"
   },
   {
     "title": "Love Actually",
@@ -104,12 +96,12 @@
     "imdb_id": "tt0314331"
   },
   {
-    "title": "La Bola Negra",
+    "title": "You Can See Everything",
     "release_year": "2026",
-    "clean_title": "/film/la-bola-negra/",
+    "clean_title": "/film/you-can-see-everything/",
     "adult": false,
-    "id": 1422041,
-    "imdb_id": "tt35511966"
+    "id": 1765072,
+    "imdb_id": "tt45368240"
   },
   {
     "title": "The Holdovers",
@@ -120,6 +112,30 @@
     "imdb_id": "tt14849194"
   },
   {
+    "title": "La Bola Negra",
+    "release_year": "2026",
+    "clean_title": "/film/la-bola-negra/",
+    "adult": false,
+    "id": 1422041,
+    "imdb_id": "tt35511966"
+  },
+  {
+    "title": "Club Kid",
+    "release_year": "2026",
+    "clean_title": "/film/club-kid/",
+    "adult": false,
+    "id": 1585239,
+    "imdb_id": "tt38058097"
+  },
+  {
+    "title": "Elf",
+    "release_year": "2003",
+    "clean_title": "/film/elf/",
+    "adult": false,
+    "id": 10719,
+    "imdb_id": "tt0319343"
+  },
+  {
     "title": "Resident Evil",
     "release_year": "2026",
     "clean_title": "/film/resident-evil-2026/",
@@ -128,12 +144,44 @@
     "imdb_id": "tt35538033"
   },
   {
+    "title": "The Muppet Christmas Carol",
+    "release_year": "1992",
+    "clean_title": "/film/the-muppet-christmas-carol/",
+    "adult": false,
+    "id": 10437,
+    "imdb_id": "tt0104940"
+  },
+  {
+    "title": "It's a Wonderful Life",
+    "release_year": "1946",
+    "clean_title": "/film/its-a-wonderful-life/",
+    "adult": false,
+    "id": 1585,
+    "imdb_id": "tt0038650"
+  },
+  {
+    "title": "How the Grinch Stole Christmas",
+    "release_year": "2000",
+    "clean_title": "/film/how-the-grinch-stole-christmas-2000/",
+    "adult": false,
+    "id": 8871,
+    "imdb_id": "tt0170016"
+  },
+  {
     "title": "The Invite",
     "release_year": "2026",
     "clean_title": "/film/the-invite-2026/",
     "adult": false,
     "id": 950028,
     "imdb_id": "tt14173636"
+  },
+  {
+    "title": "Home Alone 2: Lost in New York",
+    "release_year": "1992",
+    "clean_title": "/film/home-alone-2-lost-in-new-york/",
+    "adult": false,
+    "id": 772,
+    "imdb_id": "tt0104431"
   },
   {
     "title": "Avengers: Endgame",
@@ -150,53 +198,5 @@
     "adult": false,
     "id": 1400940,
     "imdb_id": "tt34890576"
-  },
-  {
-    "title": "Elf",
-    "release_year": "2003",
-    "clean_title": "/film/elf/",
-    "adult": false,
-    "id": 10719,
-    "imdb_id": "tt0319343"
-  },
-  {
-    "title": "The Hunger Games",
-    "release_year": "2012",
-    "clean_title": "/film/the-hunger-games/",
-    "adult": false,
-    "id": 70160,
-    "imdb_id": "tt1392170"
-  },
-  {
-    "title": "The Muppet Christmas Carol",
-    "release_year": "1992",
-    "clean_title": "/film/the-muppet-christmas-carol/",
-    "adult": false,
-    "id": 10437,
-    "imdb_id": "tt0104940"
-  },
-  {
-    "title": "Proxies",
-    "release_year": "2026",
-    "clean_title": "/film/proxies-2026/",
-    "adult": false,
-    "id": 1623160,
-    "imdb_id": "tt38973703"
-  },
-  {
-    "title": "How the Grinch Stole Christmas",
-    "release_year": "2000",
-    "clean_title": "/film/how-the-grinch-stole-christmas-2000/",
-    "adult": false,
-    "id": 8871,
-    "imdb_id": "tt0170016"
-  },
-  {
-    "title": "Avengers: Infinity War",
-    "release_year": "2018",
-    "clean_title": "/film/avengers-infinity-war/",
-    "adult": false,
-    "id": 299536,
-    "imdb_id": "tt4154756"
   }
 ]
