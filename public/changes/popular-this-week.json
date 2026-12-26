@@ -2,6 +2,64 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-26",
+      "added": [
+        {
+          "slug": "werwulf",
+          "title": "Werwulf",
+          "year": "2026"
+        },
+        {
+          "slug": "the-nightmare-before-christmas",
+          "title": "The Nightmare Before Christmas",
+          "year": "1993"
+        },
+        {
+          "slug": "the-debut-2026",
+          "title": "The Debut",
+          "year": "2026"
+        },
+        {
+          "slug": "nativity",
+          "title": "Nativity!",
+          "year": "2009"
+        },
+        {
+          "slug": "harry-potter-and-the-goblet-of-fire",
+          "title": "Harry Potter and the Goblet of Fire",
+          "year": "2005"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "captain-america-brave-new-world",
+          "title": "Captain America: Brave New World",
+          "year": "2025"
+        },
+        {
+          "slug": "the-end-of-oak-street",
+          "title": "The End of Oak Street",
+          "year": "2026"
+        },
+        {
+          "slug": "michael-2026",
+          "title": "Michael",
+          "year": "2026"
+        },
+        {
+          "slug": "prisoners",
+          "title": "Prisoners",
+          "year": "2013"
+        },
+        {
+          "slug": "dead-poets-society",
+          "title": "Dead Poets Society",
+          "year": "1989"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-25",
       "added": [
         {
