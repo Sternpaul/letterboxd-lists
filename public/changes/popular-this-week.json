@@ -2,6 +2,84 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-27",
+      "added": [
+        {
+          "slug": "a-christmas-story-1983",
+          "title": "A Christmas Story",
+          "year": "1983"
+        },
+        {
+          "slug": "jumanji-open-world",
+          "title": "Jumanji: Open World",
+          "year": "2026"
+        },
+        {
+          "slug": "arthur-christmas",
+          "title": "Arthur Christmas",
+          "year": "2011"
+        },
+        {
+          "slug": "white-christmas",
+          "title": "White Christmas",
+          "year": "1954"
+        },
+        {
+          "slug": "once-upon-a-time-in-hollywood",
+          "title": "Once Upon a Time... in Hollywood",
+          "year": "2019"
+        },
+        {
+          "slug": "carol-2015",
+          "title": "Carol",
+          "year": "2015"
+        },
+        {
+          "slug": "black-christmas",
+          "title": "Black Christmas",
+          "year": "1974"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "bad-day-2026-1",
+          "title": "Bad Day",
+          "year": "2026"
+        },
+        {
+          "slug": "paper-tiger-2026",
+          "title": "Paper Tiger",
+          "year": "2026"
+        },
+        {
+          "slug": "ebenezer-2026",
+          "title": "Ebenezer",
+          "year": "2026"
+        },
+        {
+          "slug": "captain-america-the-winter-soldier",
+          "title": "Captain America: The Winter Soldier",
+          "year": "2014"
+        },
+        {
+          "slug": "thor",
+          "title": "Thor",
+          "year": "2011"
+        },
+        {
+          "slug": "doctor-strange-in-the-multiverse-of-madness",
+          "title": "Doctor Strange in the Multiverse of Madness",
+          "year": "2022"
+        },
+        {
+          "slug": "the-only-living-pickpocket-in-new-york",
+          "title": "The Only Living Pickpocket in New York",
+          "year": "2026"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-26",
       "added": [
         {
