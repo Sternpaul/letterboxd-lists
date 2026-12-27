@@ -1,0 +1,33 @@
+{
+  "list": "top-50-moroccan-films.json",
+  "events": [
+    {
+      "date": "2026-12-27",
+      "added": [
+        {
+          "slug": "the-end-2011-2",
+          "title": "The End",
+          "year": "2011"
+        },
+        {
+          "slug": "jahilya",
+          "title": "Jahilya",
+          "year": "2018"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "a-day-and-a-night-2013",
+          "title": "A Day and a Night",
+          "year": "2013"
+        },
+        {
+          "slug": "the-damned-dont-cry-2022",
+          "title": "The Damned Don't Cry",
+          "year": "2022"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}

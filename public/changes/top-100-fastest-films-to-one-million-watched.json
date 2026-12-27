@@ -2,6 +2,24 @@
   "list": "top-100-fastest-films-to-one-million-watched.json",
   "events": [
     {
+      "date": "2026-12-27",
+      "added": [
+        {
+          "slug": "the-super-mario-galaxy-movie",
+          "title": "The Super Mario Galaxy Movie",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "dune-2021",
+          "title": "Dune",
+          "year": "2021"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-23",
       "added": [
         {

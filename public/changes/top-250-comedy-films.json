@@ -2,6 +2,24 @@
   "list": "top-250-comedy-films.json",
   "events": [
     {
+      "date": "2026-12-27",
+      "added": [
+        {
+          "slug": "swing-kids-2018",
+          "title": "Swing Kids",
+          "year": "2018"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "crimes-and-misdemeanors",
+          "title": "Crimes and Misdemeanors",
+          "year": "1989"
+        }
+      ],
+      "total": 250
+    },
+    {
       "date": "2026-12-20",
       "added": [
         {
