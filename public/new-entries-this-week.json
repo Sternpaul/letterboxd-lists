@@ -1,5 +1,65 @@
 [
   {
+    "title": "Murdering the Devil",
+    "release_year": "1970",
+    "clean_title": "/film/murdering-the-devil/",
+    "adult": false,
+    "id": 266429,
+    "imdb_id": "tt0066537",
+    "first_seen": "2026-12-28",
+    "lists": [
+      "top-100-czech-films.json"
+    ]
+  },
+  {
+    "title": "A Christmas Story",
+    "release_year": "1983",
+    "clean_title": "/film/a-christmas-story-1983/",
+    "adult": false,
+    "id": 850,
+    "imdb_id": "tt0085334",
+    "first_seen": "2026-12-27",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Arthur Christmas",
+    "release_year": "2011",
+    "clean_title": "/film/arthur-christmas/",
+    "adult": false,
+    "id": 51052,
+    "imdb_id": "tt1430607",
+    "first_seen": "2026-12-27",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Black Christmas",
+    "release_year": "1974",
+    "clean_title": "/film/black-christmas/",
+    "adult": false,
+    "id": 16938,
+    "imdb_id": "tt0071222",
+    "first_seen": "2026-12-27",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Carol",
+    "release_year": "2015",
+    "clean_title": "/film/carol-2015/",
+    "adult": false,
+    "id": 258480,
+    "imdb_id": "tt2402927",
+    "first_seen": "2026-12-27",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
     "title": "Jahilya",
     "release_year": "2018",
     "clean_title": "/film/jahilya/",
@@ -9,6 +69,30 @@
     "first_seen": "2026-12-27",
     "lists": [
       "top-50-moroccan-films.json"
+    ]
+  },
+  {
+    "title": "Jumanji: Open World",
+    "release_year": "2026",
+    "clean_title": "/film/jumanji-open-world/",
+    "adult": false,
+    "id": 1260649,
+    "imdb_id": "tt26735127",
+    "first_seen": "2026-12-27",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Once Upon a Time... in Hollywood",
+    "release_year": "2019",
+    "clean_title": "/film/once-upon-a-time-in-hollywood/",
+    "adult": false,
+    "id": 466272,
+    "imdb_id": "tt7131622",
+    "first_seen": "2026-12-27",
+    "lists": [
+      "popular-this-week.json"
     ]
   },
   {
@@ -45,6 +129,18 @@
     "first_seen": "2026-12-27",
     "lists": [
       "top-100-fastest-films-to-one-million-watched.json"
+    ]
+  },
+  {
+    "title": "White Christmas",
+    "release_year": "1954",
+    "clean_title": "/film/white-christmas/",
+    "adult": false,
+    "id": 13368,
+    "imdb_id": "tt0047673",
+    "first_seen": "2026-12-27",
+    "lists": [
+      "popular-this-week.json"
     ]
   },
   {
@@ -153,18 +249,6 @@
     "first_seen": "2026-12-25",
     "lists": [
       "top-100-french-films.json"
-    ]
-  },
-  {
-    "title": "Ebenezer",
-    "release_year": "2026",
-    "clean_title": "/film/ebenezer-2026/",
-    "adult": false,
-    "id": 1567605,
-    "imdb_id": "tt38773219",
-    "first_seen": "2026-12-25",
-    "lists": [
-      "popular-this-week.json"
     ]
   },
   {
@@ -396,18 +480,6 @@
     ]
   },
   {
-    "title": "Thor",
-    "release_year": "2011",
-    "clean_title": "/film/thor/",
-    "adult": false,
-    "id": 10195,
-    "imdb_id": "tt0800369",
-    "first_seen": "2026-12-24",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
     "title": "A Charlie Brown Christmas",
     "release_year": "1965",
     "clean_title": "/film/a-charlie-brown-christmas/",
@@ -504,6 +576,19 @@
     ]
   },
   {
+    "title": "Dune: Part Three",
+    "release_year": "2026",
+    "clean_title": "/film/dune-part-three/",
+    "adult": false,
+    "id": 1170608,
+    "imdb_id": "tt31378509",
+    "first_seen": "2026-12-22",
+    "lists": [
+      "letterboxds-top-500-films.json",
+      "top-100-fastest-films-to-one-million-watched.json"
+    ]
+  },
+  {
     "title": "Falling in Love Like in Movies",
     "release_year": "2023",
     "clean_title": "/film/falling-in-love-like-in-movies/",
@@ -561,44 +646,6 @@
     "first_seen": "2026-12-22",
     "lists": [
       "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Captain America: The Winter Soldier",
-    "release_year": "2014",
-    "clean_title": "/film/captain-america-the-winter-soldier/",
-    "adult": false,
-    "id": 100402,
-    "imdb_id": "tt1843866",
-    "first_seen": "2026-12-21",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Dune: Part Three",
-    "release_year": "2026",
-    "clean_title": "/film/dune-part-three/",
-    "adult": false,
-    "id": 1170608,
-    "imdb_id": "tt31378509",
-    "first_seen": "2026-12-21",
-    "lists": [
-      "letterboxds-top-500-films.json",
-      "top-100-fastest-films-to-one-million-watched.json",
-      "top-250-science-fiction-films.json"
-    ]
-  },
-  {
-    "title": "Wildside",
-    "release_year": "1998",
-    "clean_title": "/film/wildside/",
-    "adult": false,
-    "id": 23598,
-    "imdb_id": "tt0142964",
-    "first_seen": "2026-12-21",
-    "lists": [
-      "top-50-icelandic-films.json"
     ]
   }
 ]

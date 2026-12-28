@@ -1,0 +1,23 @@
+{
+  "list": "top-100-czech-films.json",
+  "events": [
+    {
+      "date": "2026-12-28",
+      "added": [
+        {
+          "slug": "murdering-the-devil",
+          "title": "Murdering the Devil",
+          "year": "1970"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "killing-the-devil",
+          "title": "Killing the Devil",
+          "year": "1970"
+        }
+      ],
+      "total": 100
+    }
+  ]
+}
