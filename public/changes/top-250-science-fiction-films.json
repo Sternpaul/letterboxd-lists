@@ -2,6 +2,24 @@
   "list": "top-250-science-fiction-films.json",
   "events": [
     {
+      "date": "2026-12-29",
+      "added": [
+        {
+          "slug": "captain-america-civil-war",
+          "title": "Captain America: Civil War",
+          "year": "2016"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "gamera-2-attack-of-legion",
+          "title": "Gamera 2: Attack of Legion",
+          "year": "1996"
+        }
+      ],
+      "total": 250
+    },
+    {
       "date": "2026-12-21",
       "added": [
         {

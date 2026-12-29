@@ -48,20 +48,20 @@
     "imdb_id": "tt4633694"
   },
   {
-    "title": "Stalker",
-    "release_year": "1979",
-    "clean_title": "/film/stalker/",
-    "adult": false,
-    "id": 1398,
-    "imdb_id": "tt0079944"
-  },
-  {
     "title": "Dune: Part Two",
     "release_year": "2024",
     "clean_title": "/film/dune-part-two/",
     "adult": false,
     "id": 693134,
     "imdb_id": "tt15239678"
+  },
+  {
+    "title": "Stalker",
+    "release_year": "1979",
+    "clean_title": "/film/stalker/",
+    "adult": false,
+    "id": 1398,
+    "imdb_id": "tt0079944"
   },
   {
     "title": "The Thing",
@@ -128,20 +128,20 @@
     "imdb_id": "tt0368667"
   },
   {
-    "title": "Akira",
-    "release_year": "1988",
-    "clean_title": "/film/akira/",
-    "adult": false,
-    "id": 149,
-    "imdb_id": "tt0094625"
-  },
-  {
     "title": "The Disappearance of Haruhi Suzumiya",
     "release_year": "2010",
     "clean_title": "/film/the-disappearance-of-haruhi-suzumiya/",
     "adult": false,
     "id": 36865,
     "imdb_id": "tt1572781"
+  },
+  {
+    "title": "Akira",
+    "release_year": "1988",
+    "clean_title": "/film/akira/",
+    "adult": false,
+    "id": 149,
+    "imdb_id": "tt0094625"
   },
   {
     "title": "WALL·E",
@@ -272,14 +272,6 @@
     "imdb_id": "tt2374144"
   },
   {
-    "title": "Dune: Part Three",
-    "release_year": "2026",
-    "clean_title": "/film/dune-part-three/",
-    "adult": false,
-    "id": 1170608,
-    "imdb_id": "tt31378509"
-  },
-  {
     "title": "Mad Max: Fury Road",
     "release_year": "2015",
     "clean_title": "/film/mad-max-fury-road/",
@@ -376,20 +368,20 @@
     "imdb_id": "tt0090605"
   },
   {
-    "title": "Return of the Jedi",
-    "release_year": "1983",
-    "clean_title": "/film/return-of-the-jedi/",
-    "adult": false,
-    "id": 1892,
-    "imdb_id": "tt0086190"
-  },
-  {
     "title": "Avengers: Infinity War",
     "release_year": "2018",
     "clean_title": "/film/avengers-infinity-war/",
     "adult": false,
     "id": 299536,
     "imdb_id": "tt4154756"
+  },
+  {
+    "title": "Return of the Jedi",
+    "release_year": "1983",
+    "clean_title": "/film/return-of-the-jedi/",
+    "adult": false,
+    "id": 1892,
+    "imdb_id": "tt0086190"
   },
   {
     "title": "Paprika",
@@ -414,6 +406,14 @@
     "adult": false,
     "id": 68,
     "imdb_id": "tt0088846"
+  },
+  {
+    "title": "Dune: Part Three",
+    "release_year": "2026",
+    "clean_title": "/film/dune-part-three/",
+    "adult": false,
+    "id": 1170608,
+    "imdb_id": "tt31378509"
   },
   {
     "title": "Monica's Gang in an Adventure in Time",
@@ -448,14 +448,6 @@
     "imdb_id": "tt0066921"
   },
   {
-    "title": "Blade Runner",
-    "release_year": "1982",
-    "clean_title": "/film/blade-runner/",
-    "adult": false,
-    "id": 78,
-    "imdb_id": "tt0083658"
-  },
-  {
     "title": "Castle in the Sky",
     "release_year": "1986",
     "clean_title": "/film/castle-in-the-sky/",
@@ -470,6 +462,14 @@
     "adult": false,
     "id": 8426,
     "imdb_id": "tt0117797"
+  },
+  {
+    "title": "Blade Runner",
+    "release_year": "1982",
+    "clean_title": "/film/blade-runner/",
+    "adult": false,
+    "id": 78,
+    "imdb_id": "tt0083658"
   },
   {
     "title": "Godzilla",

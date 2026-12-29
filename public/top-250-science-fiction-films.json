@@ -48,20 +48,20 @@
     "imdb_id": "tt4633694"
   },
   {
-    "title": "Stalker",
-    "release_year": "1979",
-    "clean_title": "/film/stalker/",
-    "adult": false,
-    "id": 1398,
-    "imdb_id": "tt0079944"
-  },
-  {
     "title": "Dune: Part Two",
     "release_year": "2024",
     "clean_title": "/film/dune-part-two/",
     "adult": false,
     "id": 693134,
     "imdb_id": "tt15239678"
+  },
+  {
+    "title": "Stalker",
+    "release_year": "1979",
+    "clean_title": "/film/stalker/",
+    "adult": false,
+    "id": 1398,
+    "imdb_id": "tt0079944"
   },
   {
     "title": "The Thing",
@@ -128,20 +128,20 @@
     "imdb_id": "tt0368667"
   },
   {
-    "title": "Akira",
-    "release_year": "1988",
-    "clean_title": "/film/akira/",
-    "adult": false,
-    "id": 149,
-    "imdb_id": "tt0094625"
-  },
-  {
     "title": "The Disappearance of Haruhi Suzumiya",
     "release_year": "2010",
     "clean_title": "/film/the-disappearance-of-haruhi-suzumiya/",
     "adult": false,
     "id": 36865,
     "imdb_id": "tt1572781"
+  },
+  {
+    "title": "Akira",
+    "release_year": "1988",
+    "clean_title": "/film/akira/",
+    "adult": false,
+    "id": 149,
+    "imdb_id": "tt0094625"
   },
   {
     "title": "WALL·E",
@@ -272,14 +272,6 @@
     "imdb_id": "tt2374144"
   },
   {
-    "title": "Dune: Part Three",
-    "release_year": "2026",
-    "clean_title": "/film/dune-part-three/",
-    "adult": false,
-    "id": 1170608,
-    "imdb_id": "tt31378509"
-  },
-  {
     "title": "Mad Max: Fury Road",
     "release_year": "2015",
     "clean_title": "/film/mad-max-fury-road/",
@@ -376,20 +368,20 @@
     "imdb_id": "tt0090605"
   },
   {
-    "title": "Return of the Jedi",
-    "release_year": "1983",
-    "clean_title": "/film/return-of-the-jedi/",
-    "adult": false,
-    "id": 1892,
-    "imdb_id": "tt0086190"
-  },
-  {
     "title": "Avengers: Infinity War",
     "release_year": "2018",
     "clean_title": "/film/avengers-infinity-war/",
     "adult": false,
     "id": 299536,
     "imdb_id": "tt4154756"
+  },
+  {
+    "title": "Return of the Jedi",
+    "release_year": "1983",
+    "clean_title": "/film/return-of-the-jedi/",
+    "adult": false,
+    "id": 1892,
+    "imdb_id": "tt0086190"
   },
   {
     "title": "Paprika",
@@ -414,6 +406,14 @@
     "adult": false,
     "id": 68,
     "imdb_id": "tt0088846"
+  },
+  {
+    "title": "Dune: Part Three",
+    "release_year": "2026",
+    "clean_title": "/film/dune-part-three/",
+    "adult": false,
+    "id": 1170608,
+    "imdb_id": "tt31378509"
   },
   {
     "title": "Monica's Gang in an Adventure in Time",
@@ -448,14 +448,6 @@
     "imdb_id": "tt0066921"
   },
   {
-    "title": "Blade Runner",
-    "release_year": "1982",
-    "clean_title": "/film/blade-runner/",
-    "adult": false,
-    "id": 78,
-    "imdb_id": "tt0083658"
-  },
-  {
     "title": "Castle in the Sky",
     "release_year": "1986",
     "clean_title": "/film/castle-in-the-sky/",
@@ -470,6 +462,14 @@
     "adult": false,
     "id": 8426,
     "imdb_id": "tt0117797"
+  },
+  {
+    "title": "Blade Runner",
+    "release_year": "1982",
+    "clean_title": "/film/blade-runner/",
+    "adult": false,
+    "id": 78,
+    "imdb_id": "tt0083658"
   },
   {
     "title": "Godzilla",
@@ -528,20 +528,20 @@
     "imdb_id": "tt0275847"
   },
   {
-    "title": "2046",
-    "release_year": "2004",
-    "clean_title": "/film/2046/",
-    "adult": false,
-    "id": 844,
-    "imdb_id": "tt0212712"
-  },
-  {
     "title": "Avengers: Endgame",
     "release_year": "2019",
     "clean_title": "/film/avengers-endgame/",
     "adult": false,
     "id": 299534,
     "imdb_id": "tt4154796"
+  },
+  {
+    "title": "2046",
+    "release_year": "2004",
+    "clean_title": "/film/2046/",
+    "adult": false,
+    "id": 844,
+    "imdb_id": "tt0212712"
   },
   {
     "title": "Memories",
@@ -584,12 +584,12 @@
     "imdb_id": "tt29279903"
   },
   {
-    "title": "Spider-Man: Brand New Day",
-    "release_year": "2026",
-    "clean_title": "/film/spider-man-brand-new-day/",
+    "title": "Evangelion: 2.0 You Can (Not) Advance",
+    "release_year": "2009",
+    "clean_title": "/film/evangelion-20-you-can-not-advance/",
     "adult": false,
-    "id": 969681,
-    "imdb_id": "tt22084616"
+    "id": 22843,
+    "imdb_id": "tt0860906"
   },
   {
     "title": "Fantastic Planet",
@@ -600,20 +600,12 @@
     "imdb_id": "tt0070544"
   },
   {
-    "title": "Evangelion: 2.0 You Can (Not) Advance",
-    "release_year": "2009",
-    "clean_title": "/film/evangelion-20-you-can-not-advance/",
+    "title": "Spider-Man: Brand New Day",
+    "release_year": "2026",
+    "clean_title": "/film/spider-man-brand-new-day/",
     "adult": false,
-    "id": 22843,
-    "imdb_id": "tt0860906"
-  },
-  {
-    "title": "A Visitor to a Museum",
-    "release_year": "1989",
-    "clean_title": "/film/a-visitor-to-a-museum/",
-    "adult": false,
-    "id": 73922,
-    "imdb_id": "tt0173024"
+    "id": 969681,
+    "imdb_id": "tt22084616"
   },
   {
     "title": "Dirty Computer",
@@ -622,6 +614,14 @@
     "adult": false,
     "id": 517582,
     "imdb_id": "tt8343642"
+  },
+  {
+    "title": "A Visitor to a Museum",
+    "release_year": "1989",
+    "clean_title": "/film/a-visitor-to-a-museum/",
+    "adult": false,
+    "id": 73922,
+    "imdb_id": "tt0173024"
   },
   {
     "title": "Planet of the Apes",
@@ -640,12 +640,12 @@
     "imdb_id": "tt6848928"
   },
   {
-    "title": "Batman: The Dark Knight Returns, Part 2",
-    "release_year": "2013",
-    "clean_title": "/film/batman-the-dark-knight-returns-part-2/",
+    "title": "Doraemon: Nobita and the New Steel Troops: Winged Angels",
+    "release_year": "2011",
+    "clean_title": "/film/doraemon-nobita-and-the-new-steel-troops-winged-angels/",
     "adult": false,
-    "id": 142061,
-    "imdb_id": "tt2166834"
+    "id": 137227,
+    "imdb_id": "tt1851909"
   },
   {
     "title": "Guardians of the Galaxy Vol. 3",
@@ -656,12 +656,12 @@
     "imdb_id": "tt6791350"
   },
   {
-    "title": "Doraemon: Nobita and the New Steel Troops: Winged Angels",
-    "release_year": "2011",
-    "clean_title": "/film/doraemon-nobita-and-the-new-steel-troops-winged-angels/",
+    "title": "Batman: The Dark Knight Returns, Part 2",
+    "release_year": "2013",
+    "clean_title": "/film/batman-the-dark-knight-returns-part-2/",
     "adult": false,
-    "id": 137227,
-    "imdb_id": "tt1851909"
+    "id": 142061,
+    "imdb_id": "tt2166834"
   },
   {
     "title": "The Fly",
@@ -672,20 +672,20 @@
     "imdb_id": "tt0091064"
   },
   {
-    "title": "Legend of the Galactic Heroes: My Conquest Is the Sea of Stars",
-    "release_year": "1988",
-    "clean_title": "/film/legend-of-the-galactic-heroes-my-conquest-is-the-sea-of-stars/",
-    "adult": false,
-    "id": 154738,
-    "imdb_id": "tt0095512"
-  },
-  {
     "title": "The Hole",
     "release_year": "1998",
     "clean_title": "/film/the-hole/",
     "adult": false,
     "id": 47060,
     "imdb_id": "tt0156610"
+  },
+  {
+    "title": "Legend of the Galactic Heroes: My Conquest Is the Sea of Stars",
+    "release_year": "1988",
+    "clean_title": "/film/legend-of-the-galactic-heroes-my-conquest-is-the-sea-of-stars/",
+    "adult": false,
+    "id": 154738,
+    "imdb_id": "tt0095512"
   },
   {
     "title": "Nowhere",
@@ -720,14 +720,6 @@
     "imdb_id": "tt0096126"
   },
   {
-    "title": "Godzilla Minus Zero",
-    "release_year": "2026",
-    "clean_title": "/film/godzilla-minus-zero/",
-    "adult": false,
-    "id": 1381071,
-    "imdb_id": "tt34384661"
-  },
-  {
     "title": "Detective Conan: The Phantom of Baker Street",
     "release_year": "2002",
     "clean_title": "/film/detective-conan-the-phantom-of-baker-street/",
@@ -742,6 +734,14 @@
     "adult": false,
     "id": 36832,
     "imdb_id": "tt0085267"
+  },
+  {
+    "title": "Godzilla Minus Zero",
+    "release_year": "2026",
+    "clean_title": "/film/godzilla-minus-zero/",
+    "adult": false,
+    "id": 1381071,
+    "imdb_id": "tt34384661"
   },
   {
     "title": "Nimona",
@@ -760,20 +760,20 @@
     "imdb_id": "tt0133240"
   },
   {
-    "title": "Ex Machina",
-    "release_year": "2015",
-    "clean_title": "/film/ex-machina-2015/",
-    "adult": false,
-    "id": 264660,
-    "imdb_id": "tt0470752"
-  },
-  {
     "title": "Urusei Yatsura: Beautiful Dreamer",
     "release_year": "1984",
     "clean_title": "/film/urusei-yatsura-beautiful-dreamer/",
     "adult": false,
     "id": 43967,
     "imdb_id": "tt0088334"
+  },
+  {
+    "title": "Ex Machina",
+    "release_year": "2015",
+    "clean_title": "/film/ex-machina-2015/",
+    "adult": false,
+    "id": 264660,
+    "imdb_id": "tt0470752"
   },
   {
     "title": "Bride of Frankenstein",
@@ -816,20 +816,20 @@
     "imdb_id": "tt0077745"
   },
   {
-    "title": "Star Trek II: The Wrath of Khan",
-    "release_year": "1982",
-    "clean_title": "/film/star-trek-ii-the-wrath-of-khan/",
-    "adult": false,
-    "id": 154,
-    "imdb_id": "tt0084726"
-  },
-  {
     "title": "Jin-Roh: The Wolf Brigade",
     "release_year": "1999",
     "clean_title": "/film/jin-roh-the-wolf-brigade/",
     "adult": false,
     "id": 823,
     "imdb_id": "tt0193253"
+  },
+  {
+    "title": "Star Trek II: The Wrath of Khan",
+    "release_year": "1982",
+    "clean_title": "/film/star-trek-ii-the-wrath-of-khan/",
+    "adult": false,
+    "id": 154,
+    "imdb_id": "tt0084726"
   },
   {
     "title": "Until the End of the World",
@@ -928,14 +928,6 @@
     "imdb_id": "tt14230458"
   },
   {
-    "title": "Dune",
-    "release_year": "2021",
-    "clean_title": "/film/dune-2021/",
-    "adult": false,
-    "id": 438631,
-    "imdb_id": "tt1160419"
-  },
-  {
     "title": "Beyond the Infinite Two Minutes",
     "release_year": "2020",
     "clean_title": "/film/beyond-the-infinite-two-minutes/",
@@ -944,12 +936,12 @@
     "imdb_id": "tt14500584"
   },
   {
-    "title": "The Secret of the Third Planet",
-    "release_year": "1981",
-    "clean_title": "/film/the-secret-of-the-third-planet/",
+    "title": "Dune",
+    "release_year": "2021",
+    "clean_title": "/film/dune-2021/",
     "adult": false,
-    "id": 49802,
-    "imdb_id": "tt0211653"
+    "id": 438631,
+    "imdb_id": "tt1160419"
   },
   {
     "title": "Macross: Do You Remember Love?",
@@ -968,6 +960,14 @@
     "imdb_id": "tt0347246"
   },
   {
+    "title": "The Secret of the Third Planet",
+    "release_year": "1981",
+    "clean_title": "/film/the-secret-of-the-third-planet/",
+    "adult": false,
+    "id": 49802,
+    "imdb_id": "tt0211653"
+  },
+  {
     "title": "U Are the Universe",
     "release_year": "2024",
     "clean_title": "/film/u-are-the-universe/",
@@ -982,6 +982,14 @@
     "adult": false,
     "id": 8810,
     "imdb_id": "tt0082694"
+  },
+  {
+    "title": "Chronovisor",
+    "release_year": "2026",
+    "clean_title": "/film/chronovisor/",
+    "adult": false,
+    "id": 1599181,
+    "imdb_id": "tt39196981"
   },
   {
     "title": "The Girl Who Leapt Through Time",
@@ -1032,14 +1040,6 @@
     "imdb_id": "tt0145487"
   },
   {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "release_year": "2026",
-    "clean_title": "/film/the-hunger-games-sunrise-on-the-reaping/",
-    "adult": false,
-    "id": 1300968,
-    "imdb_id": "tt32558705"
-  },
-  {
     "title": "The Terminator",
     "release_year": "1984",
     "clean_title": "/film/the-terminator/",
@@ -1064,12 +1064,12 @@
     "imdb_id": "tt0050539"
   },
   {
-    "title": "Godzilla vs. Destoroyah",
-    "release_year": "1995",
-    "clean_title": "/film/godzilla-vs-destoroyah/",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "release_year": "2026",
+    "clean_title": "/film/the-hunger-games-sunrise-on-the-reaping/",
     "adult": false,
-    "id": 12561,
-    "imdb_id": "tt0113187"
+    "id": 1300968,
+    "imdb_id": "tt32558705"
   },
   {
     "title": "Guardians of the Galaxy",
@@ -1078,6 +1078,14 @@
     "adult": false,
     "id": 118340,
     "imdb_id": "tt2015381"
+  },
+  {
+    "title": "Godzilla vs. Destoroyah",
+    "release_year": "1995",
+    "clean_title": "/film/godzilla-vs-destoroyah/",
+    "adult": false,
+    "id": 12561,
+    "imdb_id": "tt0113187"
   },
   {
     "title": "Big Hero 6",
@@ -1096,20 +1104,20 @@
     "imdb_id": "tt0089714"
   },
   {
-    "title": "Spider-Man: No Way Home",
-    "release_year": "2021",
-    "clean_title": "/film/spider-man-no-way-home/",
-    "adult": false,
-    "id": 634649,
-    "imdb_id": "tt10872600"
-  },
-  {
     "title": "The Hunger Games",
     "release_year": "2012",
     "clean_title": "/film/the-hunger-games/",
     "adult": false,
     "id": 70160,
     "imdb_id": "tt1392170"
+  },
+  {
+    "title": "Spider-Man: No Way Home",
+    "release_year": "2021",
+    "clean_title": "/film/spider-man-no-way-home/",
+    "adult": false,
+    "id": 634649,
+    "imdb_id": "tt10872600"
   },
   {
     "title": "Dawn of the Planet of the Apes",
@@ -1134,14 +1142,6 @@
     "adult": false,
     "id": 698687,
     "imdb_id": "tt8864596"
-  },
-  {
-    "title": "Chronovisor",
-    "release_year": "2026",
-    "clean_title": "/film/chronovisor/",
-    "adult": false,
-    "id": 1599181,
-    "imdb_id": "tt39196981"
   },
   {
     "title": "Videodrome",
@@ -1176,6 +1176,14 @@
     "imdb_id": "tt0114558"
   },
   {
+    "title": "Rogue One: A Star Wars Story",
+    "release_year": "2016",
+    "clean_title": "/film/rogue-one-a-star-wars-story/",
+    "adult": false,
+    "id": 330459,
+    "imdb_id": "tt3748528"
+  },
+  {
     "title": "E.T. the Extra-Terrestrial",
     "release_year": "1982",
     "clean_title": "/film/et-the-extra-terrestrial/",
@@ -1192,12 +1200,12 @@
     "imdb_id": "tt0120201"
   },
   {
-    "title": "Rogue One: A Star Wars Story",
-    "release_year": "2016",
-    "clean_title": "/film/rogue-one-a-star-wars-story/",
+    "title": "Batman: The Dark Knight Returns, Part 1",
+    "release_year": "2012",
+    "clean_title": "/film/batman-the-dark-knight-returns-part-1/",
     "adult": false,
-    "id": 330459,
-    "imdb_id": "tt3748528"
+    "id": 123025,
+    "imdb_id": "tt2313197"
   },
   {
     "title": "Riki-Oh: The Story of Ricky",
@@ -1206,14 +1214,6 @@
     "adult": false,
     "id": 17467,
     "imdb_id": "tt0102293"
-  },
-  {
-    "title": "Batman: The Dark Knight Returns, Part 1",
-    "release_year": "2012",
-    "clean_title": "/film/batman-the-dark-knight-returns-part-1/",
-    "adult": false,
-    "id": 123025,
-    "imdb_id": "tt2313197"
   },
   {
     "title": "Summer Wars",
@@ -1264,20 +1264,12 @@
     "imdb_id": "tt0276935"
   },
   {
-    "title": "Miracle Mile",
-    "release_year": "1988",
-    "clean_title": "/film/miracle-mile/",
+    "title": "Steins;Gate: The Movie - Load Region of Déjà Vu",
+    "release_year": "2013",
+    "clean_title": "/film/steins-gate-the-movie-load-region-of-deja-vu/",
     "adult": false,
-    "id": 24739,
-    "imdb_id": "tt0097889"
-  },
-  {
-    "title": "The Martian",
-    "release_year": "2015",
-    "clean_title": "/film/the-martian/",
-    "adult": false,
-    "id": 286217,
-    "imdb_id": "tt3659388"
+    "id": 225745,
+    "imdb_id": "tt2967286"
   },
   {
     "title": "Batman Beyond: Return of the Joker",
@@ -1288,12 +1280,20 @@
     "imdb_id": "tt0233298"
   },
   {
-    "title": "Steins;Gate: The Movie - Load Region of Déjà Vu",
-    "release_year": "2013",
-    "clean_title": "/film/steins-gate-the-movie-load-region-of-deja-vu/",
+    "title": "The Martian",
+    "release_year": "2015",
+    "clean_title": "/film/the-martian/",
     "adult": false,
-    "id": 225745,
-    "imdb_id": "tt2967286"
+    "id": 286217,
+    "imdb_id": "tt3659388"
+  },
+  {
+    "title": "Miracle Mile",
+    "release_year": "1988",
+    "clean_title": "/film/miracle-mile/",
+    "adult": false,
+    "id": 24739,
+    "imdb_id": "tt0097889"
   },
   {
     "title": "War for the Planet of the Apes",
@@ -1320,6 +1320,14 @@
     "imdb_id": "tt1312221"
   },
   {
+    "title": "Iron Man",
+    "release_year": "2008",
+    "clean_title": "/film/iron-man-2008/",
+    "adult": false,
+    "id": 1726,
+    "imdb_id": "tt0371746"
+  },
+  {
     "title": "Melancholia",
     "release_year": "2011",
     "clean_title": "/film/melancholia/",
@@ -1344,12 +1352,12 @@
     "imdb_id": "tt0118884"
   },
   {
-    "title": "Iron Man",
-    "release_year": "2008",
-    "clean_title": "/film/iron-man-2008/",
+    "title": "Doraemon: Nobita's Dinosaur",
+    "release_year": "2006",
+    "clean_title": "/film/doraemon-nobitas-dinosaur-2006/",
     "adult": false,
-    "id": 1726,
-    "imdb_id": "tt0371746"
+    "id": 70841,
+    "imdb_id": "tt0802983"
   },
   {
     "title": "After Yang",
@@ -1360,20 +1368,12 @@
     "imdb_id": "tt8633464"
   },
   {
-    "title": "Doraemon: Nobita's Dinosaur",
-    "release_year": "2006",
-    "clean_title": "/film/doraemon-nobitas-dinosaur-2006/",
+    "title": "Cosmic Princess Kaguya!",
+    "release_year": "2026",
+    "clean_title": "/film/cosmic-princess-kaguya/",
     "adult": false,
-    "id": 70841,
-    "imdb_id": "tt0802983"
-  },
-  {
-    "title": "Hard to Be a God",
-    "release_year": "2013",
-    "clean_title": "/film/hard-to-be-a-god/",
-    "adult": false,
-    "id": 110402,
-    "imdb_id": "tt2328813"
+    "id": 1575337,
+    "imdb_id": "tt38872297"
   },
   {
     "title": "Wallace & Gromit: Vengeance Most Fowl",
@@ -1384,12 +1384,12 @@
     "imdb_id": "tt17163970"
   },
   {
-    "title": "Cosmic Princess Kaguya!",
-    "release_year": "2026",
-    "clean_title": "/film/cosmic-princess-kaguya/",
+    "title": "Hard to Be a God",
+    "release_year": "2013",
+    "clean_title": "/film/hard-to-be-a-god/",
     "adult": false,
-    "id": 1575337,
-    "imdb_id": "tt38872297"
+    "id": 110402,
+    "imdb_id": "tt2328813"
   },
   {
     "title": "Total Recall",
@@ -1408,22 +1408,6 @@
     "imdb_id": "tt0101700"
   },
   {
-    "title": "Moon",
-    "release_year": "2009",
-    "clean_title": "/film/moon/",
-    "adult": false,
-    "id": 17431,
-    "imdb_id": "tt1182345"
-  },
-  {
-    "title": "Superman",
-    "release_year": "2025",
-    "clean_title": "/film/superman-2025/",
-    "adult": false,
-    "id": 1061474,
-    "imdb_id": "tt5950044"
-  },
-  {
     "title": "Gattaca",
     "release_year": "1997",
     "clean_title": "/film/gattaca/",
@@ -1432,12 +1416,28 @@
     "imdb_id": "tt0119177"
   },
   {
+    "title": "Moon",
+    "release_year": "2009",
+    "clean_title": "/film/moon/",
+    "adult": false,
+    "id": 17431,
+    "imdb_id": "tt1182345"
+  },
+  {
     "title": "Metropolis",
     "release_year": "2001",
     "clean_title": "/film/metropolis-2001/",
     "adult": false,
     "id": 9606,
     "imdb_id": "tt0293416"
+  },
+  {
+    "title": "Superman",
+    "release_year": "2025",
+    "clean_title": "/film/superman-2025/",
+    "adult": false,
+    "id": 1061474,
+    "imdb_id": "tt5950044"
   },
   {
     "title": "Close Encounters of the Third Kind",
@@ -1464,14 +1464,6 @@
     "imdb_id": "tt0063152"
   },
   {
-    "title": "The Mitchells vs. the Machines",
-    "release_year": "2021",
-    "clean_title": "/film/the-mitchells-vs-the-machines/",
-    "adult": false,
-    "id": 501929,
-    "imdb_id": "tt7979580"
-  },
-  {
     "title": "Promare",
     "release_year": "2019",
     "clean_title": "/film/promare/",
@@ -1480,28 +1472,20 @@
     "imdb_id": "tt9116358"
   },
   {
+    "title": "The Mitchells vs. the Machines",
+    "release_year": "2021",
+    "clean_title": "/film/the-mitchells-vs-the-machines/",
+    "adult": false,
+    "id": 501929,
+    "imdb_id": "tt7979580"
+  },
+  {
     "title": "Justice League: The Flashpoint Paradox",
     "release_year": "2013",
     "clean_title": "/film/justice-league-the-flashpoint-paradox/",
     "adult": false,
     "id": 183011,
     "imdb_id": "tt2820466"
-  },
-  {
-    "title": "Ray Gunn",
-    "release_year": "2026",
-    "clean_title": "/film/ray-gunn/",
-    "adult": false,
-    "id": 940009,
-    "imdb_id": "tt18270542"
-  },
-  {
-    "title": "28 Years Later: The Bone Temple",
-    "release_year": "2026",
-    "clean_title": "/film/28-years-later-the-bone-temple/",
-    "adult": false,
-    "id": 1272837,
-    "imdb_id": "tt32141377"
   },
   {
     "title": "Eraserhead",
@@ -1520,28 +1504,20 @@
     "imdb_id": "tt0354668"
   },
   {
+    "title": "28 Years Later: The Bone Temple",
+    "release_year": "2026",
+    "clean_title": "/film/28-years-later-the-bone-temple/",
+    "adult": false,
+    "id": 1272837,
+    "imdb_id": "tt32141377"
+  },
+  {
     "title": "Mad God",
     "release_year": "2021",
     "clean_title": "/film/mad-god/",
     "adult": false,
     "id": 846867,
     "imdb_id": "tt15090124"
-  },
-  {
-    "title": "The Missing",
-    "release_year": "2023",
-    "clean_title": "/film/the-missing-2023/",
-    "adult": false,
-    "id": 1146277,
-    "imdb_id": "tt28288396"
-  },
-  {
-    "title": "The Return of the Living Dead",
-    "release_year": "1985",
-    "clean_title": "/film/the-return-of-the-living-dead/",
-    "adult": false,
-    "id": 10925,
-    "imdb_id": "tt0089907"
   },
   {
     "title": "Captain America: The Winter Soldier",
@@ -1552,6 +1528,14 @@
     "imdb_id": "tt1843866"
   },
   {
+    "title": "The Missing",
+    "release_year": "2023",
+    "clean_title": "/film/the-missing-2023/",
+    "adult": false,
+    "id": 1146277,
+    "imdb_id": "tt28288396"
+  },
+  {
     "title": "Minority Report",
     "release_year": "2002",
     "clean_title": "/film/minority-report/",
@@ -1560,12 +1544,12 @@
     "imdb_id": "tt0181689"
   },
   {
-    "title": "Dead Leaves",
-    "release_year": "2004",
-    "clean_title": "/film/dead-leaves/",
+    "title": "The Return of the Living Dead",
+    "release_year": "1985",
+    "clean_title": "/film/the-return-of-the-living-dead/",
     "adult": false,
-    "id": 15981,
-    "imdb_id": "tt0439533"
+    "id": 10925,
+    "imdb_id": "tt0089907"
   },
   {
     "title": "The Avengers",
@@ -1574,6 +1558,14 @@
     "adult": false,
     "id": 24428,
     "imdb_id": "tt0848228"
+  },
+  {
+    "title": "Dead Leaves",
+    "release_year": "2004",
+    "clean_title": "/film/dead-leaves/",
+    "adult": false,
+    "id": 15981,
+    "imdb_id": "tt0439533"
   },
   {
     "title": "Regular Show: The Movie",
@@ -1592,14 +1584,6 @@
     "imdb_id": "tt0756683"
   },
   {
-    "title": "Galaxy Express 999: The Movie",
-    "release_year": "1979",
-    "clean_title": "/film/galaxy-express-999-the-movie/",
-    "adult": false,
-    "id": 15227,
-    "imdb_id": "tt0080772"
-  },
-  {
     "title": "Avatar",
     "release_year": "2009",
     "clean_title": "/film/avatar/",
@@ -1616,6 +1600,14 @@
     "imdb_id": "tt0230011"
   },
   {
+    "title": "Ray Gunn",
+    "release_year": "2026",
+    "clean_title": "/film/ray-gunn/",
+    "adult": false,
+    "id": 940009,
+    "imdb_id": "tt18270542"
+  },
+  {
     "title": "Predator",
     "release_year": "1987",
     "clean_title": "/film/predator/",
@@ -1624,20 +1616,20 @@
     "imdb_id": "tt0093773"
   },
   {
-    "title": "I Love Boosters",
-    "release_year": "2026",
-    "clean_title": "/film/i-love-boosters/",
-    "adult": false,
-    "id": 1227877,
-    "imdb_id": "tt30827810"
-  },
-  {
     "title": "Edge of Tomorrow",
     "release_year": "2014",
     "clean_title": "/film/edge-of-tomorrow/",
     "adult": false,
     "id": 137113,
     "imdb_id": "tt1631867"
+  },
+  {
+    "title": "I Love Boosters",
+    "release_year": "2026",
+    "clean_title": "/film/i-love-boosters/",
+    "adult": false,
+    "id": 1227877,
+    "imdb_id": "tt30827810"
   },
   {
     "title": "The War of the Worlds: Next Century",
@@ -1656,6 +1648,14 @@
     "imdb_id": "tt2884206"
   },
   {
+    "title": "Galaxy Express 999: The Movie",
+    "release_year": "1979",
+    "clean_title": "/film/galaxy-express-999-the-movie/",
+    "adult": false,
+    "id": 15227,
+    "imdb_id": "tt0080772"
+  },
+  {
     "title": "Megamind",
     "release_year": "2010",
     "clean_title": "/film/megamind/",
@@ -1672,6 +1672,14 @@
     "imdb_id": "tt0119116"
   },
   {
+    "title": "Time Masters",
+    "release_year": "1982",
+    "clean_title": "/film/time-masters/",
+    "adult": false,
+    "id": 22501,
+    "imdb_id": "tt0084315"
+  },
+  {
     "title": "Memoria",
     "release_year": "2021",
     "clean_title": "/film/memoria-2021/",
@@ -1686,14 +1694,6 @@
     "adult": false,
     "id": 786892,
     "imdb_id": "tt12037194"
-  },
-  {
-    "title": "Time Masters",
-    "release_year": "1982",
-    "clean_title": "/film/time-masters/",
-    "adult": false,
-    "id": 22501,
-    "imdb_id": "tt0084315"
   },
   {
     "title": "The City of Lost Children",
@@ -1784,14 +1784,6 @@
     "imdb_id": "tt27695005"
   },
   {
-    "title": "They Live",
-    "release_year": "1988",
-    "clean_title": "/film/they-live/",
-    "adult": false,
-    "id": 8337,
-    "imdb_id": "tt0096256"
-  },
-  {
     "title": "The Animatrix",
     "release_year": "2003",
     "clean_title": "/film/the-animatrix/",
@@ -1808,12 +1800,12 @@
     "imdb_id": "tt0092007"
   },
   {
-    "title": "Rio 2096: A Story of Love and Fury",
-    "release_year": "2013",
-    "clean_title": "/film/rio-2096-a-story-of-love-and-fury/",
+    "title": "They Live",
+    "release_year": "1988",
+    "clean_title": "/film/they-live/",
     "adult": false,
-    "id": 173443,
-    "imdb_id": "tt2231208"
+    "id": 8337,
+    "imdb_id": "tt0096256"
   },
   {
     "title": "Ultraman: Rising",
@@ -1824,12 +1816,12 @@
     "imdb_id": "tt9471678"
   },
   {
-    "title": "Galaxy Quest",
-    "release_year": "1999",
-    "clean_title": "/film/galaxy-quest/",
+    "title": "Rio 2096: A Story of Love and Fury",
+    "release_year": "2013",
+    "clean_title": "/film/rio-2096-a-story-of-love-and-fury/",
     "adult": false,
-    "id": 926,
-    "imdb_id": "tt0177789"
+    "id": 173443,
+    "imdb_id": "tt2231208"
   },
   {
     "title": "X-Men: Days of Future Past",
@@ -1838,6 +1830,14 @@
     "adult": false,
     "id": 127585,
     "imdb_id": "tt1877832"
+  },
+  {
+    "title": "Galaxy Quest",
+    "release_year": "1999",
+    "clean_title": "/film/galaxy-quest/",
+    "adult": false,
+    "id": 926,
+    "imdb_id": "tt0177789"
   },
   {
     "title": "Evangelion: 1.0 You Are (Not) Alone",
@@ -1864,12 +1864,20 @@
     "imdb_id": "tt0289043"
   },
   {
-    "title": "Patlabor: The Movie",
-    "release_year": "1989",
-    "clean_title": "/film/patlabor-the-movie/",
+    "title": "Kamen Rider ZO",
+    "release_year": "1993",
+    "clean_title": "/film/kamen-rider-zo/",
     "adult": false,
-    "id": 14571,
-    "imdb_id": "tt0100339"
+    "id": 187922,
+    "imdb_id": "tt0099917"
+  },
+  {
+    "title": "Black Panther",
+    "release_year": "2018",
+    "clean_title": "/film/black-panther/",
+    "adult": false,
+    "id": 284054,
+    "imdb_id": "tt1825683"
   },
   {
     "title": "Superman",
@@ -1880,12 +1888,12 @@
     "imdb_id": "tt0078346"
   },
   {
-    "title": "Kamen Rider ZO",
-    "release_year": "1993",
-    "clean_title": "/film/kamen-rider-zo/",
+    "title": "Patlabor: The Movie",
+    "release_year": "1989",
+    "clean_title": "/film/patlabor-the-movie/",
     "adult": false,
-    "id": 187922,
-    "imdb_id": "tt0099917"
+    "id": 14571,
+    "imdb_id": "tt0100339"
   },
   {
     "title": "Sunshine",
@@ -1902,14 +1910,6 @@
     "adult": false,
     "id": 424781,
     "imdb_id": "tt5688932"
-  },
-  {
-    "title": "Black Panther",
-    "release_year": "2018",
-    "clean_title": "/film/black-panther/",
-    "adult": false,
-    "id": 284054,
-    "imdb_id": "tt1825683"
   },
   {
     "title": "Neo Tokyo",
@@ -1944,36 +1944,20 @@
     "imdb_id": "tt0087995"
   },
   {
-    "title": "The Blue Trail",
-    "release_year": "2025",
-    "clean_title": "/film/the-blue-trail/",
-    "adult": false,
-    "id": 1172265,
-    "imdb_id": "tt35340614"
-  },
-  {
-    "title": "Resident Evil",
-    "release_year": "2026",
-    "clean_title": "/film/resident-evil-2026/",
-    "adult": false,
-    "id": 1423191,
-    "imdb_id": "tt35538033"
-  },
-  {
-    "title": "The Abyss",
-    "release_year": "1989",
-    "clean_title": "/film/the-abyss/",
-    "adult": false,
-    "id": 2756,
-    "imdb_id": "tt0096754"
-  },
-  {
     "title": "Maanaadu",
     "release_year": "2021",
     "clean_title": "/film/maanaadu/",
     "adult": false,
     "id": 535156,
     "imdb_id": "tt4983780"
+  },
+  {
+    "title": "The Blue Trail",
+    "release_year": "2025",
+    "clean_title": "/film/the-blue-trail/",
+    "adult": false,
+    "id": 1172265,
+    "imdb_id": "tt35340614"
   },
   {
     "title": "The Man from the Future",
@@ -1984,6 +1968,22 @@
     "imdb_id": "tt2027178"
   },
   {
+    "title": "The Abyss",
+    "release_year": "1989",
+    "clean_title": "/film/the-abyss/",
+    "adult": false,
+    "id": 2756,
+    "imdb_id": "tt0096754"
+  },
+  {
+    "title": "Captain America: Civil War",
+    "release_year": "2016",
+    "clean_title": "/film/captain-america-civil-war/",
+    "adult": false,
+    "id": 271110,
+    "imdb_id": "tt3498820"
+  },
+  {
     "title": "Last and First Men",
     "release_year": "2020",
     "clean_title": "/film/last-and-first-men/",
@@ -1992,11 +1992,11 @@
     "imdb_id": "tt8015444"
   },
   {
-    "title": "Gamera 2: Attack of Legion",
-    "release_year": "1996",
-    "clean_title": "/film/gamera-2-attack-of-legion/",
+    "title": "Resident Evil",
+    "release_year": "2026",
+    "clean_title": "/film/resident-evil-2026/",
     "adult": false,
-    "id": 59480,
-    "imdb_id": "tt0116390"
+    "id": 1423191,
+    "imdb_id": "tt35538033"
   }
 ]
