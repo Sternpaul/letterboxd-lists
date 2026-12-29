@@ -2,6 +2,54 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-29",
+      "added": [
+        {
+          "slug": "irandu-vaanam",
+          "title": "Irandu Vaanam",
+          "year": "2026"
+        },
+        {
+          "slug": "harry-potter-and-the-order-of-the-phoenix",
+          "title": "Harry Potter and the Order of the Phoenix",
+          "year": "2007"
+        },
+        {
+          "slug": "nosferatu-2024",
+          "title": "Nosferatu",
+          "year": "2024"
+        },
+        {
+          "slug": "the-lord-of-the-rings-the-two-towers",
+          "title": "The Lord of the Rings: The Two Towers",
+          "year": "2002"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "in-a-holidaze",
+          "title": "In a Holidaze",
+          "year": "2026"
+        },
+        {
+          "slug": "arthur-christmas",
+          "title": "Arthur Christmas",
+          "year": "2011"
+        },
+        {
+          "slug": "carol-2015",
+          "title": "Carol",
+          "year": "2015"
+        },
+        {
+          "slug": "black-christmas",
+          "title": "Black Christmas",
+          "year": "1974"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-28",
       "added": [
         {
