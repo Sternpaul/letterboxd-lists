@@ -1,5 +1,53 @@
 [
   {
+    "title": "El Sur",
+    "release_year": "1983",
+    "clean_title": "/film/el-sur/",
+    "adult": false,
+    "id": 48139,
+    "imdb_id": "tt0084740",
+    "first_seen": "2026-12-30",
+    "lists": [
+      "letterboxds-top-500-films.json"
+    ]
+  },
+  {
+    "title": "Jersey",
+    "release_year": "2019",
+    "clean_title": "/film/jersey/",
+    "adult": false,
+    "id": 592898,
+    "imdb_id": "tt8948790",
+    "first_seen": "2026-12-30",
+    "lists": [
+      "letterboxds-top-500-films.json"
+    ]
+  },
+  {
+    "title": "Napoleon",
+    "release_year": "1927",
+    "clean_title": "/film/napoleon/",
+    "adult": false,
+    "id": 42536,
+    "imdb_id": "tt0018192",
+    "first_seen": "2026-12-30",
+    "lists": [
+      "letterboxds-top-500-films.json"
+    ]
+  },
+  {
+    "title": "Our Little Sister",
+    "release_year": "2015",
+    "clean_title": "/film/our-little-sister/",
+    "adult": false,
+    "id": 315846,
+    "imdb_id": "tt3756788",
+    "first_seen": "2026-12-30",
+    "lists": [
+      "letterboxds-top-500-films.json"
+    ]
+  },
+  {
     "title": "Captain America: Civil War",
     "release_year": "2016",
     "clean_title": "/film/captain-america-civil-war/",
@@ -189,6 +237,18 @@
     "first_seen": "2026-12-26",
     "lists": [
       "top-250-romantic-comedy-films.json"
+    ]
+  },
+  {
+    "title": "Harry Potter and the Goblet of Fire",
+    "release_year": "2005",
+    "clean_title": "/film/harry-potter-and-the-goblet-of-fire/",
+    "adult": false,
+    "id": 674,
+    "imdb_id": "tt0330373",
+    "first_seen": "2026-12-26",
+    "lists": [
+      "popular-this-week.json"
     ]
   },
   {
@@ -513,90 +573,6 @@
     "first_seen": "2026-12-24",
     "lists": [
       "top-250-war-films.json"
-    ]
-  },
-  {
-    "title": "A Charlie Brown Christmas",
-    "release_year": "1965",
-    "clean_title": "/film/a-charlie-brown-christmas/",
-    "adult": false,
-    "id": 13187,
-    "imdb_id": "tt0059026",
-    "first_seen": "2026-12-23",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Dune: Part Three",
-    "release_year": "2026",
-    "clean_title": "/film/dune-part-three/",
-    "adult": false,
-    "id": 1170608,
-    "imdb_id": "tt31378509",
-    "first_seen": "2026-12-23",
-    "lists": [
-      "top-100-fastest-films-to-one-million-watched.json"
-    ]
-  },
-  {
-    "title": "Give Me Some Sugah",
-    "release_year": "2026",
-    "clean_title": "/film/give-me-some-sugah/",
-    "adult": false,
-    "id": 1559982,
-    "imdb_id": "tt38884617",
-    "first_seen": "2026-12-23",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Gremlins",
-    "release_year": "1984",
-    "clean_title": "/film/gremlins/",
-    "adult": false,
-    "id": 927,
-    "imdb_id": "tt0087363",
-    "first_seen": "2026-12-23",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Harry Potter and the Goblet of Fire",
-    "release_year": "2005",
-    "clean_title": "/film/harry-potter-and-the-goblet-of-fire/",
-    "adult": false,
-    "id": 674,
-    "imdb_id": "tt0330373",
-    "first_seen": "2026-12-23",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Iron Man 2",
-    "release_year": "2010",
-    "clean_title": "/film/iron-man-2/",
-    "adult": false,
-    "id": 10138,
-    "imdb_id": "tt1228705",
-    "first_seen": "2026-12-23",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Marty Supreme",
-    "release_year": "2025",
-    "clean_title": "/film/marty-supreme/",
-    "adult": false,
-    "id": 1317288,
-    "imdb_id": "tt32916440",
-    "first_seen": "2026-12-23",
-    "lists": [
-      "popular-this-week.json"
     ]
   }
 ]

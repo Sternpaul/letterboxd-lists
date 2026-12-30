@@ -2,6 +2,54 @@
   "list": "letterboxds-top-500-films.json",
   "events": [
     {
+      "date": "2026-12-30",
+      "added": [
+        {
+          "slug": "napoleon",
+          "title": "Napoleon",
+          "year": "1927"
+        },
+        {
+          "slug": "el-sur",
+          "title": "El Sur",
+          "year": "1983"
+        },
+        {
+          "slug": "jersey",
+          "title": "Jersey",
+          "year": "2019"
+        },
+        {
+          "slug": "our-little-sister",
+          "title": "Our Little Sister",
+          "year": "2015"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "dune-part-three",
+          "title": "Dune: Part Three",
+          "year": "2026"
+        },
+        {
+          "slug": "falling-in-love-like-in-movies",
+          "title": "Falling in Love Like in Movies",
+          "year": "2023"
+        },
+        {
+          "slug": "the-wolf-house",
+          "title": "The Wolf House",
+          "year": "2018"
+        },
+        {
+          "slug": "little-fish-2020",
+          "title": "Little Fish",
+          "year": "2020"
+        }
+      ],
+      "total": 500
+    },
+    {
       "date": "2026-12-22",
       "added": [
         {
