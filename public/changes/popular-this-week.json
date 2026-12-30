@@ -2,6 +2,34 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2026-12-30",
+      "added": [
+        {
+          "slug": "harry-potter-and-the-half-blood-prince",
+          "title": "Harry Potter and the Half-Blood Prince",
+          "year": "2009"
+        },
+        {
+          "slug": "captain-america-the-winter-soldier",
+          "title": "Captain America: The Winter Soldier",
+          "year": "2014"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "clashing-through-the-snow",
+          "title": "Clashing Through the Snow",
+          "year": "2026"
+        },
+        {
+          "slug": "four-christmases",
+          "title": "Four Christmases",
+          "year": "2008"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-29",
       "added": [
         {
