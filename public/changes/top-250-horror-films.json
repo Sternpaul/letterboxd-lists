@@ -2,6 +2,24 @@
   "list": "top-250-horror-films.json",
   "events": [
     {
+      "date": "2026-12-31",
+      "added": [
+        {
+          "slug": "werwulf",
+          "title": "Werwulf",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-hourglass-sanatorium",
+          "title": "The Hourglass Sanatorium",
+          "year": "1973"
+        }
+      ],
+      "total": 250
+    },
+    {
       "date": "2026-12-17",
       "added": [
         {

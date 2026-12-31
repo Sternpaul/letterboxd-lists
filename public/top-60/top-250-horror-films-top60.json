@@ -240,14 +240,6 @@
     "imdb_id": "tt0047034"
   },
   {
-    "title": "Godzilla Minus One",
-    "release_year": "2023",
-    "clean_title": "/film/godzilla-minus-one/",
-    "adult": false,
-    "id": 940721,
-    "imdb_id": "tt23289160"
-  },
-  {
     "title": "The Rocky Horror Picture Show",
     "release_year": "1975",
     "clean_title": "/film/the-rocky-horror-picture-show/",
@@ -256,12 +248,12 @@
     "imdb_id": "tt0073629"
   },
   {
-    "title": "Kuroneko",
-    "release_year": "1968",
-    "clean_title": "/film/kuroneko/",
+    "title": "Godzilla Minus One",
+    "release_year": "2023",
+    "clean_title": "/film/godzilla-minus-one/",
     "adult": false,
-    "id": 40149,
-    "imdb_id": "tt0122136"
+    "id": 940721,
+    "imdb_id": "tt23289160"
   },
   {
     "title": "Manichitrathazhu",
@@ -270,6 +262,14 @@
     "adult": false,
     "id": 84368,
     "imdb_id": "tt0214915"
+  },
+  {
+    "title": "Kuroneko",
+    "release_year": "1968",
+    "clean_title": "/film/kuroneko/",
+    "adult": false,
+    "id": 40149,
+    "imdb_id": "tt0122136"
   },
   {
     "title": "The Phantom Carriage",
@@ -456,14 +456,6 @@
     "imdb_id": "tt0078054"
   },
   {
-    "title": "The Hourglass Sanatorium",
-    "release_year": "1973",
-    "clean_title": "/film/the-hourglass-sanatorium/",
-    "adult": false,
-    "id": 45698,
-    "imdb_id": "tt0070628"
-  },
-  {
     "title": "Godzilla Minus Zero",
     "release_year": "2026",
     "clean_title": "/film/godzilla-minus-zero/",
@@ -478,5 +470,13 @@
     "adult": false,
     "id": 9299,
     "imdb_id": "tt0117883"
+  },
+  {
+    "title": "Bride of Frankenstein",
+    "release_year": "1935",
+    "clean_title": "/film/bride-of-frankenstein/",
+    "adult": false,
+    "id": 229,
+    "imdb_id": "tt0026138"
   }
 ]

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30",
-  "films": 15375,
+  "generated_at": "2026-12-31",
+  "films": 15374,
   "sources": 305,
   "excluded": [
     "sternpaul-watchlist.json",
@@ -13,7 +13,7 @@
     },
     "a": {
       "file": "a.json",
-      "films": 992
+      "films": 991
     },
     "b": {
       "file": "b.json",
@@ -21,7 +21,7 @@
     },
     "c": {
       "file": "c.json",
-      "films": 691
+      "films": 690
     },
     "d": {
       "file": "d.json",
@@ -33,11 +33,11 @@
     },
     "f": {
       "file": "f.json",
-      "films": 517
+      "films": 518
     },
     "g": {
       "file": "g.json",
-      "films": 384
+      "films": 383
     },
     "h": {
       "file": "h.json",
@@ -89,7 +89,7 @@
     },
     "t": {
       "file": "t.json",
-      "films": 3786
+      "films": 3787
     },
     "u": {
       "file": "u.json",

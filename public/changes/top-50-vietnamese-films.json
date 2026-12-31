@@ -1,0 +1,23 @@
+{
+  "list": "top-50-vietnamese-films.json",
+  "events": [
+    {
+      "date": "2026-12-31",
+      "added": [
+        {
+          "slug": "the-moon-at-the-bottom-of-the-well",
+          "title": "The Moon at the Bottom of the Well",
+          "year": "2008"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "a-little-dream-of-me",
+          "title": "A Little Dream of Me",
+          "year": "2026"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}

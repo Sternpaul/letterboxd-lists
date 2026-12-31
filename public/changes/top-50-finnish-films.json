@@ -1,0 +1,23 @@
+{
+  "list": "top-50-finnish-films.json",
+  "events": [
+    {
+      "date": "2026-12-31",
+      "added": [
+        {
+          "slug": "fire-eater",
+          "title": "Fire-Eater",
+          "year": "1998"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "girl-of-finland",
+          "title": "Girl of Finland",
+          "year": "1967"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}

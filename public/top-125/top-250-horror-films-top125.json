@@ -240,14 +240,6 @@
     "imdb_id": "tt0047034"
   },
   {
-    "title": "Godzilla Minus One",
-    "release_year": "2023",
-    "clean_title": "/film/godzilla-minus-one/",
-    "adult": false,
-    "id": 940721,
-    "imdb_id": "tt23289160"
-  },
-  {
     "title": "The Rocky Horror Picture Show",
     "release_year": "1975",
     "clean_title": "/film/the-rocky-horror-picture-show/",
@@ -256,12 +248,12 @@
     "imdb_id": "tt0073629"
   },
   {
-    "title": "Kuroneko",
-    "release_year": "1968",
-    "clean_title": "/film/kuroneko/",
+    "title": "Godzilla Minus One",
+    "release_year": "2023",
+    "clean_title": "/film/godzilla-minus-one/",
     "adult": false,
-    "id": 40149,
-    "imdb_id": "tt0122136"
+    "id": 940721,
+    "imdb_id": "tt23289160"
   },
   {
     "title": "Manichitrathazhu",
@@ -270,6 +262,14 @@
     "adult": false,
     "id": 84368,
     "imdb_id": "tt0214915"
+  },
+  {
+    "title": "Kuroneko",
+    "release_year": "1968",
+    "clean_title": "/film/kuroneko/",
+    "adult": false,
+    "id": 40149,
+    "imdb_id": "tt0122136"
   },
   {
     "title": "The Phantom Carriage",
@@ -456,14 +456,6 @@
     "imdb_id": "tt0078054"
   },
   {
-    "title": "The Hourglass Sanatorium",
-    "release_year": "1973",
-    "clean_title": "/film/the-hourglass-sanatorium/",
-    "adult": false,
-    "id": 45698,
-    "imdb_id": "tt0070628"
-  },
-  {
     "title": "Godzilla Minus Zero",
     "release_year": "2026",
     "clean_title": "/film/godzilla-minus-zero/",
@@ -576,20 +568,20 @@
     "imdb_id": "tt0076786"
   },
   {
-    "title": "The Skeleton of Mrs. Morales",
-    "release_year": "1960",
-    "clean_title": "/film/the-skeleton-of-mrs-morales/",
-    "adult": false,
-    "id": 118007,
-    "imdb_id": "tt0052784"
-  },
-  {
     "title": "Deep Red",
     "release_year": "1975",
     "clean_title": "/film/deep-red/",
     "adult": false,
     "id": 20126,
     "imdb_id": "tt0073582"
+  },
+  {
+    "title": "The Skeleton of Mrs. Morales",
+    "release_year": "1960",
+    "clean_title": "/film/the-skeleton-of-mrs-morales/",
+    "adult": false,
+    "id": 118007,
+    "imdb_id": "tt0052784"
   },
   {
     "title": "Hereditary",
@@ -800,6 +792,14 @@
     "imdb_id": "tt27431598"
   },
   {
+    "title": "Dead Talents Society",
+    "release_year": "2024",
+    "clean_title": "/film/dead-talents-society/",
+    "adult": false,
+    "id": 1006724,
+    "imdb_id": "tt17079606"
+  },
+  {
     "title": "Tetsuo: The Iron Man",
     "release_year": "1989",
     "clean_title": "/film/tetsuo-the-iron-man/",
@@ -814,14 +814,6 @@
     "adult": false,
     "id": 46799,
     "imdb_id": "tt0067885"
-  },
-  {
-    "title": "Dead Talents Society",
-    "release_year": "2024",
-    "clean_title": "/film/dead-talents-society/",
-    "adult": false,
-    "id": 1006724,
-    "imdb_id": "tt17079606"
   },
   {
     "title": "Gamera 3: Revenge of Iris",
@@ -912,20 +904,20 @@
     "imdb_id": "tt0093978"
   },
   {
-    "title": "King Kong",
-    "release_year": "1933",
-    "clean_title": "/film/king-kong/",
-    "adult": false,
-    "id": 244,
-    "imdb_id": "tt0024216"
-  },
-  {
     "title": "The Witch",
     "release_year": "2015",
     "clean_title": "/film/the-witch-2015/",
     "adult": false,
     "id": 310131,
     "imdb_id": "tt4263482"
+  },
+  {
+    "title": "King Kong",
+    "release_year": "1933",
+    "clean_title": "/film/king-kong/",
+    "adult": false,
+    "id": 244,
+    "imdb_id": "tt0024216"
   },
   {
     "title": "Nosferatu",
@@ -990,6 +982,14 @@
     "adult": false,
     "id": 846867,
     "imdb_id": "tt15090124"
+  },
+  {
+    "title": "The Others",
+    "release_year": "2001",
+    "clean_title": "/film/the-others/",
+    "adult": false,
+    "id": 1933,
+    "imdb_id": "tt0230600"
   },
   {
     "title": "The Return of the Living Dead",

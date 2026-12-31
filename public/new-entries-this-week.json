@@ -1,5 +1,41 @@
 [
   {
+    "title": "Fire-Eater",
+    "release_year": "1998",
+    "clean_title": "/film/fire-eater/",
+    "adult": false,
+    "id": 143098,
+    "imdb_id": "tt0120872",
+    "first_seen": "2026-12-31",
+    "lists": [
+      "top-50-finnish-films.json"
+    ]
+  },
+  {
+    "title": "The Moon at the Bottom of the Well",
+    "release_year": "2008",
+    "clean_title": "/film/the-moon-at-the-bottom-of-the-well/",
+    "adult": false,
+    "id": 78025,
+    "imdb_id": "tt1343749",
+    "first_seen": "2026-12-31",
+    "lists": [
+      "top-50-vietnamese-films.json"
+    ]
+  },
+  {
+    "title": "Captain America: The Winter Soldier",
+    "release_year": "2014",
+    "clean_title": "/film/captain-america-the-winter-soldier/",
+    "adult": false,
+    "id": 100402,
+    "imdb_id": "tt1843866",
+    "first_seen": "2026-12-30",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
     "title": "El Sur",
     "release_year": "1983",
     "clean_title": "/film/el-sur/",
@@ -9,6 +45,18 @@
     "first_seen": "2026-12-30",
     "lists": [
       "letterboxds-top-500-films.json"
+    ]
+  },
+  {
+    "title": "Harry Potter and the Half-Blood Prince",
+    "release_year": "2009",
+    "clean_title": "/film/harry-potter-and-the-half-blood-prince/",
+    "adult": false,
+    "id": 767,
+    "imdb_id": "tt0417741",
+    "first_seen": "2026-12-30",
+    "lists": [
+      "popular-this-week.json"
     ]
   },
   {
@@ -103,6 +151,18 @@
     "id": 121,
     "imdb_id": "tt0167261",
     "first_seen": "2026-12-29",
+    "lists": [
+      "popular-this-week.json"
+    ]
+  },
+  {
+    "title": "Michael",
+    "release_year": "2026",
+    "clean_title": "/film/michael-2026/",
+    "adult": false,
+    "id": 936075,
+    "imdb_id": "tt11378946",
+    "first_seen": "2026-12-28",
     "lists": [
       "popular-this-week.json"
     ]
@@ -308,7 +368,8 @@
     "imdb_id": "tt35514120",
     "first_seen": "2026-12-26",
     "lists": [
-      "popular-this-week.json"
+      "popular-this-week.json",
+      "top-250-horror-films.json"
     ]
   },
   {
@@ -345,18 +406,6 @@
     "first_seen": "2026-12-25",
     "lists": [
       "top-100-romanian-films.json"
-    ]
-  },
-  {
-    "title": "Four Christmases",
-    "release_year": "2008",
-    "clean_title": "/film/four-christmases/",
-    "adult": false,
-    "id": 12193,
-    "imdb_id": "tt0369436",
-    "first_seen": "2026-12-25",
-    "lists": [
-      "popular-this-week.json"
     ]
   },
   {
@@ -465,114 +514,6 @@
     "first_seen": "2026-12-25",
     "lists": [
       "top-100-french-films.json"
-    ]
-  },
-  {
-    "title": "De Gaulle: Liberté",
-    "release_year": "2026",
-    "clean_title": "/film/de-gaulle-liberte/",
-    "adult": false,
-    "id": 1165369,
-    "imdb_id": "tt35856133",
-    "first_seen": "2026-12-24",
-    "lists": [
-      "top-250-war-films.json"
-    ]
-  },
-  {
-    "title": "De Gaulle: Résistance",
-    "release_year": "2026",
-    "clean_title": "/film/de-gaulle-resistance/",
-    "adult": false,
-    "id": 1165366,
-    "imdb_id": "tt28553375",
-    "first_seen": "2026-12-24",
-    "lists": [
-      "top-250-war-films.json"
-    ]
-  },
-  {
-    "title": "Heroic Times",
-    "release_year": "1983",
-    "clean_title": "/film/heroic-times/",
-    "adult": false,
-    "id": 244265,
-    "imdb_id": "tt0847478",
-    "first_seen": "2026-12-24",
-    "lists": [
-      "top-250-war-films.json"
-    ]
-  },
-  {
-    "title": "House of Anubis: The Path of the 7 Sins",
-    "release_year": "2008",
-    "clean_title": "/film/house-of-anubis-the-path-of-the-7-sins/",
-    "adult": false,
-    "id": 20594,
-    "imdb_id": "tt1214946",
-    "first_seen": "2026-12-24",
-    "lists": [
-      "top-100-dutch-films.json"
-    ]
-  },
-  {
-    "title": "Lucy Lost",
-    "release_year": "2026",
-    "clean_title": "/film/lucy-lost/",
-    "adult": false,
-    "id": 1217954,
-    "imdb_id": "tt10569744",
-    "first_seen": "2026-12-24",
-    "lists": [
-      "top-250-war-films.json"
-    ]
-  },
-  {
-    "title": "Michael",
-    "release_year": "2026",
-    "clean_title": "/film/michael-2026/",
-    "adult": false,
-    "id": 936075,
-    "imdb_id": "tt11378946",
-    "first_seen": "2026-12-24",
-    "lists": [
-      "popular-this-week.json"
-    ]
-  },
-  {
-    "title": "Once Upon a Time in the Middle East",
-    "release_year": "2026",
-    "clean_title": "/film/once-upon-a-time-in-the-middle-east/",
-    "adult": false,
-    "id": 1391021,
-    "imdb_id": "tt34386754",
-    "first_seen": "2026-12-24",
-    "lists": [
-      "top-250-war-films.json"
-    ]
-  },
-  {
-    "title": "The Civil War on Drugs",
-    "release_year": "2011",
-    "clean_title": "/film/the-civil-war-on-drugs/",
-    "adult": false,
-    "id": 180988,
-    "imdb_id": "tt2316000",
-    "first_seen": "2026-12-24",
-    "lists": [
-      "top-250-war-films.json"
-    ]
-  },
-  {
-    "title": "The Heifer",
-    "release_year": "1985",
-    "clean_title": "/film/the-heifer/",
-    "adult": false,
-    "id": 71799,
-    "imdb_id": "tt0090250",
-    "first_seen": "2026-12-24",
-    "lists": [
-      "top-250-war-films.json"
     ]
   }
 ]
