@@ -2,6 +2,74 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2027-01-01",
+      "added": [
+        {
+          "slug": "harry-potter-and-the-deathly-hallows-part-1",
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "year": "2010"
+        },
+        {
+          "slug": "prisoners",
+          "title": "Prisoners",
+          "year": "2013"
+        },
+        {
+          "slug": "focker-in-law",
+          "title": "Focker In-Law",
+          "year": "2026"
+        },
+        {
+          "slug": "fatherland-2026",
+          "title": "Fatherland",
+          "year": "2026"
+        },
+        {
+          "slug": "the-lord-of-the-rings-the-return-of-the-king",
+          "title": "The Lord of the Rings: The Return of the King",
+          "year": "2003"
+        },
+        {
+          "slug": "captain-america-the-winter-soldier",
+          "title": "Captain America: The Winter Soldier",
+          "year": "2014"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-man-with-the-bag",
+          "title": "The Man with the Bag",
+          "year": "2026"
+        },
+        {
+          "slug": "gremlins",
+          "title": "Gremlins",
+          "year": "1984"
+        },
+        {
+          "slug": "the-nightmare-before-christmas",
+          "title": "The Nightmare Before Christmas",
+          "year": "1993"
+        },
+        {
+          "slug": "krampus",
+          "title": "Krampus",
+          "year": "2015"
+        },
+        {
+          "slug": "the-family-stone",
+          "title": "The Family Stone",
+          "year": "2005"
+        },
+        {
+          "slug": "give-me-some-sugah",
+          "title": "Give Me Some Sugah",
+          "year": "2026"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2026-12-31",
       "added": [
         {
