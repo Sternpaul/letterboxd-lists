@@ -1,0 +1,43 @@
+{
+  "list": "top-250-brazilian-films.json",
+  "events": [
+    {
+      "date": "2027-01-01",
+      "added": [
+        {
+          "slug": "lilian-m-confidential-report",
+          "title": "Lilian M: Confidential Report",
+          "year": "1975"
+        },
+        {
+          "slug": "quero",
+          "title": "Querô",
+          "year": "2007"
+        },
+        {
+          "slug": "better-days-ahead",
+          "title": "Better Days Ahead",
+          "year": "1989"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-bloody-exorcism-of-coffin-joe",
+          "title": "The Bloody Exorcism of Coffin Joe",
+          "year": "1974"
+        },
+        {
+          "slug": "a-strange-path",
+          "title": "A Strange Path",
+          "year": "2023"
+        },
+        {
+          "slug": "death-and-life-madalena",
+          "title": "Death and Life Madalena",
+          "year": "2025"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

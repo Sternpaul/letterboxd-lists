@@ -1,0 +1,33 @@
+{
+  "list": "top-100-sub-saharan-african-films.json",
+  "events": [
+    {
+      "date": "2027-01-01",
+      "added": [
+        {
+          "slug": "king-of-boys",
+          "title": "King of Boys",
+          "year": "2018"
+        },
+        {
+          "slug": "the-pirogue",
+          "title": "The Pirogue",
+          "year": "2012"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "saloum",
+          "title": "Saloum",
+          "year": "2021"
+        },
+        {
+          "slug": "felicite-2017",
+          "title": "Félicité",
+          "year": "2017"
+        }
+      ],
+      "total": 100
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "list": "top-100-argentinian-films.json",
+  "events": [
+    {
+      "date": "2027-01-01",
+      "added": [
+        {
+          "slug": "the-night-is-fading-away",
+          "title": "The Night Is Fading Away",
+          "year": "2025"
+        },
+        {
+          "slug": "dar-la-cara",
+          "title": "Dar la cara",
+          "year": "1962"
+        },
+        {
+          "slug": "prisioneros-de-una-noche",
+          "title": "Prisioneros de una noche",
+          "year": "1962"
+        },
+        {
+          "slug": "the-furies-1960",
+          "title": "The Furies",
+          "year": "1960"
+        },
+        {
+          "slug": "to-realize",
+          "title": "To Realize",
+          "year": "1984"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "hardly-a-criminal",
+          "title": "Hardly a Criminal",
+          "year": "1949"
+        },
+        {
+          "slug": "paytime",
+          "title": "Paytime",
+          "year": "2024"
+        },
+        {
+          "slug": "gunman-2025",
+          "title": "Gunman",
+          "year": "2025"
+        },
+        {
+          "slug": "76-89-03",
+          "title": "76 89 03",
+          "year": "2000"
+        },
+        {
+          "slug": "the-magic-gloves",
+          "title": "The Magic Gloves",
+          "year": "2003"
+        }
+      ],
+      "total": 100
+    }
+  ]
+}

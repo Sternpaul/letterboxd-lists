@@ -56,12 +56,12 @@
     "imdb_id": "tt0050919"
   },
   {
-    "title": "The Given Word",
-    "release_year": "1962",
-    "clean_title": "/film/the-given-word/",
+    "title": "The Young and the Damned",
+    "release_year": "1950",
+    "clean_title": "/film/the-young-and-the-damned/",
     "adult": false,
-    "id": 59990,
-    "imdb_id": "tt0056322"
+    "id": 800,
+    "imdb_id": "tt0042804"
   },
   {
     "title": "Embrace of the Serpent",
@@ -72,12 +72,12 @@
     "imdb_id": "tt4285496"
   },
   {
-    "title": "The Young and the Damned",
-    "release_year": "1950",
-    "clean_title": "/film/the-young-and-the-damned/",
+    "title": "The Given Word",
+    "release_year": "1962",
+    "clean_title": "/film/the-given-word/",
     "adult": false,
-    "id": 800,
-    "imdb_id": "tt0042804"
+    "id": 59990,
+    "imdb_id": "tt0056322"
   },
   {
     "title": "Y Tu Mamá También",
@@ -128,20 +128,20 @@
     "imdb_id": "tt3499048"
   },
   {
-    "title": "The Second Mother",
-    "release_year": "2015",
-    "clean_title": "/film/the-second-mother/",
-    "adult": false,
-    "id": 310569,
-    "imdb_id": "tt3742378"
-  },
-  {
     "title": "I Dream in Another Language",
     "release_year": "2017",
     "clean_title": "/film/i-dream-in-another-language/",
     "adult": false,
     "id": 355196,
     "imdb_id": "tt3278224"
+  },
+  {
+    "title": "The Second Mother",
+    "release_year": "2015",
+    "clean_title": "/film/the-second-mother/",
+    "adult": false,
+    "id": 310569,
+    "imdb_id": "tt3742378"
   },
   {
     "title": "Pan's Labyrinth",
@@ -192,20 +192,20 @@
     "imdb_id": "tt3011894"
   },
   {
-    "title": "Extraordinary Stories",
-    "release_year": "2008",
-    "clean_title": "/film/extraordinary-stories/",
-    "adult": false,
-    "id": 111188,
-    "imdb_id": "tt1225831"
-  },
-  {
     "title": "Canoa: A Shameful Memory",
     "release_year": "1975",
     "clean_title": "/film/canoa-a-shameful-memory/",
     "adult": false,
     "id": 116982,
     "imdb_id": "tt0131335"
+  },
+  {
+    "title": "Extraordinary Stories",
+    "release_year": "2008",
+    "clean_title": "/film/extraordinary-stories/",
+    "adult": false,
+    "id": 111188,
+    "imdb_id": "tt1225831"
   },
   {
     "title": "A Poet",
@@ -216,20 +216,20 @@
     "imdb_id": "tt36544524"
   },
   {
-    "title": "The Holy Mountain",
-    "release_year": "1973",
-    "clean_title": "/film/the-holy-mountain/",
-    "adult": false,
-    "id": 8327,
-    "imdb_id": "tt0071615"
-  },
-  {
     "title": "Sidewalls",
     "release_year": "2011",
     "clean_title": "/film/sidewalls/",
     "adult": false,
     "id": 76696,
     "imdb_id": "tt1235841"
+  },
+  {
+    "title": "The Holy Mountain",
+    "release_year": "1973",
+    "clean_title": "/film/the-holy-mountain/",
+    "adult": false,
+    "id": 8327,
+    "imdb_id": "tt0071615"
   },
   {
     "title": "The Mouth of the Wolf",
@@ -254,14 +254,6 @@
     "adult": false,
     "id": 426426,
     "imdb_id": "tt6155172"
-  },
-  {
-    "title": "Time for Revenge",
-    "release_year": "1981",
-    "clean_title": "/film/time-for-revenge/",
-    "adult": false,
-    "id": 43428,
-    "imdb_id": "tt0083203"
   },
   {
     "title": "Invisible Life",
@@ -296,12 +288,28 @@
     "imdb_id": "tt0907134"
   },
   {
+    "title": "Time for Revenge",
+    "release_year": "1981",
+    "clean_title": "/film/time-for-revenge/",
+    "adult": false,
+    "id": 43428,
+    "imdb_id": "tt0083203"
+  },
+  {
     "title": "Latin Blood – The Ballad of Ney Matogrosso",
     "release_year": "2025",
     "clean_title": "/film/latin-blood-the-ballad-of-ney-matogrosso/",
     "adult": false,
     "id": 1212121,
     "imdb_id": "tt35301431"
+  },
+  {
+    "title": "Red Dawn",
+    "release_year": "1990",
+    "clean_title": "/film/red-dawn-1990/",
+    "adult": false,
+    "id": 47916,
+    "imdb_id": "tt0098214"
   },
   {
     "title": "São Paulo, Incorporated",
@@ -320,14 +328,6 @@
     "imdb_id": "tt0144304"
   },
   {
-    "title": "Red Dawn",
-    "release_year": "1990",
-    "clean_title": "/film/red-dawn-1990/",
-    "adult": false,
-    "id": 47916,
-    "imdb_id": "tt0098214"
-  },
-  {
     "title": "Elite Squad",
     "release_year": "2007",
     "clean_title": "/film/elite-squad/",
@@ -344,20 +344,20 @@
     "imdb_id": "tt4323594"
   },
   {
-    "title": "Viridiana",
-    "release_year": "1961",
-    "clean_title": "/film/viridiana/",
-    "adult": false,
-    "id": 4497,
-    "imdb_id": "tt0055601"
-  },
-  {
     "title": "Movie Dementia",
     "release_year": "1986",
     "clean_title": "/film/movie-dementia/",
     "adult": false,
     "id": 167468,
     "imdb_id": "tt0091049"
+  },
+  {
+    "title": "Viridiana",
+    "release_year": "1961",
+    "clean_title": "/film/viridiana/",
+    "adult": false,
+    "id": 4497,
+    "imdb_id": "tt0055601"
   },
   {
     "title": "Lisbela and the Prisoner",
@@ -376,14 +376,6 @@
     "imdb_id": "tt0241663"
   },
   {
-    "title": "Compasso de Espera",
-    "release_year": "1969",
-    "clean_title": "/film/compasso-de-espera/",
-    "adult": false,
-    "id": 327007,
-    "imdb_id": "tt0263314"
-  },
-  {
     "title": "La Flor",
     "release_year": "2018",
     "clean_title": "/film/la-flor/",
@@ -392,20 +384,12 @@
     "imdb_id": "tt9047474"
   },
   {
-    "title": "My Sweet Orange Tree",
-    "release_year": "2012",
-    "clean_title": "/film/my-sweet-orange-tree-2012/",
+    "title": "Compasso de Espera",
+    "release_year": "1969",
+    "clean_title": "/film/compasso-de-espera/",
     "adult": false,
-    "id": 191185,
-    "imdb_id": "tt2402186"
-  },
-  {
-    "title": "Santa Sangre",
-    "release_year": "1989",
-    "clean_title": "/film/santa-sangre/",
-    "adult": false,
-    "id": 19236,
-    "imdb_id": "tt0098253"
+    "id": 327007,
+    "imdb_id": "tt0263314"
   },
   {
     "title": "Brainstorm",
@@ -416,12 +400,28 @@
     "imdb_id": "tt0263124"
   },
   {
+    "title": "My Sweet Orange Tree",
+    "release_year": "2012",
+    "clean_title": "/film/my-sweet-orange-tree-2012/",
+    "adult": false,
+    "id": 191185,
+    "imdb_id": "tt2402186"
+  },
+  {
     "title": "The Man Who Copied",
     "release_year": "2003",
     "clean_title": "/film/the-man-who-copied/",
     "adult": false,
     "id": 40823,
     "imdb_id": "tt0367859"
+  },
+  {
+    "title": "Santa Sangre",
+    "release_year": "1989",
+    "clean_title": "/film/santa-sangre/",
+    "adult": false,
+    "id": 19236,
+    "imdb_id": "tt0098253"
   },
   {
     "title": "Foreign Land",
@@ -456,14 +456,6 @@
     "imdb_id": "tt0058122"
   },
   {
-    "title": "El Infierno",
-    "release_year": "2010",
-    "clean_title": "/film/el-infierno/",
-    "adult": false,
-    "id": 52629,
-    "imdb_id": "tt1692190"
-  },
-  {
     "title": "The Motorcycle Diaries",
     "release_year": "2004",
     "clean_title": "/film/the-motorcycle-diaries/",
@@ -472,11 +464,19 @@
     "imdb_id": "tt0318462"
   },
   {
-    "title": "Saint Bernard",
-    "release_year": "1972",
-    "clean_title": "/film/saint-bernard-1972/",
+    "title": "El Infierno",
+    "release_year": "2010",
+    "clean_title": "/film/el-infierno/",
     "adult": false,
-    "id": 253380,
-    "imdb_id": "tt0185714"
+    "id": 52629,
+    "imdb_id": "tt1692190"
+  },
+  {
+    "title": "The Son of a Thousand Men",
+    "release_year": "2025",
+    "clean_title": "/film/the-son-of-a-thousand-men/",
+    "adult": false,
+    "id": 1299209,
+    "imdb_id": "tt33402908"
   }
 ]

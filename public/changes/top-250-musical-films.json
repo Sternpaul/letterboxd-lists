@@ -1,0 +1,33 @@
+{
+  "list": "top-250-musical-films.json",
+  "events": [
+    {
+      "date": "2027-01-01",
+      "added": [
+        {
+          "slug": "the-debut-2026",
+          "title": "The Debut",
+          "year": "2026"
+        },
+        {
+          "slug": "the-greatest-showman",
+          "title": "The Greatest Showman",
+          "year": "2017"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "3-idiots",
+          "title": "3 Idiots",
+          "year": "2009"
+        },
+        {
+          "slug": "i-knew-her-well",
+          "title": "I Knew Her Well",
+          "year": "1965"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

@@ -32,20 +32,20 @@
     "imdb_id": "tt0059742"
   },
   {
-    "title": "The Lion King",
-    "release_year": "1994",
-    "clean_title": "/film/the-lion-king/",
-    "adult": false,
-    "id": 8587,
-    "imdb_id": "tt0110357"
-  },
-  {
     "title": "Dancer in the Dark",
     "release_year": "2000",
     "clean_title": "/film/dancer-in-the-dark/",
     "adult": false,
     "id": 16,
     "imdb_id": "tt0168629"
+  },
+  {
+    "title": "The Lion King",
+    "release_year": "1994",
+    "clean_title": "/film/the-lion-king/",
+    "adult": false,
+    "id": 8587,
+    "imdb_id": "tt0110357"
   },
   {
     "title": "Memories of Matsuko",
@@ -78,14 +78,6 @@
     "adult": false,
     "id": 41053,
     "imdb_id": "tt0050870"
-  },
-  {
-    "title": "3 Idiots",
-    "release_year": "2009",
-    "clean_title": "/film/3-idiots/",
-    "adult": false,
-    "id": 20453,
-    "imdb_id": "tt1187043"
   },
   {
     "title": "Cabaret",
@@ -176,12 +168,12 @@
     "imdb_id": "tt1909796"
   },
   {
-    "title": "Sinners",
-    "release_year": "2025",
-    "clean_title": "/film/sinners-2025/",
+    "title": "The Prince of Egypt",
+    "release_year": "1998",
+    "clean_title": "/film/the-prince-of-egypt/",
     "adult": false,
-    "id": 1233413,
-    "imdb_id": "tt31193180"
+    "id": 9837,
+    "imdb_id": "tt0120794"
   },
   {
     "title": "West Indies: The Fugitive Slaves of Liberty",
@@ -192,12 +184,12 @@
     "imdb_id": "tt0080125"
   },
   {
-    "title": "The Prince of Egypt",
-    "release_year": "1998",
-    "clean_title": "/film/the-prince-of-egypt/",
+    "title": "Sinners",
+    "release_year": "2025",
+    "clean_title": "/film/sinners-2025/",
     "adult": false,
-    "id": 9837,
-    "imdb_id": "tt0120794"
+    "id": 1233413,
+    "imdb_id": "tt31193180"
   },
   {
     "title": "Hedwig and the Angry Inch",
@@ -216,6 +208,22 @@
     "imdb_id": "tt0076276"
   },
   {
+    "title": "The Muppet Christmas Carol",
+    "release_year": "1992",
+    "clean_title": "/film/the-muppet-christmas-carol/",
+    "adult": false,
+    "id": 10437,
+    "imdb_id": "tt0104940"
+  },
+  {
+    "title": "Tangled",
+    "release_year": "2010",
+    "clean_title": "/film/tangled-2010/",
+    "adult": false,
+    "id": 38757,
+    "imdb_id": "tt0398286"
+  },
+  {
     "title": "True Stories",
     "release_year": "1986",
     "clean_title": "/film/true-stories/",
@@ -232,14 +240,6 @@
     "imdb_id": "tt27367464"
   },
   {
-    "title": "Tangled",
-    "release_year": "2010",
-    "clean_title": "/film/tangled-2010/",
-    "adult": false,
-    "id": 38757,
-    "imdb_id": "tt0398286"
-  },
-  {
     "title": "The Rocky Horror Picture Show",
     "release_year": "1975",
     "clean_title": "/film/the-rocky-horror-picture-show/",
@@ -254,6 +254,14 @@
     "adult": false,
     "id": 1212121,
     "imdb_id": "tt35301431"
+  },
+  {
+    "title": "The Debut",
+    "release_year": "2026",
+    "clean_title": "/film/the-debut-2026/",
+    "adult": false,
+    "id": 1391239,
+    "imdb_id": "tt34718200"
   },
   {
     "title": "Sing Street",
@@ -280,12 +288,12 @@
     "imdb_id": "tt1024943"
   },
   {
-    "title": "The Muppet Christmas Carol",
-    "release_year": "1992",
-    "clean_title": "/film/the-muppet-christmas-carol/",
+    "title": "Chicago",
+    "release_year": "2002",
+    "clean_title": "/film/chicago/",
     "adult": false,
-    "id": 10437,
-    "imdb_id": "tt0104940"
+    "id": 1574,
+    "imdb_id": "tt0299658"
   },
   {
     "title": "The Muppet Movie",
@@ -294,14 +302,6 @@
     "adult": false,
     "id": 11176,
     "imdb_id": "tt0079588"
-  },
-  {
-    "title": "Chicago",
-    "release_year": "2002",
-    "clean_title": "/film/chicago/",
-    "adult": false,
-    "id": 1574,
-    "imdb_id": "tt0299658"
   },
   {
     "title": "Dilwale Dulhania Le Jayenge",
@@ -376,20 +376,20 @@
     "imdb_id": "tt0066207"
   },
   {
-    "title": "Guillermo del Toro's Pinocchio",
-    "release_year": "2022",
-    "clean_title": "/film/guillermo-del-toros-pinocchio/",
-    "adult": false,
-    "id": 555604,
-    "imdb_id": "tt1488589"
-  },
-  {
     "title": "Funny Girl",
     "release_year": "1968",
     "clean_title": "/film/funny-girl/",
     "adult": false,
     "id": 16085,
     "imdb_id": "tt0062994"
+  },
+  {
+    "title": "Guillermo del Toro's Pinocchio",
+    "release_year": "2022",
+    "clean_title": "/film/guillermo-del-toros-pinocchio/",
+    "adult": false,
+    "id": 555604,
+    "imdb_id": "tt1488589"
   },
   {
     "title": "Hellzapoppin'",
@@ -408,20 +408,20 @@
     "imdb_id": "tt0156610"
   },
   {
-    "title": "I Knew Her Well",
-    "release_year": "1965",
-    "clean_title": "/film/i-knew-her-well/",
+    "title": "Emmet Otter's Jug-Band Christmas",
+    "release_year": "1977",
+    "clean_title": "/film/emmet-otters-jug-band-christmas/",
     "adult": false,
-    "id": 59336,
-    "imdb_id": "tt0060545"
+    "id": 20785,
+    "imdb_id": "tt0075988"
   },
   {
-    "title": "The Nightmare Before Christmas",
-    "release_year": "1993",
-    "clean_title": "/film/the-nightmare-before-christmas/",
+    "title": "Veer-Zaara",
+    "release_year": "2004",
+    "clean_title": "/film/veer-zaara/",
     "adult": false,
-    "id": 9479,
-    "imdb_id": "tt0107688"
+    "id": 4251,
+    "imdb_id": "tt0420332"
   },
   {
     "title": "The Wicker Man",
@@ -432,12 +432,12 @@
     "imdb_id": "tt0070917"
   },
   {
-    "title": "Emmet Otter's Jug-Band Christmas",
-    "release_year": "1977",
-    "clean_title": "/film/emmet-otters-jug-band-christmas/",
+    "title": "The Nightmare Before Christmas",
+    "release_year": "1993",
+    "clean_title": "/film/the-nightmare-before-christmas/",
     "adult": false,
-    "id": 20785,
-    "imdb_id": "tt0075988"
+    "id": 9479,
+    "imdb_id": "tt0107688"
   },
   {
     "title": "Sholay",
@@ -446,14 +446,6 @@
     "adult": false,
     "id": 12259,
     "imdb_id": "tt0073707"
-  },
-  {
-    "title": "Veer-Zaara",
-    "release_year": "2004",
-    "clean_title": "/film/veer-zaara/",
-    "adult": false,
-    "id": 4251,
-    "imdb_id": "tt0420332"
   },
   {
     "title": "Yellow Submarine",
@@ -478,5 +470,13 @@
     "adult": false,
     "id": 134,
     "imdb_id": "tt0190590"
+  },
+  {
+    "title": "Mary Poppins",
+    "release_year": "1964",
+    "clean_title": "/film/mary-poppins/",
+    "adult": false,
+    "id": 433,
+    "imdb_id": "tt0058331"
   }
 ]

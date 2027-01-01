@@ -24,20 +24,20 @@
     "imdb_id": "tt0092716"
   },
   {
-    "title": "West Indies: The Fugitive Slaves of Liberty",
-    "release_year": "1979",
-    "clean_title": "/film/west-indies-the-fugitive-slaves-of-liberty/",
-    "adult": false,
-    "id": 271858,
-    "imdb_id": "tt0080125"
-  },
-  {
     "title": "Black Girl",
     "release_year": "1966",
     "clean_title": "/film/black-girl-1966/",
     "adult": false,
     "id": 95597,
     "imdb_id": "tt0060758"
+  },
+  {
+    "title": "West Indies: The Fugitive Slaves of Liberty",
+    "release_year": "1979",
+    "clean_title": "/film/west-indies-the-fugitive-slaves-of-liberty/",
+    "adult": false,
+    "id": 271858,
+    "imdb_id": "tt0080125"
   },
   {
     "title": "Hyenas",
@@ -136,20 +136,20 @@
     "imdb_id": "tt32083311"
   },
   {
-    "title": "Sambizanga",
-    "release_year": "1972",
-    "clean_title": "/film/sambizanga/",
-    "adult": false,
-    "id": 87392,
-    "imdb_id": "tt0069214"
-  },
-  {
     "title": "I Am Not a Witch",
     "release_year": "2017",
     "clean_title": "/film/i-am-not-a-witch/",
     "adult": false,
     "id": 449757,
     "imdb_id": "tt6213284"
+  },
+  {
+    "title": "Sambizanga",
+    "release_year": "1972",
+    "clean_title": "/film/sambizanga/",
+    "adult": false,
+    "id": 87392,
+    "imdb_id": "tt0069214"
   },
   {
     "title": "Mandabi",
@@ -160,12 +160,12 @@
     "imdb_id": "tt0063268"
   },
   {
-    "title": "Muna Moto",
-    "release_year": "1975",
-    "clean_title": "/film/muna-moto/",
+    "title": "Supa Modo",
+    "release_year": "2018",
+    "clean_title": "/film/supa-modo/",
     "adult": false,
-    "id": 257803,
-    "imdb_id": "tt0073417"
+    "id": 493915,
+    "imdb_id": "tt7772412"
   },
   {
     "title": "District 9",
@@ -176,20 +176,12 @@
     "imdb_id": "tt1136608"
   },
   {
-    "title": "Supa Modo",
-    "release_year": "2018",
-    "clean_title": "/film/supa-modo/",
+    "title": "Muna Moto",
+    "release_year": "1975",
+    "clean_title": "/film/muna-moto/",
     "adult": false,
-    "id": 493915,
-    "imdb_id": "tt7772412"
-  },
-  {
-    "title": "Touki Bouki",
-    "release_year": "1973",
-    "clean_title": "/film/touki-bouki/",
-    "adult": false,
-    "id": 77771,
-    "imdb_id": "tt0070820"
+    "id": 257803,
+    "imdb_id": "tt0073417"
   },
   {
     "title": "Teza",
@@ -200,12 +192,28 @@
     "imdb_id": "tt1284592"
   },
   {
+    "title": "Touki Bouki",
+    "release_year": "1973",
+    "clean_title": "/film/touki-bouki/",
+    "adult": false,
+    "id": 77771,
+    "imdb_id": "tt0070820"
+  },
+  {
     "title": "Bamako",
     "release_year": "2006",
     "clean_title": "/film/bamako/",
     "adult": false,
     "id": 62652,
     "imdb_id": "tt0814666"
+  },
+  {
+    "title": "Muganga",
+    "release_year": "2025",
+    "clean_title": "/film/muganga/",
+    "adult": false,
+    "id": 1000169,
+    "imdb_id": "tt29560213"
   },
   {
     "title": "Ben'Imana",
@@ -222,14 +230,6 @@
     "adult": false,
     "id": 149155,
     "imdb_id": "tt0073394"
-  },
-  {
-    "title": "Muganga",
-    "release_year": "2025",
-    "clean_title": "/film/muganga/",
-    "adult": false,
-    "id": 1000169,
-    "imdb_id": "tt29560213"
   },
   {
     "title": "Yaaba",
@@ -280,20 +280,20 @@
     "imdb_id": "tt2234428"
   },
   {
+    "title": "Nawi: Dear Future Me",
+    "release_year": "2024",
+    "clean_title": "/film/nawi-2024/",
+    "adult": false,
+    "id": 1355803,
+    "imdb_id": "tt33318721"
+  },
+  {
     "title": "Guelwaar",
     "release_year": "1992",
     "clean_title": "/film/guelwaar/",
     "adult": false,
     "id": 124083,
     "imdb_id": "tt0104373"
-  },
-  {
-    "title": "Le Franc",
-    "release_year": "1994",
-    "clean_title": "/film/le-franc/",
-    "adult": false,
-    "id": 124478,
-    "imdb_id": "tt0109834"
   },
   {
     "title": "The Boy Who Harnessed the Wind",
@@ -312,12 +312,12 @@
     "imdb_id": "tt0108031"
   },
   {
-    "title": "Nawi: Dear Future Me",
-    "release_year": "2024",
-    "clean_title": "/film/nawi-2024/",
+    "title": "Le Franc",
+    "release_year": "1994",
+    "clean_title": "/film/le-franc/",
     "adult": false,
-    "id": 1355803,
-    "imdb_id": "tt33318721"
+    "id": 124478,
+    "imdb_id": "tt0109834"
   },
   {
     "title": "Those Whom Death Refused",
@@ -328,22 +328,6 @@
     "imdb_id": "tt0095658"
   },
   {
-    "title": "Aya of Yop City",
-    "release_year": "2013",
-    "clean_title": "/film/aya-of-yop-city/",
-    "adult": false,
-    "id": 203715,
-    "imdb_id": "tt2077703"
-  },
-  {
-    "title": "Sankofa",
-    "release_year": "1993",
-    "clean_title": "/film/sankofa/",
-    "adult": false,
-    "id": 68351,
-    "imdb_id": "tt0108041"
-  },
-  {
     "title": "Black Burns Fast",
     "release_year": "2025",
     "clean_title": "/film/black-burns-fast/",
@@ -352,12 +336,28 @@
     "imdb_id": "tt39210294"
   },
   {
+    "title": "Aya of Yop City",
+    "release_year": "2013",
+    "clean_title": "/film/aya-of-yop-city/",
+    "adult": false,
+    "id": 203715,
+    "imdb_id": "tt2077703"
+  },
+  {
     "title": "Faat Kiné",
     "release_year": "2001",
     "clean_title": "/film/faat-kine/",
     "adult": false,
     "id": 125700,
     "imdb_id": "tt0276951"
+  },
+  {
+    "title": "Sankofa",
+    "release_year": "1993",
+    "clean_title": "/film/sankofa/",
+    "adult": false,
+    "id": 68351,
+    "imdb_id": "tt0108041"
   },
   {
     "title": "Atlantics",

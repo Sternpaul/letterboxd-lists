@@ -96,6 +96,14 @@
     "imdb_id": "tt12837488"
   },
   {
+    "title": "The House Is Black",
+    "release_year": "1963",
+    "clean_title": "/film/the-house-is-black/",
+    "adult": false,
+    "id": 44065,
+    "imdb_id": "tt0336693"
+  },
+  {
     "title": "World of Tomorrow Episode Two: The Burden of Other People's Thoughts",
     "release_year": "2017",
     "clean_title": "/film/world-of-tomorrow-episode-two-the-burden-of-other-peoples-thoughts/",
@@ -112,28 +120,12 @@
     "imdb_id": "tt0097564"
   },
   {
-    "title": "The House Is Black",
-    "release_year": "1963",
-    "clean_title": "/film/the-house-is-black/",
-    "adult": false,
-    "id": 44065,
-    "imdb_id": "tt0336693"
-  },
-  {
     "title": "A Charlie Brown Christmas",
     "release_year": "1965",
     "clean_title": "/film/a-charlie-brown-christmas/",
     "adult": false,
     "id": 13187,
     "imdb_id": "tt0059026"
-  },
-  {
-    "title": "Paper Trail",
-    "release_year": "2026",
-    "clean_title": "/film/paper-trail-2026/",
-    "adult": false,
-    "id": 1598822,
-    "imdb_id": "tt39183773"
   },
   {
     "title": "The Man Who Planted Trees",
@@ -144,12 +136,12 @@
     "imdb_id": "tt0093488"
   },
   {
-    "title": "Timelapse of the Future: A Journey to the End of Time",
-    "release_year": "2019",
-    "clean_title": "/film/timelapse-of-the-future-a-journey-to-the-end-of-time/",
+    "title": "Living with a Visionary",
+    "release_year": "2026",
+    "clean_title": "/film/living-with-a-visionary/",
     "adult": false,
-    "id": 591265,
-    "imdb_id": "tt10460106"
+    "id": 1610538,
+    "imdb_id": "tt39183787"
   },
   {
     "title": "Talking Heads",
@@ -160,12 +152,20 @@
     "imdb_id": "tt0080770"
   },
   {
-    "title": "Rabbit of Seville",
-    "release_year": "1950",
-    "clean_title": "/film/rabbit-of-seville/",
+    "title": "Timelapse of the Future: A Journey to the End of Time",
+    "release_year": "2019",
+    "clean_title": "/film/timelapse-of-the-future-a-journey-to-the-end-of-time/",
     "adult": false,
-    "id": 52971,
-    "imdb_id": "tt0042871"
+    "id": 591265,
+    "imdb_id": "tt10460106"
+  },
+  {
+    "title": "Paper Trail",
+    "release_year": "2026",
+    "clean_title": "/film/paper-trail-2026/",
+    "adult": false,
+    "id": 1598822,
+    "imdb_id": "tt39183773"
   },
   {
     "title": "OPAL",
@@ -176,12 +176,28 @@
     "imdb_id": "tt13362084"
   },
   {
+    "title": "Rabbit of Seville",
+    "release_year": "1950",
+    "clean_title": "/film/rabbit-of-seville/",
+    "adult": false,
+    "id": 52971,
+    "imdb_id": "tt0042871"
+  },
+  {
     "title": "Ice Merchants",
     "release_year": "2022",
     "clean_title": "/film/ice-merchants/",
     "adult": false,
     "id": 965171,
     "imdb_id": "tt19781688"
+  },
+  {
+    "title": "Gemma",
+    "release_year": "2026",
+    "clean_title": "/film/gemma-2026/",
+    "adult": false,
+    "id": 1814636,
+    "imdb_id": "tt50583145"
   },
   {
     "title": "I Am So Proud of You",
@@ -224,14 +240,6 @@
     "imdb_id": "tt0051189"
   },
   {
-    "title": "Gauze",
-    "release_year": "2025",
-    "clean_title": "/film/gauze-2025/",
-    "adult": false,
-    "id": 1576988,
-    "imdb_id": "tt38651969"
-  },
-  {
     "title": "Kitbull",
     "release_year": "2019",
     "clean_title": "/film/kitbull/",
@@ -240,12 +248,11 @@
     "imdb_id": "tt9536832"
   },
   {
-    "title": "When We Move",
+    "title": "Cocoon",
     "release_year": "2026",
-    "clean_title": "/film/when-we-move/",
+    "clean_title": "/film/cocoon-2026-1/",
     "adult": false,
-    "id": 1449557,
-    "imdb_id": "tt33164796"
+    "id": 1699162
   },
   {
     "title": "Hedgehog in the Fog",
@@ -256,12 +263,12 @@
     "imdb_id": "tt0073099"
   },
   {
-    "title": "The PriceMaster",
-    "release_year": "2001",
-    "clean_title": "/film/the-pricemaster/",
+    "title": "When We Move",
+    "release_year": "2026",
+    "clean_title": "/film/when-we-move/",
     "adult": false,
-    "id": 680565,
-    "imdb_id": "tt25785228"
+    "id": 1449557,
+    "imdb_id": "tt33164796"
   },
   {
     "title": "Dimensions of Dialogue",
@@ -272,20 +279,27 @@
     "imdb_id": "tt0084362"
   },
   {
+    "title": "The PriceMaster",
+    "release_year": "2001",
+    "clean_title": "/film/the-pricemaster/",
+    "adult": false,
+    "id": 680565,
+    "imdb_id": "tt25785228"
+  },
+  {
+    "title": "Le Parc aux Cerfs",
+    "release_year": "2023",
+    "clean_title": "/film/le-parc-aux-cerfs/",
+    "adult": false,
+    "id": 1186016
+  },
+  {
     "title": "The Tree and the Cat",
     "release_year": "1983",
     "clean_title": "/film/the-tree-and-the-cat/",
     "adult": false,
     "id": 439399,
     "imdb_id": "tt2443150"
-  },
-  {
-    "title": "Gender Troublemakers",
-    "release_year": "1993",
-    "clean_title": "/film/gender-troublemakers/",
-    "adult": false,
-    "id": 806993,
-    "imdb_id": "tt29045136"
   },
   {
     "title": "Pas de Deux",
@@ -304,19 +318,20 @@
     "imdb_id": "tt2914690"
   },
   {
-    "title": "Le Parc aux Cerfs",
-    "release_year": "2023",
-    "clean_title": "/film/le-parc-aux-cerfs/",
-    "adult": false,
-    "id": 1186016
-  },
-  {
     "title": "The Cat Concerto",
     "release_year": "1947",
     "clean_title": "/film/the-cat-concerto/",
     "adult": false,
     "id": 39853,
     "imdb_id": "tt0039251"
+  },
+  {
+    "title": "Gender Troublemakers",
+    "release_year": "1993",
+    "clean_title": "/film/gender-troublemakers/",
+    "adult": false,
+    "id": 806993,
+    "imdb_id": "tt29045136"
   },
   {
     "title": "It's the Great Pumpkin, Charlie Brown",
@@ -327,12 +342,12 @@
     "imdb_id": "tt0060550"
   },
   {
-    "title": "One Froggy Evening",
-    "release_year": "1955",
-    "clean_title": "/film/one-froggy-evening/",
+    "title": "La Maison en Petits Cubes",
+    "release_year": "2008",
+    "clean_title": "/film/la-maison-en-petits-cubes/",
     "adult": false,
-    "id": 53211,
-    "imdb_id": "tt0048449"
+    "id": 20722,
+    "imdb_id": "tt1361566"
   },
   {
     "title": "Once Upon a Studio",
@@ -343,12 +358,12 @@
     "imdb_id": "tt28035641"
   },
   {
-    "title": "La Maison en Petits Cubes",
-    "release_year": "2008",
-    "clean_title": "/film/la-maison-en-petits-cubes/",
+    "title": "One Froggy Evening",
+    "release_year": "1955",
+    "clean_title": "/film/one-froggy-evening/",
     "adult": false,
-    "id": 20722,
-    "imdb_id": "tt1361566"
+    "id": 53211,
+    "imdb_id": "tt0048449"
   },
   {
     "title": "One Week",
@@ -367,12 +382,12 @@
     "imdb_id": "tt38630268"
   },
   {
-    "title": "Living with a Visionary",
-    "release_year": "2026",
-    "clean_title": "/film/living-with-a-visionary/",
+    "title": "Dandelion",
+    "release_year": "2025",
+    "clean_title": "/film/dandelion-2025/",
     "adult": false,
-    "id": 1610538,
-    "imdb_id": "tt39183787"
+    "id": 1438559,
+    "imdb_id": "tt31491806"
   },
   {
     "title": "Rabbit Fire",
@@ -381,14 +396,6 @@
     "adult": false,
     "id": 53220,
     "imdb_id": "tt0043953"
-  },
-  {
-    "title": "Dandelion",
-    "release_year": "2025",
-    "clean_title": "/film/dandelion-2025/",
-    "adult": false,
-    "id": 1438559,
-    "imdb_id": "tt31491806"
   },
   {
     "title": "A Close Shave",
@@ -455,20 +462,12 @@
     "imdb_id": "tt6785180"
   },
   {
-    "title": "Double King",
-    "release_year": "2017",
-    "clean_title": "/film/double-king/",
+    "title": "Flight of the Swan",
+    "release_year": "1992",
+    "clean_title": "/film/flight-of-the-swan/",
     "adult": false,
-    "id": 450280,
-    "imdb_id": "tt7189380"
-  },
-  {
-    "title": "We Were Here",
-    "release_year": "2026",
-    "clean_title": "/film/we-were-here-2026/",
-    "adult": false,
-    "id": 1529360,
-    "imdb_id": "tt39370613"
+    "id": 461721,
+    "imdb_id": "tt0136200"
   },
   {
     "title": "Tale of Tales",

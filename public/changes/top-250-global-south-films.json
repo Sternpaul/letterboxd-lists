@@ -1,0 +1,43 @@
+{
+  "list": "top-250-global-south-films.json",
+  "events": [
+    {
+      "date": "2027-01-01",
+      "added": [
+        {
+          "slug": "irandu-vaanam",
+          "title": "Irandu Vaanam",
+          "year": "2026"
+        },
+        {
+          "slug": "thanmathra",
+          "title": "Thanmathra",
+          "year": "2005"
+        },
+        {
+          "slug": "thaniyavarthanam",
+          "title": "Thaniyavarthanam",
+          "year": "1987"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "pirosmani",
+          "title": "Pirosmani",
+          "year": "1969"
+        },
+        {
+          "slug": "i-am-what-i-am-2",
+          "title": "I Am What I Am 2",
+          "year": "2024"
+        },
+        {
+          "slug": "zindagi-na-milegi-dobara",
+          "title": "Zindagi Na Milegi Dobara",
+          "year": "2011"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

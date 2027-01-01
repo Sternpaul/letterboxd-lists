@@ -72,12 +72,12 @@
     "imdb_id": "tt32014090"
   },
   {
-    "title": "The Pop Out: Ken & Friends",
-    "release_year": "2024",
-    "clean_title": "/film/the-pop-out-ken-friends/",
+    "title": "Taylor Swift | The Eras Tour | The Final Show",
+    "release_year": "2025",
+    "clean_title": "/film/taylor-swift-the-eras-tour-the-final-show/",
     "adult": false,
-    "id": 1306624,
-    "imdb_id": "tt32655276"
+    "id": 1562010,
+    "imdb_id": "tt38673135"
   },
   {
     "title": "Jeff Buckley: Live in Chicago",
@@ -88,12 +88,12 @@
     "imdb_id": "tt0288581"
   },
   {
-    "title": "Taylor Swift | The Eras Tour | The Final Show",
-    "release_year": "2025",
-    "clean_title": "/film/taylor-swift-the-eras-tour-the-final-show/",
+    "title": "The Pop Out: Ken & Friends",
+    "release_year": "2024",
+    "clean_title": "/film/the-pop-out-ken-friends/",
     "adult": false,
-    "id": 1562010,
-    "imdb_id": "tt38673135"
+    "id": 1306624,
+    "imdb_id": "tt32655276"
   },
   {
     "title": "The Strokes: MTV $2 Bill Concert",
@@ -102,6 +102,14 @@
     "adult": false,
     "id": 771104,
     "imdb_id": "tt44842725"
+  },
+  {
+    "title": "ROSALÍA, The LUX Tour - Live from Miami",
+    "release_year": "2026",
+    "clean_title": "/film/rosalia-the-lux-tour-live-from-miami/",
+    "adult": false,
+    "id": 1879724,
+    "imdb_id": "tt53974306"
   },
   {
     "title": "Folklore: The Long Pond Studio Sessions",
@@ -120,6 +128,22 @@
     "imdb_id": "tt3155804"
   },
   {
+    "title": "Twenty One Pilots: More Than We Ever Imagined",
+    "release_year": "2026",
+    "clean_title": "/film/twenty-one-pilots-more-than-we-ever-imagined/",
+    "adult": false,
+    "id": 1612063,
+    "imdb_id": "tt39315536"
+  },
+  {
+    "title": "My Chemical Romance: The Black Parade Is Dead!",
+    "release_year": "2008",
+    "clean_title": "/film/my-chemical-romance-the-black-parade-is-dead/",
+    "adult": false,
+    "id": 79712,
+    "imdb_id": "tt1239310"
+  },
+  {
     "title": "Taylor Swift: Reputation Stadium Tour",
     "release_year": "2018",
     "clean_title": "/film/taylor-swift-reputation-stadium-tour/",
@@ -136,38 +160,6 @@
     "imdb_id": "tt23709056"
   },
   {
-    "title": "My Chemical Romance: The Black Parade Is Dead!",
-    "release_year": "2008",
-    "clean_title": "/film/my-chemical-romance-the-black-parade-is-dead/",
-    "adult": false,
-    "id": 79712,
-    "imdb_id": "tt1239310"
-  },
-  {
-    "title": "Twenty One Pilots: More Than We Ever Imagined",
-    "release_year": "2026",
-    "clean_title": "/film/twenty-one-pilots-more-than-we-ever-imagined/",
-    "adult": false,
-    "id": 1612063,
-    "imdb_id": "tt39315536"
-  },
-  {
-    "title": "Kendrick Lamar Live: The Big Steppers Tour",
-    "release_year": "2022",
-    "clean_title": "/film/kendrick-lamar-live-the-big-steppers-tour/",
-    "adult": false,
-    "id": 1007028,
-    "imdb_id": "tt22940628"
-  },
-  {
-    "title": "Madonna: The Celebration Tour in Rio",
-    "release_year": "2024",
-    "clean_title": "/film/madonna-the-celebration-tour-in-rio/",
-    "adult": false,
-    "id": 1280042,
-    "imdb_id": "tt31945362"
-  },
-  {
     "title": "Where the Light Is: John Mayer Live in Los Angeles",
     "release_year": "2008",
     "clean_title": "/film/where-the-light-is-john-mayer-live-in-los/",
@@ -176,27 +168,35 @@
     "imdb_id": "tt1270491"
   },
   {
+    "title": "Portishead: Roseland New York",
+    "release_year": "1998",
+    "clean_title": "/film/portishead-roseland-new-york/",
+    "adult": false,
+    "id": 15520,
+    "imdb_id": "tt0133157"
+  },
+  {
+    "title": "Michael Jackson: Live at Wembley July 16, 1988",
+    "release_year": "2012",
+    "clean_title": "/film/michael-jackson-live-at-wembley-july-16-1988/",
+    "adult": false,
+    "id": 118403,
+    "imdb_id": "tt2622038"
+  },
+  {
+    "title": "BTS WORLD TOUR [ARIRANG] in Busan",
+    "release_year": "2026",
+    "clean_title": "/film/bts-world-tour-arirang-in-busan/",
+    "adult": false,
+    "id": 1701849,
+    "imdb_id": "tt42867738"
+  },
+  {
     "title": "Twenty One Pilots: Livestream Experience",
     "release_year": "2021",
     "clean_title": "/film/twenty-one-pilots-livestream-experience/",
     "adult": false,
     "id": 832199,
     "imdb_id": "tt14717082"
-  },
-  {
-    "title": "Red Hot Chili Peppers: Live at Slane Castle",
-    "release_year": "2003",
-    "clean_title": "/film/red-hot-chili-peppers-live-at-slane-castle-2003/",
-    "adult": false,
-    "id": 20425,
-    "imdb_id": "tt0391418"
-  },
-  {
-    "title": "BTS: Yet to Come in Cinemas",
-    "release_year": "2023",
-    "clean_title": "/film/bts-yet-to-come-in-cinemas/",
-    "adult": false,
-    "id": 1063453,
-    "imdb_id": "tt24807190"
   }
 ]

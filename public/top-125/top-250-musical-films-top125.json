@@ -32,20 +32,20 @@
     "imdb_id": "tt0059742"
   },
   {
-    "title": "The Lion King",
-    "release_year": "1994",
-    "clean_title": "/film/the-lion-king/",
-    "adult": false,
-    "id": 8587,
-    "imdb_id": "tt0110357"
-  },
-  {
     "title": "Dancer in the Dark",
     "release_year": "2000",
     "clean_title": "/film/dancer-in-the-dark/",
     "adult": false,
     "id": 16,
     "imdb_id": "tt0168629"
+  },
+  {
+    "title": "The Lion King",
+    "release_year": "1994",
+    "clean_title": "/film/the-lion-king/",
+    "adult": false,
+    "id": 8587,
+    "imdb_id": "tt0110357"
   },
   {
     "title": "Memories of Matsuko",
@@ -78,14 +78,6 @@
     "adult": false,
     "id": 41053,
     "imdb_id": "tt0050870"
-  },
-  {
-    "title": "3 Idiots",
-    "release_year": "2009",
-    "clean_title": "/film/3-idiots/",
-    "adult": false,
-    "id": 20453,
-    "imdb_id": "tt1187043"
   },
   {
     "title": "Cabaret",
@@ -176,12 +168,12 @@
     "imdb_id": "tt1909796"
   },
   {
-    "title": "Sinners",
-    "release_year": "2025",
-    "clean_title": "/film/sinners-2025/",
+    "title": "The Prince of Egypt",
+    "release_year": "1998",
+    "clean_title": "/film/the-prince-of-egypt/",
     "adult": false,
-    "id": 1233413,
-    "imdb_id": "tt31193180"
+    "id": 9837,
+    "imdb_id": "tt0120794"
   },
   {
     "title": "West Indies: The Fugitive Slaves of Liberty",
@@ -192,12 +184,12 @@
     "imdb_id": "tt0080125"
   },
   {
-    "title": "The Prince of Egypt",
-    "release_year": "1998",
-    "clean_title": "/film/the-prince-of-egypt/",
+    "title": "Sinners",
+    "release_year": "2025",
+    "clean_title": "/film/sinners-2025/",
     "adult": false,
-    "id": 9837,
-    "imdb_id": "tt0120794"
+    "id": 1233413,
+    "imdb_id": "tt31193180"
   },
   {
     "title": "Hedwig and the Angry Inch",
@@ -216,6 +208,22 @@
     "imdb_id": "tt0076276"
   },
   {
+    "title": "The Muppet Christmas Carol",
+    "release_year": "1992",
+    "clean_title": "/film/the-muppet-christmas-carol/",
+    "adult": false,
+    "id": 10437,
+    "imdb_id": "tt0104940"
+  },
+  {
+    "title": "Tangled",
+    "release_year": "2010",
+    "clean_title": "/film/tangled-2010/",
+    "adult": false,
+    "id": 38757,
+    "imdb_id": "tt0398286"
+  },
+  {
     "title": "True Stories",
     "release_year": "1986",
     "clean_title": "/film/true-stories/",
@@ -232,14 +240,6 @@
     "imdb_id": "tt27367464"
   },
   {
-    "title": "Tangled",
-    "release_year": "2010",
-    "clean_title": "/film/tangled-2010/",
-    "adult": false,
-    "id": 38757,
-    "imdb_id": "tt0398286"
-  },
-  {
     "title": "The Rocky Horror Picture Show",
     "release_year": "1975",
     "clean_title": "/film/the-rocky-horror-picture-show/",
@@ -254,6 +254,14 @@
     "adult": false,
     "id": 1212121,
     "imdb_id": "tt35301431"
+  },
+  {
+    "title": "The Debut",
+    "release_year": "2026",
+    "clean_title": "/film/the-debut-2026/",
+    "adult": false,
+    "id": 1391239,
+    "imdb_id": "tt34718200"
   },
   {
     "title": "Sing Street",
@@ -280,12 +288,12 @@
     "imdb_id": "tt1024943"
   },
   {
-    "title": "The Muppet Christmas Carol",
-    "release_year": "1992",
-    "clean_title": "/film/the-muppet-christmas-carol/",
+    "title": "Chicago",
+    "release_year": "2002",
+    "clean_title": "/film/chicago/",
     "adult": false,
-    "id": 10437,
-    "imdb_id": "tt0104940"
+    "id": 1574,
+    "imdb_id": "tt0299658"
   },
   {
     "title": "The Muppet Movie",
@@ -294,14 +302,6 @@
     "adult": false,
     "id": 11176,
     "imdb_id": "tt0079588"
-  },
-  {
-    "title": "Chicago",
-    "release_year": "2002",
-    "clean_title": "/film/chicago/",
-    "adult": false,
-    "id": 1574,
-    "imdb_id": "tt0299658"
   },
   {
     "title": "Dilwale Dulhania Le Jayenge",
@@ -376,20 +376,20 @@
     "imdb_id": "tt0066207"
   },
   {
-    "title": "Guillermo del Toro's Pinocchio",
-    "release_year": "2022",
-    "clean_title": "/film/guillermo-del-toros-pinocchio/",
-    "adult": false,
-    "id": 555604,
-    "imdb_id": "tt1488589"
-  },
-  {
     "title": "Funny Girl",
     "release_year": "1968",
     "clean_title": "/film/funny-girl/",
     "adult": false,
     "id": 16085,
     "imdb_id": "tt0062994"
+  },
+  {
+    "title": "Guillermo del Toro's Pinocchio",
+    "release_year": "2022",
+    "clean_title": "/film/guillermo-del-toros-pinocchio/",
+    "adult": false,
+    "id": 555604,
+    "imdb_id": "tt1488589"
   },
   {
     "title": "Hellzapoppin'",
@@ -408,20 +408,20 @@
     "imdb_id": "tt0156610"
   },
   {
-    "title": "I Knew Her Well",
-    "release_year": "1965",
-    "clean_title": "/film/i-knew-her-well/",
+    "title": "Emmet Otter's Jug-Band Christmas",
+    "release_year": "1977",
+    "clean_title": "/film/emmet-otters-jug-band-christmas/",
     "adult": false,
-    "id": 59336,
-    "imdb_id": "tt0060545"
+    "id": 20785,
+    "imdb_id": "tt0075988"
   },
   {
-    "title": "The Nightmare Before Christmas",
-    "release_year": "1993",
-    "clean_title": "/film/the-nightmare-before-christmas/",
+    "title": "Veer-Zaara",
+    "release_year": "2004",
+    "clean_title": "/film/veer-zaara/",
     "adult": false,
-    "id": 9479,
-    "imdb_id": "tt0107688"
+    "id": 4251,
+    "imdb_id": "tt0420332"
   },
   {
     "title": "The Wicker Man",
@@ -432,12 +432,12 @@
     "imdb_id": "tt0070917"
   },
   {
-    "title": "Emmet Otter's Jug-Band Christmas",
-    "release_year": "1977",
-    "clean_title": "/film/emmet-otters-jug-band-christmas/",
+    "title": "The Nightmare Before Christmas",
+    "release_year": "1993",
+    "clean_title": "/film/the-nightmare-before-christmas/",
     "adult": false,
-    "id": 20785,
-    "imdb_id": "tt0075988"
+    "id": 9479,
+    "imdb_id": "tt0107688"
   },
   {
     "title": "Sholay",
@@ -446,14 +446,6 @@
     "adult": false,
     "id": 12259,
     "imdb_id": "tt0073707"
-  },
-  {
-    "title": "Veer-Zaara",
-    "release_year": "2004",
-    "clean_title": "/film/veer-zaara/",
-    "adult": false,
-    "id": 4251,
-    "imdb_id": "tt0420332"
   },
   {
     "title": "Yellow Submarine",
@@ -504,6 +496,14 @@
     "imdb_id": "tt0248126"
   },
   {
+    "title": "Mama",
+    "release_year": "1977",
+    "clean_title": "/film/mama-1977/",
+    "adult": false,
+    "id": 38323,
+    "imdb_id": "tt0076340"
+  },
+  {
     "title": "Kaagaz Ke Phool",
     "release_year": "1959",
     "clean_title": "/film/kaagaz-ke-phool/",
@@ -536,6 +536,14 @@
     "imdb_id": "tt0169102"
   },
   {
+    "title": "Guide",
+    "release_year": "1965",
+    "clean_title": "/film/guide/",
+    "adult": false,
+    "id": 80484,
+    "imdb_id": "tt0059246"
+  },
+  {
     "title": "Corpse Bride",
     "release_year": "2005",
     "clean_title": "/film/corpse-bride/",
@@ -544,20 +552,20 @@
     "imdb_id": "tt0121164"
   },
   {
-    "title": "Barbie and the Diamond Castle",
-    "release_year": "2008",
-    "clean_title": "/film/barbie-and-the-diamond-castle/",
-    "adult": false,
-    "id": 13004,
-    "imdb_id": "tt1294138"
-  },
-  {
     "title": "A Boy Named Charlie Brown",
     "release_year": "1969",
     "clean_title": "/film/a-boy-named-charlie-brown/",
     "adult": false,
     "id": 15374,
     "imdb_id": "tt0064107"
+  },
+  {
+    "title": "Barbie and the Diamond Castle",
+    "release_year": "2008",
+    "clean_title": "/film/barbie-and-the-diamond-castle/",
+    "adult": false,
+    "id": 13004,
+    "imdb_id": "tt1294138"
   },
   {
     "title": "Jab We Met",
@@ -574,14 +582,6 @@
     "adult": false,
     "id": 26247,
     "imdb_id": "tt0112553"
-  },
-  {
-    "title": "Guide",
-    "release_year": "1965",
-    "clean_title": "/film/guide/",
-    "adult": false,
-    "id": 80484,
-    "imdb_id": "tt0059246"
   },
   {
     "title": "Blood Wedding",
@@ -616,14 +616,6 @@
     "imdb_id": "tt0084865"
   },
   {
-    "title": "The Wizard of Oz",
-    "release_year": "1939",
-    "clean_title": "/film/the-wizard-of-oz-1939/",
-    "adult": false,
-    "id": 630,
-    "imdb_id": "tt0032138"
-  },
-  {
     "title": "Aladdin",
     "release_year": "1992",
     "clean_title": "/film/aladdin/",
@@ -640,14 +632,6 @@
     "imdb_id": "tt0091419"
   },
   {
-    "title": "Mama",
-    "release_year": "1977",
-    "clean_title": "/film/mama-1977/",
-    "adult": false,
-    "id": 38323,
-    "imdb_id": "tt0076340"
-  },
-  {
     "title": "Inu-Oh",
     "release_year": "2021",
     "clean_title": "/film/inu-oh/",
@@ -656,28 +640,12 @@
     "imdb_id": "tt10540510"
   },
   {
-    "title": "Bubble Bath",
-    "release_year": "1980",
-    "clean_title": "/film/bubble-bath/",
+    "title": "The Wizard of Oz",
+    "release_year": "1939",
+    "clean_title": "/film/the-wizard-of-oz-1939/",
     "adult": false,
-    "id": 250906,
-    "imdb_id": "tt0079258"
-  },
-  {
-    "title": "A Night at the Opera",
-    "release_year": "1935",
-    "clean_title": "/film/a-night-at-the-opera/",
-    "adult": false,
-    "id": 37719,
-    "imdb_id": "tt0026778"
-  },
-  {
-    "title": "Ordinary Miracle",
-    "release_year": "1978",
-    "clean_title": "/film/ordinary-miracle/",
-    "adult": false,
-    "id": 27935,
-    "imdb_id": "tt0186408"
+    "id": 630,
+    "imdb_id": "tt0032138"
   },
   {
     "title": "Monster High: Boo York, Boo York",
@@ -688,20 +656,28 @@
     "imdb_id": "tt4779496"
   },
   {
+    "title": "A Night at the Opera",
+    "release_year": "1935",
+    "clean_title": "/film/a-night-at-the-opera/",
+    "adult": false,
+    "id": 37719,
+    "imdb_id": "tt0026778"
+  },
+  {
+    "title": "Bubble Bath",
+    "release_year": "1980",
+    "clean_title": "/film/bubble-bath/",
+    "adult": false,
+    "id": 250906,
+    "imdb_id": "tt0079258"
+  },
+  {
     "title": "A Hard Day's Night",
     "release_year": "1964",
     "clean_title": "/film/a-hard-days-night/",
     "adult": false,
     "id": 704,
     "imdb_id": "tt0058182"
-  },
-  {
-    "title": "This Is Spinal Tap",
-    "release_year": "1984",
-    "clean_title": "/film/this-is-spinal-tap/",
-    "adult": false,
-    "id": 11031,
-    "imdb_id": "tt0088258"
   },
   {
     "title": "A Star Is Born",
@@ -712,12 +688,20 @@
     "imdb_id": "tt0047522"
   },
   {
-    "title": "Scott Pilgrim vs. the World",
-    "release_year": "2010",
-    "clean_title": "/film/scott-pilgrim-vs-the-world/",
+    "title": "This Is Spinal Tap",
+    "release_year": "1984",
+    "clean_title": "/film/this-is-spinal-tap/",
     "adult": false,
-    "id": 22538,
-    "imdb_id": "tt0446029"
+    "id": 11031,
+    "imdb_id": "tt0088258"
+  },
+  {
+    "title": "Ordinary Miracle",
+    "release_year": "1978",
+    "clean_title": "/film/ordinary-miracle/",
+    "adult": false,
+    "id": 27935,
+    "imdb_id": "tt0186408"
   },
   {
     "title": "Gold Diggers of 1933",
@@ -726,6 +710,14 @@
     "adult": false,
     "id": 31511,
     "imdb_id": "tt0024069"
+  },
+  {
+    "title": "Scott Pilgrim vs. the World",
+    "release_year": "2010",
+    "clean_title": "/film/scott-pilgrim-vs-the-world/",
+    "adult": false,
+    "id": 22538,
+    "imdb_id": "tt0446029"
   },
   {
     "title": "French Cancan",
@@ -744,20 +736,20 @@
     "imdb_id": "tt0045810"
   },
   {
-    "title": "South Park: Bigger, Longer & Uncut",
-    "release_year": "1999",
-    "clean_title": "/film/south-park-bigger-longer-uncut/",
-    "adult": false,
-    "id": 9473,
-    "imdb_id": "tt0158983"
-  },
-  {
     "title": "Vikram",
     "release_year": "2022",
     "clean_title": "/film/vikram-2022/",
     "adult": false,
     "id": 743563,
     "imdb_id": "tt9179430"
+  },
+  {
+    "title": "South Park: Bigger, Longer & Uncut",
+    "release_year": "1999",
+    "clean_title": "/film/south-park-bigger-longer-uncut/",
+    "adult": false,
+    "id": 9473,
+    "imdb_id": "tt0158983"
   },
   {
     "title": "Mamma Mia!",
@@ -784,12 +776,12 @@
     "imdb_id": "tt8721424"
   },
   {
-    "title": "Topsy-Turvy",
-    "release_year": "1999",
-    "clean_title": "/film/topsy-turvy/",
+    "title": "The Boy Friend",
+    "release_year": "1971",
+    "clean_title": "/film/the-boy-friend/",
     "adult": false,
-    "id": 46435,
-    "imdb_id": "tt0151568"
+    "id": 31515,
+    "imdb_id": "tt0066858"
   },
   {
     "title": "Hercules",
@@ -800,28 +792,12 @@
     "imdb_id": "tt0119282"
   },
   {
-    "title": "The Boy Friend",
-    "release_year": "1971",
-    "clean_title": "/film/the-boy-friend/",
+    "title": "Topsy-Turvy",
+    "release_year": "1999",
+    "clean_title": "/film/topsy-turvy/",
     "adult": false,
-    "id": 31515,
-    "imdb_id": "tt0066858"
-  },
-  {
-    "title": "Return of the Prodigal Son",
-    "release_year": "1976",
-    "clean_title": "/film/return-of-the-prodigal-son/",
-    "adult": false,
-    "id": 115233,
-    "imdb_id": "tt0074168"
-  },
-  {
-    "title": "West Side Story",
-    "release_year": "1961",
-    "clean_title": "/film/west-side-story/",
-    "adult": false,
-    "id": 1725,
-    "imdb_id": "tt0055614"
+    "id": 46435,
+    "imdb_id": "tt0151568"
   },
   {
     "title": "Kal Ho Naa Ho",
@@ -832,12 +808,28 @@
     "imdb_id": "tt0347304"
   },
   {
+    "title": "West Side Story",
+    "release_year": "1961",
+    "clean_title": "/film/west-side-story/",
+    "adult": false,
+    "id": 1725,
+    "imdb_id": "tt0055614"
+  },
+  {
     "title": "The Happiness of the Katakuris",
     "release_year": "2001",
     "clean_title": "/film/the-happiness-of-the-katakuris/",
     "adult": false,
     "id": 16184,
     "imdb_id": "tt0304262"
+  },
+  {
+    "title": "Return of the Prodigal Son",
+    "release_year": "1976",
+    "clean_title": "/film/return-of-the-prodigal-son/",
+    "adult": false,
+    "id": 115233,
+    "imdb_id": "tt0074168"
   },
   {
     "title": "The Commitments",
@@ -856,20 +848,12 @@
     "imdb_id": "tt0120879"
   },
   {
-    "title": "Victims of Sin",
-    "release_year": "1951",
-    "clean_title": "/film/victims-of-sin/",
+    "title": "The Book of Life",
+    "release_year": "2014",
+    "clean_title": "/film/the-book-of-life-2014/",
     "adult": false,
-    "id": 118009,
-    "imdb_id": "tt0043115"
-  },
-  {
-    "title": "La Vie en Rose",
-    "release_year": "2007",
-    "clean_title": "/film/la-vie-en-rose/",
-    "adult": false,
-    "id": 1407,
-    "imdb_id": "tt0450188"
+    "id": 228326,
+    "imdb_id": "tt2262227"
   },
   {
     "title": "Lootera",
@@ -880,6 +864,14 @@
     "imdb_id": "tt2224317"
   },
   {
+    "title": "La Vie en Rose",
+    "release_year": "2007",
+    "clean_title": "/film/la-vie-en-rose/",
+    "adult": false,
+    "id": 1407,
+    "imdb_id": "tt0450188"
+  },
+  {
     "title": "Devdas",
     "release_year": "2002",
     "clean_title": "/film/devdas-2002/",
@@ -888,12 +880,12 @@
     "imdb_id": "tt0238936"
   },
   {
-    "title": "The Book of Life",
-    "release_year": "2014",
-    "clean_title": "/film/the-book-of-life-2014/",
+    "title": "Victims of Sin",
+    "release_year": "1951",
+    "clean_title": "/film/victims-of-sin/",
     "adult": false,
-    "id": 228326,
-    "imdb_id": "tt2262227"
+    "id": 118009,
+    "imdb_id": "tt0043115"
   },
   {
     "title": "Highway",
@@ -904,14 +896,6 @@
     "imdb_id": "tt2980794"
   },
   {
-    "title": "The Tales of Hoffmann",
-    "release_year": "1951",
-    "clean_title": "/film/the-tales-of-hoffmann/",
-    "adult": false,
-    "id": 44334,
-    "imdb_id": "tt0044103"
-  },
-  {
     "title": "Hello, Dolly!",
     "release_year": "1969",
     "clean_title": "/film/hello-dolly/",
@@ -920,12 +904,12 @@
     "imdb_id": "tt0064418"
   },
   {
-    "title": "Top Hat",
-    "release_year": "1935",
-    "clean_title": "/film/top-hat/",
+    "title": "The Tales of Hoffmann",
+    "release_year": "1951",
+    "clean_title": "/film/the-tales-of-hoffmann/",
     "adult": false,
-    "id": 3080,
-    "imdb_id": "tt0027125"
+    "id": 44334,
+    "imdb_id": "tt0044103"
   },
   {
     "title": "Jack and the Cuckoo-Clock Heart",
@@ -936,36 +920,12 @@
     "imdb_id": "tt1181840"
   },
   {
-    "title": "Gulaal",
-    "release_year": "2009",
-    "clean_title": "/film/gulaal/",
+    "title": "Top Hat",
+    "release_year": "1935",
+    "clean_title": "/film/top-hat/",
     "adult": false,
-    "id": 21625,
-    "imdb_id": "tt1261047"
-  },
-  {
-    "title": "Walk the Line",
-    "release_year": "2005",
-    "clean_title": "/film/walk-the-line/",
-    "adult": false,
-    "id": 69,
-    "imdb_id": "tt0358273"
-  },
-  {
-    "title": "Waiting for Guffman",
-    "release_year": "1996",
-    "clean_title": "/film/waiting-for-guffman/",
-    "adult": false,
-    "id": 16448,
-    "imdb_id": "tt0118111"
-  },
-  {
-    "title": "The Band Wagon",
-    "release_year": "1953",
-    "clean_title": "/film/the-band-wagon/",
-    "adult": false,
-    "id": 29376,
-    "imdb_id": "tt0045537"
+    "id": 3080,
+    "imdb_id": "tt0027125"
   },
   {
     "title": "My Little Pony: Equestria Girls",
@@ -976,6 +936,22 @@
     "imdb_id": "tt2908228"
   },
   {
+    "title": "Walk the Line",
+    "release_year": "2005",
+    "clean_title": "/film/walk-the-line/",
+    "adult": false,
+    "id": 69,
+    "imdb_id": "tt0358273"
+  },
+  {
+    "title": "The Band Wagon",
+    "release_year": "1953",
+    "clean_title": "/film/the-band-wagon/",
+    "adult": false,
+    "id": 29376,
+    "imdb_id": "tt0045537"
+  },
+  {
     "title": "Cosmic Princess Kaguya!",
     "release_year": "2026",
     "clean_title": "/film/cosmic-princess-kaguya/",
@@ -984,12 +960,36 @@
     "imdb_id": "tt38872297"
   },
   {
+    "title": "Gulaal",
+    "release_year": "2009",
+    "clean_title": "/film/gulaal/",
+    "adult": false,
+    "id": 21625,
+    "imdb_id": "tt1261047"
+  },
+  {
+    "title": "Waiting for Guffman",
+    "release_year": "1996",
+    "clean_title": "/film/waiting-for-guffman/",
+    "adult": false,
+    "id": 16448,
+    "imdb_id": "tt0118111"
+  },
+  {
     "title": "Monty Python's The Meaning of Life",
     "release_year": "1983",
     "clean_title": "/film/monty-pythons-the-meaning-of-life/",
     "adult": false,
     "id": 4543,
     "imdb_id": "tt0085959"
+  },
+  {
+    "title": "Yeh Jawaani Hai Deewani",
+    "release_year": "2013",
+    "clean_title": "/film/yeh-jawaani-hai-deewani/",
+    "adult": false,
+    "id": 185008,
+    "imdb_id": "tt2178470"
   },
   {
     "title": "Meet Me in St. Louis",

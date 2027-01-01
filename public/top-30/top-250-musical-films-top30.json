@@ -32,20 +32,20 @@
     "imdb_id": "tt0059742"
   },
   {
-    "title": "The Lion King",
-    "release_year": "1994",
-    "clean_title": "/film/the-lion-king/",
-    "adult": false,
-    "id": 8587,
-    "imdb_id": "tt0110357"
-  },
-  {
     "title": "Dancer in the Dark",
     "release_year": "2000",
     "clean_title": "/film/dancer-in-the-dark/",
     "adult": false,
     "id": 16,
     "imdb_id": "tt0168629"
+  },
+  {
+    "title": "The Lion King",
+    "release_year": "1994",
+    "clean_title": "/film/the-lion-king/",
+    "adult": false,
+    "id": 8587,
+    "imdb_id": "tt0110357"
   },
   {
     "title": "Memories of Matsuko",
@@ -78,14 +78,6 @@
     "adult": false,
     "id": 41053,
     "imdb_id": "tt0050870"
-  },
-  {
-    "title": "3 Idiots",
-    "release_year": "2009",
-    "clean_title": "/film/3-idiots/",
-    "adult": false,
-    "id": 20453,
-    "imdb_id": "tt1187043"
   },
   {
     "title": "Cabaret",
@@ -176,12 +168,12 @@
     "imdb_id": "tt1909796"
   },
   {
-    "title": "Sinners",
-    "release_year": "2025",
-    "clean_title": "/film/sinners-2025/",
+    "title": "The Prince of Egypt",
+    "release_year": "1998",
+    "clean_title": "/film/the-prince-of-egypt/",
     "adult": false,
-    "id": 1233413,
-    "imdb_id": "tt31193180"
+    "id": 9837,
+    "imdb_id": "tt0120794"
   },
   {
     "title": "West Indies: The Fugitive Slaves of Liberty",
@@ -192,12 +184,12 @@
     "imdb_id": "tt0080125"
   },
   {
-    "title": "The Prince of Egypt",
-    "release_year": "1998",
-    "clean_title": "/film/the-prince-of-egypt/",
+    "title": "Sinners",
+    "release_year": "2025",
+    "clean_title": "/film/sinners-2025/",
     "adult": false,
-    "id": 9837,
-    "imdb_id": "tt0120794"
+    "id": 1233413,
+    "imdb_id": "tt31193180"
   },
   {
     "title": "Hedwig and the Angry Inch",
@@ -216,6 +208,22 @@
     "imdb_id": "tt0076276"
   },
   {
+    "title": "The Muppet Christmas Carol",
+    "release_year": "1992",
+    "clean_title": "/film/the-muppet-christmas-carol/",
+    "adult": false,
+    "id": 10437,
+    "imdb_id": "tt0104940"
+  },
+  {
+    "title": "Tangled",
+    "release_year": "2010",
+    "clean_title": "/film/tangled-2010/",
+    "adult": false,
+    "id": 38757,
+    "imdb_id": "tt0398286"
+  },
+  {
     "title": "True Stories",
     "release_year": "1986",
     "clean_title": "/film/true-stories/",
@@ -230,13 +238,5 @@
     "adult": false,
     "id": 1180629,
     "imdb_id": "tt27367464"
-  },
-  {
-    "title": "Tangled",
-    "release_year": "2010",
-    "clean_title": "/film/tangled-2010/",
-    "adult": false,
-    "id": 38757,
-    "imdb_id": "tt0398286"
   }
 ]

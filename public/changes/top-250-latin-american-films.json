@@ -1,0 +1,43 @@
+{
+  "list": "top-250-latin-american-films.json",
+  "events": [
+    {
+      "date": "2027-01-01",
+      "added": [
+        {
+          "slug": "blood-of-the-condor",
+          "title": "Blood of the Condor",
+          "year": "1969"
+        },
+        {
+          "slug": "the-night-is-fading-away",
+          "title": "The Night Is Fading Away",
+          "year": "2025"
+        },
+        {
+          "slug": "the-house-of-sand",
+          "title": "The House of Sand",
+          "year": "2005"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "monica-and-friends-lessons",
+          "title": "Monica and Friends: Lessons",
+          "year": "2021"
+        },
+        {
+          "slug": "neighboring-sounds",
+          "title": "Neighboring Sounds",
+          "year": "2012"
+        },
+        {
+          "slug": "undertow-2009",
+          "title": "Undertow",
+          "year": "2009"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}
