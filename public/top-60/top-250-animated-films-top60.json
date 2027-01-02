@@ -48,14 +48,6 @@
     "imdb_id": "tt0156887"
   },
   {
-    "title": "Wildwood",
-    "release_year": "2026",
-    "clean_title": "/film/wildwood-2026/",
-    "adult": false,
-    "id": 791523,
-    "imdb_id": "tt2056785"
-  },
-  {
     "title": "Howl's Moving Castle",
     "release_year": "2004",
     "clean_title": "/film/howls-moving-castle/",
@@ -70,6 +62,14 @@
     "adult": false,
     "id": 489412,
     "imdb_id": "tt2396224"
+  },
+  {
+    "title": "Wildwood",
+    "release_year": "2026",
+    "clean_title": "/film/wildwood-2026/",
+    "adult": false,
+    "id": 791523,
+    "imdb_id": "tt2056785"
   },
   {
     "title": "Song of the Sea",
@@ -104,20 +104,20 @@
     "imdb_id": "tt0129167"
   },
   {
-    "title": "Look Back",
-    "release_year": "2024",
-    "clean_title": "/film/look-back-2024/",
-    "adult": false,
-    "id": 1244492,
-    "imdb_id": "tt31711040"
-  },
-  {
     "title": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
     "release_year": "2003",
     "clean_title": "/film/interstella-5555-the-5tory-of-the-5ecret-5tar-5ystem/",
     "adult": false,
     "id": 11049,
     "imdb_id": "tt0368667"
+  },
+  {
+    "title": "Look Back",
+    "release_year": "2024",
+    "clean_title": "/film/look-back-2024/",
+    "adult": false,
+    "id": 1244492,
+    "imdb_id": "tt31711040"
   },
   {
     "title": "Akira",
@@ -256,20 +256,20 @@
     "imdb_id": "tt8430054"
   },
   {
+    "title": "Klaus",
+    "release_year": "2019",
+    "clean_title": "/film/klaus/",
+    "adult": false,
+    "id": 508965,
+    "imdb_id": "tt4729430"
+  },
+  {
     "title": "The Wild Robot",
     "release_year": "2024",
     "clean_title": "/film/the-wild-robot/",
     "adult": false,
     "id": 1184918,
     "imdb_id": "tt29623480"
-  },
-  {
-    "title": "Night Is Short, Walk On Girl",
-    "release_year": "2017",
-    "clean_title": "/film/night-is-short-walk-on-girl/",
-    "adult": false,
-    "id": 430214,
-    "imdb_id": "tt6335734"
   },
   {
     "title": "Revolutionary Girl Utena: The Movie",
@@ -280,20 +280,20 @@
     "imdb_id": "tt0243558"
   },
   {
+    "title": "Night Is Short, Walk On Girl",
+    "release_year": "2017",
+    "clean_title": "/film/night-is-short-walk-on-girl/",
+    "adult": false,
+    "id": 430214,
+    "imdb_id": "tt6335734"
+  },
+  {
     "title": "Nausicaä of the Valley of the Wind",
     "release_year": "1984",
     "clean_title": "/film/nausicaa-of-the-valley-of-the-wind/",
     "adult": false,
     "id": 81,
     "imdb_id": "tt0087544"
-  },
-  {
-    "title": "Coraline",
-    "release_year": "2009",
-    "clean_title": "/film/coraline/",
-    "adult": false,
-    "id": 14836,
-    "imdb_id": "tt0327597"
   },
   {
     "title": "Vampire Hunter D: Bloodlust",
@@ -304,12 +304,12 @@
     "imdb_id": "tt0216651"
   },
   {
-    "title": "Klaus",
-    "release_year": "2019",
-    "clean_title": "/film/klaus/",
+    "title": "Coraline",
+    "release_year": "2009",
+    "clean_title": "/film/coraline/",
     "adult": false,
-    "id": 508965,
-    "imdb_id": "tt4729430"
+    "id": 14836,
+    "imdb_id": "tt0327597"
   },
   {
     "title": "My Neighbor Totoro",
@@ -328,20 +328,20 @@
     "imdb_id": "tt0113824"
   },
   {
-    "title": "My Life as a Zucchini",
-    "release_year": "2016",
-    "clean_title": "/film/my-life-as-a-zucchini/",
-    "adult": false,
-    "id": 393559,
-    "imdb_id": "tt2321405"
-  },
-  {
     "title": "Ernest & Celestine",
     "release_year": "2012",
     "clean_title": "/film/ernest-celestine/",
     "adult": false,
     "id": 126319,
     "imdb_id": "tt1816518"
+  },
+  {
+    "title": "My Life as a Zucchini",
+    "release_year": "2016",
+    "clean_title": "/film/my-life-as-a-zucchini/",
+    "adult": false,
+    "id": 393559,
+    "imdb_id": "tt2321405"
   },
   {
     "title": "Blue Giant",
@@ -384,12 +384,12 @@
     "imdb_id": "tt0124770"
   },
   {
-    "title": "Iron Boy",
+    "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
     "release_year": "2026",
-    "clean_title": "/film/iron-boy/",
+    "clean_title": "/film/chiikawa-the-movie-the-secret-of-the-mermaid/",
     "adult": false,
-    "id": 947493,
-    "imdb_id": "tt36639956"
+    "id": 1586876,
+    "imdb_id": "tt39026173"
   },
   {
     "title": "How to Train Your Dragon",
@@ -400,12 +400,12 @@
     "imdb_id": "tt0892769"
   },
   {
-    "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
+    "title": "Iron Boy",
     "release_year": "2026",
-    "clean_title": "/film/chiikawa-the-movie-the-secret-of-the-mermaid/",
+    "clean_title": "/film/iron-boy/",
     "adult": false,
-    "id": 1586876,
-    "imdb_id": "tt39026173"
+    "id": 947493,
+    "imdb_id": "tt36639956"
   },
   {
     "title": "Redline",
@@ -432,6 +432,14 @@
     "imdb_id": "tt0097814"
   },
   {
+    "title": "Cowboy Bebop: The Movie",
+    "release_year": "2001",
+    "clean_title": "/film/cowboy-bebop-the-movie/",
+    "adult": false,
+    "id": 11299,
+    "imdb_id": "tt0275277"
+  },
+  {
     "title": "Princes and Princesses",
     "release_year": "2000",
     "clean_title": "/film/princes-and-princesses/",
@@ -446,14 +454,6 @@
     "adult": false,
     "id": 499537,
     "imdb_id": "tt8173728"
-  },
-  {
-    "title": "Cowboy Bebop: The Movie",
-    "release_year": "2001",
-    "clean_title": "/film/cowboy-bebop-the-movie/",
-    "adult": false,
-    "id": 11299,
-    "imdb_id": "tt0275277"
   },
   {
     "title": "Ponyo",

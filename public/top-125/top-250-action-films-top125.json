@@ -64,6 +64,14 @@
     "imdb_id": "tt9362722"
   },
   {
+    "title": "Love Exposure",
+    "release_year": "2008",
+    "clean_title": "/film/love-exposure/",
+    "adult": false,
+    "id": 28422,
+    "imdb_id": "tt1128075"
+  },
+  {
     "title": "Spider-Man: Into the Spider-Verse",
     "release_year": "2018",
     "clean_title": "/film/spider-man-into-the-spider-verse/",
@@ -96,14 +104,6 @@
     "imdb_id": "tt0015324"
   },
   {
-    "title": "The Odyssey",
-    "release_year": "2026",
-    "clean_title": "/film/the-odyssey-2026/",
-    "adult": false,
-    "id": 1368337,
-    "imdb_id": "tt33764258"
-  },
-  {
     "title": "Heat",
     "release_year": "1995",
     "clean_title": "/film/heat-1995/",
@@ -112,12 +112,28 @@
     "imdb_id": "tt0113277"
   },
   {
+    "title": "The Odyssey",
+    "release_year": "2026",
+    "clean_title": "/film/the-odyssey-2026/",
+    "adult": false,
+    "id": 1368337,
+    "imdb_id": "tt33764258"
+  },
+  {
     "title": "Children of Men",
     "release_year": "2006",
     "clean_title": "/film/children-of-men/",
     "adult": false,
     "id": 9693,
     "imdb_id": "tt0206634"
+  },
+  {
+    "title": "Yojimbo",
+    "release_year": "1961",
+    "clean_title": "/film/yojimbo/",
+    "adult": false,
+    "id": 11878,
+    "imdb_id": "tt0055630"
   },
   {
     "title": "Evangelion: 3.0+1.0 Thrice Upon a Time",
@@ -184,6 +200,14 @@
     "imdb_id": "tt6710474"
   },
   {
+    "title": "Kireedam",
+    "release_year": "1989",
+    "clean_title": "/film/kireedam-1989/",
+    "adult": false,
+    "id": 191017,
+    "imdb_id": "tt0237376"
+  },
+  {
     "title": "Kagemusha",
     "release_year": "1980",
     "clean_title": "/film/kagemusha/",
@@ -222,14 +246,6 @@
     "adult": false,
     "id": 579974,
     "imdb_id": "tt8178634"
-  },
-  {
-    "title": "Kireedam",
-    "release_year": "1989",
-    "clean_title": "/film/kireedam-1989/",
-    "adult": false,
-    "id": 191017,
-    "imdb_id": "tt0237376"
   },
   {
     "title": "Gangs of Wasseypur – Part 2",
@@ -271,6 +287,22 @@
     "imdb_id": "tt0097202"
   },
   {
+    "title": "The General",
+    "release_year": "1926",
+    "clean_title": "/film/the-general/",
+    "adult": false,
+    "id": 961,
+    "imdb_id": "tt0017925"
+  },
+  {
+    "title": "The Legend of Hei 2",
+    "release_year": "2025",
+    "clean_title": "/film/the-legend-of-hei-2/",
+    "adult": false,
+    "id": 1144107,
+    "imdb_id": "tt37284198"
+  },
+  {
     "title": "The Garden of Sinners: Paradox Spiral",
     "release_year": "2008",
     "clean_title": "/film/the-garden-of-sinners-paradox-spiral/",
@@ -285,14 +317,6 @@
     "adult": false,
     "id": 316776,
     "imdb_id": "tt1813757"
-  },
-  {
-    "title": "The Legend of Hei 2",
-    "release_year": "2025",
-    "clean_title": "/film/the-legend-of-hei-2/",
-    "adult": false,
-    "id": 1144107,
-    "imdb_id": "tt37284198"
   },
   {
     "title": "Mad Max: Fury Road",
@@ -319,20 +343,20 @@
     "imdb_id": "tt0086250"
   },
   {
-    "title": "Fallen Angels",
-    "release_year": "1995",
-    "clean_title": "/film/fallen-angels/",
-    "adult": false,
-    "id": 11220,
-    "imdb_id": "tt0112913"
-  },
-  {
     "title": "Raiders of the Lost Ark",
     "release_year": "1981",
     "clean_title": "/film/raiders-of-the-lost-ark/",
     "adult": false,
     "id": 85,
     "imdb_id": "tt0082971"
+  },
+  {
+    "title": "Fallen Angels",
+    "release_year": "1995",
+    "clean_title": "/film/fallen-angels/",
+    "adult": false,
+    "id": 11220,
+    "imdb_id": "tt0112913"
   },
   {
     "title": "Redline",
@@ -349,6 +373,14 @@
     "adult": false,
     "id": 1059,
     "imdb_id": "tt0051808"
+  },
+  {
+    "title": "Star Wars: Episode III – Revenge of the Sith",
+    "release_year": "2005",
+    "clean_title": "/film/star-wars-episode-iii-revenge-of-the-sith/",
+    "adult": false,
+    "id": 1895,
+    "imdb_id": "tt0121766"
   },
   {
     "title": "The Sword of Doom",
@@ -375,20 +407,12 @@
     "imdb_id": "tt0275277"
   },
   {
-    "title": "Star Wars: Episode III – Revenge of the Sith",
-    "release_year": "2005",
-    "clean_title": "/film/star-wars-episode-iii-revenge-of-the-sith/",
+    "title": "Aaranya Kaandam",
+    "release_year": "2011",
+    "clean_title": "/film/aaranya-kaandam/",
     "adult": false,
-    "id": 1895,
-    "imdb_id": "tt0121766"
-  },
-  {
-    "title": "Logan",
-    "release_year": "2017",
-    "clean_title": "/film/logan-2017/",
-    "adult": false,
-    "id": 263115,
-    "imdb_id": "tt3315342"
+    "id": 119123,
+    "imdb_id": "tt1496729"
   },
   {
     "title": "Lady Snowblood",
@@ -407,20 +431,20 @@
     "imdb_id": "tt0108188"
   },
   {
-    "title": "Aaranya Kaandam",
-    "release_year": "2011",
-    "clean_title": "/film/aaranya-kaandam/",
+    "title": "Logan",
+    "release_year": "2017",
+    "clean_title": "/film/logan-2017/",
     "adult": false,
-    "id": 119123,
-    "imdb_id": "tt1496729"
+    "id": 263115,
+    "imdb_id": "tt3315342"
   },
   {
-    "title": "Ne Zha 2",
-    "release_year": "2025",
-    "clean_title": "/film/ne-zha-2/",
+    "title": "Nadodikkattu",
+    "release_year": "1987",
+    "clean_title": "/film/nadodikkattu/",
     "adult": false,
-    "id": 980477,
-    "imdb_id": "tt34956443"
+    "id": 275366,
+    "imdb_id": "tt0282778"
   },
   {
     "title": "Tekkonkinkreet",
@@ -429,6 +453,14 @@
     "adult": false,
     "id": 13754,
     "imdb_id": "tt0831888"
+  },
+  {
+    "title": "Ne Zha 2",
+    "release_year": "2025",
+    "clean_title": "/film/ne-zha-2/",
+    "adult": false,
+    "id": 980477,
+    "imdb_id": "tt34956443"
   },
   {
     "title": "Ben-Hur",
@@ -455,14 +487,6 @@
     "imdb_id": "tt0097576"
   },
   {
-    "title": "Aliens",
-    "release_year": "1986",
-    "clean_title": "/film/aliens/",
-    "adult": false,
-    "id": 679,
-    "imdb_id": "tt0090605"
-  },
-  {
     "title": "Pudhupettai",
     "release_year": "2006",
     "clean_title": "/film/pudhupettai/",
@@ -471,28 +495,12 @@
     "imdb_id": "tt0459516"
   },
   {
-    "title": "One Battle After Another",
-    "release_year": "2025",
-    "clean_title": "/film/one-battle-after-another/",
+    "title": "Aliens",
+    "release_year": "1986",
+    "clean_title": "/film/aliens/",
     "adult": false,
-    "id": 1054867,
-    "imdb_id": "tt30144839"
-  },
-  {
-    "title": "Return of the Jedi",
-    "release_year": "1983",
-    "clean_title": "/film/return-of-the-jedi/",
-    "adult": false,
-    "id": 1892,
-    "imdb_id": "tt0086190"
-  },
-  {
-    "title": "Kill Bill: Vol. 2",
-    "release_year": "2004",
-    "clean_title": "/film/kill-bill-vol-2/",
-    "adult": false,
-    "id": 393,
-    "imdb_id": "tt0378194"
+    "id": 679,
+    "imdb_id": "tt0090605"
   },
   {
     "title": "Avengers: Infinity War",
@@ -503,6 +511,14 @@
     "imdb_id": "tt4154756"
   },
   {
+    "title": "Return of the Jedi",
+    "release_year": "1983",
+    "clean_title": "/film/return-of-the-jedi/",
+    "adult": false,
+    "id": 1892,
+    "imdb_id": "tt0086190"
+  },
+  {
     "title": "Ibrahim El-Abyad",
     "release_year": "2009",
     "clean_title": "/film/ibrahim-el-abyad/",
@@ -511,12 +527,20 @@
     "imdb_id": "tt1459040"
   },
   {
-    "title": "Nadodikkattu",
-    "release_year": "1987",
-    "clean_title": "/film/nadodikkattu/",
+    "title": "Kill Bill: Vol. 2",
+    "release_year": "2004",
+    "clean_title": "/film/kill-bill-vol-2/",
     "adult": false,
-    "id": 275366,
-    "imdb_id": "tt0282778"
+    "id": 393,
+    "imdb_id": "tt0378194"
+  },
+  {
+    "title": "One Battle After Another",
+    "release_year": "2025",
+    "clean_title": "/film/one-battle-after-another/",
+    "adult": false,
+    "id": 1054867,
+    "imdb_id": "tt30144839"
   },
   {
     "title": "Sinners",
@@ -527,20 +551,20 @@
     "imdb_id": "tt31193180"
   },
   {
-    "title": "The Count of Monte Cristo",
-    "release_year": "2024",
-    "clean_title": "/film/the-count-of-monte-cristo-2024/",
-    "adult": false,
-    "id": 1084736,
-    "imdb_id": "tt26446278"
-  },
-  {
     "title": "Ghost in the Shell",
     "release_year": "1995",
     "clean_title": "/film/ghost-in-the-shell/",
     "adult": false,
     "id": 9323,
     "imdb_id": "tt0113568"
+  },
+  {
+    "title": "The Count of Monte Cristo",
+    "release_year": "2024",
+    "clean_title": "/film/the-count-of-monte-cristo-2024/",
+    "adult": false,
+    "id": 1084736,
+    "imdb_id": "tt26446278"
   },
   {
     "title": "Castle in the Sky",
@@ -575,12 +599,20 @@
     "imdb_id": "tt0099426"
   },
   {
-    "title": "Godzilla Minus One",
-    "release_year": "2023",
-    "clean_title": "/film/godzilla-minus-one/",
+    "title": "Dune: Part Three",
+    "release_year": "2026",
+    "clean_title": "/film/dune-part-three/",
     "adult": false,
-    "id": 940721,
-    "imdb_id": "tt23289160"
+    "id": 1170608,
+    "imdb_id": "tt31378509"
+  },
+  {
+    "title": "Velaiyilla Pattathari",
+    "release_year": "2014",
+    "clean_title": "/film/velaiyilla-pattathari/",
+    "adult": false,
+    "id": 262970,
+    "imdb_id": "tt3822396"
   },
   {
     "title": "Hot Fuzz",
@@ -589,6 +621,14 @@
     "adult": false,
     "id": 4638,
     "imdb_id": "tt0425112"
+  },
+  {
+    "title": "Godzilla Minus One",
+    "release_year": "2023",
+    "clean_title": "/film/godzilla-minus-one/",
+    "adult": false,
+    "id": 940721,
+    "imdb_id": "tt23289160"
   },
   {
     "title": "The Taking of Pelham One Two Three",
@@ -615,6 +655,22 @@
     "imdb_id": "tt1950186"
   },
   {
+    "title": "Athadu",
+    "release_year": "2005",
+    "clean_title": "/film/athadu/",
+    "adult": false,
+    "id": 37172,
+    "imdb_id": "tt0471571"
+  },
+  {
+    "title": "Sarpatta Parambarai",
+    "release_year": "2021",
+    "clean_title": "/film/sarpatta-parambarai/",
+    "adult": false,
+    "id": 796011,
+    "imdb_id": "tt11580854"
+  },
+  {
     "title": "Training Day",
     "release_year": "2001",
     "clean_title": "/film/training-day/",
@@ -629,38 +685,6 @@
     "adult": false,
     "id": 59440,
     "imdb_id": "tt1291584"
-  },
-  {
-    "title": "Athadu",
-    "release_year": "2005",
-    "clean_title": "/film/athadu/",
-    "adult": false,
-    "id": 37172,
-    "imdb_id": "tt0471571"
-  },
-  {
-    "title": "Velaiyilla Pattathari",
-    "release_year": "2014",
-    "clean_title": "/film/velaiyilla-pattathari/",
-    "adult": false,
-    "id": 262970,
-    "imdb_id": "tt3822396"
-  },
-  {
-    "title": "Sarpatta Parambarai",
-    "release_year": "2021",
-    "clean_title": "/film/sarpatta-parambarai/",
-    "adult": false,
-    "id": 796011,
-    "imdb_id": "tt11580854"
-  },
-  {
-    "title": "Die Hard",
-    "release_year": "1988",
-    "clean_title": "/film/die-hard/",
-    "adult": false,
-    "id": 562,
-    "imdb_id": "tt0095016"
   },
   {
     "title": "The 36th Chamber of Shaolin",
@@ -679,6 +703,14 @@
     "imdb_id": "tt0861739"
   },
   {
+    "title": "Exiled",
+    "release_year": "2006",
+    "clean_title": "/film/exiled/",
+    "adult": false,
+    "id": 13807,
+    "imdb_id": "tt0796212"
+  },
+  {
     "title": "The Incredibles",
     "release_year": "2004",
     "clean_title": "/film/the-incredibles/",
@@ -687,12 +719,20 @@
     "imdb_id": "tt0317705"
   },
   {
-    "title": "Exiled",
-    "release_year": "2006",
-    "clean_title": "/film/exiled/",
+    "title": "Berserk: The Golden Age Arc III – The Advent",
+    "release_year": "2013",
+    "clean_title": "/film/berserk-the-golden-age-arc-iii-the-advent/",
     "adult": false,
-    "id": 13807,
-    "imdb_id": "tt0796212"
+    "id": 144288,
+    "imdb_id": "tt2358913"
+  },
+  {
+    "title": "Die Hard",
+    "release_year": "1988",
+    "clean_title": "/film/die-hard/",
+    "adult": false,
+    "id": 562,
+    "imdb_id": "tt0095016"
   },
   {
     "title": "The Raid 2",
@@ -711,12 +751,12 @@
     "imdb_id": "tt1954470"
   },
   {
-    "title": "Berserk: The Golden Age Arc III – The Advent",
-    "release_year": "2013",
-    "clean_title": "/film/berserk-the-golden-age-arc-iii-the-advent/",
+    "title": "Avengers: Endgame",
+    "release_year": "2019",
+    "clean_title": "/film/avengers-endgame/",
     "adult": false,
-    "id": 144288,
-    "imdb_id": "tt2358913"
+    "id": 299534,
+    "imdb_id": "tt4154796"
   },
   {
     "title": "The Raid",
@@ -727,36 +767,12 @@
     "imdb_id": "tt1899353"
   },
   {
-    "title": "The 8 Diagram Pole Fighter",
-    "release_year": "1984",
-    "clean_title": "/film/the-8-diagram-pole-fighter/",
+    "title": "C.I.D. Moosa",
+    "release_year": "2003",
+    "clean_title": "/film/cid-moosa/",
     "adult": false,
-    "id": 32520,
-    "imdb_id": "tt0086606"
-  },
-  {
-    "title": "Casino Royale",
-    "release_year": "2006",
-    "clean_title": "/film/casino-royale-2006/",
-    "adult": false,
-    "id": 36557,
-    "imdb_id": "tt0381061"
-  },
-  {
-    "title": "Avengers: Endgame",
-    "release_year": "2019",
-    "clean_title": "/film/avengers-endgame/",
-    "adult": false,
-    "id": 299534,
-    "imdb_id": "tt4154796"
-  },
-  {
-    "title": "Pusher II",
-    "release_year": "2004",
-    "clean_title": "/film/pusher-ii/",
-    "adult": false,
-    "id": 11328,
-    "imdb_id": "tt0396184"
+    "id": 329991,
+    "imdb_id": "tt0377575"
   },
   {
     "title": "Kung Fu Hustle",
@@ -767,12 +783,28 @@
     "imdb_id": "tt0373074"
   },
   {
-    "title": "Black Dynamite",
-    "release_year": "2009",
-    "clean_title": "/film/black-dynamite/",
+    "title": "Pusher II",
+    "release_year": "2004",
+    "clean_title": "/film/pusher-ii/",
     "adult": false,
-    "id": 24804,
-    "imdb_id": "tt1190536"
+    "id": 11328,
+    "imdb_id": "tt0396184"
+  },
+  {
+    "title": "Casino Royale",
+    "release_year": "2006",
+    "clean_title": "/film/casino-royale-2006/",
+    "adult": false,
+    "id": 36557,
+    "imdb_id": "tt0381061"
+  },
+  {
+    "title": "The 8 Diagram Pole Fighter",
+    "release_year": "1984",
+    "clean_title": "/film/the-8-diagram-pole-fighter/",
+    "adult": false,
+    "id": 32520,
+    "imdb_id": "tt0086606"
   },
   {
     "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
@@ -783,12 +815,20 @@
     "imdb_id": "tt0325980"
   },
   {
-    "title": "C.I.D. Moosa",
-    "release_year": "2003",
-    "clean_title": "/film/cid-moosa/",
+    "title": "Black Dynamite",
+    "release_year": "2009",
+    "clean_title": "/film/black-dynamite/",
     "adult": false,
-    "id": 329991,
-    "imdb_id": "tt0377575"
+    "id": 24804,
+    "imdb_id": "tt1190536"
+  },
+  {
+    "title": "The Hunger Games: Catching Fire",
+    "release_year": "2013",
+    "clean_title": "/film/the-hunger-games-catching-fire/",
+    "adult": false,
+    "id": 101299,
+    "imdb_id": "tt1951264"
   },
   {
     "title": "Police Story",
@@ -815,12 +855,12 @@
     "imdb_id": "tt0060635"
   },
   {
-    "title": "Spider-Man: Brand New Day",
-    "release_year": "2026",
-    "clean_title": "/film/spider-man-brand-new-day/",
+    "title": "The Lego Batman Movie",
+    "release_year": "2017",
+    "clean_title": "/film/the-lego-batman-movie/",
     "adult": false,
-    "id": 969681,
-    "imdb_id": "tt22084616"
+    "id": 324849,
+    "imdb_id": "tt4116284"
   },
   {
     "title": "Sympathy for Mr. Vengeance",
@@ -831,52 +871,12 @@
     "imdb_id": "tt0310775"
   },
   {
-    "title": "The Hunger Games: Catching Fire",
-    "release_year": "2013",
-    "clean_title": "/film/the-hunger-games-catching-fire/",
-    "adult": false,
-    "id": 101299,
-    "imdb_id": "tt1951264"
-  },
-  {
-    "title": "The Blues Brothers",
-    "release_year": "1980",
-    "clean_title": "/film/the-blues-brothers/",
-    "adult": false,
-    "id": 525,
-    "imdb_id": "tt0080455"
-  },
-  {
     "title": "The Chaser",
     "release_year": "2008",
     "clean_title": "/film/the-chaser/",
     "adult": false,
     "id": 13855,
     "imdb_id": "tt1190539"
-  },
-  {
-    "title": "The Lego Batman Movie",
-    "release_year": "2017",
-    "clean_title": "/film/the-lego-batman-movie/",
-    "adult": false,
-    "id": 324849,
-    "imdb_id": "tt4116284"
-  },
-  {
-    "title": "El Infierno",
-    "release_year": "2010",
-    "clean_title": "/film/el-infierno/",
-    "adult": false,
-    "id": 52629,
-    "imdb_id": "tt1692190"
-  },
-  {
-    "title": "Sicario",
-    "release_year": "2015",
-    "clean_title": "/film/sicario-2015/",
-    "adult": false,
-    "id": 273481,
-    "imdb_id": "tt3397884"
   },
   {
     "title": "Kaithi",
@@ -887,12 +887,28 @@
     "imdb_id": "tt9900782"
   },
   {
-    "title": "Mission: Impossible – Fallout",
-    "release_year": "2018",
-    "clean_title": "/film/mission-impossible-fallout/",
+    "title": "Sicario",
+    "release_year": "2015",
+    "clean_title": "/film/sicario-2015/",
     "adult": false,
-    "id": 353081,
-    "imdb_id": "tt4912910"
+    "id": 273481,
+    "imdb_id": "tt3397884"
+  },
+  {
+    "title": "El Infierno",
+    "release_year": "2010",
+    "clean_title": "/film/el-infierno/",
+    "adult": false,
+    "id": 52629,
+    "imdb_id": "tt1692190"
+  },
+  {
+    "title": "Evangelion: 2.0 You Can (Not) Advance",
+    "release_year": "2009",
+    "clean_title": "/film/evangelion-20-you-can-not-advance/",
+    "adult": false,
+    "id": 22843,
+    "imdb_id": "tt0860906"
   },
   {
     "title": "Hero",
@@ -903,12 +919,20 @@
     "imdb_id": "tt0299977"
   },
   {
-    "title": "Evangelion: 2.0 You Can (Not) Advance",
-    "release_year": "2009",
-    "clean_title": "/film/evangelion-20-you-can-not-advance/",
+    "title": "Mission: Impossible – Fallout",
+    "release_year": "2018",
+    "clean_title": "/film/mission-impossible-fallout/",
     "adult": false,
-    "id": 22843,
-    "imdb_id": "tt0860906"
+    "id": 353081,
+    "imdb_id": "tt4912910"
+  },
+  {
+    "title": "Spider-Man: Brand New Day",
+    "release_year": "2026",
+    "clean_title": "/film/spider-man-brand-new-day/",
+    "adult": false,
+    "id": 969681,
+    "imdb_id": "tt22084616"
   },
   {
     "title": "Planet of the Apes",
@@ -935,12 +959,12 @@
     "imdb_id": "tt0106559"
   },
   {
-    "title": "The French Connection",
-    "release_year": "1971",
-    "clean_title": "/film/the-french-connection/",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "release_year": "2023",
+    "clean_title": "/film/guardians-of-the-galaxy-vol-3/",
     "adult": false,
-    "id": 1051,
-    "imdb_id": "tt0067116"
+    "id": 447365,
+    "imdb_id": "tt6791350"
   },
   {
     "title": "Batman: The Dark Knight Returns, Part 2",
@@ -951,14 +975,6 @@
     "imdb_id": "tt2166834"
   },
   {
-    "title": "Léon: The Professional",
-    "release_year": "1994",
-    "clean_title": "/film/leon-the-professional/",
-    "adult": false,
-    "id": 101,
-    "imdb_id": "tt0110413"
-  },
-  {
     "title": "The Promised Land",
     "release_year": "2023",
     "clean_title": "/film/the-promised-land-2023/",
@@ -967,35 +983,19 @@
     "imdb_id": "tt20561198"
   },
   {
-    "title": "Train to Busan",
-    "release_year": "2016",
-    "clean_title": "/film/train-to-busan/",
+    "title": "The French Connection",
+    "release_year": "1971",
+    "clean_title": "/film/the-french-connection/",
     "adult": false,
-    "id": 396535,
-    "imdb_id": "tt5700672"
+    "id": 1051,
+    "imdb_id": "tt0067116"
   },
   {
-    "title": "Guardians of the Galaxy Vol. 3",
-    "release_year": "2023",
-    "clean_title": "/film/guardians-of-the-galaxy-vol-3/",
+    "title": "Léon: The Professional",
+    "release_year": "1994",
+    "clean_title": "/film/leon-the-professional/",
     "adult": false,
-    "id": 447365,
-    "imdb_id": "tt6791350"
-  },
-  {
-    "title": "Asuran",
-    "release_year": "2019",
-    "clean_title": "/film/asuran/",
-    "adult": false,
-    "id": 576928,
-    "imdb_id": "tt9477520"
-  },
-  {
-    "title": "Platoon",
-    "release_year": "1986",
-    "clean_title": "/film/platoon/",
-    "adult": false,
-    "id": 792,
-    "imdb_id": "tt0091763"
+    "id": 101,
+    "imdb_id": "tt0110413"
   }
 ]

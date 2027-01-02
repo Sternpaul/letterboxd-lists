@@ -48,14 +48,6 @@
     "imdb_id": "tt0156887"
   },
   {
-    "title": "Wildwood",
-    "release_year": "2026",
-    "clean_title": "/film/wildwood-2026/",
-    "adult": false,
-    "id": 791523,
-    "imdb_id": "tt2056785"
-  },
-  {
     "title": "Howl's Moving Castle",
     "release_year": "2004",
     "clean_title": "/film/howls-moving-castle/",
@@ -70,6 +62,14 @@
     "adult": false,
     "id": 489412,
     "imdb_id": "tt2396224"
+  },
+  {
+    "title": "Wildwood",
+    "release_year": "2026",
+    "clean_title": "/film/wildwood-2026/",
+    "adult": false,
+    "id": 791523,
+    "imdb_id": "tt2056785"
   },
   {
     "title": "Song of the Sea",
@@ -104,20 +104,20 @@
     "imdb_id": "tt0129167"
   },
   {
-    "title": "Look Back",
-    "release_year": "2024",
-    "clean_title": "/film/look-back-2024/",
-    "adult": false,
-    "id": 1244492,
-    "imdb_id": "tt31711040"
-  },
-  {
     "title": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
     "release_year": "2003",
     "clean_title": "/film/interstella-5555-the-5tory-of-the-5ecret-5tar-5ystem/",
     "adult": false,
     "id": 11049,
     "imdb_id": "tt0368667"
+  },
+  {
+    "title": "Look Back",
+    "release_year": "2024",
+    "clean_title": "/film/look-back-2024/",
+    "adult": false,
+    "id": 1244492,
+    "imdb_id": "tt31711040"
   },
   {
     "title": "Akira",

@@ -1,0 +1,33 @@
+{
+  "list": "top-250-swedish-films.json",
+  "events": [
+    {
+      "date": "2027-01-02",
+      "added": [
+        {
+          "slug": "arne-goes-to-space",
+          "title": "Arne Goes to Space",
+          "year": "2026"
+        },
+        {
+          "slug": "adult-behaviour-its-all-in-the-mind",
+          "title": "Adult Behaviour… It's All in the Mind",
+          "year": "1999"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-villain-of-villains",
+          "title": "The Villain of Villains",
+          "year": "2026"
+        },
+        {
+          "slug": "nils-karlsson-pyssling",
+          "title": "Nils Karlsson Pyssling",
+          "year": "1990"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

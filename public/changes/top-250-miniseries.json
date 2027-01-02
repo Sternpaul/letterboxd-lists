@@ -1,0 +1,43 @@
+{
+  "list": "top-250-miniseries.json",
+  "events": [
+    {
+      "date": "2027-01-02",
+      "added": [
+        {
+          "slug": "fool-in-love",
+          "title": "Fool in Love",
+          "year": "2026"
+        },
+        {
+          "slug": "north-south",
+          "title": "North & South",
+          "year": "2004"
+        },
+        {
+          "slug": "black-bird",
+          "title": "Black Bird",
+          "year": "2022"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "cunk-on-britain",
+          "title": "Cunk on Britain",
+          "year": "2018"
+        },
+        {
+          "slug": "mr-fanboy",
+          "title": "Mr. Fanboy",
+          "year": "2026"
+        },
+        {
+          "slug": "go-for-it-nakamura-kun",
+          "title": "Go for It, Nakamura-kun!!",
+          "year": "2026"
+        }
+      ],
+      "total": 250
+    }
+  ]
+}

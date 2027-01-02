@@ -1,0 +1,73 @@
+{
+  "list": "top-50-chilean-documentary-films.json",
+  "events": [
+    {
+      "date": "2027-01-02",
+      "added": [
+        {
+          "slug": "calle-santa-fe",
+          "title": "Calle Santa Fe",
+          "year": "2007"
+        },
+        {
+          "slug": "al-unisono",
+          "title": "Al unísono",
+          "year": "2008"
+        },
+        {
+          "slug": "landless-children",
+          "title": "Landless Children",
+          "year": "2026"
+        },
+        {
+          "slug": "hoy-y-no-manana",
+          "title": "Hoy y no mañana",
+          "year": "2018"
+        },
+        {
+          "slug": "black-cocaine-2026",
+          "title": "Black Cocaine",
+          "year": "2026"
+        },
+        {
+          "slug": "under-the-sky-shelter",
+          "title": "Under the Sky Shelter",
+          "year": "2021"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "stealing-rodin",
+          "title": "Stealing Rodin",
+          "year": "2017"
+        },
+        {
+          "slug": "the-lifeguard-2011",
+          "title": "The Lifeguard",
+          "year": "2011"
+        },
+        {
+          "slug": "surire",
+          "title": "Surire",
+          "year": "2015"
+        },
+        {
+          "slug": "sergio-larrain-the-eternal-moment",
+          "title": "Sergio Larraín, The Eternal Moment",
+          "year": "2021"
+        },
+        {
+          "slug": "oasis-2024",
+          "title": "Oasis",
+          "year": "2024"
+        },
+        {
+          "slug": "night-shot-2019",
+          "title": "Night Shot",
+          "year": "2019"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}

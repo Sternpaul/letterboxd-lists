@@ -1,0 +1,63 @@
+{
+  "list": "top-50-chilean-films.json",
+  "events": [
+    {
+      "date": "2027-01-02",
+      "added": [
+        {
+          "slug": "hijas-unikas",
+          "title": "Hijas únikas",
+          "year": "2026"
+        },
+        {
+          "slug": "a-la-sombra-del-sol",
+          "title": "A la sombra del sol",
+          "year": "1974"
+        },
+        {
+          "slug": "lo-que-nos-une-2026",
+          "title": "Lo que nos une",
+          "year": "2026"
+        },
+        {
+          "slug": "bloody-nitrate",
+          "title": "Bloody Nitrate",
+          "year": "1969"
+        },
+        {
+          "slug": "the-meltdown",
+          "title": "The Meltdown",
+          "year": "2026"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "when-clouds-hide-the-shadow",
+          "title": "When Clouds Hide the Shadow",
+          "year": "2024"
+        },
+        {
+          "slug": "three-sad-tigers",
+          "title": "Three Sad Tigers",
+          "year": "1968"
+        },
+        {
+          "slug": "old-cats",
+          "title": "Old Cats",
+          "year": "2010"
+        },
+        {
+          "slug": "pacto-de-fuga",
+          "title": "Pacto de Fuga",
+          "year": "2020"
+        },
+        {
+          "slug": "coronation",
+          "title": "Coronation",
+          "year": "2000"
+        }
+      ],
+      "total": 50
+    }
+  ]
+}
