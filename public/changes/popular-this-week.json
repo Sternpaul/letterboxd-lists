@@ -2,6 +2,84 @@
   "list": "popular-this-week.json",
   "events": [
     {
+      "date": "2027-01-02",
+      "added": [
+        {
+          "slug": "when-harry-met-sally",
+          "title": "When Harry Met Sally...",
+          "year": "1989"
+        },
+        {
+          "slug": "your-mother-your-mother-your-mother",
+          "title": "Your Mother Your Mother Your Mother",
+          "year": "2026"
+        },
+        {
+          "slug": "sinners-2025",
+          "title": "Sinners",
+          "year": "2025"
+        },
+        {
+          "slug": "dead-poets-society",
+          "title": "Dead Poets Society",
+          "year": "1989"
+        },
+        {
+          "slug": "ebenezer-2026",
+          "title": "Ebenezer",
+          "year": "2026"
+        },
+        {
+          "slug": "jumanji-welcome-to-the-jungle",
+          "title": "Jumanji: Welcome to the Jungle",
+          "year": "2017"
+        },
+        {
+          "slug": "the-lighthouse-2019",
+          "title": "The Lighthouse",
+          "year": "2019"
+        }
+      ],
+      "removed": [
+        {
+          "slug": "the-muppet-christmas-carol",
+          "title": "The Muppet Christmas Carol",
+          "year": "1992"
+        },
+        {
+          "slug": "elf",
+          "title": "Elf",
+          "year": "2003"
+        },
+        {
+          "slug": "the-polar-express",
+          "title": "The Polar Express",
+          "year": "2004"
+        },
+        {
+          "slug": "a-charlie-brown-christmas",
+          "title": "A Charlie Brown Christmas",
+          "year": "1965"
+        },
+        {
+          "slug": "national-lampoons-christmas-vacation",
+          "title": "National Lampoon's Christmas Vacation",
+          "year": "1989"
+        },
+        {
+          "slug": "a-christmas-story-1983",
+          "title": "A Christmas Story",
+          "year": "1983"
+        },
+        {
+          "slug": "the-grinch",
+          "title": "The Grinch",
+          "year": "2018"
+        }
+      ],
+      "total": 100
+    },
+    {
       "date": "2027-01-01",
       "added": [
         {
